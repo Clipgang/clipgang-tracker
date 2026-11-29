@@ -42,6 +42,14 @@ jobs:
           name: fertig
           path: fertig/
           retention-days: 3
+      - name: Auf YouTube hochladen
+        if: success() && contains(inputs.auftrag, '"youtube"')
+        env:
+          AUFTRAG: ${{ inputs.auftrag }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python posten.py
       - name: Vorschaubilder speichern
         if: always()
         run: |

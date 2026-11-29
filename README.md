@@ -38,3 +38,18 @@ Beispiele:
 - `layout: "facecam"` geht nur für Streamer mit gespeicherter Facecam-Position (`config.json` → `facecams`). Sonst wird automatisch Standard genommen. Die Position misst du im Raster-Vorschaubild aus.
 
 Der alte Workflow **„Clip schneiden“** funktioniert weiter und hat jetzt auch Untertitel, Auto-Start und Teile.
+
+## YouTube automatisch
+
+Steht im Auftrag ein Block `"youtube"`, lädt der Lauf das fertige Video direkt auf den Clipgang-Kanal:
+
+```
+{"format":"einzel","link":"...","hook":"...","youtube":{"titel":"...","beschreibung":"...","tags":["gta6","gta6deutsch"],"zeit":"2026-11-30T17:00"}}
+```
+
+- `zeit` leer oder `"sofort"` = direkt öffentlich, sonst geplant (Berliner Zeit).
+- Stopp-Schalter: `config.json` → `"autopost": {"youtube": false}`.
+- Sicherung: Hochgeladen wird nur, wenn der verbundene Kanal `youtube_kanal` (Clipgang) heißt.
+- Jeder Upload steht in `posts/youtube.md`.
+- Video zurückziehen: Actions → „YouTube verwalten“ → `zurueckziehen` + Video-ID.
+- Zugang einrichten: einmalig `python3 tools/yt_token.py <client_secret.json>` auf dem Mac, die drei Werte als Secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` eintragen.

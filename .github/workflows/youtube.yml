@@ -1,0 +1,45 @@
+name: YouTube verwalten
+
+# Zugang pruefen oder ein hochgeladenes Video wieder auf privat stellen.
+
+on:
+  workflow_dispatch:
+    inputs:
+      aktion:
+        description: "Was tun"
+        type: choice
+        options: [pruefen, zurueckziehen]
+        default: pruefen
+      video_id:
+        description: "Nur bei zurueckziehen: Video-ID (der Teil nach youtube.com/shorts/)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-log
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ausfuehren
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AKTION: ${{ inputs.aktion }}
+          VIDEO_ID: ${{ inputs.video_id }}
+        run: |
+          if [ "$AKTION" = "zurueckziehen" ]; then
+            python posten.py --privat "$VIDEO_ID"
+          else
+            python posten.py --pruefen
+          fi
