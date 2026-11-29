@@ -3,12 +3,14 @@ name: YouTube verwalten
 # Zugang pruefen oder ein hochgeladenes Video wieder auf privat stellen.
 
 on:
+  schedule:
+    - cron: "23 5 * * *"   # taeglich ~6:23 Berlin: Statistik fuer die Morgen-Auswertung
   workflow_dispatch:
     inputs:
       aktion:
         description: "Was tun"
         type: choice
-        options: [pruefen, zurueckziehen]
+        options: [pruefen, zurueckziehen, statistik]
         default: pruefen
       video_id:
         description: "Nur bei zurueckziehen: Video-ID (der Teil nach youtube.com/shorts/)"
@@ -38,7 +40,9 @@ jobs:
           AKTION: ${{ inputs.aktion }}
           VIDEO_ID: ${{ inputs.video_id }}
         run: |
-          if [ "$AKTION" = "zurueckziehen" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "$AKTION" = "statistik" ]; then
+            python posten.py --statistik
+          elif [ "$AKTION" = "zurueckziehen" ]; then
             python posten.py --privat "$VIDEO_ID"
           else
             python posten.py --pruefen

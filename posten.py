@@ -5,6 +5,7 @@ Aufrufe:
                                         (Umgebungsvariable AUFTRAG, Block "youtube")
   python posten.py --privat <video-id>  ein Video auf privat stellen (zurueckziehen)
   python posten.py --pruefen            nur pruefen, mit welchem Kanal der Zugang verbunden ist
+  python posten.py --statistik          Views/Likes aller protokollierten Uploads -> posts/statistik.md
 
 Block "youtube" im Auftrag:
   {"titel": "...", "beschreibung": "...", "tags": ["gta6", ...],
@@ -24,12 +25,13 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 LOG = ROOT / "posts" / "youtube.md"
 API = "https://www.googleapis.com/youtube/v3"
-BERLIN = timezone(timedelta(hours=1))
+BERLIN = ZoneInfo("Europe/Berlin")
 
 
 def token():
@@ -111,12 +113,12 @@ def log_line(text):
         f.write(text + "\n")
 
 
-def commit_log(msg):
+def commit_log(msg, extra=None):
     if os.environ.get("GITHUB_ACTIONS") != "true":
         return
     cmds = [["git", "config", "user.name", "clipgang-bot"],
             ["git", "config", "user.email", "clipgang-bot@users.noreply.github.com"],
-            ["git", "add", str(LOG)], ["git", "commit", "-qm", msg]]
+            ["git", "add", str(LOG), *(extra or [])], ["git", "commit", "-qm", msg]]
     for c in cmds:
         subprocess.run(c, check=False)
     for _ in range(5):
@@ -170,9 +172,49 @@ def make_private(video_id):
     commit_log(f"YouTube: {video_id} zurueckgezogen")
 
 
+def statistik():
+    """Schreibt posts/statistik.md: pro Video Sendezeit (Berlin), Views, Likes, Kommentare, Tags."""
+    import re
+    ids = []
+    if LOG.exists():
+        for m in re.finditer(r"youtube\.com/shorts/([\w-]{6,})", LOG.read_text(encoding="utf-8")):
+            if m.group(1) not in ids:
+                ids.append(m.group(1))
+    tok = token()
+    check_channel(tok)
+    rows = []
+    for i in range(0, len(ids), 50):
+        q = ",".join(ids[i:i + 50])
+        _, raw = call("GET", f"{API}/videos?part=snippet,statistics,status&id={q}", tok)
+        for it in json.loads(raw).get("items", []):
+            st, sn, stat = it["status"], it["snippet"], it.get("statistics", {})
+            when = st.get("publishAt") if st.get("privacyStatus") == "private" and st.get("publishAt") else sn.get("publishedAt")
+            t = datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(BERLIN)
+            rows.append((t, it["id"], sn.get("title", ""), st.get("privacyStatus"),
+                         int(stat.get("viewCount", 0)), int(stat.get("likeCount", 0)),
+                         int(stat.get("commentCount", 0)), " ".join(sn.get("tags", []))))
+    rows.sort(reverse=True)
+    now = datetime.now(BERLIN)
+    tage = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+    out = [f"# YouTube-Statistik ({now:%d.%m.%Y %H:%M})", "",
+           "Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.", "",
+           "| Live seit | Tag | Uhrzeit | Alter h | Views | Likes | Komm. | Status | Titel | ID | Tags |",
+           "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for t, vid, title, status, v, l, c, tags in rows:
+        age = max(0, int((now - t).total_seconds() // 3600))
+        out.append(f"| {t:%d.%m.} | {tage[t.weekday()]} | {t:%H:%M} | {age} | {v} | {l} | {c} | {status} | "
+                   f"{title.replace('|', '/')} | {vid} | {tags.replace('|', '/')} |")
+    (ROOT / "posts").mkdir(exist_ok=True)
+    (ROOT / "posts" / "statistik.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    print("\n".join(out))
+    commit_log("YouTube-Statistik aktualisiert", extra=["posts/statistik.md"])
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[1] == "--privat":
         make_private(sys.argv[2])
+    elif len(sys.argv) > 1 and sys.argv[1] == "--statistik":
+        statistik()
     elif len(sys.argv) > 1 and sys.argv[1] == "--pruefen":
         check_channel(token())
     else:
