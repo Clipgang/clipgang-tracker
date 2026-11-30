@@ -1,69 +1,63 @@
-# Clipgang Report – 30.11.2026 14:28 Uhr
+# Clipgang Report – 30.11.2026 17:14 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Der Kampf ums überleben 🤣](https://www.twitch.tv/baupenner/clip/KnottyCleanPanHoneyBadger-r0DL6UHZpihLicjf) | 1.358 | 25s |
-| 2 | BauPenner | [Tanklaster challenge in der Militärbasis 😂](https://www.twitch.tv/baupenner/clip/AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv) | 1.302 | 26s |
-| 3 | BauPenner | [13 Jahre gewartet 🤣](https://www.twitch.tv/baupenner/clip/StormyBlatantHorseRitzMitz-H5PEb_fVHLkzETI8) | 1.294 | 15s |
-| 4 | BauPenner | [OMG der Reifen 😂](https://www.twitch.tv/baupenner/clip/ComfortableCutePeppermintPJSalt-1HWGV4GIcMRsfTd5) | 1.095 | 16s |
-| 5 | BauPenner | [Spezial Technik 😂😂](https://www.twitch.tv/baupenner/clip/RealProudCockroachHoneyBadger-zsX3PNJRgXXCxj9M) | 1.078 | 17s |
-| 6 | BauPenner | [Hat Boom gemacht 🤣](https://www.twitch.tv/baupenner/clip/ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR) | 1.021 | 12s |
-| 7 | MontanaBlack88 ⚠️ nicht TikTok | [Danke Chat](https://www.twitch.tv/montanablack88/clip/IgnorantMagnificentSpindleM4xHeh-KoQ-k2uJBp7FaX2O) | 166 | 59s |
-| 8 | KDRkitten | [Großer *enis wirkt](https://www.twitch.tv/kdrkitten/clip/SpoopyBlueTroutKeyboardCat-bUnQx2eVcJDli1n_) | 155 | 16s |
-| 9 | Repaz | [so wird man Erster](https://www.twitch.tv/repaz/clip/GrossObedientTriangleNinjaGrumpy-QrQEk8rROBHZWL7f) | 140 | 30s |
-| 10 | Repaz | [P... dich](https://www.twitch.tv/repaz/clip/ApatheticQuaintCheddarStinkyCheese-XDyUw7RmBAQRa-yE) | 116 | 41s |
-| 11 | KDRkitten | [Sie gronkht wieder](https://www.twitch.tv/kdrkitten/clip/AmusedHonestPuffinUncleNox-0NpHa403GFS8Qq7V) | 103 | 28s |
-| 12 | fregepaul | [krankmeldung](https://www.twitch.tv/fregepaul/clip/AmericanSeductivePidgeonArgieB8-WWKi5zidPoBK5pLI) | 101 | 60s |
-| 13 | JenNyan | [Goonnyan](https://www.twitch.tv/jennyan/clip/RenownedKathishGrouseEagleEye-0fPSB-xgsYlHJQTg) | 99 | 52s |
-| 14 | KDRkitten | [Diese Empörung](https://www.twitch.tv/kdrkitten/clip/TriangularDelightfulHabaneroTTours-obL8wT6_PPJw7QNX) | 96 | 23s |
-| 15 | KDRkitten | [8 km für nix](https://www.twitch.tv/kdrkitten/clip/ExcitedPeppySushiDogFace-ZtECUayUyosP4tXu) | 86 | 60s |
+| 1 | BauPenner | [OMG der Reifen 😂](https://www.twitch.tv/baupenner/clip/ComfortableCutePeppermintPJSalt-1HWGV4GIcMRsfTd5) | 1.657 | 16s |
+| 2 | BauPenner | [Spezial Technik 😂😂](https://www.twitch.tv/baupenner/clip/RealProudCockroachHoneyBadger-zsX3PNJRgXXCxj9M) | 1.164 | 17s |
+| 3 | BauPenner | [Hat Boom gemacht 🤣](https://www.twitch.tv/baupenner/clip/ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR) | 1.099 | 12s |
+| 4 | Repaz | [so wird man Erster](https://www.twitch.tv/repaz/clip/GrossObedientTriangleNinjaGrumpy-QrQEk8rROBHZWL7f) | 178 | 30s |
+| 5 | Repaz | [P... dich](https://www.twitch.tv/repaz/clip/ApatheticQuaintCheddarStinkyCheese-XDyUw7RmBAQRa-yE) | 159 | 41s |
+| 6 | fregepaul | [krankmeldung](https://www.twitch.tv/fregepaul/clip/AmericanSeductivePidgeonArgieB8-WWKi5zidPoBK5pLI) | 123 | 60s |
+| 7 | JenNyan | [Goonnyan](https://www.twitch.tv/jennyan/clip/RenownedKathishGrouseEagleEye-0fPSB-xgsYlHJQTg) | 115 | 52s |
+| 8 | Zombey | [Eifersüchtig](https://www.twitch.tv/zombey/clip/UninterestedDarkTeaJebaited-KgBtq9nrgCrsTkBv) | 93 | 9s |
+| 9 | KDRkitten | [Autofahren kann sie....](https://www.twitch.tv/kdrkitten/clip/CallousBlindingCocoaTwitchRPG-vzg-uJ7mP87WkfYT) | 82 | 60s |
+| 10 | KDRkitten | [Gewaltproblem](https://www.twitch.tv/kdrkitten/clip/RespectfulAbstemiousHumanKappaWealth-UNnKqRv3pfK8uysj) | 82 | 42s |
+| 11 | DIBONIDAS | [Ultimativer Fail](https://www.twitch.tv/dibonidas/clip/VenomousObeseLettuceArgieB8-iH41yFfpPvtdSAmq) | 81 | 24s |
+| 12 | ProErsiin | [schnapp macht das krokodil](https://www.twitch.tv/proersiin/clip/SecretiveSolidArmadilloKreygasm-TJa8bd194dwZyXAv) | 73 | 14s |
+| 13 | Vadeal | [ERSTES MAL GTA 6 #derfrühewurm / DROPS AKTIV / !map](https://www.twitch.tv/vadeal/clip/TenderFineGalagoPrimeMe-jcbbpzQGUv-y_LFV) | 67 | 30s |
+| 14 | fregepaul | [Auto gespawned](https://www.twitch.tv/fregepaul/clip/FunTransparentHerbsCclamChamp-YGfoWfg8Xosu6MFZ) | 62 | 24s |
+| 15 | Kalle | [Profifahrer](https://www.twitch.tv/kalle/clip/ZealousRelievedEagleRedCoat-fxScpFraHFsiOF58) | 57 | 22s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| NiklasWilson | 2.248 | Statement JP Performance Comeback - Realtalk + Heute Abend Mario Kart  |
-| Dhalucard | 1.731 | [GER 18+] GTA VI Kapitel IV // 18' - TTT (Die Woche kommen neue Games) |
-| elton_zockt | 1.099 | GTA 6 Insta Tipps testen |
-| fustler | 1.007 | 12ter Tag Fustler-Thon - GTA 6 Grind, später letzter Tag Charity Aukti |
-| DieHahn | 746 | Easter Eggs Suche! !ENEBA #Werbung |
-| V1nKub | 737 | Neue Easter Eggs & Secret Autos testen 👑 Danach Reaction auf GTA 6 Cli |
-| DimelooV | 577 | 🚨 GTA 6 / Storymodus 72% 🔥 |
-| Dili | 374 | Ich weiß du siehst mich🌴Heute mal mehr Nebenquests [Tag 7] ❗DROPS❗ |
-| CmdKrieger | 343 | Road to Weihnachten  - !Motocaddy ⛳ - !holy !gewicht !subcount |
-| DerHardi | 289 | ✨Zoggne etzala✨ / !KoRo !prep #Werbung |
-| STENGERT | 273 | ▶️DROPS! ZURÜCK in VICE CITY auf der PS5pro! #009 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ !gport |
-| Kalle | 265 | Story heute fertig spielen? / !HyperX !Prepmymeal !netto !holy |
-| Hasi | 218 | !drops ✅️ 6 / 55 Trophäen- PS 5 Pro |
-| DIBONIDAS | 183 | GRÖßTER BANKRAUB IN GTA 🔥 GTA 6 SUBATHON 🚗 100% STORY 💯 TAG 12 🚀 SPÄTE |
-| guirlyyy | 169 | 🌴STREAM OHNE WERBUNG! / +140H ingame / Süchtig nach Lucia 🌴🚗 |
-
-## Story-Fortschritt laut Stream-Titel
-
-| Streamer | Fortschritt | Zuschauer |
-|---|---|---|
-| DimelooV | 72 % | 577 |
+| NiklasWilson | 3.509 | Statement JP Performance Comeback - Realtalk + Heute Abend Mario Kart  |
+| Bonjwa | 3.038 | Start in die Woche mit Aster |
+| Dhalucard | 2.173 | [GER 18+] GTA VI Kapitel IV // 18' - TTT (Die Woche kommen neue Games) |
+| fustler | 994 | 12ter Tag Fustler-Thon - GTA 6 Grind, später letzter Tag Charity Aukti |
+| sawlties | 828 | 🤠 DER BOSS IST DA  [!drops] 🤠/ *Werbung* |
+| Heideltraut | 660 | 💛 DROPS / LuckyV.de meets Vice City -> !ff12 |
+| Dili | 543 | Ich weiß du siehst mich🌴Heute mal mehr Nebenquests [Tag 7] ❗DROPS❗ |
+| redcs | 447 | [DROPS] GTA VI STORY - CHAPTER II. 🌴🦩 4K & 60FPS 🌴🦩 35% RABATT AUF SUB |
+| Myko | 391 | GTA NOOB - RAUB IST MEIN SPEZIALGEBIET |
+| D1rtyD3vil | 377 | [Drops] Lucia könnte uns gerne in ruhe lassen ...  / !Patreon / !Water |
+| Kalle | 350 | Story heute fertig spielen? / !HyperX !Prepmymeal !netto !holy |
+| Ausrastenistmeinhobby | 337 | NARCO CITY / Oktogramm RP geht weiter aber wo ? !instagram !dc !youtub |
+| HeyStan | 330 | [DROPS AKTIV ✅] Letzte Chance GTA 6 Badge, 100% Platin Grind / 🏆212 Pl |
+| TORRO | 327 | 🏝️🦩🏝️ 𝗚̇𝗧̣𝗔 𝟲 𝗺𝗶𝘁 𝗗𝗟𝗦𝗦 𝟱 - 50% über 100 Spielstunden 🏝️🦩🏝️ 𝑽𝕚𝕔𝕖 𝘾𝕚𝕥𝕪   |
+| CmdKrieger | 325 | Road to Weihnachten  - !Motocaddy ⛳ - !holy !gewicht !subcount |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 7.149 | 7 | – | – |
-| KDRkitten | 792 | 9 | – | – |
-| MontanaBlack88 | 372 | 17 | – | – |
-| Repaz | 265 | 6 | – | – |
-| eliasn97 | 226 | 36 | – | – |
-| fregepaul | 161 | 2 | – | – |
-| AkhundKrachTV | 121 | 41 | – | – |
-| JenNyan | 113 | 5 | – | – |
-| Trymacs | 98 | 8 | – | – |
-| xRohat | 97 | 7 | – | – |
-| Zombey | 83 | 6 | – | – |
-| DIBONIDAS | 71 | 1 | 183 | 0,39 |
-| Timgioh | 66 | 19 | – | – |
-| ProErsiin | 64 | 2 | – | – |
-| mamaxsamedi | 54 | 7 | 53 | 1,02 |
+| BauPenner | 3.921 | 4 | – | – |
+| Repaz | 346 | 6 | – | – |
+| eliasn97 | 234 | 36 | – | – |
+| fregepaul | 228 | 3 | – | – |
+| KDRkitten | 164 | 2 | – | – |
+| JenNyan | 129 | 5 | – | – |
+| AkhundKrachTV | 120 | 40 | – | – |
+| xRohat | 106 | 6 | – | – |
+| Timgioh | 99 | 19 | – | – |
+| Zombey | 98 | 6 | – | – |
+| Trymacs | 86 | 7 | – | – |
+| Vadeal | 83 | 6 | – | – |
+| DIBONIDAS | 81 | 1 | 293 | 0,28 |
+| ProErsiin | 73 | 1 | – | – |
+| Kalle | 57 | 1 | 350 | 0,16 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
