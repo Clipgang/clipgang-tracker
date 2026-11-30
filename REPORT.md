@@ -1,63 +1,63 @@
-# Clipgang Report – 30.11.2026 17:14 Uhr
+# Clipgang Report – 30.11.2026 20:14 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [OMG der Reifen 😂](https://www.twitch.tv/baupenner/clip/ComfortableCutePeppermintPJSalt-1HWGV4GIcMRsfTd5) | 1.657 | 16s |
-| 2 | BauPenner | [Spezial Technik 😂😂](https://www.twitch.tv/baupenner/clip/RealProudCockroachHoneyBadger-zsX3PNJRgXXCxj9M) | 1.164 | 17s |
-| 3 | BauPenner | [Hat Boom gemacht 🤣](https://www.twitch.tv/baupenner/clip/ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR) | 1.099 | 12s |
-| 4 | Repaz | [so wird man Erster](https://www.twitch.tv/repaz/clip/GrossObedientTriangleNinjaGrumpy-QrQEk8rROBHZWL7f) | 178 | 30s |
-| 5 | Repaz | [P... dich](https://www.twitch.tv/repaz/clip/ApatheticQuaintCheddarStinkyCheese-XDyUw7RmBAQRa-yE) | 159 | 41s |
-| 6 | fregepaul | [krankmeldung](https://www.twitch.tv/fregepaul/clip/AmericanSeductivePidgeonArgieB8-WWKi5zidPoBK5pLI) | 123 | 60s |
-| 7 | JenNyan | [Goonnyan](https://www.twitch.tv/jennyan/clip/RenownedKathishGrouseEagleEye-0fPSB-xgsYlHJQTg) | 115 | 52s |
-| 8 | Zombey | [Eifersüchtig](https://www.twitch.tv/zombey/clip/UninterestedDarkTeaJebaited-KgBtq9nrgCrsTkBv) | 93 | 9s |
-| 9 | KDRkitten | [Autofahren kann sie....](https://www.twitch.tv/kdrkitten/clip/CallousBlindingCocoaTwitchRPG-vzg-uJ7mP87WkfYT) | 82 | 60s |
-| 10 | KDRkitten | [Gewaltproblem](https://www.twitch.tv/kdrkitten/clip/RespectfulAbstemiousHumanKappaWealth-UNnKqRv3pfK8uysj) | 82 | 42s |
-| 11 | DIBONIDAS | [Ultimativer Fail](https://www.twitch.tv/dibonidas/clip/VenomousObeseLettuceArgieB8-iH41yFfpPvtdSAmq) | 81 | 24s |
-| 12 | ProErsiin | [schnapp macht das krokodil](https://www.twitch.tv/proersiin/clip/SecretiveSolidArmadilloKreygasm-TJa8bd194dwZyXAv) | 73 | 14s |
-| 13 | Vadeal | [ERSTES MAL GTA 6 #derfrühewurm / DROPS AKTIV / !map](https://www.twitch.tv/vadeal/clip/TenderFineGalagoPrimeMe-jcbbpzQGUv-y_LFV) | 67 | 30s |
-| 14 | fregepaul | [Auto gespawned](https://www.twitch.tv/fregepaul/clip/FunTransparentHerbsCclamChamp-YGfoWfg8Xosu6MFZ) | 62 | 24s |
-| 15 | Kalle | [Profifahrer](https://www.twitch.tv/kalle/clip/ZealousRelievedEagleRedCoat-fxScpFraHFsiOF58) | 57 | 22s |
+| 1 | BauPenner | [OMG der Reifen 😂](https://www.twitch.tv/baupenner/clip/ComfortableCutePeppermintPJSalt-1HWGV4GIcMRsfTd5) | 2.481 | 16s |
+| 2 | BauPenner | [Spezial Technik 😂😂](https://www.twitch.tv/baupenner/clip/RealProudCockroachHoneyBadger-zsX3PNJRgXXCxj9M) | 1.246 | 17s |
+| 3 | BauPenner | [Hat Boom gemacht 🤣](https://www.twitch.tv/baupenner/clip/ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR) | 1.236 | 12s |
+| 4 | Repaz | [so wird man Erster](https://www.twitch.tv/repaz/clip/GrossObedientTriangleNinjaGrumpy-QrQEk8rROBHZWL7f) | 239 | 30s |
+| 5 | Repaz | [P... dich](https://www.twitch.tv/repaz/clip/ApatheticQuaintCheddarStinkyCheese-XDyUw7RmBAQRa-yE) | 233 | 41s |
+| 6 | Vadeal | [ERSTES MAL GTA 6 #derfrühewurm / DROPS AKTIV / !map](https://www.twitch.tv/vadeal/clip/TenderFineGalagoPrimeMe-jcbbpzQGUv-y_LFV) | 165 | 30s |
+| 7 | fregepaul | [krankmeldung](https://www.twitch.tv/fregepaul/clip/AmericanSeductivePidgeonArgieB8-WWKi5zidPoBK5pLI) | 160 | 60s |
+| 8 | JenNyan | [Goonnyan](https://www.twitch.tv/jennyan/clip/RenownedKathishGrouseEagleEye-0fPSB-xgsYlHJQTg) | 138 | 52s |
+| 9 | KDRkitten | [Gewaltproblem](https://www.twitch.tv/kdrkitten/clip/RespectfulAbstemiousHumanKappaWealth-UNnKqRv3pfK8uysj) | 100 | 42s |
+| 10 | Kalle | [Profifahrer](https://www.twitch.tv/kalle/clip/ZealousRelievedEagleRedCoat-fxScpFraHFsiOF58) | 72 | 22s |
+| 11 | Timgioh | [hefhu3](https://www.twitch.tv/timgioh/clip/ObedientCarefulPistachioTooSpicy-Lup6qF9VLBvvAz7V) | 63 | 60s |
+| 12 | Sebo | [War eh nicht mein Auto](https://www.twitch.tv/sebo/clip/SplendidTrappedSwallowDancingBaby-wK-JXY8o84UDvYzK) | 63 | 30s |
+| 13 | LPMassive | [Stark gespielt](https://www.twitch.tv/lpmassive/clip/AntsyOptimisticHorseKappaRoss-KndZWL225m8NIkW_) | 51 | 30s |
+| 14 | ErkanUndStefan | [Stefan unterwegs in Vice City !alarm !gamersupps](https://www.twitch.tv/erkanundstefan/clip/DifficultSneakyPenguinTTours-MTKUshZTH0Spsami) | 48 | 30s |
+| 15 | fregepaul | [der kam wirklich aus dem Nix, oder?](https://www.twitch.tv/fregepaul/clip/RealEnticingNeanderthalGrammarKing-qvV6PtOw1qycsPDq) | 47 | 14s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| NiklasWilson | 3.509 | Statement JP Performance Comeback - Realtalk + Heute Abend Mario Kart  |
-| Bonjwa | 3.038 | Start in die Woche mit Aster |
-| Dhalucard | 2.173 | [GER 18+] GTA VI Kapitel IV // 18' - TTT (Die Woche kommen neue Games) |
-| fustler | 994 | 12ter Tag Fustler-Thon - GTA 6 Grind, später letzter Tag Charity Aukti |
-| sawlties | 828 | 🤠 DER BOSS IST DA  [!drops] 🤠/ *Werbung* |
-| Heideltraut | 660 | 💛 DROPS / LuckyV.de meets Vice City -> !ff12 |
-| Dili | 543 | Ich weiß du siehst mich🌴Heute mal mehr Nebenquests [Tag 7] ❗DROPS❗ |
-| redcs | 447 | [DROPS] GTA VI STORY - CHAPTER II. 🌴🦩 4K & 60FPS 🌴🦩 35% RABATT AUF SUB |
-| Myko | 391 | GTA NOOB - RAUB IST MEIN SPEZIALGEBIET |
-| D1rtyD3vil | 377 | [Drops] Lucia könnte uns gerne in ruhe lassen ...  / !Patreon / !Water |
-| Kalle | 350 | Story heute fertig spielen? / !HyperX !Prepmymeal !netto !holy |
-| Ausrastenistmeinhobby | 337 | NARCO CITY / Oktogramm RP geht weiter aber wo ? !instagram !dc !youtub |
-| HeyStan | 330 | [DROPS AKTIV ✅] Letzte Chance GTA 6 Badge, 100% Platin Grind / 🏆212 Pl |
-| TORRO | 327 | 🏝️🦩🏝️ 𝗚̇𝗧̣𝗔 𝟲 𝗺𝗶𝘁 𝗗𝗟𝗦𝗦 𝟱 - 50% über 100 Spielstunden 🏝️🦩🏝️ 𝑽𝕚𝕔𝕖 𝘾𝕚𝕥𝕪   |
-| CmdKrieger | 325 | Road to Weihnachten  - !Motocaddy ⛳ - !holy !gewicht !subcount |
+| SCHRADIN | 5.051 | REACTION, GTA VI und 6 Sterne CHALLENGE Wir verschenken Carrera im cha |
+| Heideltraut | 1.499 | 💛 DROPS / LuckyV.de meets Vice City -> !ff12 |
+| LPMassive | 1.483 | Lucia wird zum MONSTER! [120FPS DLSS5 - PS5 PRO] |
+| sawlties | 700 | 🤠 DER BOSS IST DA  [!drops] 🤠/ *Werbung* |
+| DieHahn | 562 | Easter Eggs Suche! !ENEBA #Werbung |
+| Myko | 456 | GTA NOOB - RAUB IST MEIN SPEZIALGEBIET |
+| Sebo | 440 | ✅ GTA6 HYPEROOM - 69% Story - 127h Spielzeit #14 ✅   /  !GPORTAL / !ho |
+| D1rtyD3vil | 431 | [Drops] Lucia könnte uns gerne in ruhe lassen ...  / !Patreon / !Water |
+| WhiteyDude | 405 | Vice City 60 FPS Zerberstung, oida!! / !7tv / !pc / !tts / !insta |
+| gerBrowny | 380 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 11. Tag / 2794/9000 / !wol |
+| Ausrastenistmeinhobby | 371 | NARCO CITY / Oktogramm RP geht weiter aber wo ? !instagram !dc !youtub |
+| HeyStan | 357 | [DROPS AKTIV ✅] Letzte Chance GTA 6 Badge, 100% Platin Grind / 🏆212 Pl |
+| Dekii | 355 | ⭐ #1 GTA 6 GRIND, WIR MÜSSEN REICH WERDEN ⭐ / !vpn !operagx !tipsy !4o |
+| Ranzratte | 351 | 🔥GTA 6 (90%) PS5 Pro: Chillen in Leonida! / !musik / !studio / #Werbun |
+| Axxin_live | 338 | 🔴LIVE:🍿GTA 6 MIT 120 FPS🍿FULLY LOADED 🍿JEDEN TAG 2 YOUTUBE VIDEOS🍿!ins |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 3.921 | 4 | – | – |
-| Repaz | 346 | 6 | – | – |
-| eliasn97 | 234 | 36 | – | – |
-| fregepaul | 228 | 3 | – | – |
-| KDRkitten | 164 | 2 | – | – |
-| JenNyan | 129 | 5 | – | – |
+| BauPenner | 4.964 | 4 | – | – |
+| Repaz | 481 | 6 | – | – |
+| eliasn97 | 294 | 42 | – | – |
+| fregepaul | 207 | 2 | – | – |
+| Vadeal | 174 | 3 | – | – |
+| JenNyan | 141 | 3 | – | – |
 | AkhundKrachTV | 120 | 40 | – | – |
-| xRohat | 106 | 6 | – | – |
-| Timgioh | 99 | 19 | – | – |
-| Zombey | 98 | 6 | – | – |
-| Trymacs | 86 | 7 | – | – |
-| Vadeal | 83 | 6 | – | – |
-| DIBONIDAS | 81 | 1 | 293 | 0,28 |
-| ProErsiin | 73 | 1 | – | – |
-| Kalle | 57 | 1 | 350 | 0,16 |
+| Timgioh | 118 | 19 | – | – |
+| xRohat | 118 | 6 | – | – |
+| KDRkitten | 100 | 1 | – | – |
+| Kalle | 72 | 1 | – | – |
+| Sebo | 70 | 2 | 440 | 0,16 |
+| LPMassive | 69 | 4 | 1.483 | 0,05 |
+| Bonjwa | 65 | 10 | – | – |
+| Trymacs | 65 | 5 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
