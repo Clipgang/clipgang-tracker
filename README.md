@@ -53,3 +53,14 @@ Steht im Auftrag ein Block `"youtube"`, lädt der Lauf das fertige Video direkt 
 - Jeder Upload steht in `posts/youtube.md`.
 - Video zurückziehen: Actions → „YouTube verwalten“ → `zurueckziehen` + Video-ID.
 - Zugang einrichten: einmalig `python3 tools/yt_token.py <client_secret.json>` auf dem Mac, die drei Werte als Secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` eintragen.
+
+## TikTok als Entwurf
+
+Steht im Auftrag `"tiktok": true`, schickt der Lauf das fertige Video als Entwurf in den Posteingang der Clipgang-TikTok-App. Dort Sound wählen, Caption einfügen, posten.
+
+- Einmalig: TikTok-Entwickler-App (Login Kit + Content Posting API, Scopes `user.info.basic`, `video.upload`, Redirect `https://clipgang.github.io/clipgang-tracker/callback.html`), dann `python3 tools/tt_token.py` auf dem Mac und die drei Secrets `TT_CLIENT_KEY`, `TT_CLIENT_SECRET`, `TT_REFRESH_TOKEN` eintragen.
+- Einschalten: `config.json` → `"autopost": {"tiktok": true}`.
+- Nie für Streamer in `no_tiktok` (MontanaBlack).
+- Zugang prüfen: Actions → „TikTok pruefen“.
+- Jeder Entwurf steht in `posts/tiktok.md`.
+- Webseite für die App (Startseite, Datenschutz, Nutzungsbedingungen, Anmelde-Callback) liegt in `docs/` und läuft über GitHub Pages.

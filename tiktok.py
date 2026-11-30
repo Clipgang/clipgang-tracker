@@ -1,0 +1,153 @@
+"""Schickt fertige Clips als Entwurf in den Posteingang des Clipgang-TikTok-Kontos.
+
+Aufrufe:
+  python tiktok.py            Videos aus fertig/ hochladen, wenn der Auftrag "tiktok": true enthaelt
+  python tiktok.py --pruefen  nur pruefen, mit welchem TikTok-Konto der Zugang verbunden ist
+
+Ablauf bei TikTok: Das Video landet als Entwurf/Benachrichtigung in der TikTok-App (Posteingang).
+Dort Sound waehlen, Caption einfuegen und selbst posten.
+
+Sicherungen: nur wenn config.json -> autopost.tiktok true ist, nie fuer Streamer in config.json -> no_tiktok,
+und nur wenn das verbundene Konto "clipgang" im Namen hat. Jeder Upload steht in posts/tiktok.md.
+Secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN (mit tools/tt_token.py erzeugen).
+"""
+
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).parent
+CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+LOG = ROOT / "posts" / "tiktok.md"
+API = "https://open.tiktokapis.com/v2"
+BERLIN = ZoneInfo("Europe/Berlin")
+
+
+def request(method, url, tok=None, data=None, headers=None, form=False):
+    h = dict(headers or {})
+    if tok:
+        h["Authorization"] = f"Bearer {tok}"
+    if data is not None and not isinstance(data, bytes):
+        if form:
+            data = urllib.parse.urlencode(data).encode()
+            h["Content-Type"] = "application/x-www-form-urlencoded"
+        else:
+            data = json.dumps(data).encode()
+            h["Content-Type"] = "application/json; charset=UTF-8"
+    req = urllib.request.Request(url, data=data, method=method, headers=h)
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            raw = r.read()
+            return json.loads(raw) if raw and raw[:1] in b"{[" else {}
+    except urllib.error.HTTPError as e:
+        sys.exit(f"TikTok-Fehler {e.code} bei {method} {url.split('?')[0]}: {e.read().decode(errors='replace')[:800]}")
+
+
+def token():
+    tok = request("POST", f"{API}/oauth/token/", form=True, data={
+        "client_key": os.environ["TT_CLIENT_KEY"], "client_secret": os.environ["TT_CLIENT_SECRET"],
+        "grant_type": "refresh_token", "refresh_token": os.environ["TT_REFRESH_TOKEN"],
+    })
+    if "access_token" not in tok:
+        sys.exit(f"TikTok-Anmeldung fehlgeschlagen: {tok}\nZugang mit tools/tt_token.py neu herstellen.")
+    if tok.get("refresh_token") and tok["refresh_token"] != os.environ["TT_REFRESH_TOKEN"]:
+        print("Hinweis: TikTok hat einen neuen Refresh-Token ausgegeben. Der alte gilt laut TikTok bis zu "
+              f"{int(tok.get('refresh_expires_in', 0)) // 86400} Tage; bei Fehlern tools/tt_token.py erneut ausfuehren.")
+    return tok["access_token"]
+
+
+def check_account(tok):
+    data = request("GET", f"{API}/user/info/?fields=display_name,username", tok)
+    user = data.get("data", {}).get("user", {})
+    name = f"{user.get('display_name', '')} (@{user.get('username', '?')})"
+    print(f"Verbundenes TikTok-Konto: {name}")
+    if "clipgang" not in name.lower():
+        sys.exit("Abbruch: Der Zugang gehoert nicht zum Clipgang-Konto. Nichts hochgeladen.")
+    return name
+
+
+def streamers(auftrag):
+    links = [auftrag.get("link", "")] + list(auftrag.get("links", []))
+    return {m.group(1).lower() for l in links if (m := re.search(r"twitch\.tv/([^/?#]+)", l or ""))}
+
+
+def upload(tok, path):
+    size = path.stat().st_size
+    init = request("POST", f"{API}/post/publish/inbox/video/init/", tok, data={
+        "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}})
+    d = init.get("data", {})
+    if not d.get("upload_url"):
+        sys.exit(f"TikTok hat keine Upload-Adresse geliefert: {init}")
+    request("PUT", d["upload_url"], data=path.read_bytes(), headers={
+        "Content-Type": "video/mp4", "Content-Length": str(size), "Content-Range": f"bytes 0-{size - 1}/{size}"})
+    status = "?"
+    for _ in range(24):
+        time.sleep(5)
+        s = request("POST", f"{API}/post/publish/status/fetch/", tok, data={"publish_id": d["publish_id"]})
+        status = s.get("data", {}).get("status", "?")
+        if status in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE", "FAILED"):
+            if status == "FAILED":
+                sys.exit(f"TikTok meldet FAILED: {s.get('data', {}).get('fail_reason', s)}")
+            break
+    return d["publish_id"], status
+
+
+def log_and_commit(lines, msg):
+    LOG.parent.mkdir(exist_ok=True)
+    if not LOG.exists():
+        LOG.write_text("# TikTok-Entwuerfe\n\n| Gesendet | Datei | Publish-ID | Status |\n|---|---|---|---|\n",
+                       encoding="utf-8")
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write("".join(l + "\n" for l in lines))
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    for c in (["git", "config", "user.name", "clipgang-bot"],
+              ["git", "config", "user.email", "clipgang-bot@users.noreply.github.com"],
+              ["git", "add", str(LOG)], ["git", "commit", "-qm", msg]):
+        subprocess.run(c, check=False)
+    for _ in range(5):
+        if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"]).returncode == 0:
+            return
+        subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"])
+
+
+def post_from_auftrag():
+    a = json.loads(os.environ.get("AUFTRAG", "{}").strip().strip("`") or "{}")
+    if not a.get("tiktok"):
+        print("Kein \"tiktok\": true im Auftrag, nichts an TikTok geschickt.")
+        return
+    if not CONFIG.get("autopost", {}).get("tiktok"):
+        print("Autopost fuer TikTok ist in config.json ausgeschaltet, nichts geschickt.")
+        return
+    blocked = streamers(a) & {s.lower() for s in CONFIG.get("no_tiktok", [])}
+    if blocked:
+        print(f"Nicht fuer TikTok: {', '.join(sorted(blocked))} (config.json -> no_tiktok). Nichts geschickt.")
+        return
+    files = sorted((ROOT / "fertig").glob("*.mp4"))
+    if not files:
+        sys.exit("Keine fertigen Videos gefunden.")
+    tok = token()
+    check_account(tok)
+    now = datetime.now(BERLIN).strftime("%d.%m. %H:%M")
+    lines = []
+    for f in files:
+        pid, status = upload(tok, f)
+        print(f"TikTok-Entwurf gesendet: {f.name} ({status})")
+        lines.append(f"| {now} | {f.name} | {pid} | {status} |")
+    log_and_commit(lines, f"TikTok-Entwurf: {files[0].stem[:60]}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--pruefen":
+        check_account(token())
+    else:
+        post_from_auftrag()

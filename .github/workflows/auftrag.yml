@@ -34,6 +34,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
           pip install --quiet -r .github/requirements-schnitt.txt
       - name: Auftrag ausfuehren
+        id: schnitt
         env:
           AUFTRAG: ${{ inputs.auftrag }}
         run: python auftrag.py
@@ -50,6 +51,14 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python posten.py
+      - name: Als TikTok-Entwurf senden
+        if: always() && steps.schnitt.outcome == 'success' && contains(inputs.auftrag, '"tiktok"')
+        env:
+          AUFTRAG: ${{ inputs.auftrag }}
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+        run: python tiktok.py
       - name: Vorschaubilder speichern
         if: always()
         run: |

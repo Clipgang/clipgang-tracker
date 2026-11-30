@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Clipgang – Anmeldung</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Anmeldung</h1><p id="m">Einen Moment …</p>
+<script>
+(function(){
+  var p=new URLSearchParams(location.search), st=p.get("state")||"", m=document.getElementById("m");
+  var port=(st.match(/^p(\d{2,5})-/)||[])[1];
+  if(p.get("error")){m.textContent="TikTok meldet: "+(p.get("error_description")||p.get("error"));return;}
+  if(!p.get("code")||!port){m.textContent="Kein Code erhalten. Bitte das Anmelde-Skript neu starten.";return;}
+  m.textContent="Weiter zum Anmelde-Skript auf deinem Computer …";
+  location.replace("http://127.0.0.1:"+port+"/?"+p.toString());
+})();
+</script></body></html>
