@@ -1,63 +1,69 @@
-# Clipgang Report – 30.11.2026 08:43 Uhr
+# Clipgang Report – 30.11.2026 11:31 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Der Kampf ums überleben 🤣](https://www.twitch.tv/baupenner/clip/KnottyCleanPanHoneyBadger-r0DL6UHZpihLicjf) | 1.285 | 25s |
-| 2 | BauPenner | [13 Jahre gewartet 🤣](https://www.twitch.tv/baupenner/clip/StormyBlatantHorseRitzMitz-H5PEb_fVHLkzETI8) | 1.222 | 15s |
-| 3 | BauPenner | [Tanklaster challenge in der Militärbasis 😂](https://www.twitch.tv/baupenner/clip/AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv) | 1.211 | 26s |
-| 4 | MontanaBlack88 ⚠️ nicht TikTok | [Monte wird leider nicht erhört](https://www.twitch.tv/montanablack88/clip/InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83) | 394 | 19s |
-| 5 | Repaz | [Lern zu fliegen du treues Stück](https://www.twitch.tv/repaz/clip/NiceNeighborlyArmadilloBibleThump-VKP8RzB65uBPIeDV) | 186 | 35s |
-| 6 | MontanaBlack88 ⚠️ nicht TikTok | [fliegen mit dem boot](https://www.twitch.tv/montanablack88/clip/GleamingTiredTrayBleedPurple-4ZJvUt8CRFB9VECN) | 150 | 60s |
-| 7 | MontanaBlack88 ⚠️ nicht TikTok | [Unfallfrei](https://www.twitch.tv/montanablack88/clip/GlamorousAuspiciousPartridgeOSkomodo-aXkuRjlX1oSrPSYB) | 142 | 30s |
-| 8 | MontanaBlack88 ⚠️ nicht TikTok | [Krokodil](https://www.twitch.tv/montanablack88/clip/FaithfulImpartialRaisinCclamChamp-VRZ9JysUdOSAgmVr) | 133 | 31s |
-| 9 | Repaz | [Was passiert hier?](https://www.twitch.tv/repaz/clip/VibrantThirstyHeronNerfRedBlaster-Nb2EqVdXKd0Dn-zl) | 128 | 60s |
-| 10 | KDRkitten | [Großer *enis wirkt](https://www.twitch.tv/kdrkitten/clip/SpoopyBlueTroutKeyboardCat-bUnQx2eVcJDli1n_) | 127 | 16s |
-| 11 | KDRkitten | [Schlägerei macht Spaß](https://www.twitch.tv/kdrkitten/clip/SuccessfulImpossiblePepperCoolStoryBob-P2ptzk7Ir0Yc1lU4) | 124 | 48s |
-| 12 | MontanaBlack88 ⚠️ nicht TikTok | [Monte löst ausversehen Alarm aus](https://www.twitch.tv/montanablack88/clip/RespectfulBrainyGrassCoolCat-q7GPCdw-33vjyRwU) | 118 | 60s |
-| 13 | Repaz | [War nicht so smart Jungs](https://www.twitch.tv/repaz/clip/StylishSassySwallowPeanutButterJellyTime-2VWW16RECC9BS5fu) | 116 | 30s |
-| 14 | MontanaBlack88 ⚠️ nicht TikTok | [Danke Chat](https://www.twitch.tv/montanablack88/clip/IgnorantMagnificentSpindleM4xHeh-KoQ-k2uJBp7FaX2O) | 115 | 59s |
-| 15 | MontanaBlack88 ⚠️ nicht TikTok | [anwalt im müllcontainer](https://www.twitch.tv/montanablack88/clip/KathishObliviousCakePJSugar-Xd76EmupksPjZzxO) | 107 | 60s |
+| 1 | BauPenner | [Der Kampf ums überleben 🤣](https://www.twitch.tv/baupenner/clip/KnottyCleanPanHoneyBadger-r0DL6UHZpihLicjf) | 1.323 | 25s |
+| 2 | BauPenner | [13 Jahre gewartet 🤣](https://www.twitch.tv/baupenner/clip/StormyBlatantHorseRitzMitz-H5PEb_fVHLkzETI8) | 1.258 | 15s |
+| 3 | BauPenner | [Tanklaster challenge in der Militärbasis 😂](https://www.twitch.tv/baupenner/clip/AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv) | 1.241 | 26s |
+| 4 | MontanaBlack88 ⚠️ nicht TikTok | [Monte wird leider nicht erhört](https://www.twitch.tv/montanablack88/clip/InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83) | 404 | 19s |
+| 5 | KDRkitten | [Schlägerei macht Spaß](https://www.twitch.tv/kdrkitten/clip/SuccessfulImpossiblePepperCoolStoryBob-P2ptzk7Ir0Yc1lU4) | 144 | 48s |
+| 6 | KDRkitten | [Großer *enis wirkt](https://www.twitch.tv/kdrkitten/clip/SpoopyBlueTroutKeyboardCat-bUnQx2eVcJDli1n_) | 141 | 16s |
+| 7 | MontanaBlack88 ⚠️ nicht TikTok | [Danke Chat](https://www.twitch.tv/montanablack88/clip/IgnorantMagnificentSpindleM4xHeh-KoQ-k2uJBp7FaX2O) | 136 | 59s |
+| 8 | MontanaBlack88 ⚠️ nicht TikTok | [Dicker kok](https://www.twitch.tv/montanablack88/clip/ImpartialAltruisticHummingbirdEagleEye-8aj8TRKO-LLEMiQ8) | 114 | 60s |
+| 9 | Repaz | [so wird man Erster](https://www.twitch.tv/repaz/clip/GrossObedientTriangleNinjaGrumpy-QrQEk8rROBHZWL7f) | 107 | 30s |
+| 10 | KDRkitten | [Sie gronkht wieder](https://www.twitch.tv/kdrkitten/clip/AmusedHonestPuffinUncleNox-0NpHa403GFS8Qq7V) | 93 | 28s |
+| 11 | JenNyan | [Goonnyan](https://www.twitch.tv/jennyan/clip/RenownedKathishGrouseEagleEye-0fPSB-xgsYlHJQTg) | 91 | 52s |
+| 12 | KDRkitten | [Diese Empörung](https://www.twitch.tv/kdrkitten/clip/TriangularDelightfulHabaneroTTours-obL8wT6_PPJw7QNX) | 87 | 23s |
+| 13 | Repaz | [P... dich](https://www.twitch.tv/repaz/clip/ApatheticQuaintCheddarStinkyCheese-XDyUw7RmBAQRa-yE) | 86 | 41s |
+| 14 | KDRkitten | [8 km für nix](https://www.twitch.tv/kdrkitten/clip/ExcitedPeppySushiDogFace-ZtECUayUyosP4tXu) | 77 | 60s |
+| 15 | KDRkitten | [Eskalation](https://www.twitch.tv/kdrkitten/clip/FastCredulousToadRlyTho-wpgr2FEPjX2NQyLj) | 71 | 46s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| pRactiCe | 284 | 🌴🦩 Happy Monday 🦩🌴 /  !rad  /  !amore  /   !youtube |
-| Larsi | 274 | 🐊 GTA 6 komplett BLIND ➡️ !spiel / 5% PrepMyMeal !pmm / Instant-Gaming |
-| Meloonie | 262 | [DROPS] Melcia ist wieder unterwegs !instick |
-| F3nixStream | 256 | [✅!DROPS] GTA6 / Wir tunen !Hurrikan / !Holy / / !AMD BLACK FRIDAY #we |
-| xNikGo | 213 | ✅DROPS🚨35% Auf SUBS! Wir Rauben Die Größte Bank Aus 🚨 !holy |
-| STENGERT | 168 | ▶️DROPS! ZURÜCK in VICE CITY auf der PS5pro! #009 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ !gport |
-| ZOKKA | 136 | ★★★★★★ #FRÜHSTÜCKSCLUB |
-| WhoizSaint | 135 | GER / GUTEN MORGEN VICE CITY BABY🌴 GTA ONLINE ?🌴 !Discord !Tiktok  !Do |
-| JaneStrife | 120 | Auf nach Vice City💜Nur liebe für GTA VI /+18/  !sm |
-| FloydSchov | 103 | [54%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung |
-| Quertixx | 90 | [DROPS AKTIV] GTA 6 STORY MODUS / SUBATHON TAG 28 / !dc !yt !subathon  |
-| knips_94 | 85 | [DROPS] Guten Morgen! Es geht weiter, Wollny´s ! Ab nach ViceCity <3 |
-| HerrBergmann__TV | 67 | 🌴☀️ GTA 6 RELEASE WOCHE ☀️🌴 TAG 2 🌴 [24/7 Herr Bergmann Rerun] |
-| MatzesWorld | 57 | 🔥 GTA 6 – Wir wollten nur eine Bank ausrauben … jetzt eskaliert ALLES! |
-| Dtravelt | 56 | 🎮 GTA 6 LIVE TAG 13 – Keine Ahnung, was passiert, aber wir sind dabei! |
+| lenimaria | 704 | 🖤 [DROPS ✅] [!GIVEAWAY ✅] 🤍 Wieder GTA VI, weil süchtig HYPERS 🤍 !inst |
+| DieHahn | 665 | Easter Eggs Suche! !ENEBA #Werbung |
+| Larsi | 507 | 🐊 GTA 6 komplett BLIND ➡️ !spiel / 5% PrepMyMeal !pmm / Instant-Gaming |
+| Meloonie | 441 | [DROPS] Melcia ist wieder unterwegs !instick |
+| xNikGo | 356 | ✅DROPS🚨35% Auf SUBS! Wir Rauben Die Größte Bank Aus 🚨 !holy |
+| DimelooV | 299 | 🚨 GTA 6 / Storymodus 72% 🔥 |
+| FloydSchov | 257 | [54%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung |
+| pRactiCe | 253 | 🌴🦩 Happy Monday 🦩🌴 /  !rad  /  !amore  /   !youtube |
+| DerHardi | 221 | ✨Zoggne etzala✨ / !KoRo !prep #Werbung |
+| Hasi | 218 | !drops ✅️ 6 / 55 Trophäen- PS 5 Pro |
+| Dili | 211 | Ich weiß du siehst mich🌴Heute mal mehr Nebenquests [Tag 7] ❗DROPS❗ |
+| STENGERT | 198 | ▶️DROPS! ZURÜCK in VICE CITY auf der PS5pro! #009 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ !gport |
+| F3nixStream | 195 | [✅!DROPS] GTA6 / Wir tunen !Hurrikan / !Holy / / !AMD BLACK FRIDAY #we |
+| guirlyyy | 161 | 🌴STREAM OHNE WERBUNG! / +140H ingame / Süchtig nach Lucia 🌴🚗 |
+| ZOKKA | 156 | ★★★★★★ #FRÜHSTÜCKSCLUB |
+
+## Story-Fortschritt laut Stream-Titel
+
+| Streamer | Fortschritt | Zuschauer |
+|---|---|---|
+| Larsi | 5 % | 507 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 3.718 | 3 | – | – |
-| MontanaBlack88 | 1.917 | 70 | – | – |
-| KDRkitten | 760 | 10 | – | – |
-| Repaz | 648 | 10 | – | – |
-| eliasn97 | 182 | 35 | – | – |
+| BauPenner | 3.823 | 4 | 14 | 273,07 |
+| MontanaBlack88 | 1.182 | 55 | – | – |
+| KDRkitten | 848 | 10 | – | – |
+| eliasn97 | 216 | 36 | – | – |
+| Repaz | 202 | 6 | – | – |
 | AkhundKrachTV | 121 | 41 | – | – |
-| JenNyan | 93 | 5 | – | – |
-| Meloonie | 88 | 3 | 262 | 0,34 |
-| Trymacs | 85 | 9 | – | – |
-| Zombey | 70 | 6 | – | – |
+| fregepaul | 118 | 2 | – | – |
+| JenNyan | 105 | 5 | – | – |
+| Trymacs | 99 | 9 | – | – |
+| xRohat | 78 | 8 | – | – |
+| Zombey | 75 | 6 | – | – |
+| mamaxsamedi | 75 | 8 | 41 | 1,83 |
 | dianaxanton | 70 | 13 | – | – |
 | Timgioh | 66 | 19 | – | – |
-| xRohat | 63 | 7 | – | – |
-| DIBONIDAS | 61 | 1 | – | – |
-| fregepaul | 56 | 1 | – | – |
+| DIBONIDAS | 63 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
