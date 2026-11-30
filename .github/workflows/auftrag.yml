@@ -43,6 +43,12 @@ jobs:
           name: fertig
           path: fertig/
           retention-days: 3
+      - name: Fuer TikTok zum Download bereitstellen
+        if: always() && steps.schnitt.outcome == 'success'
+        env:
+          AUFTRAG: ${{ inputs.auftrag }}
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/tiktok_download.py || echo "TikTok-Download fehlgeschlagen (Artifact bleibt verfuegbar)"
       - name: Auf YouTube hochladen
         if: success() && contains(inputs.auftrag, '"youtube"')
         env:
