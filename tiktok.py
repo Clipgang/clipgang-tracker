@@ -54,8 +54,8 @@ def request(method, url, tok=None, data=None, headers=None, form=False):
 
 def token():
     tok = request("POST", f"{API}/oauth/token/", form=True, data={
-        "client_key": os.environ["TT_CLIENT_KEY"], "client_secret": os.environ["TT_CLIENT_SECRET"],
-        "grant_type": "refresh_token", "refresh_token": os.environ["TT_REFRESH_TOKEN"],
+        "client_key": os.environ["TT_CLIENT_KEY"].strip(), "client_secret": os.environ["TT_CLIENT_SECRET"].strip(),
+        "grant_type": "refresh_token", "refresh_token": os.environ["TT_REFRESH_TOKEN"].strip(),
     })
     if "access_token" not in tok:
         sys.exit(f"TikTok-Anmeldung fehlgeschlagen: {tok}\nZugang mit tools/tt_token.py neu herstellen.")
