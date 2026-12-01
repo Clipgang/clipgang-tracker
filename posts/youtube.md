@@ -7,3 +7,4 @@
 | 30.11. 16:40 | 30.11. 18:30 | KDRkitten ist in GTA 6 komplett empört 😳 #gta6 #shorts | https://youtube.com/shorts/WwwJUrFtZyk | private, uploaded |
 | 30.11. 16:43 | 30.11. 22:00 | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | https://youtube.com/shorts/dmBWSqlo3dY | private, uploaded |
 | 01.12. 07:57 | 01.12. 12:30 | derHardi klettert in GTA 6 wie eine Katze 😭 #gta6 #shorts | https://youtube.com/shorts/pxCxJi3ixRE | private, uploaded |
+| 01.12. 07:59 | 01.12. 16:30 | So gewinnt Bonjwa ein Rennen in GTA 6 😭 #gta6 #shorts | https://youtube.com/shorts/9AcZo1wEDCk | private, uploaded |
