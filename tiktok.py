@@ -3,6 +3,7 @@
 Aufrufe:
   python tiktok.py            Videos aus fertig/ hochladen, wenn der Auftrag "tiktok": true enthaelt
   python tiktok.py --pruefen  nur pruefen, mit welchem TikTok-Konto der Zugang verbunden ist
+  python tiktok.py --test     5-Sekunden-Testvideo (Clipgang-Titelkarte) als Entwurf in die Inbox schicken
 
 Ablauf bei TikTok: Das Video landet als Entwurf/Benachrichtigung in der TikTok-App (Posteingang).
 Dort Sound waehlen, Caption einfuegen und selbst posten.
@@ -147,8 +148,26 @@ def post_from_auftrag():
     log_and_commit(lines, f"TikTok-Entwurf: {files[0].stem[:60]}")
 
 
+def send_test():
+    out = Path("/tmp/clipgang_test.mp4")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i",
+                    "color=c=0x140a1e:s=1080x1920:d=5:r=30", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+                    "-vf", "drawtext=text='CLIPGANG':fontcolor=0xff28a0:fontsize=150:x=(w-text_w)/2:y=(h-text_h)/2-120,"
+                           "drawtext=text='Test-Upload':fontcolor=white:fontsize=80:x=(w-text_w)/2:y=(h-text_h)/2+80",
+                    "-t", "5", "-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", str(out)],
+                   check=True)
+    tok = token()
+    check_account(tok)
+    pid, status = upload(tok, out)
+    print(f"Testvideo gesendet ({status}). In der TikTok-App unter Posteingang/Benachrichtigungen nachsehen.")
+    log_and_commit([f"| {datetime.now(BERLIN).strftime('%d.%m. %H:%M')} | Testvideo | {pid} | {status} |"],
+                   "TikTok-Testvideo gesendet")
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--pruefen":
         check_account(token())
+    elif len(sys.argv) > 1 and sys.argv[1] == "--test":
+        send_test()
     else:
         post_from_auftrag()
