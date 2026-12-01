@@ -6,3 +6,4 @@
 | 30.11. 16:25 | 30.11. 19:30 | Melina erkennt Eli in GTA 6 nicht wieder 😭 #gta6 #shorts | https://youtube.com/shorts/-1FVGR_ySXU | private, uploaded |
 | 30.11. 16:40 | 30.11. 18:30 | KDRkitten ist in GTA 6 komplett empört 😳 #gta6 #shorts | https://youtube.com/shorts/WwwJUrFtZyk | private, uploaded |
 | 30.11. 16:43 | 30.11. 22:00 | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | https://youtube.com/shorts/dmBWSqlo3dY | private, uploaded |
+| 01.12. 07:57 | 01.12. 12:30 | derHardi klettert in GTA 6 wie eine Katze 😭 #gta6 #shorts | https://youtube.com/shorts/pxCxJi3ixRE | private, uploaded |
