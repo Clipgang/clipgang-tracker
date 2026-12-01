@@ -19,7 +19,7 @@ import urllib.request
 import webbrowser
 
 REDIRECT = "https://clipgang.github.io/clipgang-tracker/callback.html"
-SCOPES = "user.info.basic,video.upload"
+SCOPES = "user.info.basic,video.upload,user.info.stats,video.list"
 
 
 def post(url, data):

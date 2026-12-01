@@ -3,6 +3,7 @@
 Aufrufe:
   python tiktok.py            Videos aus fertig/ als Entwurf schicken (Standard; abschalten mit "tiktok": false)
   python tiktok.py --pruefen  nur pruefen, mit welchem TikTok-Konto der Zugang verbunden ist
+  python tiktok.py --statistik Follower + Views/Likes/Kommentare/Shares aller Videos -> posts/tiktok_statistik.md
   python tiktok.py --test     5-Sekunden-Testvideo (Clipgang-Titelkarte) als Entwurf in die Inbox schicken
 
 Ablauf bei TikTok: Das Video landet als Entwurf/Benachrichtigung in der TikTok-App (Posteingang).
@@ -191,9 +192,62 @@ def send_test():
                    "TikTok-Testvideo gesendet")
 
 
+def statistik():
+    tok = token()
+    u = request("GET", f"{API}/user/info/?fields=display_name,follower_count,likes_count,video_count", tok)
+    user = u.get("data", {}).get("user", {})
+    videos, cursor = [], None
+    for _ in range(10):
+        body = {"max_count": 20}
+        if cursor:
+            body["cursor"] = cursor
+        r = request("POST", f"{API}/video/list/?fields=id,title,video_description,create_time,duration,"
+                            "view_count,like_count,comment_count,share_count,share_url", tok, data=body)
+        d = r.get("data", {})
+        videos += d.get("videos", [])
+        if not d.get("has_more"):
+            break
+        cursor = d.get("cursor")
+    now = datetime.now(BERLIN)
+    snap = {"zeit": now.isoformat(timespec="minutes"), "konto": user, "videos": videos}
+    snapdir = ROOT / "data" / "tiktok_stats"
+    snapdir.mkdir(parents=True, exist_ok=True)
+    (snapdir / f"{now:%Y-%m-%d}.json").write_text(json.dumps(snap, ensure_ascii=False, indent=1), encoding="utf-8")
+    cut30 = now.timestamp() - 30 * 86400
+    v30 = sum(v.get("view_count", 0) for v in videos if v.get("create_time", 0) >= cut30)
+    rows = []
+    for v in sorted(videos, key=lambda v: v.get("view_count", 0), reverse=True):
+        when = datetime.fromtimestamp(v.get("create_time", 0), BERLIN).strftime("%d.%m. %H:%M")
+        txt = (v.get("title") or v.get("video_description") or "").replace("|", "/").replace("\n", " ")[:70]
+        er = (v.get("like_count", 0) + v.get("comment_count", 0) + v.get("share_count", 0)) / max(v.get("view_count", 0), 1)
+        rows.append(f"| {when} | {txt} | {v.get('view_count', 0)} | {v.get('like_count', 0)} | "
+                    f"{v.get('comment_count', 0)} | {v.get('share_count', 0)} | {er:.1%} | {v.get('share_url', '')} |")
+    fol = user.get("follower_count", 0)
+    md = [f"# TikTok-Statistik (Stand {now:%d.%m.%Y %H:%M})", "",
+          f"- Follower: **{fol}** von 10.000 fuer Creator Rewards ({fol / 100:.1f} %)",
+          f"- Views der letzten 30 Tage (Videos aus diesem Zeitraum): **{v30}** von 100.000 ({v30 / 1000:.1f} %)",
+          f"- Likes gesamt: {user.get('likes_count', 0)} · Videos: {user.get('video_count', len(videos))}", "",
+          "Sortiert nach Views. Engagement = (Likes + Kommentare + Shares) / Views.", "",
+          "| Gepostet | Text | Views | Likes | Komm. | Shares | Engagement | Link |", "|---|---|---|---|---|---|---|---|"] + rows
+    out = ROOT / "posts" / "tiktok_statistik.md"
+    out.write_text("\n".join(md) + "\n", encoding="utf-8")
+    print("\n".join(md[:6]))
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        for c in (["git", "config", "user.name", "clipgang-bot"],
+                  ["git", "config", "user.email", "clipgang-bot@users.noreply.github.com"],
+                  ["git", "add", str(out), str(snapdir)], ["git", "commit", "-qm", "TikTok-Statistik"]):
+            subprocess.run(c, check=False)
+        for _ in range(5):
+            if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"]).returncode == 0:
+                break
+            subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"])
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--pruefen":
         check_account(token())
+    elif len(sys.argv) > 1 and sys.argv[1] == "--statistik":
+        statistik()
     elif len(sys.argv) > 1 and sys.argv[1] == "--test":
         send_test()
     else:

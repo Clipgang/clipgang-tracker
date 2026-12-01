@@ -1,0 +1,26 @@
+name: TikTok Statistik
+
+# Holt taeglich Follower und Video-Zahlen vom Clipgang-TikTok-Konto -> posts/tiktok_statistik.md
+
+on:
+  schedule:
+    - cron: "13 19 * * *"   # 20:13 Berlin (Winterzeit)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Statistik
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+        run: python tiktok.py --statistik
