@@ -1,4 +1,4 @@
-# YouTube-Statistik (01.12.2026 08:02)
+# YouTube-Statistik (01.12.2026 08:41)
 
 Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.
 
@@ -9,7 +9,7 @@ Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.
 | 01.12. | Di | 12:30 | 0 | 0 | 0 | 0 | private | derHardi klettert in GTA 6 wie eine Katze 😭 #gta6 #shorts | pxCxJi3ixRE | derhardi gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch hardi gta 6 twitch clips |
 | 30.11. | Mo | 22:00 | 10 | 3 | 0 | 0 | public | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | dmBWSqlo3dY | gta 6 gta 6 clips gta vi gta6 gta6 deutsch montanablack montanablack gta 6 monte gta 6 twitch clips |
 | 30.11. | Mo | 21:00 | 11 | 4 | 0 | 0 | public | xRohat kann in GTA 6 nicht mehr 😭 #gta6 #shorts | XZCXmzUOnwQ | gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch twitch clips xrohat xrohat gta 6 |
-| 30.11. | Mo | 19:30 | 12 | 16 | 0 | 0 | public | Melina erkennt Eli in GTA 6 nicht wieder 😭 #gta6 #shorts | -1FVGR_ySXU | eli gta 6 eliasn97 gta 6 gta 6 clips gta vi gta6 gta6 deutsch melina twitch clips |
-| 30.11. | Mo | 18:30 | 13 | 11 | 1 | 0 | public | KDRkitten ist in GTA 6 komplett empört 😳 #gta6 #shorts | WwwJUrFtZyk | gta 6 gta 6 clips gta 6 reaktion gta vi gta6 gta6 deutsch kdrkitten kdrkitten gta 6 twitch clips |
-| 30.11. | Mo | 17:30 | 14 | 1 | 0 | 0 | public | DIBONIDAS ultimativer Fail in GTA 6 💀 #gta6 #shorts | iD0DwVCxjvs | dibonidas dibonidas gta 6 gta 6 gta 6 clips gta 6 fail gta vi gta6 gta6 deutsch twitch clips |
+| 30.11. | Mo | 19:30 | 13 | 16 | 0 | 0 | public | Melina erkennt Eli in GTA 6 nicht wieder 😭 #gta6 #shorts | -1FVGR_ySXU | eli gta 6 eliasn97 gta 6 gta 6 clips gta vi gta6 gta6 deutsch melina twitch clips |
+| 30.11. | Mo | 18:30 | 14 | 11 | 1 | 0 | public | KDRkitten ist in GTA 6 komplett empört 😳 #gta6 #shorts | WwwJUrFtZyk | gta 6 gta 6 clips gta 6 reaktion gta vi gta6 gta6 deutsch kdrkitten kdrkitten gta 6 twitch clips |
+| 30.11. | Mo | 17:30 | 15 | 1 | 0 | 0 | public | DIBONIDAS ultimativer Fail in GTA 6 💀 #gta6 #shorts | iD0DwVCxjvs | dibonidas dibonidas gta 6 gta 6 gta 6 clips gta 6 fail gta vi gta6 gta6 deutsch twitch clips |
 | 29.11. | So | 18:00 | 38 | 2 | 0 | 0 | public | BauPenner findet ein Alien in GTA 6 👽 #gta6 #shorts | DLzoQGtcFwI | baupenner gta 6 gta 6 alien gta 6 clips gta vi gta6 gta6 deutsch gta6 easter egg twitch clips |
