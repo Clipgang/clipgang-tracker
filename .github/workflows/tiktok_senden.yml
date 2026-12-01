@@ -27,10 +27,11 @@ jobs:
           import json, pathlib
           from datetime import datetime, timedelta
           from zoneinfo import ZoneInfo
+          cfg = json.loads(pathlib.Path("config.json").read_text())
           p = pathlib.Path("data/tiktok_queue.json")
           q = json.loads(p.read_text()) if p.exists() else []
           now = datetime.now(ZoneInfo("Europe/Berlin"))
-          due = [x for x in q if not x.get("gesendet") and datetime.fromisoformat(x["zeit"]) <= now + timedelta(minutes=25)]
+          due = [] if not cfg.get("autopost", {}).get("tiktok") else [x for x in q if not x.get("gesendet") and datetime.fromisoformat(x["zeit"]) <= now + timedelta(minutes=25)]
           print(f"due={'1' if due else '0'}")
           PY
       - uses: actions/setup-python@v5

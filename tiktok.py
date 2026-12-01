@@ -233,6 +233,9 @@ def post_from_auftrag():
 
 
 def faellig():
+    if not CONFIG.get("autopost", {}).get("tiktok"):
+        print("Autopost fuer TikTok ist pausiert (config.json), nichts gesendet.")
+        return
     if not QUEUE.exists():
         print("Nichts eingeplant.")
         return
