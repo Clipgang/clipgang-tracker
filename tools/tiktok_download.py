@@ -36,13 +36,16 @@ def main():
            "--notes", "Fertige Clips zum Speichern und Hochladen in TikTok. Werden nach 14 Tagen geloescht.")
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d")
     run = os.environ.get("GITHUB_RUN_ID", "lokal")
+    names = {}
     for f in files:
         name = f"{stamp}_{run}_{re.sub(r'[^A-Za-z0-9_.-]', '_', f.name)}"
         target = f.with_name(name)
         f.rename(target)
         gh("release", "upload", TAG, str(target), "--clobber")
         target.rename(f)
+        names[f.name] = name
         print(f"TikTok-Download: https://github.com/{REPO}/releases/download/{TAG}/{name}")
+    (ROOT / "fertig" / "_assets.json").write_text(json.dumps(names), encoding="utf-8")
     # alte Downloads aufraeumen
     assets = json.loads(gh("release", "view", TAG, "--json", "assets").stdout).get("assets", [])
     cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y%m%d")

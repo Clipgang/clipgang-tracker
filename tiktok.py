@@ -3,6 +3,7 @@
 Aufrufe:
   python tiktok.py            Videos aus fertig/ als Entwurf schicken (Standard; abschalten mit "tiktok": false)
   python tiktok.py --pruefen  nur pruefen, mit welchem TikTok-Konto der Zugang verbunden ist
+  python tiktok.py --faellig   eingeplante Entwuerfe senden, deren Zeit erreicht ist (laeuft 3x taeglich)
   python tiktok.py --statistik Follower + Views/Likes/Kommentare/Shares aller Videos -> posts/tiktok_statistik.md
   python tiktok.py --test     5-Sekunden-Testvideo (Clipgang-Titelkarte) als Entwurf in die Inbox schicken
 
@@ -23,7 +24,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -105,6 +106,8 @@ def upload(tok, path):
 
 
 CAPTIONS = ROOT / "docs" / "captions.json"
+QUEUE = ROOT / "data" / "tiktok_queue.json"
+REPO = os.environ.get("GITHUB_REPOSITORY", "Clipgang/clipgang-tracker")
 BASE_TAGS = ["gta6", "gta6deutsch", "gta6clips", "fyp"]
 
 
@@ -128,7 +131,7 @@ def save_caption(name, caption, when):
     CAPTIONS.write_text(json.dumps(items[:40], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def log_and_commit(lines, msg):
+def log_and_commit(lines, msg, extra=()):
     LOG.parent.mkdir(exist_ok=True)
     if not LOG.exists():
         LOG.write_text("# TikTok-Entwuerfe\n\n| Gesendet | Datei | Publish-ID | Status |\n|---|---|---|---|\n",
@@ -139,12 +142,24 @@ def log_and_commit(lines, msg):
         return
     for c in (["git", "config", "user.name", "clipgang-bot"],
               ["git", "config", "user.email", "clipgang-bot@users.noreply.github.com"],
-              ["git", "add", str(LOG)], ["git", "add", str(CAPTIONS)], ["git", "commit", "-qm", msg]):
+              ["git", "add", str(LOG)], ["git", "add", str(CAPTIONS)], *[["git", "add", str(e)] for e in extra],
+              ["git", "commit", "-qm", msg]):
         subprocess.run(c, check=False)
     for _ in range(5):
         if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"]).returncode == 0:
             return
         subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"])
+
+
+def slot_time(a):
+    """Zeit, zu der der Entwurf in der Inbox landen soll: "tiktok_zeit" oder die YouTube-Zeit, sonst sofort."""
+    z = a.get("tiktok_zeit") or (a.get("youtube") or {}).get("zeit") or ""
+    if not z or z == "sofort":
+        return None
+    t = datetime.fromisoformat(z.replace("Z", "+00:00"))
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=BERLIN)
+    return t if t > datetime.now(BERLIN) + timedelta(minutes=20) else None
 
 
 def post_from_auftrag():
@@ -162,11 +177,25 @@ def post_from_auftrag():
     files = sorted((ROOT / "fertig").glob("*.mp4"))
     if not files:
         sys.exit("Keine fertigen Videos gefunden.")
+    caption = caption_for(a)
+    when = slot_time(a)
+    assets_file = ROOT / "fertig" / "_assets.json"
+    assets = json.loads(assets_file.read_text()) if assets_file.exists() else {}
+    if when and all(f.name in assets for f in files):
+        queue = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else []
+        for i, f in enumerate(files):
+            queue.append({"zeit": (when - timedelta(minutes=10)).isoformat(timespec="minutes"),
+                          "asset": assets[f.name], "datei": f.stem,
+                          "caption": caption + (f" (Teil {i + 1})" if len(files) > 1 else ""), "gesendet": False})
+        QUEUE.parent.mkdir(parents=True, exist_ok=True)
+        QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"TikTok-Entwurf eingeplant fuer {when:%d.%m. %H:%M} (kommt ca. 10 Min vorher in die Inbox)")
+        log_and_commit([], f"TikTok eingeplant: {files[0].stem[:60]}", extra=[QUEUE])
+        return
     tok = token()
     check_account(tok)
     now = datetime.now(BERLIN).strftime("%d.%m. %H:%M")
     lines = []
-    caption = caption_for(a)
     for i, f in enumerate(files):
         pid, status = upload(tok, f)
         print(f"TikTok-Entwurf gesendet: {f.name} ({status})")
@@ -175,6 +204,37 @@ def post_from_auftrag():
     print("Caption zum Kopieren: https://clipgang.github.io/clipgang-tracker/captions.html\n" + caption)
     log_and_commit(lines, f"TikTok-Entwurf: {files[0].stem[:60]}")
 
+
+def faellig():
+    if not QUEUE.exists():
+        print("Nichts eingeplant.")
+        return
+    queue = json.loads(QUEUE.read_text(encoding="utf-8"))
+    now = datetime.now(BERLIN)
+    due = [q for q in queue if not q.get("gesendet")
+           and datetime.fromisoformat(q["zeit"]) <= now + timedelta(minutes=25)]
+    if not due:
+        print("Gerade nichts faellig.")
+        return
+    tok = token()
+    check_account(tok)
+    lines = []
+    for q in due:
+        path = Path("/tmp") / q["asset"]
+        url = f"https://github.com/{REPO}/releases/download/tiktok/{q['asset']}"
+        if subprocess.run(["curl", "-sSLf", "-o", str(path), url]).returncode != 0:
+            print(f"Download fehlgeschlagen: {url}")
+            continue
+        pid, status = upload(tok, path)
+        q["gesendet"] = True
+        stamp = now.strftime("%d.%m. %H:%M")
+        save_caption(q["datei"], q["caption"], stamp)
+        lines.append(f"| {stamp} | {q['datei']} | {pid} | {status} |")
+        print(f"TikTok-Entwurf gesendet: {q['datei']} ({status})\n{q['caption']}")
+    cutoff = (now - timedelta(days=3)).isoformat()
+    queue = [q for q in queue if not q.get("gesendet") or q["zeit"] >= cutoff]
+    QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
+    log_and_commit(lines, "TikTok-Entwuerfe gesendet", extra=[QUEUE])
 
 def send_test():
     out = Path("/tmp/clipgang_test.mp4")
@@ -246,6 +306,8 @@ def statistik():
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--pruefen":
         check_account(token())
+    elif len(sys.argv) > 1 and sys.argv[1] == "--faellig":
+        faellig()
     elif len(sys.argv) > 1 and sys.argv[1] == "--statistik":
         statistik()
     elif len(sys.argv) > 1 and sys.argv[1] == "--test":

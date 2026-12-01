@@ -1,0 +1,46 @@
+name: TikTok senden
+
+# Schickt eingeplante TikTok-Entwuerfe (data/tiktok_queue.json) zur geplanten Uhrzeit in die Inbox.
+# Laeuft stuendlich um :25; tut nichts, wenn nichts faellig ist.
+
+on:
+  schedule:
+    - cron: "25 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-senden
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Etwas faellig?
+        id: check
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          p = pathlib.Path("data/tiktok_queue.json")
+          q = json.loads(p.read_text()) if p.exists() else []
+          now = datetime.now(ZoneInfo("Europe/Berlin"))
+          due = [x for x in q if not x.get("gesendet") and datetime.fromisoformat(x["zeit"]) <= now + timedelta(minutes=25)]
+          print(f"due={'1' if due else '0'}")
+          PY
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.due == '1'
+        with:
+          python-version: "3.12"
+      - name: Senden
+        if: steps.check.outputs.due == '1'
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+        run: python tiktok.py --faellig
