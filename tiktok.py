@@ -1,7 +1,7 @@
 """Schickt fertige Clips als Entwurf in den Posteingang des Clipgang-TikTok-Kontos.
 
 Aufrufe:
-  python tiktok.py            Videos aus fertig/ hochladen, wenn der Auftrag "tiktok": true enthaelt
+  python tiktok.py            Videos aus fertig/ als Entwurf schicken (Standard; abschalten mit "tiktok": false)
   python tiktok.py --pruefen  nur pruefen, mit welchem TikTok-Konto der Zugang verbunden ist
   python tiktok.py --test     5-Sekunden-Testvideo (Clipgang-Titelkarte) als Entwurf in die Inbox schicken
 
@@ -124,8 +124,8 @@ def log_and_commit(lines, msg):
 
 def post_from_auftrag():
     a = json.loads(os.environ.get("AUFTRAG", "{}").strip().strip("`") or "{}")
-    if not a.get("tiktok"):
-        print("Kein \"tiktok\": true im Auftrag, nichts an TikTok geschickt.")
+    if a.get("tiktok") is False:
+        print("Auftrag hat \"tiktok\": false, nichts an TikTok geschickt.")
         return
     if not CONFIG.get("autopost", {}).get("tiktok"):
         print("Autopost fuer TikTok ist in config.json ausgeschaltet, nichts geschickt.")

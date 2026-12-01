@@ -56,10 +56,10 @@ Steht im Auftrag ein Block `"youtube"`, lädt der Lauf das fertige Video direkt 
 
 ## TikTok als Entwurf
 
-Steht im Auftrag `"tiktok": true`, schickt der Lauf das fertige Video als Entwurf in den Posteingang der Clipgang-TikTok-App. Dort Sound wählen, Caption einfügen, posten.
+Jeder Auftrag schickt das fertige Video automatisch als Entwurf (abschalten pro Auftrag mit `"tiktok": false`) in den Posteingang der Clipgang-TikTok-App. Dort Sound wählen, Caption einfügen, posten.
 
 - Einmalig: TikTok-Entwickler-App (Login Kit + Content Posting API, Scopes `user.info.basic`, `video.upload`, Redirect `https://clipgang.github.io/clipgang-tracker/callback.html`), dann `python3 tools/tt_token.py` auf dem Mac und die drei Secrets `TT_CLIENT_KEY`, `TT_CLIENT_SECRET`, `TT_REFRESH_TOKEN` eintragen.
-- Einschalten: `config.json` → `"autopost": {"tiktok": true}`.
+- Ein/aus: `config.json` → `"autopost": {"tiktok": true}` (seit 01.12.2026 an). Laeuft im Sandbox-Modus der TikTok-App (nur Entwuerfe ins eigene Konto, kein Review noetig).
 - Nie für Streamer in `no_tiktok` (MontanaBlack).
 - Zugang prüfen: Actions → „TikTok pruefen“.
 - Jeder Entwurf steht in `posts/tiktok.md`.

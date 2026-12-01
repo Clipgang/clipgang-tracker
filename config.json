@@ -35,6 +35,6 @@
   "youtube_kanal": "Clipgang",
   "autopost": {
     "youtube": true,
-    "tiktok": false
+    "tiktok": true
   }
 }
