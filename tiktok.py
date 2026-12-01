@@ -103,6 +103,30 @@ def upload(tok, path):
     return d["publish_id"], status
 
 
+CAPTIONS = ROOT / "docs" / "captions.json"
+BASE_TAGS = ["gta6", "gta6deutsch", "gta6clips", "fyp"]
+
+
+def caption_for(a):
+    """Caption + Hashtags fuer TikTok: eigener Block "tiktok_caption" oder aus dem YouTube-Block gebaut."""
+    if isinstance(a.get("tiktok_caption"), str) and a["tiktok_caption"].strip():
+        return a["tiktok_caption"].strip()
+    yt = a.get("youtube") or {}
+    text = (yt.get("beschreibung") or yt.get("titel") or "").split("\n")[0].strip()
+    text = re.sub(r"\s*#\S+", "", text).strip()
+    tags = []
+    for t in list(streamers(a)) + [str(x).lstrip("#").replace(" ", "").lower() for x in yt.get("tags", [])] + BASE_TAGS:
+        if t and t not in tags:
+            tags.append(t)
+    return (text + "\n\n" if text else "") + " ".join("#" + t for t in tags[:6])
+
+
+def save_caption(name, caption, when):
+    items = json.loads(CAPTIONS.read_text(encoding="utf-8")) if CAPTIONS.exists() else []
+    items.insert(0, {"zeit": when, "datei": name, "caption": caption})
+    CAPTIONS.write_text(json.dumps(items[:40], ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def log_and_commit(lines, msg):
     LOG.parent.mkdir(exist_ok=True)
     if not LOG.exists():
@@ -114,7 +138,7 @@ def log_and_commit(lines, msg):
         return
     for c in (["git", "config", "user.name", "clipgang-bot"],
               ["git", "config", "user.email", "clipgang-bot@users.noreply.github.com"],
-              ["git", "add", str(LOG)], ["git", "commit", "-qm", msg]):
+              ["git", "add", str(LOG)], ["git", "add", str(CAPTIONS)], ["git", "commit", "-qm", msg]):
         subprocess.run(c, check=False)
     for _ in range(5):
         if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"]).returncode == 0:
@@ -141,10 +165,13 @@ def post_from_auftrag():
     check_account(tok)
     now = datetime.now(BERLIN).strftime("%d.%m. %H:%M")
     lines = []
-    for f in files:
+    caption = caption_for(a)
+    for i, f in enumerate(files):
         pid, status = upload(tok, f)
         print(f"TikTok-Entwurf gesendet: {f.name} ({status})")
         lines.append(f"| {now} | {f.name} | {pid} | {status} |")
+        save_caption(f.stem, caption + (f" (Teil {i + 1})" if len(files) > 1 else ""), now)
+    print("Caption zum Kopieren: https://clipgang.github.io/clipgang-tracker/captions.html\n" + caption)
     log_and_commit(lines, f"TikTok-Entwurf: {files[0].stem[:60]}")
 
 

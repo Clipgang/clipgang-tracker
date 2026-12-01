@@ -63,4 +63,5 @@ Jeder Auftrag schickt das fertige Video automatisch als Entwurf (abschalten pro 
 - Nie für Streamer in `no_tiktok` (MontanaBlack).
 - Zugang prüfen: Actions → „TikTok pruefen“.
 - Jeder Entwurf steht in `posts/tiktok.md`.
+- Caption + Hashtags pro Clip (aus `"tiktok_caption"` oder dem YouTube-Block gebaut) zum Kopieren am Handy: https://clipgang.github.io/clipgang-tracker/captions.html
 - Webseite für die App (Startseite, Datenschutz, Nutzungsbedingungen, Anmelde-Callback) liegt in `docs/` und läuft über GitHub Pages.

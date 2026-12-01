@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Clipgang – TikTok-Captions</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;margin:0;padding:16px;background:#140a1e;color:#fff}
+h1{font-size:22px;color:#ff28a0;margin:4px 0 4px}p.sub{color:#bbb;font-size:14px;margin:0 0 16px}
+.c{background:#22152f;border-radius:14px;padding:14px;margin-bottom:14px}
+.m{font-size:13px;color:#9ad;margin-bottom:6px}.t{white-space:pre-wrap;font-size:16px;line-height:1.4}
+button{margin-top:10px;width:100%;padding:12px;border:0;border-radius:10px;background:#ff28a0;color:#fff;font-size:16px;font-weight:600}
+button.ok{background:#00b89c}
+</style></head><body>
+<h1>TikTok-Captions</h1><p class="sub">Neuester Clip oben. Tippen → kopiert → in TikTok einfügen.</p>
+<div id="l">Lädt …</div>
+<script>
+fetch('captions.json?'+Date.now()).then(r=>r.ok?r.json():[]).then(items=>{
+ const l=document.getElementById('l'); l.innerHTML='';
+ if(!items.length){l.textContent='Noch keine Captions.';return}
+ items.forEach(it=>{const d=document.createElement('div');d.className='c';
+  const m=document.createElement('div');m.className='m';m.textContent=it.zeit+' · '+it.datei;
+  const t=document.createElement('div');t.className='t';t.textContent=it.caption;
+  const b=document.createElement('button');b.textContent='Caption kopieren';
+  b.onclick=()=>{navigator.clipboard.writeText(it.caption).then(()=>{b.textContent='Kopiert ✓';b.className='ok';setTimeout(()=>{b.textContent='Caption kopieren';b.className=''},2000)})};
+  d.append(m,t,b);l.append(d)})
+}).catch(()=>{document.getElementById('l').textContent='Konnte nicht laden.'});
+</script></body></html>
