@@ -58,7 +58,8 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python posten.py
       - name: Als TikTok-Entwurf senden
-        if: ${{ always() && steps.schnitt.outcome == 'success' && !contains(inputs.auftrag, '"tiktok": false') }}
+        if: >-
+          always() && steps.schnitt.outcome == 'success' && !contains(inputs.auftrag, '"tiktok": false')
         env:
           AUFTRAG: ${{ inputs.auftrag }}
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
