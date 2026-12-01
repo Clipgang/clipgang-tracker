@@ -306,6 +306,12 @@ def statistik():
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--pruefen":
         check_account(token())
+    elif len(sys.argv) > 1 and sys.argv[1] == "--status":
+        tok = token()
+        ids = re.findall(r"\| (v_inbox_file~[^ |]+) \|", LOG.read_text(encoding="utf-8"))[-3:]
+        for pid in ids:
+            r = request("POST", f"{API}/post/publish/status/fetch/", tok, data={"publish_id": pid})
+            print(pid, json.dumps(r.get("data", r), ensure_ascii=False))
     elif len(sys.argv) > 1 and sys.argv[1] == "--faellig":
         faellig()
     elif len(sys.argv) > 1 and sys.argv[1] == "--statistik":

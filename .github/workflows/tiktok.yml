@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: "pruefen = nur Konto pruefen, test = Testvideo in die TikTok-Inbox schicken"
+        description: "pruefen = Konto pruefen, test = Testvideo schicken, status = Status der letzten 3 Entwuerfe"
         type: choice
-        options: [pruefen, test]
+        options: [pruefen, test, status]
         default: pruefen
 
 permissions:
