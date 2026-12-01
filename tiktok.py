@@ -84,7 +84,25 @@ def streamers(auftrag):
     return {m.group(1).lower() for l in links if (m := re.search(r"twitch\.tv/([^/?#]+)", l or ""))}
 
 
+def shrink(path, limit=4_700_000):
+    """Grosse Dateien bleiben in der TikTok-Sandbox bei PROCESSING_UPLOAD haengen; kleine (<5 MB) kommen an.
+    Deshalb vorher auf 720x1280 mit passender Bitrate verkleinern."""
+    if path.stat().st_size <= limit:
+        return path
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(path)], capture_output=True, text=True).stdout.strip() or 30)
+    vbit = max(600_000, int(limit * 8 * 0.92 / dur) - 96_000)
+    out = path.with_name(path.stem + "_tt.mp4")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(path), "-vf", "scale=720:1280",
+                    "-c:v", "libx264", "-preset", "slow", "-b:v", str(vbit), "-maxrate", str(int(vbit * 1.2)),
+                    "-bufsize", str(vbit * 2), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
+                    "-movflags", "+faststart", str(out)], check=True)
+    print(f"Fuer TikTok verkleinert: {path.stat().st_size // 1024} KB -> {out.stat().st_size // 1024} KB")
+    return out
+
+
 def upload(tok, path):
+    path = shrink(path)
     size = path.stat().st_size
     # TikTok: Dateien unter 5 MB als ein Stueck; groessere in Stuecken von 5-64 MB, das letzte nimmt den Rest auf
     chunk = size if size <= 5 * 1024 * 1024 else 10 * 1024 * 1024

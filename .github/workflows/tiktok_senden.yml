@@ -37,6 +37,9 @@ jobs:
         if: steps.check.outputs.due == '1'
         with:
           python-version: "3.12"
+      - name: ffmpeg
+        if: steps.check.outputs.due == '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Senden
         if: steps.check.outputs.due == '1'
         env:
