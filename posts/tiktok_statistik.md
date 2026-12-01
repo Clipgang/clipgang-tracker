@@ -1,15 +1,15 @@
-# TikTok-Statistik (Stand 01.12.2026 11:56)
+# TikTok-Statistik (Stand 01.12.2026 22:05)
 
 - Follower: **1** von 10.000 fuer Creator Rewards (0.0 %)
-- Views der letzten 30 Tage (Videos aus diesem Zeitraum): **7932** von 100.000 (7.9 %)
+- Views der letzten 30 Tage (Videos aus diesem Zeitraum): **7948** von 100.000 (7.9 %)
 - Likes gesamt: 461 · Videos: 10
 
 Sortiert nach Views. Engagement = (Likes + Kommentare + Shares) / Views.
 
 | Gepostet | Text | Views | Likes | Komm. | Shares | Engagement | Link |
 |---|---|---|---|---|---|---|---|
-| 20.11. 20:32 | sterzik und der e-roller in gta 6 💀  #gta6 #gtavi #sterzik #gta6fails  | 1586 | 97 | 1 | 9 | 6.7% | https://www.tiktok.com/@clipgang.de/video/7710338747656686881?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
-| 21.11. 22:04 | zarbex einfach los lassen 😭  #gta6 #gtavi #zarbex #gta6clips #twitchcl | 1402 | 119 | 1 | 14 | 9.6% | https://www.tiktok.com/@clipgang.de/video/7710733457541877024?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
+| 20.11. 20:32 | sterzik und der e-roller in gta 6 💀  #gta6 #gtavi #sterzik #gta6fails  | 1598 | 97 | 1 | 9 | 6.7% | https://www.tiktok.com/@clipgang.de/video/7710338747656686881?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
+| 21.11. 22:04 | zarbex einfach los lassen 😭  #gta6 #gtavi #zarbex #gta6clips #twitchcl | 1406 | 119 | 1 | 14 | 9.5% | https://www.tiktok.com/@clipgang.de/video/7710733457541877024?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
 | 20.11. 21:54 | Hänno‘s erste Mal gta6😂 #gta6 #gtavi #handofblood #haenno #gta6deutsch | 921 | 53 | 0 | 7 | 6.5% | https://www.tiktok.com/@clipgang.de/video/7710359936747785505?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
 | 20.11. 14:55 | papaplatte wollte heute in gta 6 mal ordentlich spielen. #gta6 #gtavi  | 865 | 24 | 0 | 6 | 3.5% | https://www.tiktok.com/@clipgang.de/video/7710251956337462560?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
 | 21.11. 11:09 | elias wollte nur ein bisschen feuer machen und hat direkt 4 sterne in  | 859 | 75 | 0 | 0 | 8.7% | https://www.tiktok.com/@clipgang.de/video/7710564733287501089?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
