@@ -22,6 +22,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: ffmpeg (nur fuer Testvideo)
+        if: inputs.modus == 'test'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Pruefen
         env:
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
