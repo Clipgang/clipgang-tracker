@@ -8,3 +8,4 @@
 | 30.11. 16:43 | 30.11. 22:00 | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | https://youtube.com/shorts/dmBWSqlo3dY | private, uploaded |
 | 01.12. 07:57 | 01.12. 12:30 | derHardi klettert in GTA 6 wie eine Katze 😭 #gta6 #shorts | https://youtube.com/shorts/pxCxJi3ixRE | private, uploaded |
 | 01.12. 07:59 | 01.12. 16:30 | So gewinnt Bonjwa ein Rennen in GTA 6 😭 #gta6 #shorts | https://youtube.com/shorts/9AcZo1wEDCk | private, uploaded |
+| 01.12. 08:00 | 01.12. 19:30 | Zarbex springt in GTA 6 und dann das 💀 #gta6 #shorts | https://youtube.com/shorts/utd_nneb0KU | private, uploaded |
