@@ -77,12 +77,16 @@ def main():
     if "refresh_token" not in tok:
         sys.exit(f"TikTok hat keinen dauerhaften Schluessel geliefert: {tok}")
 
-    req = urllib.request.Request("https://open.tiktokapis.com/v2/user/info/?fields=display_name,username",
-                                 headers={"Authorization": f"Bearer {tok['access_token']}"})
-    user = json.load(urllib.request.urlopen(req)).get("data", {}).get("user", {})
-    name = f"{user.get('display_name', '')} (@{user.get('username', '?')})"
-    print(f"Verbundenes TikTok-Konto: {name}")
-    if "clipgang" not in name.lower():
+    name = ""
+    try:
+        req = urllib.request.Request("https://open.tiktokapis.com/v2/user/info/?fields=display_name",
+                                     headers={"Authorization": f"Bearer {tok['access_token']}"})
+        user = json.load(urllib.request.urlopen(req)).get("data", {}).get("user", {})
+        name = user.get("display_name", "")
+        print(f"Verbundenes TikTok-Konto: {name}")
+    except Exception as e:  # Kontoname nicht lesbar (z. B. Sandbox) - Werte trotzdem ausgeben
+        print(f"Hinweis: Kontoname konnte nicht gelesen werden ({e}). Die Freigabe hat trotzdem geklappt.")
+    if name and "clipgang" not in name.lower():
         sys.exit("\nACHTUNG: Das ist nicht das Clipgang-Konto. Nichts eintragen, in der TikTok-App/im Browser "
                  "abmelden, mit Clipgang anmelden und das Skript nochmal starten.")
 

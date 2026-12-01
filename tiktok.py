@@ -66,9 +66,10 @@ def token():
 
 
 def check_account(tok):
-    data = request("GET", f"{API}/user/info/?fields=display_name,username", tok)
+    # username braucht den Scope user.info.profile; display_name reicht mit user.info.basic
+    data = request("GET", f"{API}/user/info/?fields=display_name", tok)
     user = data.get("data", {}).get("user", {})
-    name = f"{user.get('display_name', '')} (@{user.get('username', '?')})"
+    name = user.get("display_name", "")
     print(f"Verbundenes TikTok-Konto: {name}")
     if "clipgang" not in name.lower():
         sys.exit("Abbruch: Der Zugang gehoert nicht zum Clipgang-Konto. Nichts hochgeladen.")
