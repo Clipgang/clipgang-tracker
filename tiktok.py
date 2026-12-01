@@ -86,15 +86,24 @@ def streamers(auftrag):
 
 def upload(tok, path):
     size = path.stat().st_size
+    # TikTok: Dateien unter 5 MB als ein Stueck; groessere in Stuecken von 5-64 MB, das letzte nimmt den Rest auf
+    chunk = size if size <= 5 * 1024 * 1024 else 10 * 1024 * 1024
+    count = max(1, size // chunk)
     init = request("POST", f"{API}/post/publish/inbox/video/init/", tok, data={
-        "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}})
+        "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": chunk, "total_chunk_count": count}})
     d = init.get("data", {})
     if not d.get("upload_url"):
         sys.exit(f"TikTok hat keine Upload-Adresse geliefert: {init}")
-    request("PUT", d["upload_url"], data=path.read_bytes(), headers={
-        "Content-Type": "video/mp4", "Content-Length": str(size), "Content-Range": f"bytes 0-{size - 1}/{size}"})
+    data = path.read_bytes()
+    for i in range(count):
+        start = i * chunk
+        end = size if i == count - 1 else start + chunk
+        part = data[start:end]
+        request("PUT", d["upload_url"], data=part, headers={
+            "Content-Type": "video/mp4", "Content-Length": str(len(part)),
+            "Content-Range": f"bytes {start}-{end - 1}/{size}"})
     status = "?"
-    for _ in range(24):
+    for _ in range(36):
         time.sleep(5)
         s = request("POST", f"{API}/post/publish/status/fetch/", tok, data={"publish_id": d["publish_id"]})
         status = s.get("data", {}).get("status", "?")
