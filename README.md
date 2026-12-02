@@ -62,7 +62,7 @@ Jeder Auftrag schickt das fertige Video automatisch als Entwurf (abschalten pro 
 - Ein/aus: `config.json` → `"autopost": {"tiktok": true}` (seit 01.12.2026 an). Laeuft im Sandbox-Modus der TikTok-App (nur Entwuerfe ins eigene Konto, kein Review noetig).
 - Nie für Streamer in `no_tiktok` (MontanaBlack).
 - Zugang prüfen: Actions → „TikTok pruefen“.
-- Hat der Auftrag eine YouTube-Zeit (oder `"tiktok_zeit"`), wird der Entwurf eingeplant (`data/tiktok_queue.json`) und vom Workflow „TikTok senden“ ca. 10 Min vor dieser Uhrzeit in die Inbox geschickt. Ohne Zeit: sofort.
+- Hat der Auftrag eine YouTube-Zeit (oder `"tiktok_zeit"`), wird der Entwurf eingeplant (`data/tiktok_queue.json`) und vom Workflow „TikTok senden“ ca. 45 Min vor dieser Uhrzeit in die Inbox geschickt (TikTok verarbeitet oft 10-30 Min). Ohne Zeit: sofort.
 - Jeder Entwurf steht in `posts/tiktok.md`.
 - Caption + Hashtags pro Clip (aus `"tiktok_caption"` oder dem YouTube-Block gebaut) zum Kopieren am Handy: https://clipgang.github.io/clipgang-tracker/captions.html
 - Webseite für die App (Startseite, Datenschutz, Nutzungsbedingungen, Anmelde-Callback) liegt in `docs/` und läuft über GitHub Pages.

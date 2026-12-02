@@ -211,12 +211,12 @@ def post_from_auftrag():
     if when and all(f.name in assets for f in files):
         queue = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else []
         for i, f in enumerate(files):
-            queue.append({"zeit": (when - timedelta(minutes=10)).isoformat(timespec="minutes"),
+            queue.append({"zeit": (when - timedelta(minutes=45)).isoformat(timespec="minutes"),
                           "asset": assets[f.name], "datei": f.stem,
                           "caption": caption + (f" (Teil {i + 1})" if len(files) > 1 else ""), "gesendet": False})
         QUEUE.parent.mkdir(parents=True, exist_ok=True)
         QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"TikTok-Entwurf eingeplant fuer {when:%d.%m. %H:%M} (kommt ca. 10 Min vorher in die Inbox)")
+        print(f"TikTok-Entwurf eingeplant fuer {when:%d.%m. %H:%M} (wird 45 Min vorher geschickt, TikTok braucht zum Verarbeiten oft 10-30 Min)")
         log_and_commit([], f"TikTok eingeplant: {files[0].stem[:60]}", extra=[QUEUE])
         return
     tok = token()
