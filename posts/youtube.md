@@ -11,3 +11,4 @@
 | 01.12. 08:00 | 01.12. 19:30 | Zarbex springt in GTA 6 und dann das 💀 #gta6 #shorts | https://youtube.com/shorts/utd_nneb0KU | private, uploaded |
 | 30.11. 16:24 | 30.11. 17:30 | DIBONIDAS ultimativer Fail in GTA 6 💀 #gta6 #shorts | https://youtube.com/shorts/iD0DwVCxjvs | private, uploaded (nachgetragen) |
 | 30.11. 16:26 | 30.11. 21:00 | xRohat kann in GTA 6 nicht mehr 😭 #gta6 #shorts | https://youtube.com/shorts/XZCXmzUOnwQ | private, uploaded (nachgetragen) |
+| 02.12. 07:58 | 02.12. 12:30 | Max Verstappen auf Wish bestellt in GTA 6 💀 #gta6 #shorts | https://youtube.com/shorts/5Ky_LX_-zeU | private, uploaded |
