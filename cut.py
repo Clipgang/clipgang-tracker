@@ -5,8 +5,8 @@ Layouts:
   facecam   Facecam gross oben, Gameplay unten, Hook-Box auf der Trennlinie
 
 Optionen (ueber auftrag.py oder als Funktion cut()):
-  untertitel  automatische Untertitel Wort fuer Wort in der Bildmitte; die Hook
-              wandert dann nach oben (beim Facecam-Layout in einen eigenen Streifen)
+  untertitel  automatische Untertitel Wort fuer Wort; Standard: direkt unter dem Clip
+              (verdecken das Bild nicht), Facecam: auf der Trennlinie
   start       Sekunde, ab der der Clip beginnt, oder "auto" = kurz vor der lautesten
               Stelle (Schrei, Lachen), damit die Pointe sofort kommt
   dauer       maximale Laenge in Sekunden
@@ -38,6 +38,8 @@ WATERMARK = ROOT / "assets" / "wasserzeichen.png"
 W, H = 1080, 1920
 VIDEO_Y = 690                # Standard: Oberkante des Clips (Clip ist 1080x608)
 VIDEO_H = 608
+SUB_Y_STANDARD = VIDEO_Y + VIDEO_H + 85     # Standard mit Untertiteln: Untertitel direkt unter dem Clip
+TAG_Y_STANDARD_SUBS = VIDEO_Y + VIDEO_H + 185   # ... und @streamer/Logo eine Zeile tiefer
 FACE_H = 760                 # Facecam-Layout: Hoehe des Facecam-Bereichs oben
 GAME_H = H - FACE_H          # Facecam-Layout: Hoehe des Gameplay-Bereichs unten
 TAG_Y_FACECAM = 1490         # Facecam-Layout: Hoehe von @streamer und Logo
@@ -483,7 +485,7 @@ def cut(src, dst, hook, streamer, layout="standard", facecam="", untertitel=Fals
         if untertitel:
             if words is None:
                 words = transcribe(clip)
-            sub_y = SUB_SPLIT_Y if layout == "facecam" else VIDEO_Y + VIDEO_H // 2
+            sub_y = SUB_SPLIT_Y if layout == "facecam" else SUB_Y_STANDARD
             subs = write_ass(ass, [(words, sub_y, 0.0)])
 
         if layout == "facecam" and subs:
@@ -519,7 +521,8 @@ def cut(src, dst, hook, streamer, layout="standard", facecam="", untertitel=Fals
                 f"[v1][1:v]overlay=0:0,format=yuv420p[v]"
             )
         else:
-            build_overlay(hook, streamer, overlay, badge=badge, badge_xy=(40, VIDEO_Y + 24))
+            build_overlay(hook, streamer, overlay, badge=badge, badge_xy=(40, VIDEO_Y + 24),
+                          tag_y=TAG_Y_STANDARD_SUBS if subs else None)
             tail = f",{subs_filter(ass)}" if subs else ""
             filt = (
                 f"[0:v]split[a][b];"
