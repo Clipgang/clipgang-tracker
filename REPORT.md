@@ -1,70 +1,71 @@
-# Clipgang Report – 03.12.2026 18:09 Uhr
+# Clipgang Report – 03.12.2026 21:02 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Landen muss gelernt sein 🤣](https://www.twitch.tv/baupenner/clip/DullThankfulGoldfishFrankerZ-Kwq-T7bL4UAmyaFG) | 1.199 | 16s |
-| 2 | BauPenner | [Schnell ist was anderes !!](https://www.twitch.tv/baupenner/clip/DreamyArtisticCocoaJebaited-DhI_Y-yw7S-N7N-9) | 1.131 | 16s |
-| 3 | BauPenner | [Will die Geld haben 🤣](https://www.twitch.tv/baupenner/clip/AdventurousFamousNeanderthalKippa-mXCTiENCK3-xM8Cz) | 969 | 19s |
-| 4 | rixordo | [RIP Yago :(](https://www.twitch.tv/rixordo/clip/ObedientHeadstrongChickenBleedPurple-m2GhY16ufF_iIHJH) | 728 | 39s |
-| 5 | rixordo | [Der Mülltonnen Anwalt HAHA](https://www.twitch.tv/rixordo/clip/SmoothAntediluvianCakeRiPepperonis-zrz6qasEJIU-R8L2) | 477 | 58s |
-| 6 | rixordo | [schnell raus da](https://www.twitch.tv/rixordo/clip/CoyConcernedPhoneDoritosChip-LFjbmRBw83bWomCT) | 441 | 19s |
-| 7 | MontanaBlack88 ⚠️ nicht TikTok | [Unkillable NPC](https://www.twitch.tv/montanablack88/clip/BloodyGloriousCougarDerp-h5PNYmk5kdVVEJ3f) | 340 | 31s |
-| 8 | rixordo | [SCHNARCH HIER NICHT SO LAUT RUM](https://www.twitch.tv/rixordo/clip/LongAgileDurianBloodTrail-fVTc1zEEMcF0-E3E) | 273 | 60s |
-| 9 | MontanaBlack88 ⚠️ nicht TikTok | [schulden](https://www.twitch.tv/montanablack88/clip/CharmingCovertOstrichNononoCat-Sfasul2RdNPiha7c) | 256 | 60s |
-| 10 | KDRkitten | [Eincremen](https://www.twitch.tv/kdrkitten/clip/OpenObliqueShrewPartyTime-Jgxwbvwmw3RtnB2n) | 234 | 12s |
-| 11 | MontanaBlack88 ⚠️ nicht TikTok | [monteFoto](https://www.twitch.tv/montanablack88/clip/ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj) | 180 | 34s |
-| 12 | rixordo | [Profi am steuer](https://www.twitch.tv/rixordo/clip/FrozenFlirtyCoffeeDoubleRainbow-RaSCp3hMAhZkH3Lf) | 179 | 9s |
-| 13 | Repaz | [Abflug](https://www.twitch.tv/repaz/clip/RelievedCrowdedOwlShazBotstix-EwPEjMq5UxIFh2US) | 146 | 27s |
-| 14 | Gnu_Live | [guten flug frai influenzerin :D](https://www.twitch.tv/gnu_live/clip/EphemeralBlightedPhoneDogFace-5eVcBOUCbrZ3raoF) | 142 | 30s |
-| 15 | MontanaBlack88 ⚠️ nicht TikTok | [schulden](https://www.twitch.tv/montanablack88/clip/RealCuriousJaguarRiPepperonis-TB4dfgPDjQpkHJdz) | 135 | 60s |
+| 1 | BauPenner | [Schnell ist was anderes !!](https://www.twitch.tv/baupenner/clip/DreamyArtisticCocoaJebaited-DhI_Y-yw7S-N7N-9) | 1.306 | 16s |
+| 2 | BauPenner | [Landen muss gelernt sein 🤣](https://www.twitch.tv/baupenner/clip/DullThankfulGoldfishFrankerZ-Kwq-T7bL4UAmyaFG) | 1.250 | 16s |
+| 3 | BauPenner | [Will die Geld haben 🤣](https://www.twitch.tv/baupenner/clip/AdventurousFamousNeanderthalKippa-mXCTiENCK3-xM8Cz) | 1.081 | 19s |
+| 4 | MontanaBlack88 ⚠️ nicht TikTok | [schulden](https://www.twitch.tv/montanablack88/clip/CharmingCovertOstrichNononoCat-Sfasul2RdNPiha7c) | 830 | 60s |
+| 5 | rixordo | [RIP Yago :(](https://www.twitch.tv/rixordo/clip/ObedientHeadstrongChickenBleedPurple-m2GhY16ufF_iIHJH) | 751 | 39s |
+| 6 | rixordo | [Der Mülltonnen Anwalt HAHA](https://www.twitch.tv/rixordo/clip/SmoothAntediluvianCakeRiPepperonis-zrz6qasEJIU-R8L2) | 503 | 58s |
+| 7 | rixordo | [schnell raus da](https://www.twitch.tv/rixordo/clip/CoyConcernedPhoneDoritosChip-LFjbmRBw83bWomCT) | 456 | 19s |
+| 8 | MontanaBlack88 ⚠️ nicht TikTok | [Unkillable NPC](https://www.twitch.tv/montanablack88/clip/BloodyGloriousCougarDerp-h5PNYmk5kdVVEJ3f) | 382 | 31s |
+| 9 | MontanaBlack88 ⚠️ nicht TikTok | [böller](https://www.twitch.tv/montanablack88/clip/RamshackleSassyKleeAMPTropPunch-PSMPXMCjmQ3l2m3i) | 309 | 60s |
+| 10 | rixordo | [SCHNARCH HIER NICHT SO LAUT RUM](https://www.twitch.tv/rixordo/clip/LongAgileDurianBloodTrail-fVTc1zEEMcF0-E3E) | 278 | 60s |
+| 11 | MontanaBlack88 ⚠️ nicht TikTok | [monteFoto](https://www.twitch.tv/montanablack88/clip/ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj) | 262 | 34s |
+| 12 | MontanaBlack88 ⚠️ nicht TikTok | [Monte zum Pyromanager Post](https://www.twitch.tv/montanablack88/clip/HungryKnottyWatermelonPanicVis-MyPJ3Z0GtHUaMwoW) | 234 | 60s |
+| 13 | MontanaBlack88 ⚠️ nicht TikTok | [pyro sache](https://www.twitch.tv/montanablack88/clip/ConcernedHungryWalrusMoreCowbell-I5qTvYUioGQ7Yl7u) | 184 | 60s |
+| 14 | rixordo | [Profi am steuer](https://www.twitch.tv/rixordo/clip/FrozenFlirtyCoffeeDoubleRainbow-RaSCp3hMAhZkH3Lf) | 183 | 9s |
+| 15 | MontanaBlack88 ⚠️ nicht TikTok | [Montes Spotify Alter](https://www.twitch.tv/montanablack88/clip/ShakingRichArmadilloWow-gjdQ3oyyex9xfbFc) | 171 | 60s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Bonjwa | 2.479 | AYAYA Aster |
-| fregepaul | 1.672 | Entspannte Streamung zu Hause, schnacken und GTA6 |
-| H0llyLP | 1.613 | GTA 6 - TAG 13 ~ CRONOS DLC später (wenn ich nicht mitten im Finale vo |
-| Repaz | 1.538 | 🌴 84/100% Grind 🌴 !esn !prep !rocket #Werbung |
-| fustler | 979 | 15ter Tag Fustler-Thon - GTA 6 Grind, später Koch-Stream! !fustlerthon |
-| Heideltraut | 635 | 💛 DROPS // GTA 6 ist maximale Liebe! & Roleplay danach! -> !merch |
-| dianaxanton | 530 | [98%] GTA 6 FINALE🌴DAS ENDE VON GTA6!🥷/ !pc logitech |
-| EinfachHunt | 516 | Donnerstag Action! 👀🌞 !wolt !emma !dc |
-| KnallByte | 508 | GTA 6 Story |
-| Powie | 297 | GTA VI / DROPS / 60 FPS / PS5 Standard / !baum !muchowacho !medizen !w |
-| Ausrastenistmeinhobby | 290 | NARCO CITY / Submarathon Oktogramm RP !instagram !dc !youtube🔴 |
-| DIBONIDAS | 285 | GTA 6 WIN CHALLENGE 👮 SUBATHON 🔥 TAG 15 💪 |
-| WhiteyDude | 219 | Vice City 60 FPS Zerberstung, oida!! / !7tv / !pc / !tts / !insta |
-| stahlsebbl | 208 | Gute Laune Drops🔥Raubüberfälle für Dummies🔥🔥 !hightech   #werbung |
-| ShoXx__ | 169 | [DROPS][60FPS]💥Kacke bauen und nebenmissionen 💥Nachher RP !holy !grove |
+| SidneyEweka | 2.663 | FINALE CHATPER 1 GTA VI STORY / 21:00 Uhr Among US Watchparty |
+| LPMassive | 1.578 | Alligatoren füttern, Jetski-Dog beschwören! [120FPS DLSS5 - PS5 PRO -  |
+| Repaz | 1.397 | 🌴 84/100% Grind 🌴 !esn !prep !rocket #Werbung |
+| H0llyLP | 1.312 | GTA 6 - TAG 13 ~ CRONOS DLC später (wenn ich nicht mitten im Finale vo |
+| Elquaria | 1.276 | 💫69% GTA STORY 💫 !insta !yt |
+| HamedLoco | 1.238 | 🎄Ich verfolge NPC`s in GTA6🎄 // !insta !Vato !prime !Streamplan |
+| JenNyan | 1.126 | 🌴 GTA VI [Kapitel 3] 🌴 |
+| mienah | 718 | gta 6 people pleaser run / neuer girlcave drop am 05.12. um 18 uhr ૮ ˶ |
+| dianaxanton | 645 | [98%] GTA 6 FINALE🌴DAS ENDE VON GTA6!🥷/ !pc logitech |
+| Timgioh | 573 | Kapitel 2  - Weiter gehts mit GTA 6 |
+| iNoiizY | 527 | 🏝️Hi 🏝️ // !drops !scuf !AMD !yt !tiktok !insta !dc |
+| Rezears | 495 | 35% GTA VI /💲SUB FOR NO ADS💲/ !dfb !settings !programm !team !drops |
+| RealMrMovement | 472 | 🎄 TÜRCHEN NR. 3 🎁 / 8 Adventskalender & GTA 6 HYPE! 🚗🔥 |
+| zhulijeta | 412 | 🤍GTA 6 is the best game in the world!✅🤍] My third story playthrough🟥/  |
+| Visky | 363 | ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 3 !corleone !avatar !rad #ad # |
 
 ## Story-Fortschritt laut Stream-Titel
 
 | Streamer | Fortschritt | Zuschauer |
 |---|---|---|
-| dianaxanton | 98 % | 530 |
-| Repaz | 84 % | 1.538 |
+| dianaxanton | 98 % | 645 |
+| Repaz | 84 % | 1.397 |
+| Elquaria | 69 % | 1.276 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 3.299 | 3 | – | – |
-| rixordo | 2.098 | 5 | – | – |
-| MontanaBlack88 | 2.047 | 57 | – | – |
-| KDRkitten | 671 | 7 | – | – |
-| Repaz | 377 | 5 | 1.538 | 0,25 |
-| emmnasstics | 221 | 4 | – | – |
-| Gnu_Live | 196 | 4 | – | – |
-| Heideltraut | 98 | 10 | 635 | 0,15 |
-| Dekii | 89 | 5 | – | – |
-| Kedos | 86 | 5 | 164 | 0,52 |
-| mienah | 79 | 2 | – | – |
-| Ernesto | 71 | 3 | – | – |
-| Neskanell | 66 | 2 | – | – |
+| MontanaBlack88 | 3.697 | 54 | – | – |
+| BauPenner | 3.637 | 3 | – | – |
+| rixordo | 2.171 | 5 | – | – |
+| emmnasstics | 295 | 4 | – | – |
+| Timgioh | 222 | 19 | 573 | 0,39 |
+| Repaz | 173 | 5 | 1.397 | 0,12 |
+| Neskanell | 129 | 2 | 318 | 0,41 |
+| Sebo | 126 | 5 | 319 | 0,39 |
+| Ernesto | 91 | 3 | – | – |
+| Heideltraut | 87 | 8 | – | – |
 | XxGrinchixX | 65 | 34 | – | – |
-| Jaden7JK | 64 | 6 | 51 | 1,25 |
+| LusorKoeffizient | 52 | 2 | – | – |
+| PietSmiet | 47 | 1 | – | – |
+| majahochhalterr | 45 | 1 | – | – |
+| H0llyLP | 41 | 17 | 1.312 | 0,03 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
