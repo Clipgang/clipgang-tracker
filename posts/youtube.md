@@ -14,3 +14,4 @@
 | 02.12. 07:58 | 02.12. 12:30 | Max Verstappen auf Wish bestellt in GTA 6 💀 #gta6 #shorts | https://youtube.com/shorts/5Ky_LX_-zeU | private, uploaded |
 | 02.12. 08:00 | 02.12. 16:30 | Schradin gibt in GTA 6 Vollgas 💀 #gta6 #shorts | https://youtube.com/shorts/N_lT__U-IF8 | private, uploaded |
 | 02.12. 08:02 | 02.12. 19:30 | MontanaBlack kommt in GTA 6 nicht den Berg hoch 😭 #gta6 #shorts | https://youtube.com/shorts/hXgxP4ADxnI | private, uploaded |
+| 03.12. 08:13 | 03.12. 12:30 | Heideltraut läuft in GTA 6 auf die Straße 💀 #gta6 #shorts | https://youtube.com/shorts/hKsDCEzyujE | private, uploaded |
