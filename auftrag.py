@@ -71,11 +71,13 @@ def finish(path):
 
 def pick_layout(a):
     """Layout-Test: verteilt die Layouts aus config.json -> layout_test reihum auf die Slots.
-    Jeder Tag bekommt jedes Layout einmal, die Uhrzeit wandert taeglich weiter.
-    "layout_fix": true im Auftrag schaltet den Test fuer diesen Clip ab."""
+    Steht "layout" im Auftrag, gilt das (Autopilot waehlt passend zum Clip). Nur ohne Angabe
+    wird reihum verteilt: jeden Tag jedes Layout einmal, die Uhrzeit wandert taeglich weiter."""
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8")).get("layout_test", {})
     layout = a.get("layout") or "standard"
-    if cfg.get("aktiv") and not a.get("layout_fix") and cfg.get("layouts"):
+    if a.get("layout"):
+        return layout          # bewusst gewaehlt (passt zum Clip) -> hat Vorrang
+    if cfg.get("aktiv") and cfg.get("layouts"):
         zeit = (a.get("youtube") or {}).get("zeit") or a.get("tiktok_zeit") or ""
         try:
             t = datetime.fromisoformat(zeit.replace(" ", "T")[:16])

@@ -45,9 +45,9 @@
     "aktiv": true,
     "layouts": [
       "standard",
-      "gross",
+      "facecam",
       "vollbild"
     ],
-    "hinweis": "Jeder Tag: jedes Layout einmal, Uhrzeit rotiert taeglich. Wochen-Check wertet aus und darf Layouts streichen/gewichten (z. B. Gewinner doppelt eintragen)."
+    "hinweis": "Autopilot waehlt pro Clip das passende Layout aus dieser Liste (facecam bei starken Reaktionen) und nutzt moeglichst jedes Layout einmal am Tag. Wochen-Check wertet aus und darf die Liste aendern."
   }
 }
