@@ -40,6 +40,11 @@ VIDEO_Y = 690                # Standard: Oberkante des Clips (Clip ist 1080x608)
 VIDEO_H = 608
 SUB_Y_STANDARD = VIDEO_Y + VIDEO_H + 85     # Standard mit Untertiteln: Untertitel direkt unter dem Clip
 TAG_Y_STANDARD_SUBS = VIDEO_Y + VIDEO_H + 185   # ... und @streamer/Logo eine Zeile tiefer
+GROSS_Y, GROSS_H = 560, 810  # Layout "gross": Clip 4:3 angeschnitten, 1080x810, grosser als Standard
+VOLL_HOOK_Y = 330            # Layout "vollbild": Mitte der Hook-Box ueber dem bildfuellenden Clip
+VOLL_SUB_Y = 1270            # ... Untertitel im unteren Drittel
+VOLL_TAG_Y = 1440            # ... @streamer und Logo
+LAYOUTS = ("standard", "gross", "vollbild", "facecam")
 FACE_H = 760                 # Facecam-Layout: Hoehe des Facecam-Bereichs oben
 GAME_H = H - FACE_H          # Facecam-Layout: Hoehe des Gameplay-Bereichs unten
 TAG_Y_FACECAM = 1490         # Facecam-Layout: Hoehe von @streamer und Logo
@@ -485,7 +490,8 @@ def cut(src, dst, hook, streamer, layout="standard", facecam="", untertitel=Fals
         if untertitel:
             if words is None:
                 words = transcribe(clip)
-            sub_y = SUB_SPLIT_Y if layout == "facecam" else SUB_Y_STANDARD
+            sub_y = {"facecam": SUB_SPLIT_Y, "gross": GROSS_Y + GROSS_H + 85,
+                     "vollbild": VOLL_SUB_Y}.get(layout, SUB_Y_STANDARD)
             subs = write_ass(ass, [(words, sub_y, 0.0)])
 
         if layout == "facecam" and subs:
@@ -519,6 +525,29 @@ def cut(src, dst, hook, streamer, layout="standard", facecam="", untertitel=Fals
                 f"crop={W}:{GAME_H},setsar=1[game];"
                 f"[face][game]vstack[v1];"
                 f"[v1][1:v]overlay=0:0,format=yuv420p[v]"
+            )
+        elif layout == "gross":
+            # Clip seitlich auf 4:3 angeschnitten und gross, Blur-Hintergrund
+            build_overlay(hook, streamer, overlay, hook_bottom_y=GROSS_Y - 50,
+                          badge=badge, badge_xy=(40, GROSS_Y + 24),
+                          tag_y=GROSS_Y + GROSS_H + (185 if subs else 36))
+            tail = f",{subs_filter(ass)}" if subs else ""
+            filt = (
+                f"[0:v]split[a][b];"
+                f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                f"boxblur=24:2,eq=brightness=-0.18[bg];"
+                f"[b]scale={W}:{GROSS_H}:force_original_aspect_ratio=increase,crop={W}:{GROSS_H},setsar=1[fg];"
+                f"[bg][fg]overlay=0:{GROSS_Y}[v1];"
+                f"[v1][1:v]overlay=0:0{tail},format=yuv420p[v]"
+            )
+        elif layout == "vollbild":
+            # Clip fuellt das ganze Hochformat (Mitte), Hook oben drauf
+            build_overlay(hook, streamer, overlay, box_center_y=VOLL_HOOK_Y, tag_y=VOLL_TAG_Y,
+                          badge=badge, badge_xy=(40, VOLL_HOOK_Y + 170))
+            tail = f",{subs_filter(ass)}" if subs else ""
+            filt = (
+                f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v1];"
+                f"[v1][1:v]overlay=0:0{tail},format=yuv420p[v]"
             )
         else:
             build_overlay(hook, streamer, overlay, badge=badge, badge_xy=(40, VIDEO_Y + 24),

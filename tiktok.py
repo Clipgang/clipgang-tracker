@@ -28,6 +28,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import layouts_log
+
 ROOT = Path(__file__).parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 LOG = ROOT / "posts" / "tiktok.md"
@@ -216,8 +218,11 @@ def post_from_auftrag():
                           "caption": caption + (f" (Teil {i + 1})" if len(files) > 1 else ""), "gesendet": False})
         QUEUE.parent.mkdir(parents=True, exist_ok=True)
         QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
+        for f in files:
+            layouts_log.add(f.stem, caption=caption)
         print(f"TikTok-Entwurf eingeplant fuer {when:%d.%m. %H:%M} (wird 45 Min vorher geschickt, TikTok braucht zum Verarbeiten oft 10-30 Min)")
-        log_and_commit([], f"TikTok eingeplant: {files[0].stem[:60]}", extra=[QUEUE])
+        log_and_commit([], f"TikTok eingeplant: {files[0].stem[:60]}",
+                       extra=[QUEUE] + ([layouts_log.FILE] if layouts_log.FILE.exists() else []))
         return
     tok = token()
     check_account(tok)
@@ -228,8 +233,10 @@ def post_from_auftrag():
         print(f"TikTok-Entwurf gesendet: {f.name} ({status})")
         lines.append(f"| {now} | {f.name} | {pid} | {status} |")
         save_caption(f.stem, caption + (f" (Teil {i + 1})" if len(files) > 1 else ""), now)
+        layouts_log.add(f.stem, caption=caption)
     print("Caption zum Kopieren: https://clipgang.github.io/clipgang-tracker/captions.html\n" + caption)
-    log_and_commit(lines, f"TikTok-Entwurf: {files[0].stem[:60]}")
+    log_and_commit(lines, f"TikTok-Entwurf: {files[0].stem[:60]}",
+                   extra=[layouts_log.FILE] if layouts_log.FILE.exists() else ())
 
 
 def faellig():
@@ -311,14 +318,14 @@ def statistik():
         txt = (v.get("title") or v.get("video_description") or "").replace("|", "/").replace("\n", " ")[:70]
         er = (v.get("like_count", 0) + v.get("comment_count", 0) + v.get("share_count", 0)) / max(v.get("view_count", 0), 1)
         rows.append(f"| {when} | {txt} | {v.get('view_count', 0)} | {v.get('like_count', 0)} | "
-                    f"{v.get('comment_count', 0)} | {v.get('share_count', 0)} | {er:.1%} | {v.get('share_url', '')} |")
+                    f"{v.get('comment_count', 0)} | {v.get('share_count', 0)} | {er:.1%} | {layouts_log.lookup(text=v.get('title') or v.get('video_description')) or '-'} | {v.get('share_url', '')} |")
     fol = user.get("follower_count", 0)
     md = [f"# TikTok-Statistik (Stand {now:%d.%m.%Y %H:%M})", "",
           f"- Follower: **{fol}** von 10.000 fuer Creator Rewards ({fol / 100:.1f} %)",
           f"- Views der letzten 30 Tage (Videos aus diesem Zeitraum): **{v30}** von 100.000 ({v30 / 1000:.1f} %)",
           f"- Likes gesamt: {user.get('likes_count', 0)} · Videos: {user.get('video_count', len(videos))}", "",
           "Sortiert nach Views. Engagement = (Likes + Kommentare + Shares) / Views.", "",
-          "| Gepostet | Text | Views | Likes | Komm. | Shares | Engagement | Link |", "|---|---|---|---|---|---|---|---|"] + rows
+          "| Gepostet | Text | Views | Likes | Komm. | Shares | Engagement | Layout | Link |", "|---|---|---|---|---|---|---|---|---|"] + rows
     out = ROOT / "posts" / "tiktok_statistik.md"
     out.write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md[:6]))

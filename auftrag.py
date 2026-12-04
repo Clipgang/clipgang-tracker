@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+from datetime import datetime
 from pathlib import Path
 
 import cut as C
@@ -68,16 +69,36 @@ def finish(path):
     print(f"Fertig: {path.name} ({C.probe_duration(path):.1f} s)")
 
 
+def pick_layout(a):
+    """Layout-Test: verteilt die Layouts aus config.json -> layout_test reihum auf die Slots.
+    Jeder Tag bekommt jedes Layout einmal, die Uhrzeit wandert taeglich weiter.
+    "layout_fix": true im Auftrag schaltet den Test fuer diesen Clip ab."""
+    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8")).get("layout_test", {})
+    layout = a.get("layout") or "standard"
+    if cfg.get("aktiv") and not a.get("layout_fix") and cfg.get("layouts"):
+        zeit = (a.get("youtube") or {}).get("zeit") or a.get("tiktok_zeit") or ""
+        try:
+            t = datetime.fromisoformat(zeit.replace(" ", "T")[:16])
+        except ValueError:
+            t = datetime.now()
+        slot = 0 if t.hour < 14 else 1 if t.hour < 18 else 2
+        opts = cfg["layouts"]
+        layout = opts[(t.toordinal() + slot) % len(opts)]
+    return layout
+
+
 def einzel(a):
     link = a["link"]
     streamer = a.get("streamer") or streamer_from_link(link)
     src = download(link, 0)
     C.preview(src, PREV / f"{RUN_ID}_roh.jpg", grid=True)
-    layout = a.get("layout", "standard")
+    layout = pick_layout(a)
     if layout == "facecam" and not C.has_facecam(streamer, a.get("facecam", "")):
         print(f"Keine Facecam-Position fuer {streamer} gespeichert, nehme Standard-Layout. "
               "Raster-Vorschau ansehen und Position in config.json eintragen.")
         layout = "standard"
+    (OUT / "_layout.txt").write_text(layout, encoding="utf-8")
+    print(f"Layout: {layout}")
     start = start_value(a.get("start"))
     if start == "auto":
         start = C.find_punch(src)

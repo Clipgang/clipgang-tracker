@@ -40,5 +40,14 @@
   "autopost": {
     "youtube": true,
     "tiktok": true
+  },
+  "layout_test": {
+    "aktiv": true,
+    "layouts": [
+      "standard",
+      "gross",
+      "vollbild"
+    ],
+    "hinweis": "Jeder Tag: jedes Layout einmal, Uhrzeit rotiert taeglich. Wochen-Check wertet aus und darf Layouts streichen/gewichten (z. B. Gewinner doppelt eintragen)."
   }
 }

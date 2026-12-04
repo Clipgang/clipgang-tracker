@@ -27,6 +27,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import layouts_log
+
 ROOT = Path(__file__).parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 LOG = ROOT / "posts" / "youtube.md"
@@ -152,7 +154,8 @@ def post_from_auftrag():
         print(f"Hochgeladen: https://youtube.com/shorts/{vid} ({st.get('privacyStatus')}, {when})")
         log_line(f"| {now} | {when} | {title.replace('|', '/')} | https://youtube.com/shorts/{vid} | "
                  f"{st.get('privacyStatus', '?')}{', ' + st['uploadStatus'] if st.get('uploadStatus') else ''} |")
-    commit_log(f"YouTube-Upload: {yt.get('titel', '')[:60]}")
+        layouts_log.add(f.stem, yt_id=vid, titel=title)
+    commit_log(f"YouTube-Upload: {yt.get('titel', '')[:60]}", extra=[str(layouts_log.FILE)] if layouts_log.FILE.exists() else None)
 
 
 def make_private(video_id):
@@ -198,11 +201,11 @@ def statistik():
     tage = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
     out = [f"# YouTube-Statistik ({now:%d.%m.%Y %H:%M})", "",
            "Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.", "",
-           "| Live seit | Tag | Uhrzeit | Alter h | Views | Likes | Komm. | Status | Titel | ID | Tags |",
-           "|---|---|---|---|---|---|---|---|---|---|---|"]
+           "| Live seit | Tag | Uhrzeit | Alter h | Views | Likes | Komm. | Layout | Status | Titel | ID | Tags |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for t, vid, title, status, v, l, c, tags in rows:
         age = max(0, int((now - t).total_seconds() // 3600))
-        out.append(f"| {t:%d.%m.} | {tage[t.weekday()]} | {t:%H:%M} | {age} | {v} | {l} | {c} | {status} | "
+        out.append(f"| {t:%d.%m.} | {tage[t.weekday()]} | {t:%H:%M} | {age} | {v} | {l} | {c} | {layouts_log.lookup(yt_id=vid) or '-'} | {status} | "
                    f"{title.replace('|', '/')} | {vid} | {tags.replace('|', '/')} |")
     (ROOT / "posts").mkdir(exist_ok=True)
     (ROOT / "posts" / "statistik.md").write_text("\n".join(out) + "\n", encoding="utf-8")
