@@ -1,70 +1,70 @@
-# Clipgang Report – 04.12.2026 20:15 Uhr
+# Clipgang Report – 04.12.2026 22:58 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Sowas können Autos auch ? 🤣](https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV) | 1.283 | 13s |
-| 2 | BauPenner | [Vollgas auf der Autobahn 🤣](https://www.twitch.tv/baupenner/clip/AmorphousTameGrassLitty-NNGJae7HS6l-XO04) | 1.060 | 19s |
-| 3 | BauPenner | [Was ist da passiert ? 🤣](https://www.twitch.tv/baupenner/clip/VastHorribleHyenaSquadGoals-rdtq9NfOTTovB_EF) | 1.015 | 15s |
-| 4 | marco_scm | [die Couch ruft](https://www.twitch.tv/marco_scm/clip/RefinedTsundereNuggetsLeeroyJenkins-GKf4stq9oVYt8BZq) | 320 | 60s |
-| 5 | MontanaBlack88 ⚠️ nicht TikTok | [Leichen machen Breakdance](https://www.twitch.tv/montanablack88/clip/RockyWildCurlewCopyThis-w-97yV9d2XjWQfVo) | 297 | 60s |
-| 6 | Fibii | [comeback](https://www.twitch.tv/fibii/clip/HorribleHomelyOctopusEagleEye-yxPkOfR_irIDNDrd) | 255 | 23s |
-| 7 | SidneyEweka | [jumpscare](https://www.twitch.tv/sidneyeweka/clip/GracefulModernPineappleDogFace-0MRUCiOl0f8dI7jX) | 172 | 30s |
-| 8 | mertabimula | [Opa wird überfahren](https://www.twitch.tv/mertabimula/clip/GoldenCoySwanWutFace-dI2swfmazcbpv8xo) | 150 | 33s |
-| 9 | onlyjson | [🟣 GTA VI Story 🟣 / 6,3k=12er/ !prozis !harmonics #SponsoredbyRazer](https://www.twitch.tv/onlyjson/clip/PleasantLitigiousDonkeyKippa-4EkyWQQ1Xj77sHnO) | 138 | 30s |
-| 10 | onlyjson | [🟣 GTA VI Story 🟣 / 6,3k=12er/ !prozis !harmonics #SponsoredbyRazer](https://www.twitch.tv/onlyjson/clip/ImpossibleSecretiveAniseCmonBruh-2KfLO35485DvyDFy) | 105 | 30s |
-| 11 | donnie_oh | [Donnie ist 1:1 Donnie](https://www.twitch.tv/donnie_oh/clip/PrettySuaveSeahorseKappaWealth-Jn3b1cbKQxubDrRz) | 85 | 26s |
-| 12 | MontanaBlack88 ⚠️ nicht TikTok | [Monte will einen Yugurt](https://www.twitch.tv/montanablack88/clip/GlutenFreePuzzledPonyM4xHeh-_RDyPzqHdbIXZDaN) | 82 | 60s |
-| 13 | MontanaBlack88 ⚠️ nicht TikTok | [Monte hat Spaß mit dem Taser](https://www.twitch.tv/montanablack88/clip/AuspiciousPoorClamGrammarKing-GxN84GcUcTob0_TP) | 75 | 60s |
-| 14 | DerKC | [Clip by inStreamly](https://www.twitch.tv/derkc/clip/CleverNaiveRamenCoolStoryBro-pdymdgFBEvZ4sus6) | 75 | 25s |
-| 15 | MontanaBlack88 ⚠️ nicht TikTok | [Nackte Person auf Straße](https://www.twitch.tv/montanablack88/clip/GiantNurturingMuleANELE-VEwhVxvywC0APsDT) | 74 | 53s |
+| 1 | BauPenner | [Sowas können Autos auch ? 🤣](https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV) | 1.548 | 13s |
+| 2 | BauPenner | [Vollgas auf der Autobahn 🤣](https://www.twitch.tv/baupenner/clip/AmorphousTameGrassLitty-NNGJae7HS6l-XO04) | 1.140 | 19s |
+| 3 | BauPenner | [Was ist da passiert ? 🤣](https://www.twitch.tv/baupenner/clip/VastHorribleHyenaSquadGoals-rdtq9NfOTTovB_EF) | 1.057 | 15s |
+| 4 | MontanaBlack88 ⚠️ nicht TikTok | [Leichen machen Breakdance](https://www.twitch.tv/montanablack88/clip/RockyWildCurlewCopyThis-w-97yV9d2XjWQfVo) | 340 | 60s |
+| 5 | Fibii | [comeback](https://www.twitch.tv/fibii/clip/HorribleHomelyOctopusEagleEye-yxPkOfR_irIDNDrd) | 301 | 23s |
+| 6 | onlyjson | [🟣 GTA VI Story 🟣 / 6,3k=12er/ !prozis !harmonics #SponsoredbyRazer](https://www.twitch.tv/onlyjson/clip/PleasantLitigiousDonkeyKippa-4EkyWQQ1Xj77sHnO) | 188 | 30s |
+| 7 | mertabimula | [Opa wird überfahren](https://www.twitch.tv/mertabimula/clip/GoldenCoySwanWutFace-dI2swfmazcbpv8xo) | 183 | 33s |
+| 8 | onlyjson | [🟣 GTA VI Story 🟣 / 6,3k=12er/ !prozis !harmonics #SponsoredbyRazer](https://www.twitch.tv/onlyjson/clip/ImpossibleSecretiveAniseCmonBruh-2KfLO35485DvyDFy) | 143 | 30s |
+| 9 | MontanaBlack88 ⚠️ nicht TikTok | [Monte will einen Yugurt](https://www.twitch.tv/montanablack88/clip/GlutenFreePuzzledPonyM4xHeh-_RDyPzqHdbIXZDaN) | 105 | 60s |
+| 10 | MontanaBlack88 ⚠️ nicht TikTok | [Nackte Person auf Straße](https://www.twitch.tv/montanablack88/clip/GiantNurturingMuleANELE-VEwhVxvywC0APsDT) | 103 | 53s |
+| 11 | MontanaBlack88 ⚠️ nicht TikTok | [Monte hat Spaß mit dem Taser](https://www.twitch.tv/montanablack88/clip/AuspiciousPoorClamGrammarKing-GxN84GcUcTob0_TP) | 92 | 60s |
+| 12 | MontanaBlack88 ⚠️ nicht TikTok | [Premium Gameplay](https://www.twitch.tv/montanablack88/clip/HotTenderBaconKreygasm-qDGkBjZLsRnh2xDi) | 74 | 60s |
+| 13 | schiddii | [Schiddi macht sich an Jason ran](https://www.twitch.tv/schiddii/clip/OpenRockyAniseDeIlluminati-Gr59wsmR0ZFiaxyO) | 63 | 8s |
+| 14 | MontanaBlack88 ⚠️ nicht TikTok | [Premium Gameplay](https://www.twitch.tv/montanablack88/clip/SlipperyExquisiteSandstormBleedPurple-RQu8Xw-fNA4MaOtg) | 62 | 60s |
+| 15 | HerrBergmann | [Jumpscare in Jasons Haus](https://www.twitch.tv/herrbergmann/clip/TawdryBreakableNuggetsBudBlast-9PXRHds534c0ochM) | 54 | 23s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Bonjwa | 3.312 | GTAster mit Jason |
-| H0llyLP | 2.065 | GTA 6 FINALE - TAG 14 / !holy !holzkern !vod !spenden |
-| Repaz | 1.744 | 🌴 87/100% Grind [gesamtes Game] 🌴 !esn !prep !rocket #Werbung |
-| LPMassive | 1.367 | Erkunden💥Wo ist der dog? [120FPS DLSS5 - PS5 PRO - DROPS] |
-| anaaja | 1.080 | ✨ NEUE ZENTRALE  ✨ NEUE HAARE ✨ ALLES NEU ✨ GTA VI 76/100 % ✨ / !umzug |
-| Heideltraut | 713 | 💛🌴 GTA 6 & ggf. Roleplay -> Vice City, Baby! -> !20stunden |
-| HerrBergmann | 481 | GTA 6 ☀️ !drops !holy !whatsapp !streamarchiv |
-| dianaxanton | 452 | [100%] GTA 6🌴STORY DURCH! HEUTE: GLITCHES & EASTEREGGS🥷 / !pc logitech |
-| V1nKub | 424 | Die Schwierigsten GTA 6 Stunts testen 👑 #1 GTA 6 POV 🔴 / !Prep !TEDi ! |
-| Inzaynia | 386 | ✨ STREAMZEMBER Tag 4/27 - Erstes Mal GTA VI und erstes Mal GTA EVER! ✨ |
-| Sebo | 381 | [12H]✅ PLATIN RUN GTA6 - ENDLICH ROAMEN #18 ✅   /  !GPORTAL / !holy /  |
-| xeniahelenaa | 346 | GTA 6 KAPITEL III |
-| FlyingJ3susss | 346 | Hello Vice City [18+] 😶‍🌫️[GER] /!cmds !1000 |
-| WhiteyDude | 305 | Vice City 60 FPS Zerberstung, oida!! / !7tv / !pc / !tts / !insta |
-| HeyStan | 266 | Tag 15 160 Stunden Live GTA 6, Morgen Live Event / 🏆212 Platin/100% Ga |
+| Bonjwa | 3.072 | GTAster mit Jason |
+| mertabimula | 2.969 | MEIN CUTTER BEDROHT MICH 🔥 / !sidejeans !elusa !more !sucuk !insta !yt |
+| Repaz | 1.684 | 🌴 88/100% Grind [gesamtes Game] 🌴 !esn !prep !rocket #Werbung |
+| LPMassive | 1.634 | Erkunden💥Wo ist der dog? [120FPS DLSS5 - PS5 PRO - DROPS] |
+| anaaja | 1.103 | ✨ NEUE ZENTRALE  ✨ NEUE HAARE ✨ ALLES NEU ✨ GTA VI 76/100 % ✨ / !umzug |
+| Timgioh | 922 | Kapitel 2  - Weiter gehts mit GTA 6 |
+| Heideltraut | 760 | 💛🌴 GTA 6 & ggf. Roleplay -> Vice City, Baby! -> !20stunden |
+| Vadim | 666 | 🔴Traumnamen bekommen🔴 / #werbung: !kola !prep !emma !bluebrixx |
+| iNoiizY | 639 | 🏝️Hi 🏝️ //  !scuf !AMD !yt !tiktok !insta !dc |
+| EinfachHunt | 612 | Hallo Wochenende in 60FPS! 👀🌞 !wolt !emma !dc |
+| LesleyBunny | 495 | 🐰GTA VI ZOCKEN🐰!HOLY !idealo !elusa #werbung🐰 |
+| Sebo | 483 | [12H]✅ PLATIN RUN GTA6 - ENDLICH ROAMEN #18 ✅   /  !GPORTAL / !holy /  |
+| RealMrMovement | 469 | 🎄 TÜRCHEN NR. 4 🎁 / 8 Adventskalender & GTA 6 HYPE! 🚗🔥 |
+| Radict | 465 | 🔴 Herausforderung Story - PS5 Pro 🔵 [kw-com.de] |
+| Ernesto | 464 | GTA6 Story weiter spielen !! 🔥🔥🔥 |
 
 ## Story-Fortschritt laut Stream-Titel
 
 | Streamer | Fortschritt | Zuschauer |
 |---|---|---|
-| Repaz | 87 % | 1.744 |
-| anaaja | 76 % | 1.080 |
+| Repaz | 88 % | 1.684 |
+| anaaja | 76 % | 1.103 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 3.358 | 3 | – | – |
-| MontanaBlack88 | 799 | 25 | – | – |
-| marco_scm | 356 | 2 | – | – |
-| Fibii | 306 | 4 | – | – |
-| onlyjson | 244 | 3 | – | – |
-| SidneyEweka | 238 | 9 | – | – |
-| fregepaul | 196 | 5 | – | – |
-| mertabimula | 151 | 2 | – | – |
-| schiddii | 101 | 2 | – | – |
-| donnie_oh | 90 | 5 | – | – |
-| DerKC | 89 | 8 | – | – |
-| H0llyLP | 75 | 27 | 2.065 | 0,04 |
-| MrsRoni | 73 | 3 | – | – |
-| V1nKub | 72 | 7 | 424 | 0,17 |
-| Sebo | 69 | 3 | 381 | 0,18 |
+| BauPenner | 3.745 | 3 | – | – |
+| MontanaBlack88 | 993 | 28 | – | – |
+| Fibii | 409 | 4 | – | – |
+| onlyjson | 332 | 3 | – | – |
+| mertabimula | 187 | 2 | 2.969 | 0,06 |
+| Timgioh | 142 | 28 | 922 | 0,15 |
+| schiddii | 115 | 2 | – | – |
+| Dizzl | 90 | 21 | 64 | 1,41 |
+| V1nKub | 85 | 7 | – | – |
+| Bonjwa | 84 | 35 | 3.072 | 0,03 |
+| HerrBergmann | 60 | 5 | – | – |
+| H0llyLP | 57 | 16 | – | – |
+| MrsRoni | 48 | 1 | – | – |
+| Skuuii | 46 | 4 | – | – |
+| BUJA | 46 | 12 | 86 | 0,53 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
