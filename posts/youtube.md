@@ -19,3 +19,4 @@
 | 03.12. 08:17 | 03.12. 19:30 | Gnu klettert in GTA 6 auf den Funkturm 😭 #gta6 #shorts | https://youtube.com/shorts/z9RgEPlPD-A | private, uploaded |
 | 04.12. 08:09 | 04.12. 12:30 | Mert Abi überfährt in GTA 6 einen Opa 💀 #gta6 #shorts | https://youtube.com/shorts/0eHCXBQjx_Y | private, uploaded |
 | 04.12. 08:11 | 04.12. 16:30 | Paul Fregge fährt in GTA 6 Lambo 😳 #gta6 #shorts | https://youtube.com/shorts/ZkT9DEmgShs | private, uploaded |
+| 04.12. 08:13 | 04.12. 19:30 | Sidney Eweka kriegt in GTA 6 einen Jumpscare 😳 #gta6 #shorts | https://youtube.com/shorts/rw6Pq_ZxlWw | private, uploaded |
