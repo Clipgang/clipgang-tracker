@@ -1,63 +1,63 @@
-# Clipgang Report – 04.12.2026 11:16 Uhr
+# Clipgang Report – 04.12.2026 14:28 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Schnell ist was anderes !!](https://www.twitch.tv/baupenner/clip/DreamyArtisticCocoaJebaited-DhI_Y-yw7S-N7N-9) | 1.512 | 16s |
-| 2 | BauPenner | [Will die Geld haben 🤣](https://www.twitch.tv/baupenner/clip/AdventurousFamousNeanderthalKippa-mXCTiENCK3-xM8Cz) | 1.507 | 19s |
-| 3 | BauPenner | [Landen muss gelernt sein 🤣](https://www.twitch.tv/baupenner/clip/DullThankfulGoldfishFrankerZ-Kwq-T7bL4UAmyaFG) | 1.444 | 16s |
-| 4 | MontanaBlack88 ⚠️ nicht TikTok | [monteFoto](https://www.twitch.tv/montanablack88/clip/ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj) | 673 | 34s |
-| 5 | MontanaBlack88 ⚠️ nicht TikTok | [Unkillable NPC](https://www.twitch.tv/montanablack88/clip/BloodyGloriousCougarDerp-h5PNYmk5kdVVEJ3f) | 465 | 31s |
-| 6 | MontanaBlack88 ⚠️ nicht TikTok | [Wo ist er denn!?](https://www.twitch.tv/montanablack88/clip/ArborealRefinedLaptopBuddhaBar-SvbHviWIuN2fEXLG) | 192 | 60s |
-| 7 | MontanaBlack88 ⚠️ nicht TikTok | [Monte reibt Körper ein](https://www.twitch.tv/montanablack88/clip/TiredGrotesqueVultureBloodTrail-w54jk8FzIVaQjZyu) | 184 | 50s |
-| 8 | MontanaBlack88 ⚠️ nicht TikTok | [montanaweise](https://www.twitch.tv/montanablack88/clip/EnergeticMagnificentWaterTwitchRPG-Em_GU6dVw8VffYBy) | 174 | 60s |
-| 9 | MontanaBlack88 ⚠️ nicht TikTok | [Dicker kok](https://www.twitch.tv/montanablack88/clip/AverageDifferentReindeerBIRB-BdSc8_i8n6OKapfy) | 166 | 30s |
-| 10 | Elquaria | [Krokooooo](https://www.twitch.tv/elquaria/clip/UninterestedRefinedSalmonMVGame-Dp3mFRuhMR9jLqtd) | 163 | 56s |
-| 11 | MontanaBlack88 ⚠️ nicht TikTok | [uber raus schmiss](https://www.twitch.tv/montanablack88/clip/AgitatedPluckyAnteaterDxCat-zZ1ZuT8wp65nYrVx) | 160 | 60s |
-| 12 | Fibii | [comeback](https://www.twitch.tv/fibii/clip/HorribleHomelyOctopusEagleEye-yxPkOfR_irIDNDrd) | 160 | 23s |
-| 13 | MontanaBlack88 ⚠️ nicht TikTok | [dreieck gedrückt halten](https://www.twitch.tv/montanablack88/clip/CuteFastLocustOSfrog-KWrHWAMryp4i65Lg) | 154 | 60s |
-| 14 | MontanaBlack88 ⚠️ nicht TikTok | [Probleme beim bohren](https://www.twitch.tv/montanablack88/clip/BeautifulBreakableWolfPMSTwin-5rxb2B980-2GeRLg) | 111 | 45s |
-| 15 | Repaz | [Perfekt unmöglich](https://www.twitch.tv/repaz/clip/LovelyClearClintmullinsTooSpicy-IQJ0VbHlFSoCGJYo) | 103 | 41s |
+| 1 | MontanaBlack88 ⚠️ nicht TikTok | [monteFoto](https://www.twitch.tv/montanablack88/clip/ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj) | 808 | 34s |
+| 2 | MontanaBlack88 ⚠️ nicht TikTok | [Monte reibt Körper ein](https://www.twitch.tv/montanablack88/clip/TiredGrotesqueVultureBloodTrail-w54jk8FzIVaQjZyu) | 231 | 50s |
+| 3 | MontanaBlack88 ⚠️ nicht TikTok | [Dicker kok](https://www.twitch.tv/montanablack88/clip/AverageDifferentReindeerBIRB-BdSc8_i8n6OKapfy) | 201 | 30s |
+| 4 | Fibii | [comeback](https://www.twitch.tv/fibii/clip/HorribleHomelyOctopusEagleEye-yxPkOfR_irIDNDrd) | 186 | 23s |
+| 5 | Elquaria | [Krokooooo](https://www.twitch.tv/elquaria/clip/UninterestedRefinedSalmonMVGame-Dp3mFRuhMR9jLqtd) | 178 | 56s |
+| 6 | Repaz | [Perfekt unmöglich](https://www.twitch.tv/repaz/clip/LovelyClearClintmullinsTooSpicy-IQJ0VbHlFSoCGJYo) | 145 | 41s |
+| 7 | MontanaBlack88 ⚠️ nicht TikTok | [Probleme beim bohren](https://www.twitch.tv/montanablack88/clip/BeautifulBreakableWolfPMSTwin-5rxb2B980-2GeRLg) | 127 | 45s |
+| 8 | marco_scm | [die Couch ruft](https://www.twitch.tv/marco_scm/clip/RefinedTsundereNuggetsLeeroyJenkins-GKf4stq9oVYt8BZq) | 97 | 60s |
+| 9 | Repaz | [HUHH](https://www.twitch.tv/repaz/clip/DeafVibrantAnteaterPeanutButterJellyTime-QnlcthFWz0uB6TPm) | 92 | 20s |
+| 10 | SidneyEweka | [jumpscare](https://www.twitch.tv/sidneyeweka/clip/GracefulModernPineappleDogFace-0MRUCiOl0f8dI7jX) | 87 | 30s |
+| 11 | mertabimula | [Opa wird überfahren](https://www.twitch.tv/mertabimula/clip/GoldenCoySwanWutFace-dI2swfmazcbpv8xo) | 71 | 33s |
+| 12 | H0llyLP | [lucia guck doch mal](https://www.twitch.tv/h0llylp/clip/BetterThirstyEyeballOMGScoots-M2m4-nxCDjiHaLLT) | 55 | 21s |
+| 13 | tim_vollert | [Luxemburg](https://www.twitch.tv/tim_vollert/clip/HungryDepressedNewtArsonNoSexy-b69UHoN_xqFq1Krv) | 53 | 30s |
+| 14 | onlyjson | [🟣 GTA VI Story 🟣 / 6,3k=12er/ !prozis !harmonics #SponsoredbyRazer](https://www.twitch.tv/onlyjson/clip/PleasantLitigiousDonkeyKippa-4EkyWQQ1Xj77sHnO) | 53 | 30s |
+| 15 | donnie_oh | [Donnie ist 1:1 Donnie](https://www.twitch.tv/donnie_oh/clip/PrettySuaveSeahorseKappaWealth-Jn3b1cbKQxubDrRz) | 52 | 26s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| MontanaBlack88 | 13.618 | GTA6 NACH 13 JAHREN STORY & EASTER EGGS !kaufland !prepmymeal !jackpot |
-| fustler | 1.060 | 16ter Tag Fustler-Thon - Finaler Tag bis 16 Uhr !fustlerthon !snocks ! |
-| DieHahn | 569 | Geheime Garagen / Autos & Easter Eggs finden !ENEBA #Werbung |
-| Larsi | 348 | 🤑 GTA 6 - Kohle grinden mit Überfällen ➡️ !spiel / 5% PrepMyMeal !pmm  |
-| lenimaria | 313 | 🤍 Wieder GTA VI, weil süchtig HYPERS 🤍 !insta !s !holy !scuf !vilgain  |
-| Meloonie | 276 | [DROPS] Easter Egg Hunt !bluebrixx !instick !rayman |
-| xNikGo | 254 | ✅DROPS🚨Wir Jagen Die SELTENSTEN Tiere in GTA 6 🚨 !holy |
-| zhulijeta | 212 | 🤍GTA 6 is the best game in the world!✅🤍] My third story playthrough🟥/  |
-| schiddii | 204 | 🚗🏙️ GTA VI Ausflug nach Thüringen 🏙️🚗 / !socials !clipawards |
-| FloydSchov | 201 | [62%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung |
-| DerHardi | 183 | ✨Bisschen zoggne✨ / !KoRo !prep #Werbung |
-| pRactiCe | 163 | 🌴🦩 Blödsinn in VICE CITY  🦩🌴 /  !rad  /  !elgato  /   !nyfter |
-| STENGERT | 158 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (39%) #012 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
-| guirlyyy | 113 | 🌴STREAM OHNE WERBUNG! / +200H ingame / Süchtig nach Lucia 🌴🚗 #GTA6 |
-| FhexyTV | 106 | 🔴 Euer Kanal für 24/7 #GTA VI   Channel  🔴 Hauptkanal --> @Fhexy |
+| MontanaBlack88 | 16.915 | GTA6 NACH 13 JAHREN STORY & EASTER EGGS !kaufland !prepmymeal !jackpot |
+| fustler | 961 | 16ter Tag Fustler-Thon - Finaler Tag bis 16 Uhr !fustlerthon !snocks ! |
+| LillyTheChilly | 329 | Wochenendöööner! GTA 6 & 16Uhr Invokyr Girlslobby <3 |
+| Meloonie | 296 | [DROPS] Easter Egg Hunt !bluebrixx !instick !rayman |
+| Sebo | 294 | [12H]✅ PLATIN RUN GTA6 - ENDLICH ROAMEN #18 ✅   /  !GPORTAL / !holy /  |
+| ProErsiin | 209 | [DROPS AN] Platin Grind! (48/55)🌴 / !Ausbildung / !Tipsy !Sound !YT !S |
+| V1nKub | 199 | Die Schwierigsten GTA 6 Stunts testen 👑 #1 GTA 6 POV 🔴 / !Prep !TEDi ! |
+| STENGERT | 167 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (39%) #012 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
+| Vadim | 156 | 🔴Traumnamen bekommen🔴 / #werbung: !kola !prep !emma !bluebrixx |
+| FloydSchov | 155 | [62%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung |
+| Hasi | 153 | 10 / 55 Trophäen - Ps5 Pro |
+| DIBONIDAS | 151 | GTA 6 WIN CHALLENGE 🔥 SUBATHON TAG 16 🙈 |
+| guirlyyy | 129 | 🌴STREAM OHNE WERBUNG! / +200H ingame / Süchtig nach Lucia 🌴🚗 #GTA6 |
+| BUJA | 127 | 🔥1 MIO FÜR DAS FINALE FARMEN 🔥 !SUBATHON TAG 65 🔥 !yt !insta !dono 🔥 ! |
+| FhexyTV | 110 | 🔴 Euer Kanal für 24/7 #GTA VI   Channel  🔴 Hauptkanal --> @Fhexy |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 4.463 | 3 | – | – |
-| MontanaBlack88 | 2.622 | 50 | 13.618 | 0,19 |
-| Elquaria | 216 | 16 | – | – |
-| Repaz | 177 | 4 | – | – |
-| Fibii | 166 | 3 | – | – |
-| fregepaul | 115 | 15 | – | – |
-| Heideltraut | 100 | 3 | – | – |
-| H0llyLP | 91 | 29 | – | – |
-| thebillyyyy | 84 | 26 | 34 | 2,47 |
-| SidneyEweka | 72 | 9 | – | – |
-| LusorKoeffizient | 67 | 2 | – | – |
-| Timgioh | 65 | 30 | – | – |
-| marco_scm | 63 | 1 | – | – |
-| dianaxanton | 58 | 3 | – | – |
-| FloydSchov | 56 | 2 | 201 | 0,28 |
+| MontanaBlack88 | 1.533 | 37 | 16.915 | 0,09 |
+| Repaz | 282 | 4 | – | – |
+| Elquaria | 234 | 16 | – | – |
+| Fibii | 226 | 4 | – | – |
+| fregepaul | 155 | 15 | – | – |
+| LillyTheChilly | 140 | 19 | 329 | 0,43 |
+| Heideltraut | 130 | 3 | – | – |
+| H0llyLP | 98 | 29 | – | – |
+| marco_scm | 97 | 1 | – | – |
+| SidneyEweka | 95 | 9 | – | – |
+| onlyjson | 91 | 3 | – | – |
+| thebillyyyy | 78 | 25 | 38 | 2,05 |
+| mertabimula | 72 | 2 | – | – |
+| dianaxanton | 60 | 3 | – | – |
+| Sebo | 59 | 3 | 294 | 0,2 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
