@@ -17,3 +17,4 @@
 | 03.12. 08:13 | 03.12. 12:30 | Heideltraut läuft in GTA 6 auf die Straße 💀 #gta6 #shorts | https://youtube.com/shorts/hKsDCEzyujE | private, uploaded |
 | 03.12. 08:15 | 03.12. 16:30 | Rixordo muss in GTA 6 schnell raus da 😳 #gta6 #shorts | https://youtube.com/shorts/zt4QiDtDRWg | private, uploaded |
 | 03.12. 08:17 | 03.12. 19:30 | Gnu klettert in GTA 6 auf den Funkturm 😭 #gta6 #shorts | https://youtube.com/shorts/z9RgEPlPD-A | private, uploaded |
+| 04.12. 08:09 | 04.12. 12:30 | Mert Abi überfährt in GTA 6 einen Opa 💀 #gta6 #shorts | https://youtube.com/shorts/0eHCXBQjx_Y | private, uploaded |
