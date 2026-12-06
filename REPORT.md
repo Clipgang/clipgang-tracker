@@ -1,63 +1,72 @@
-# Clipgang Report – 06.12.2026 19:59 Uhr
+# Clipgang Report – 06.12.2026 22:55 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | MontanaBlack88 ⚠️ nicht TikTok | [GTA Fluch](https://www.twitch.tv/montanablack88/clip/TangentialStormyMinkBleedPurple-gUiBQqJRNrhW-chc) | 2.870 | 50s |
-| 2 | BauPenner | [Klettern will gelernt sein 🤣](https://www.twitch.tv/baupenner/clip/TastyFriendlyBatteryPJSugar-v_KPmoBmhzDlrT3d) | 1.409 | 12s |
-| 3 | BauPenner | [Die Kugel kommt 🤣🤣](https://www.twitch.tv/baupenner/clip/SpoopyRelatedAsteriskDBstyle-zCWqqL9VHNaMlWPk) | 1.228 | 16s |
-| 4 | BauPenner | [Wenn man nicht werfen kann 🤣🤣](https://www.twitch.tv/baupenner/clip/WiseBlueRaccoonMVGame-bfaNtT719BpWdLfM) | 1.152 | 16s |
-| 5 | BauPenner | [Anschlag auf mich 🤣](https://www.twitch.tv/baupenner/clip/MagnificentBenevolentDootOSfrog-A10JXBjIuyPU_w9y) | 1.102 | 16s |
-| 6 | Bonjwa | [Das it die beste Mission!](https://www.twitch.tv/bonjwa/clip/RockyEnticingPoxSwiftRage-GeEad92jmaXi-4rF) | 828 | 60s |
-| 7 | MontanaBlack88 ⚠️ nicht TikTok | [D:](https://www.twitch.tv/montanablack88/clip/ShyKindHamburgerPRChase-lGeEC5ZPbEZXv_Kf) | 468 | 60s |
-| 8 | Fibii | [ahhhhh](https://www.twitch.tv/fibii/clip/SparklingEntertainingAdminCoolCat-81dx2ZQj5NIZB_Gu) | 262 | 12s |
-| 9 | TORRO | [Ähmm ja abgerollt](https://www.twitch.tv/torro/clip/ImpossibleBovineStapleKappa-6c16btEBE4ydNN3A) | 184 | 22s |
-| 10 | PflegeSmile | [Rashid hat sekundenschlaf](https://www.twitch.tv/pflegesmile/clip/AgileWealthyLadiesBudStar-5Re9y1YFmOnsSxpn) | 158 | 30s |
-| 11 | Fibii | [🔴ditte is mein jason😩🔴GTA 6🔴!gameon !juuz !dominos !jbl ᵂᴱᴿᴮᵁᴺᴳ](https://www.twitch.tv/fibii/clip/TangibleCrypticKimchiFrankerZ-7sosTl3N707xMcKZ) | 143 | 30s |
-| 12 | Fibii | [geill](https://www.twitch.tv/fibii/clip/FurryBovineOtterNomNom-7rsuqDpa7DdIuha7) | 142 | 60s |
-| 13 | anaaja | [🟣 NEUE ZENTRALE  🟣 NEUE HAARE 🟣 ALLES NEU 🟣 GTA VI PLATIN RUN [76/100%] / !umzug](https://www.twitch.tv/anaaja/clip/SilkySmallGazelleBuddhaBar-2Wyi6yYYT_ktV104) | 140 | 30s |
-| 14 | anaaja | [Frauen lösen das Problem in 10 Sekunden, Männer suchen weiterhin nach nem Anhäng](https://www.twitch.tv/anaaja/clip/GleamingInnocentDinosaurDAESuppy-hwl_DkxwnIZ7qgF3) | 140 | 60s |
-| 15 | Fibii | [🔴ditte is mein jason😩🔴GTA 6🔴!gameon !juuz !dominos !jbl ᵂᴱᴿᴮᵁᴺᴳ](https://www.twitch.tv/fibii/clip/BashfulBovineMinkMau5-7xo3Yb1taW4XeP6V) | 103 | 60s |
+| 1 | MontanaBlack88 ⚠️ nicht TikTok | [GTA Fluch](https://www.twitch.tv/montanablack88/clip/TangentialStormyMinkBleedPurple-gUiBQqJRNrhW-chc) | 3.346 | 50s |
+| 2 | BauPenner | [Klettern will gelernt sein 🤣](https://www.twitch.tv/baupenner/clip/TastyFriendlyBatteryPJSugar-v_KPmoBmhzDlrT3d) | 1.607 | 12s |
+| 3 | BauPenner | [Die Kugel kommt 🤣🤣](https://www.twitch.tv/baupenner/clip/SpoopyRelatedAsteriskDBstyle-zCWqqL9VHNaMlWPk) | 1.378 | 16s |
+| 4 | BauPenner | [Wenn man nicht werfen kann 🤣🤣](https://www.twitch.tv/baupenner/clip/WiseBlueRaccoonMVGame-bfaNtT719BpWdLfM) | 1.245 | 16s |
+| 5 | BauPenner | [Anschlag auf mich 🤣](https://www.twitch.tv/baupenner/clip/MagnificentBenevolentDootOSfrog-A10JXBjIuyPU_w9y) | 1.175 | 16s |
+| 6 | MontanaBlack88 ⚠️ nicht TikTok | [D:](https://www.twitch.tv/montanablack88/clip/ShyKindHamburgerPRChase-lGeEC5ZPbEZXv_Kf) | 519 | 60s |
+| 7 | PflegeSmile | [Rashid hat sekundenschlaf](https://www.twitch.tv/pflegesmile/clip/AgileWealthyLadiesBudStar-5Re9y1YFmOnsSxpn) | 199 | 30s |
+| 8 | Bonjwa | [Irwie Kopflose Aktion hm](https://www.twitch.tv/bonjwa/clip/JoyousShakingOwlDoubleRainbow-poBCmU7w0oyFM0BV) | 109 | 30s |
+| 9 | Heideltraut | [💛🌴 Heute könnt ihr meinen Sack füllen! -> !20stunden](https://www.twitch.tv/heideltraut/clip/SuperMiniatureMacaroniCoolStoryBob-Btnhe9fo9-5P7yST) | 76 | 47s |
+| 10 | Repaz | [Es passiert schon wieder](https://www.twitch.tv/repaz/clip/AlertLittleLorisBCouch-5L3KbzCzAJV7g7qg) | 69 | 60s |
+| 11 | Bonjwa | [kurze Runde Fahrrad](https://www.twitch.tv/bonjwa/clip/EnjoyableCarefulGarageBCouch-EmqMHJTLU6CcwF1Z) | 66 | 51s |
+| 12 | Heideltraut | [💛🌴 Heute könnt ihr meinen Sack füllen! -> !20stunden](https://www.twitch.tv/heideltraut/clip/WealthyTenuousSharkMingLee-scTRqZXFWl-vr7wE) | 56 | 30s |
+| 13 | maxiliecuy | [Schluckauf](https://www.twitch.tv/maxiliecuy/clip/MistyRoundSandpiperPanicVis-Zj-C-6VKgVs7oMU8) | 55 | 30s |
+| 14 | Fibii | [Was macht er da](https://www.twitch.tv/fibii/clip/ArbitraryPlausibleJayUnSane-vd9JEOScrOWgO7zC) | 54 | 51s |
+| 15 | PflegeSmile | ["Vernünftig fahren"](https://www.twitch.tv/pflegesmile/clip/VibrantHeadstrongSquidKippa-haClK_4gFK033T6K) | 50 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Bonjwa | 4.382 | Aster macht die Stadt unsicher |
-| Fibii | 1.944 | 🔴NIKOLAUS🔴NEUE HAARE🔴GTAAAA !story !gameon !juuz !dominos !jbl ᵂᴱᴿᴮᵁᴺᴳ |
-| stahlsebbl | 657 | 🍀Giveaway!🔥TANK-CHALLENGE🔥🔥 !hightech   #werbung |
-| DieHahn | 638 | Geheime Garagen / Autos & Easter Eggs finden !ENEBA #Werbung |
-| Neskanell | 452 | 61% STORY - Kapitel 3 🚨 WIR MACHEN DEN ENTSPANNTEN 🚨TAG 10 🚨 !dc !ig ! |
-| Visky | 423 | ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 6 !corleone !avatar !rad #ad # |
-| Inzaynia | 407 | ✨ STREAMZEMBER Tag 6/27 - VICE CITY erkunden -15% - 120FPS ✨ !partner |
-| TORRO | 380 | 🏝️🦩🏝️ 𝗚̇𝗧̣𝗔 𝟲 𝗺𝗶𝘁 𝗗𝗟𝗦𝗦 𝟱 - Kapitel 3 heute fertig machen 🏝️🦩🏝️ 𝑽𝕚𝕔𝕖 𝘾𝕚 |
-| WhiteyDude | 350 | Vice City 60 FPS Zerberstung, oida!! / !7tv / !pc / !tts / !insta |
-| Sebo | 340 | ✅ PLATIN RUN GTA6 - Kurz vor Bruch?!#20 ✅   /  !GPORTAL / !holy / #Wer |
-| maxiliecuy | 330 | 💫HAPPY NIKOLAUS!  [46% STORY] GTA VI Grind⭐ !msi !insta !tiktok !prepm |
-| ProErsiin | 329 | Platin Grind! (49/55)🌴 / !Ausbildung / !Tipsy !Sound !YT !Scuf #ad |
-| Herr_Currywurst | 249 | 🔥 GTA6 RELEASATHON FORTSETZUNG zum Nikolausi 🔥 Zusammen das Overthinki |
-| fisHC0p | 244 | Kurz GTA Tag 10 - PS5 (nicht pro) |
-| Repaz | 217 | 🌴 89/100% Grind [gesamtes Game] 🌴 Watchparty & French Challenge? 🌴 !es |
+| anaaja | 3.006 | 🟣 NEUE ZENTRALE 🟣 NEUE HAARE 🟣 ALLES NEU 🟣 GTA VI PLATIN RUN [87/100%] |
+| Repaz | 2.176 | 🌴 89/100% Grind [gesamtes Game] 🌴 Watchparty & French Challenge? 🌴 !es |
+| Elquaria | 1.495 | 💫69% GTA STORY 💫 !insta !yt |
+| iNoiizY | 727 | 🏝️ GTA 6 Grind 🏝️ // !scuf !AMD !yt !tiktok !insta !dc |
+| DieHahn | 639 | Geheime Garagen / Autos & Easter Eggs finden !ENEBA #Werbung |
+| DerKC | 518 | GTA VI Kapitel 4 [Story 69%] - Morgen Wl wegen heutigen Nontent und Mü |
+| gerBrowny | 485 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 18. Tag / 2800/9000 / !wol |
+| Neskanell | 437 | 61% STORY - Kapitel 3 🚨 WIR MACHEN DEN ENTSPANNTEN 🚨TAG 10 🚨 !dc !ig ! |
+| Sebo | 397 | ✅ PLATIN RUN GTA6 - Kurz vor Bruch?!#20 ✅   /  !GPORTAL / !holy / #Wer |
+| Visky | 348 | ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 6 !corleone !avatar !rad #ad # |
+| WhiteyDude | 341 | Vice City 60 FPS Zerberstung, oida!! / !7tv / !pc / !tts / !insta |
+| TORRO | 335 | 🏝️🦩🏝️ 𝗚̇𝗧̣𝗔 𝟲 𝗺𝗶𝘁 𝗗𝗟𝗦𝗦 𝟱 - Kapitel 3 heute fertig machen 🏝️🦩🏝️ 𝑽𝕚𝕔𝕖 𝘾𝕚 |
+| MrsSparkk | 312 | GTA VI Interaktiv, IHR könnt mir !MISSIONEN geben!🦩🌴🔥!ps5gewinnspiel ! |
+| zhulijeta | 287 | 🤍GTA 6 is the best game of all time!🤍] This is my fourth story playthr |
+| SmallCurlyFry | 280 | Lucia verkloppt ne Karen in GTA 6 - Vice City - !snocks |
+
+## Story-Fortschritt laut Stream-Titel
+
+| Streamer | Fortschritt | Zuschauer |
+|---|---|---|
+| Repaz | 89 % | 2.176 |
+| anaaja | 87 % | 3.006 |
+| Elquaria | 69 % | 1.495 |
+| DerKC | 69 % | 518 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 4.891 | 4 | – | – |
-| MontanaBlack88 | 3.372 | 7 | – | – |
-| Fibii | 1.505 | 27 | 1.944 | 0,77 |
-| Bonjwa | 1.105 | 36 | 4.382 | 0,25 |
-| anaaja | 290 | 6 | – | – |
-| PflegeSmile | 239 | 3 | – | – |
-| dieserkingphil | 228 | 91 | – | – |
-| TORRO | 191 | 2 | 380 | 0,5 |
-| Neskanell | 132 | 5 | 452 | 0,29 |
-| iNoiizY | 118 | 10 | – | – |
-| Sebo | 102 | 2 | 340 | 0,3 |
-| Okisebi | 99 | 15 | 144 | 0,69 |
-| Repaz | 85 | 3 | 217 | 0,39 |
-| Heideltraut | 73 | 2 | – | – |
-| Meloudya | 73 | 4 | – | – |
+| BauPenner | 5.405 | 4 | – | – |
+| MontanaBlack88 | 3.907 | 8 | – | – |
+| Fibii | 311 | 13 | – | – |
+| PflegeSmile | 293 | 3 | – | – |
+| Bonjwa | 284 | 29 | – | – |
+| dieserkingphil | 243 | 64 | – | – |
+| Heideltraut | 132 | 2 | – | – |
+| Repaz | 113 | 3 | 2.176 | 0,05 |
+| iNoiizY | 89 | 11 | 727 | 0,12 |
+| maxiliecuy | 63 | 3 | 245 | 0,26 |
+| Neskanell | 54 | 3 | 437 | 0,12 |
+| anaaja | 52 | 8 | 3.006 | 0,02 |
+| DirkNeuenfelsZwo | 44 | 8 | – | – |
+| alea_saltatio | 43 | 13 | 147 | 0,29 |
+| yve_gaming | 42 | 7 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
