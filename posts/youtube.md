@@ -22,3 +22,4 @@
 | 04.12. 08:13 | 04.12. 19:30 | Sidney Eweka kriegt in GTA 6 einen Jumpscare 😳 #gta6 #shorts | https://youtube.com/shorts/rw6Pq_ZxlWw | private, uploaded |
 | 06.12. 09:00 | 06.12. 12:30 | Ranzratte trifft in GTA 6 auf einen Orca 😳 #gta6 #shorts | https://youtube.com/shorts/Xobc9Zgv-a0 | private, uploaded |
 | 06.12. 09:02 | 06.12. 16:30 | DIBONIDAS stößt in GTA 6 mit Jason an 😭 #gta6 #shorts | https://youtube.com/shorts/DV3YOYN8jp8 | private, uploaded |
+| 06.12. 09:04 | 06.12. 19:30 | Paul Fregge knockt in GTA 6 einen Cop aus 😂 #gta6 #shorts | https://youtube.com/shorts/fOZNRZFEi-U | private, uploaded |
