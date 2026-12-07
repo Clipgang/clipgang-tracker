@@ -74,11 +74,11 @@ def gym(w, h, profil):
         bg.paste(tile.crop((0, 0, min(lp.B, w-x), h)), (x, 0))
     lay = Image.new('RGB', (w, h)); dl = ImageDraw.Draw(lay)
     cx, cy = w/2, h/2
-    ctext(dl, cx, cy-160, 'WIR MACHEN DICH FIT', font('black', 124), fill=lp.CYAN)
+    ctext(dl, cx, cy-160, 'FITWISE', font('black', 230), fill=lp.CYAN)
     img = lp_glow(bg, lay, w, h)
     d = ImageDraw.Draw(img)
-    ctext(d, cx, cy-160, 'WIR MACHEN DICH FIT', font('black', 124), fill=(235,252,255))
-    ctext(d, cx, cy+90, 'Mythos oder Fakt? Wissen, das dich weiterbringt.', font('bold', 56), fill=(190,240,255))
+    ctext(d, cx, cy-160, 'FITWISE', font('black', 230), fill=(235,252,255))
+    ctext(d, cx, cy+90, 'Mythos oder Fakt? Trainiere schlauer, nicht härter.', font('bold', 58), fill=(190,240,255))
     return img
 
 def lp_glow(img, lay, w, h):
@@ -141,7 +141,7 @@ def kochen(w, h, profil):
         d.text((cx + 70, cy + 6), 'Echte Preise, echte Rezepte', font=font('black', 46), fill=gelb)
     return img.convert('RGB')
 
-KANAELE = {'Rate_MAL': quiz, 'Lohn_LOGIK': gehalt, 'Wir_machen_dich_FIT': gym, 'Du_hast_RECHT': recht, 'Kochen_fuer_LAU': kochen}
+KANAELE = {'Rate_MAL': quiz, 'Lohn_LOGIK': gehalt, 'FITWISE': gym, 'Du_hast_RECHT': recht, 'Kochen_fuer_LAU': kochen}
 for name, fn in KANAELE.items():
     fn(800, 800, True).save(OUT + f'{name}_Profilbild.png')
     fn(2560, 1440, False).save(OUT + f'{name}_Banner.png')

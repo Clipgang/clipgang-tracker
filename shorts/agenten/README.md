@@ -10,7 +10,7 @@ hier im Ordner, arbeitet im Repo und übergibt sein Ergebnis als Datei an den n�
 | So 12:13 | 3 Bau & Schnitt | regie.md, Aufträge | fehlende Bausteine im Renderer, gerenderte Videos, `bau.md` |
 | So 15:43 | 4 Qualität | Videos, Skripte, Quellen | `qualitaet.md`, `freigabe.json` (Plan für die Woche) |
 
-Kanäle (interner Name = YouTube-Name): quizgang = Rate MAL, gehaltscheck = Lohn LOGIK, gymfakten = Wir machen dich FIT,
+Kanäle (interner Name = YouTube-Name): quizgang = Rate MAL, gehaltscheck = Lohn LOGIK, gymfakten = FITWISE,
 jura = Du hast RECHT, kochen = Kochen für LAU (günstig, schnell, satt; nicht nur Gerichte unter 2 €). Renderer in `shorts/kanaele/`.
 Ziel: 2 Shorts pro Kanal und Tag, schnell monetarisieren, Community aufbauen, alles kostenlos.
 

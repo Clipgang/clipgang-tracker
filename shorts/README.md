@@ -6,7 +6,7 @@ Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett 
 |---|---|---|---|
 | Rate MAL (quizgang) | `kanaele/quizgang.py` | flach, kräftige Farben | keine |
 | Lohn LOGIK (gehaltscheck) | `kanaele/gehaltscheck.py` | dunkel, Zahlen-Animationen | optional |
-| Wir machen dich FIT (gymfakten) | `kanaele/gymfakten.py` | Metro Low Poly, Flat Glow (`engine/lowpoly.py`) | ja |
+| FITWISE (gymfakten) | `kanaele/gymfakten.py` | Metro Low Poly, Flat Glow (`engine/lowpoly.py`) | ja |
 | Du hast RECHT (jura) | `kanaele/jura.py` | Pixel-Art (`engine/pixel.py`) | ja |
 | Kochen für LAU (kochen) | `kanaele/kochen.py` | Fotos + Preis-Sticker, Bilder automatisch (`engine/quellen.py`) | immer |
 
