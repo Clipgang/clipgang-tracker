@@ -2,20 +2,60 @@
   "kanal": "quizgang",
   "format": "5stufen",
   "thema": "lila",
-  "musik_seed": 0,
-  "hook": "Nur 2 % erkennen alle 5 Kennzeichen",
+  "hook": "Erkennst du alle 5 Kennzeichen?",
   "frage": "Woher kommt dieses Kennzeichen?",
   "fragen": [
-    {"visual": {"typ": "kennzeichen", "text": "HH"}, "antwort": "Hamburg", "zusatz": "Freie und Hansestadt"},
-    {"visual": {"typ": "kennzeichen", "text": "MR"}, "antwort": "Marburg", "zusatz": "Hessen"},
-    {"visual": {"typ": "kennzeichen", "text": "KÜN"}, "antwort": "Künzelsau", "zusatz": "Baden-Württemberg"},
-    {"visual": {"typ": "kennzeichen", "text": "WUN"}, "antwort": "Wunsiedel", "zusatz": "Bayern"},
-    {"visual": {"typ": "kennzeichen", "text": "NOH"}, "antwort": "Nordhorn", "zusatz": "Niedersachsen"}
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "HH"
+      },
+      "antwort": "Hamburg",
+      "zusatz": "Freie und Hansestadt"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "MR"
+      },
+      "antwort": "Marburg",
+      "zusatz": "Hessen"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "KÜN"
+      },
+      "antwort": "Künzelsau",
+      "zusatz": "Baden-Württemberg"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "WUN"
+      },
+      "antwort": "Wunsiedel",
+      "zusatz": "Bayern"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "NOH"
+      },
+      "antwort": "Nordhorn",
+      "zusatz": "Niedersachsen"
+    }
   ],
   "ende": "Wie viele hattest du?",
   "youtube": {
-    "titel": "Nur 2 % erkennen alle 5 Kennzeichen 🚗 #quiz #kennzeichen",
-    "beschreibung": "Wie viele hast du erkannt? Schreib deine Punktzahl in die Kommentare!\n\n#quiz #deutschland #kennzeichen #allgemeinwissen",
-    "tags": ["quiz", "kennzeichen", "deutschland", "allgemeinwissen"]
-  }
+    "titel": "Erkennst du alle 5 Kennzeichen? 🚗 #quiz #kennzeichen",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #kennzeichen #deutschland #allgemeinwissen",
+    "tags": [
+      "quiz",
+      "kennzeichen",
+      "deutschland",
+      "allgemeinwissen"
+    ]
+  },
+  "slot": "2026-12-07T22:30"
 }

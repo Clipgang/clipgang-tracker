@@ -1,0 +1,62 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Frankreich"
+      },
+      "antwort": "Paris",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Norwegen"
+      },
+      "antwort": "Oslo",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Slowenien"
+      },
+      "antwort": "Ljubljana",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Moldau"
+      },
+      "antwort": "Chișinău",
+      "zusatz": "Republik Moldau"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Liechtenstein"
+      },
+      "antwort": "Vaduz",
+      "zusatz": ""
+    }
+  ],
+  "hook": "Schaffst du alle 5 Hauptstädte?",
+  "frage": "Wie heißt die Hauptstadt?",
+  "thema": "blau",
+  "slot": "2026-12-08T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Schaffst du alle 5 Hauptstädte? 🌍 #quiz #hauptstadt",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #hauptstadt #europa #geografie #allgemeinwissen",
+    "tags": [
+      "quiz",
+      "hauptstadt",
+      "europa",
+      "geografie",
+      "allgemeinwissen"
+    ]
+  }
+}

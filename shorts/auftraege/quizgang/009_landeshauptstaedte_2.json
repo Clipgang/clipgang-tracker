@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Stuttgart"
+      },
+      "antwort": "Baden-Württemberg",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Dresden"
+      },
+      "antwort": "Sachsen",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Potsdam"
+      },
+      "antwort": "Brandenburg",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Magdeburg"
+      },
+      "antwort": "Sachsen-Anhalt",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Saarbrücken"
+      },
+      "antwort": "Saarland",
+      "zusatz": ""
+    }
+  ],
+  "hook": "Landeshauptstädte Teil 2",
+  "frage": "Hauptstadt von welchem Bundesland?",
+  "thema": "lila",
+  "slot": "2026-12-11T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Landeshauptstädte Teil 2: Wie viele hast du? 🇩🇪 #quiz",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #bundesland #landeshauptstadt #deutschland",
+    "tags": [
+      "quiz",
+      "bundesland",
+      "landeshauptstadt",
+      "deutschland"
+    ]
+  }
+}

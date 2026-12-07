@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Hund"
+      },
+      "antwort": "Welpe",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Huhn"
+      },
+      "antwort": "Küken",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Frosch"
+      },
+      "antwort": "Kaulquappe",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Esel"
+      },
+      "antwort": "Fohlen",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Gans"
+      },
+      "antwort": "Gössel",
+      "zusatz": ""
+    }
+  ],
+  "hook": "Tierbabys Teil 2",
+  "frage": "Wie heißt das Junge?",
+  "thema": "rot",
+  "slot": "2026-12-13T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Tierbabys Teil 2: Stufe 5 weiß fast keiner 🐸 #quiz",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #tiere #tierbaby #allgemeinwissen",
+    "tags": [
+      "quiz",
+      "tiere",
+      "tierbaby",
+      "allgemeinwissen"
+    ]
+  }
+}

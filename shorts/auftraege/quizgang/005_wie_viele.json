@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Bundesländer"
+      },
+      "antwort": "16",
+      "zusatz": "in Deutschland"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Zähne"
+      },
+      "antwort": "32",
+      "zusatz": "beim Erwachsenen, mit Weisheitszähnen"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Klaviertasten"
+      },
+      "antwort": "88",
+      "zusatz": "bei einem normalen Klavier"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Knochen"
+      },
+      "antwort": "206",
+      "zusatz": "beim erwachsenen Menschen"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Oktopus-Herzen"
+      },
+      "antwort": "3",
+      "zusatz": "zwei Kiemenherzen, ein Körperherz"
+    }
+  ],
+  "hook": "Wie viele sind es? 5 Stufen",
+  "frage": "Wie viele sind es?",
+  "thema": "lila",
+  "slot": "2026-12-09T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Wie viele sind es? Stufe 5 ist fies 🐙 #quiz #wissen",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #wissen #allgemeinwissen #fakten",
+    "tags": [
+      "quiz",
+      "wissen",
+      "allgemeinwissen",
+      "fakten"
+    ]
+  }
+}

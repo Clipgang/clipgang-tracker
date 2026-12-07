@@ -34,14 +34,18 @@ T_POP, T_TIMER = 0.4, 3.0
 def _visual(v):
     if v["typ"] == "kennzeichen":
         return kennzeichen(v["text"])
-    # Fallback: großes Wort auf Karte
-    f = font("black", 130)
+    # Fallback: großes Wort auf Karte, Schrift schrumpft bei langen Wörtern
     tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    groesse = 130
+    f = font("black", groesse)
+    while tmp.textlength(v["text"], font=f) > 820 and groesse > 60:
+        groesse -= 6
+        f = font("black", groesse)
     w = int(tmp.textlength(v["text"], font=f)) + 120
     img = Image.new("RGBA", (w, 230), (0, 0, 0, 0))
     d = ImageDraw.Draw(img, "RGBA")
     d.rounded_rectangle((0, 0, w, 230), radius=36, fill=(255, 255, 255))
-    d.text((60, 30), v["text"], font=f, fill=(20, 20, 20))
+    d.text((60, 115 - f.size * 0.62), v["text"], font=f, fill=(20, 20, 20))
     return img
 
 
@@ -132,8 +136,13 @@ def render(auftrag, ausgabe, variante=None):
                 karte = Image.new("RGBA", (860, 260), (0, 0, 0, 0))
                 dk = ImageDraw.Draw(karte)
                 dk.rounded_rectangle((0, 0, 860, 260), radius=40, fill=(34, 197, 94))
-                fa = font("black", 96 if len(q["antwort"]) < 13 else 76)
-                dk.text((430 - dk.textlength(q["antwort"], font=fa) / 2, 40), q["antwort"], font=fa, fill="white")
+                ga = 96
+                fa = font("black", ga)
+                while dk.textlength(q["antwort"], font=fa) > 800 and ga > 48:
+                    ga -= 6
+                    fa = font("black", ga)
+                dk.text((430 - dk.textlength(q["antwort"], font=fa) / 2, 40 + (96 - ga) * 0.55), q["antwort"], font=fa,
+                        fill="white")
                 if q.get("zusatz"):
                     fz = font("bold", 42)
                     dk.text((430 - dk.textlength(q["zusatz"], font=fz) / 2, 170), q["zusatz"], font=fz,

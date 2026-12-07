@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "M"
+      },
+      "antwort": "München",
+      "zusatz": "Bayern"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "K"
+      },
+      "antwort": "Köln",
+      "zusatz": "Nordrhein-Westfalen"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "GI"
+      },
+      "antwort": "Gießen",
+      "zusatz": "Hessen"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "EF"
+      },
+      "antwort": "Erfurt",
+      "zusatz": "Thüringen"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "MÜR"
+      },
+      "antwort": "Müritz",
+      "zusatz": "Mecklenburg-Vorpommern"
+    }
+  ],
+  "hook": "Kennzeichen-Quiz Teil 2",
+  "frage": "Woher kommt dieses Kennzeichen?",
+  "thema": "petrol",
+  "slot": "2026-12-08T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Kennzeichen-Quiz Teil 2: Wie weit kommst du? 🚗 #quiz",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #kennzeichen #deutschland #autokennzeichen",
+    "tags": [
+      "quiz",
+      "kennzeichen",
+      "deutschland",
+      "autokennzeichen"
+    ]
+  }
+}

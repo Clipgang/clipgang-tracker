@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Schaf"
+      },
+      "antwort": "Lamm",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Pferd"
+      },
+      "antwort": "Fohlen",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Reh"
+      },
+      "antwort": "Kitz",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Wildschwein"
+      },
+      "antwort": "Frischling",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Känguru"
+      },
+      "antwort": "Joey",
+      "zusatz": ""
+    }
+  ],
+  "hook": "Wie heißt das Tierbaby?",
+  "frage": "Wie heißt das Junge?",
+  "thema": "rot",
+  "slot": "2026-12-11T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Wie heißen diese Tierbabys? 🐣 #quiz #tiere",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #tiere #tierbaby #allgemeinwissen",
+    "tags": [
+      "quiz",
+      "tiere",
+      "tierbaby",
+      "allgemeinwissen"
+    ]
+  }
+}

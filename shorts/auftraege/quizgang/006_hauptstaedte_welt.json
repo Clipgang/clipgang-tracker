@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Japan"
+      },
+      "antwort": "Tokio",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Kanada"
+      },
+      "antwort": "Ottawa",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Australien"
+      },
+      "antwort": "Canberra",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Kasachstan"
+      },
+      "antwort": "Astana",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Myanmar"
+      },
+      "antwort": "Naypyidaw",
+      "zusatz": ""
+    }
+  ],
+  "hook": "Hauptstädte weltweit: Schaffst du alle?",
+  "frage": "Wie heißt die Hauptstadt?",
+  "thema": "blau",
+  "slot": "2026-12-10T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Hauptstädte weltweit: Wer schafft alle 5? 🌏 #quiz",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #hauptstadt #welt #geografie",
+    "tags": [
+      "quiz",
+      "hauptstadt",
+      "welt",
+      "geografie"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "München"
+      },
+      "antwort": "Bayern",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Hannover"
+      },
+      "antwort": "Niedersachsen",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Wiesbaden"
+      },
+      "antwort": "Hessen",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Schwerin"
+      },
+      "antwort": "Mecklenburg-Vorpommern",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Mainz"
+      },
+      "antwort": "Rheinland-Pfalz",
+      "zusatz": ""
+    }
+  ],
+  "hook": "Welches Bundesland gehört dazu?",
+  "frage": "Hauptstadt von welchem Bundesland?",
+  "thema": "rot",
+  "slot": "2026-12-09T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Landeshauptstädte: Kennst du alle 5? 🇩🇪 #quiz #deutschland",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #bundesland #landeshauptstadt #deutschland",
+    "tags": [
+      "quiz",
+      "bundesland",
+      "landeshauptstadt",
+      "deutschland"
+    ]
+  }
+}

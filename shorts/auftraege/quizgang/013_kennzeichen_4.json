@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "F"
+      },
+      "antwort": "Frankfurt",
+      "zusatz": "am Main, Hessen"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "S"
+      },
+      "antwort": "Stuttgart",
+      "zusatz": "Baden-Württemberg"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "HRO"
+      },
+      "antwort": "Rostock",
+      "zusatz": "Mecklenburg-Vorpommern"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "EIC"
+      },
+      "antwort": "Eichsfeld",
+      "zusatz": "Thüringen"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "WUG"
+      },
+      "antwort": "Weißenburg",
+      "zusatz": "Bayern, Gunzenhausen"
+    }
+  ],
+  "hook": "Kennzeichen-Quiz Teil 4",
+  "frage": "Woher kommt dieses Kennzeichen?",
+  "thema": "lila",
+  "slot": "2026-12-13T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Kennzeichen-Quiz Teil 4: Wie weit kommst du? 🚗 #quiz",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #kennzeichen #deutschland #autokennzeichen",
+    "tags": [
+      "quiz",
+      "kennzeichen",
+      "deutschland",
+      "autokennzeichen"
+    ]
+  }
+}

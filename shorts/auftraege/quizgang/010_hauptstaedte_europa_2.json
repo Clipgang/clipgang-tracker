@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Spanien"
+      },
+      "antwort": "Madrid",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Ungarn"
+      },
+      "antwort": "Budapest",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Lettland"
+      },
+      "antwort": "Riga",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Montenegro"
+      },
+      "antwort": "Podgorica",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Andorra"
+      },
+      "antwort": "Andorra la Vella",
+      "zusatz": ""
+    }
+  ],
+  "hook": "Europa-Hauptstädte Teil 2",
+  "frage": "Wie heißt die Hauptstadt?",
+  "thema": "blau",
+  "slot": "2026-12-12T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Europa-Hauptstädte Teil 2: Schaffst du Stufe 5? 🌍 #quiz",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #hauptstadt #europa #geografie",
+    "tags": [
+      "quiz",
+      "hauptstadt",
+      "europa",
+      "geografie"
+    ]
+  }
+}

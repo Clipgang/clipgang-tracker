@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "B"
+      },
+      "antwort": "Berlin",
+      "zusatz": "Hauptstadt"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "HB"
+      },
+      "antwort": "Bremen",
+      "zusatz": "Hansestadt"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "KN"
+      },
+      "antwort": "Konstanz",
+      "zusatz": "Baden-Württemberg"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "OD"
+      },
+      "antwort": "Bad Oldesloe",
+      "zusatz": "Schleswig-Holstein"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "NES"
+      },
+      "antwort": "Bad Neustadt",
+      "zusatz": "Bayern, Rhön-Grabfeld"
+    }
+  ],
+  "hook": "Kennzeichen-Quiz Teil 3",
+  "frage": "Woher kommt dieses Kennzeichen?",
+  "thema": "petrol",
+  "slot": "2026-12-10T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Kennzeichen-Quiz Teil 3: Stufe 5 kennt kaum einer 🚗 #quiz",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #kennzeichen #deutschland #autokennzeichen",
+    "tags": [
+      "quiz",
+      "kennzeichen",
+      "deutschland",
+      "autokennzeichen"
+    ]
+  }
+}

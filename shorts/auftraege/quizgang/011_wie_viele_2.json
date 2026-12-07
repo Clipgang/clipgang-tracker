@@ -1,0 +1,61 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Spinnenbeine"
+      },
+      "antwort": "8",
+      "zusatz": ""
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Kontinente"
+      },
+      "antwort": "7",
+      "zusatz": "nach üblicher Zählung"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "Planeten"
+      },
+      "antwort": "8",
+      "zusatz": "in unserem Sonnensystem"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "31-Tage-Monate"
+      },
+      "antwort": "7",
+      "zusatz": "im Jahr"
+    },
+    {
+      "visual": {
+        "typ": "text",
+        "text": "EU-Sterne"
+      },
+      "antwort": "12",
+      "zusatz": "auf der Europaflagge"
+    }
+  ],
+  "hook": "Wie viele? Teil 2",
+  "frage": "Wie viele sind es?",
+  "thema": "petrol",
+  "slot": "2026-12-12T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Wie viele sind es? Teil 2 🔢 #quiz #wissen",
+    "beschreibung": "Wie viele hast du geschafft? Schreib deine Punktzahl in die Kommentare! Jeden Tag neue Fragen auf Rate MAL.\n\n#quiz #wissen #allgemeinwissen #fakten",
+    "tags": [
+      "quiz",
+      "wissen",
+      "allgemeinwissen",
+      "fakten"
+    ]
+  }
+}
