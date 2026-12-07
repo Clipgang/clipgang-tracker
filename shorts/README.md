@@ -4,11 +4,11 @@ Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett 
 
 | Kanal | Renderer | Stil | Stimme |
 |---|---|---|---|
-| Quizgang | `kanaele/quizgang.py` | flach, kräftige Farben | keine |
-| Gehaltscheck | `kanaele/gehaltscheck.py` | dunkel, Zahlen-Animationen | optional |
-| Gym Fakten | `kanaele/gymfakten.py` | Metro Low Poly, Flat Glow (`engine/lowpoly.py`) | ja |
-| Du hast RECHT | `kanaele/jura.py` | Pixel-Art (`engine/pixel.py`) | ja |
-| 2-Euro-Küche | `kanaele/kochen.py` | Fotos + Preis-Sticker, Bilder automatisch (`engine/quellen.py`) | immer |
+| Rate MAL (quizgang) | `kanaele/quizgang.py` | flach, kräftige Farben | keine |
+| Lohn LOGIK (gehaltscheck) | `kanaele/gehaltscheck.py` | dunkel, Zahlen-Animationen | optional |
+| Wir machen dich FIT (gymfakten) | `kanaele/gymfakten.py` | Metro Low Poly, Flat Glow (`engine/lowpoly.py`) | ja |
+| Du hast RECHT (jura) | `kanaele/jura.py` | Pixel-Art (`engine/pixel.py`) | ja |
+| Kochen für LAU (kochen) | `kanaele/kochen.py` | Fotos + Preis-Sticker, Bilder automatisch (`engine/quellen.py`) | immer |
 
 Stimme: Qwen3-TTS (Apache 2.0), pro Kanal eigene Stimme, Einstellung in `einstellungen.json`.
 Die 4 Agenten (Analyse, Regie, Bau, Qualität) stehen in `agenten/` und laufen jeden Sonntag.

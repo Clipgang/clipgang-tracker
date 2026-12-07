@@ -26,7 +26,7 @@ def quiz(w, h, profil):
             d.ellipse((x-24, 668, x+24, 716), fill=c)
     else:
         cx, cy = w/2, h/2
-        ctext(d, cx, cy-200, 'QUIZGANG', font('black', 220), fill='white', stroke_width=10, stroke_fill=(0,0,0))
+        ctext(d, cx, cy-200, 'RATE MAL', font('black', 230), fill='white', stroke_width=10, stroke_fill=(0,0,0))
         ctext(d, cx, cy+60, 'Leicht bis unmöglich. Wie viele schaffst du?', font('bold', 62), fill=(255,255,255), stroke_width=4, stroke_fill=(30,10,60))
         for i, c in enumerate(farben):
             x = cx - 2*110 + i*110
@@ -50,8 +50,8 @@ def gehalt(w, h, profil):
         for i, hh in enumerate([120, 200, 290]):
             x = bx + i*95
             dg.rounded_rectangle((x, cy+150-hh, x+70, cy+150), radius=12, fill=gr+(255,))
-        ctext(dg, cx, cy-170, 'GEHALTSCHECK', font('black', 168), fill=(255,255,255,255))
-        ctext(dg, cx, cy+70, 'Was Berufe in Deutschland wirklich verdienen', font('bold', 60), fill=(200,230,210,255))
+        ctext(dg, cx, cy-175, 'LOHN LOGIK', font('black', 200), fill=(255,255,255,255))
+        ctext(dg, cx, cy+70, 'Was Berufe wirklich verdienen, brutto und netto', font('bold', 60), fill=(200,230,210,255))
     blur = glow.filter(ImageFilter.GaussianBlur(28))
     img.alpha_composite(blur); img.alpha_composite(glow)
     return img.convert('RGB')
@@ -74,11 +74,11 @@ def gym(w, h, profil):
         bg.paste(tile.crop((0, 0, min(lp.B, w-x), h)), (x, 0))
     lay = Image.new('RGB', (w, h)); dl = ImageDraw.Draw(lay)
     cx, cy = w/2, h/2
-    ctext(dl, cx, cy-170, 'GYM FAKTEN', font('black', 220), fill=lp.CYAN)
+    ctext(dl, cx, cy-160, 'WIR MACHEN DICH FIT', font('black', 124), fill=lp.CYAN)
     img = lp_glow(bg, lay, w, h)
     d = ImageDraw.Draw(img)
-    ctext(d, cx, cy-170, 'GYM FAKTEN', font('black', 220), fill=(235,252,255))
-    ctext(d, cx, cy+90, 'Trainingswissen ohne Bullshit: Mythos oder Fakt?', font('bold', 60), fill=(190,240,255))
+    ctext(d, cx, cy-160, 'WIR MACHEN DICH FIT', font('black', 124), fill=(235,252,255))
+    ctext(d, cx, cy+90, 'Mythos oder Fakt? Wissen, das dich weiterbringt.', font('bold', 56), fill=(190,240,255))
     return img
 
 def lp_glow(img, lay, w, h):
@@ -126,22 +126,22 @@ def kochen(w, h, profil):
     gelb, dunkel = (255,210,63), (24,18,12)
     if profil:
         d.ellipse((90, 90, 710, 710), fill=gelb)
-        ctext(d, 400, 170, '2€', font('black', 330), fill=dunkel)
-        ctext(d, 400, 560, 'KÜCHE', font('black', 86), fill=dunkel)
+        ctext(d, 400, 215, 'KOCHEN FÜR', font('black', 70), fill=dunkel)
+        ctext(d, 400, 300, 'LAU', font('black', 230), fill=dunkel)
     else:
         cx, cy = w/2, h/2
-        st = Image.new('RGBA', (760, 330), (0,0,0,0)); ds = ImageDraw.Draw(st)
-        ds.rounded_rectangle((0,0,760,330), radius=50, fill=gelb)
-        ctext(ds, 380, 20, '2-EURO', font('black', 150), fill=dunkel)
-        ctext(ds, 380, 175, 'KÜCHE', font('black', 120), fill=dunkel)
+        st = Image.new('RGBA', (720, 300), (0,0,0,0)); ds = ImageDraw.Draw(st)
+        ds.rounded_rectangle((0,0,720,300), radius=50, fill=gelb)
+        ctext(ds, 360, 26, 'KOCHEN FÜR', font('black', 96), fill=dunkel)
+        ctext(ds, 360, 135, 'LAU', font('black', 140), fill=dunkel)
         st = st.rotate(-4, expand=True, resample=Image.BICUBIC)
-        img.alpha_composite(st, (int(cx - st.width/2 - 300), int(cy - st.height/2)))
+        img.alpha_composite(st, (int(cx - st.width/2 - 330), int(cy - st.height/2)))
         d = ImageDraw.Draw(img, 'RGBA')
-        d.text((cx + 110, cy - 60), 'Satt werden für', font=font('bold', 54), fill=(255,240,210))
-        d.text((cx + 110, cy + 6), 'unter 2 € pro Portion', font=font('black', 58), fill=gelb)
+        d.text((cx + 70, cy - 56), 'Günstig, schnell, satt.', font=font('bold', 50), fill=(255,240,210))
+        d.text((cx + 70, cy + 6), 'Echte Preise, echte Rezepte', font=font('black', 46), fill=gelb)
     return img.convert('RGB')
 
-KANAELE = {'Quizgang': quiz, 'Gehaltscheck': gehalt, 'Gym_Fakten': gym, 'Du_hast_RECHT': recht, '2-Euro-Kueche': kochen}
+KANAELE = {'Rate_MAL': quiz, 'Lohn_LOGIK': gehalt, 'Wir_machen_dich_FIT': gym, 'Du_hast_RECHT': recht, 'Kochen_fuer_LAU': kochen}
 for name, fn in KANAELE.items():
     fn(800, 800, True).save(OUT + f'{name}_Profilbild.png')
     fn(2560, 1440, False).save(OUT + f'{name}_Banner.png')

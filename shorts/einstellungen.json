@@ -3,17 +3,17 @@
   "hinweis": "Freigegebene Stimme: Qwen3-TTS (Apache 2.0), pro Kanal eigene entworfene Stimme (engine/stimme.py -> STIMMEN). Stimmtest 07.12.2026: Verständlichkeit 97 % (Gym, Jura), 84 % (Kochen). Rückfallebene: piper.",
   "upload": {
     "quizgang": {
-      "kanalname": "Quizgang",
+      "kanalname": "Rate MAL",
       "projekt": "S1",
       "max_pro_tag": 2
     },
     "gehaltscheck": {
-      "kanalname": "Gehaltscheck",
+      "kanalname": "Lohn LOGIK",
       "projekt": "S1",
       "max_pro_tag": 2
     },
     "gymfakten": {
-      "kanalname": "Gym Fakten",
+      "kanalname": "Wir machen dich FIT",
       "projekt": "S1",
       "max_pro_tag": 2
     },
@@ -23,7 +23,7 @@
       "max_pro_tag": 2
     },
     "kochen": {
-      "kanalname": "2-Euro-Küche",
+      "kanalname": "Kochen für LAU",
       "projekt": "S2",
       "max_pro_tag": 2
     }

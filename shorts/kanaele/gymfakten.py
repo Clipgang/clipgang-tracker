@@ -44,7 +44,7 @@ def _hintergrund(t, athlet=None):
 
 def _kopf(d):
     f = font("black", 40)
-    txt = "GYM FAKTEN"
+    txt = "WIR MACHEN DICH FIT"
     w = d.textlength(txt, font=f)
     x = B / 2 - w / 2
     # kleine Hantel

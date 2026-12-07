@@ -84,8 +84,8 @@ def render(auftrag, ausgabe, variante=None):
         d = ImageDraw.Draw(img, "RGBA")
 
         # Kopfzeile: Kanalname + Fortschritt
-        d.text((B / 2 - d.textlength("QUIZGANG", font=font("black", 38)) / 2, 150),
-               "QUIZGANG", font=font("black", 38), fill=(255, 255, 255, 200))
+        d.text((B / 2 - d.textlength("RATE MAL", font=font("black", 38)) / 2, 150),
+               "RATE MAL", font=font("black", 38), fill=(255, 255, 255, 200))
         aktiv = int((t - T_HOOK) // T_STUFE) if t >= T_HOOK else -1
         seg_b, gap, x0 = 150, 14, (B - (5 * 150 + 4 * 14)) / 2
         for k in range(5):

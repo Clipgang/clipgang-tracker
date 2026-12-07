@@ -79,8 +79,8 @@ def render(auftrag, ausgabe, variante=None):
         s, lt = szenen[idx], t - starts[idx]
         img = bg.copy()
         d = ImageDraw.Draw(img, "RGBA")
-        d.text((B / 2 - d.textlength("GEHALTSCHECK", font=font("black", 38)) / 2, 150),
-               "GEHALTSCHECK", font=font("black", 38), fill=GRUEN)
+        d.text((B / 2 - d.textlength("LOHN LOGIK", font=font("black", 38)) / 2, 150),
+               "LOHN LOGIK", font=font("black", 38), fill=GRUEN)
         typ = s["typ"]
 
         if typ in ("hook", "text"):

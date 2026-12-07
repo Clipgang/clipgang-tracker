@@ -150,9 +150,9 @@ def render(a, ausgabe, variante=None):
         d = ImageDraw.Draw(img, "RGBA")
         # Kopf
         fk = font("black", 40)
-        kw = d.textlength("2-EURO-KÜCHE", font=fk)
+        kw = d.textlength("KOCHEN FÜR LAU", font=fk)
         d.rounded_rectangle((B / 2 - kw / 2 - 26, 136, B / 2 + kw / 2 + 26, 200), radius=32, fill=GELB)
-        d.text((B / 2 - kw / 2, 144), "2-EURO-KÜCHE", font=fk, fill=DUNKEL)
+        d.text((B / 2 - kw / 2, 144), "KOCHEN FÜR LAU", font=fk, fill=DUNKEL)
 
         if typ == "hook":
             p = ease_out_back(lt / 0.45)
