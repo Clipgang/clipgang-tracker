@@ -1,63 +1,63 @@
-# Clipgang Report – 07.12.2026 05:23 Uhr
+# Clipgang Report – 07.12.2026 08:44 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | MontanaBlack88 ⚠️ nicht TikTok | [GTA Fluch](https://www.twitch.tv/montanablack88/clip/TangentialStormyMinkBleedPurple-gUiBQqJRNrhW-chc) | 3.804 | 50s |
-| 2 | BauPenner | [Klettern will gelernt sein 🤣](https://www.twitch.tv/baupenner/clip/TastyFriendlyBatteryPJSugar-v_KPmoBmhzDlrT3d) | 1.762 | 12s |
-| 3 | BauPenner | [Die Kugel kommt 🤣🤣](https://www.twitch.tv/baupenner/clip/SpoopyRelatedAsteriskDBstyle-zCWqqL9VHNaMlWPk) | 1.499 | 16s |
-| 4 | BauPenner | [Wenn man nicht werfen kann 🤣🤣](https://www.twitch.tv/baupenner/clip/WiseBlueRaccoonMVGame-bfaNtT719BpWdLfM) | 1.353 | 16s |
-| 5 | BauPenner | [Anschlag auf mich 🤣](https://www.twitch.tv/baupenner/clip/MagnificentBenevolentDootOSfrog-A10JXBjIuyPU_w9y) | 1.285 | 16s |
-| 6 | MontanaBlack88 ⚠️ nicht TikTok | [D:](https://www.twitch.tv/montanablack88/clip/ShyKindHamburgerPRChase-lGeEC5ZPbEZXv_Kf) | 596 | 60s |
-| 7 | Bonjwa | [Irwie Kopflose Aktion hm](https://www.twitch.tv/bonjwa/clip/JoyousShakingOwlDoubleRainbow-poBCmU7w0oyFM0BV) | 156 | 30s |
-| 8 | Repaz | [Es passiert schon wieder](https://www.twitch.tv/repaz/clip/AlertLittleLorisBCouch-5L3KbzCzAJV7g7qg) | 127 | 60s |
-| 9 | Elquaria | [Wespe feuert komplett auf Kroko ab OHNE](https://www.twitch.tv/elquaria/clip/ObedientAnimatedLlamaNomNom-gIHsaS7u1wqYsSi_) | 92 | 60s |
-| 10 | Heideltraut | [💛🌴 Heute könnt ihr meinen Sack füllen! -> !20stunden](https://www.twitch.tv/heideltraut/clip/SuperMiniatureMacaroniCoolStoryBob-Btnhe9fo9-5P7yST) | 89 | 47s |
-| 11 | Heideltraut | [💛🌴 Heute könnt ihr meinen Sack füllen! -> !20stunden](https://www.twitch.tv/heideltraut/clip/WealthyTenuousSharkMingLee-scTRqZXFWl-vr7wE) | 88 | 30s |
-| 12 | Repaz | [Gehört alles zum Plan](https://www.twitch.tv/repaz/clip/DarkResilientKiwiKlappa-KI5Vyx0wqbwjOLef) | 87 | 57s |
-| 13 | Fibii | [Was macht er da](https://www.twitch.tv/fibii/clip/ArbitraryPlausibleJayUnSane-vd9JEOScrOWgO7zC) | 72 | 51s |
-| 14 | merqyy | [In die Hose gesch*****💩?](https://www.twitch.tv/merqyy/clip/QuaintFragileElephantBuddhaBar-r9jUus0gu0ciJWlW) | 58 | 16s |
-| 15 | anaaja | [Sprengmeisterin Junkieka](https://www.twitch.tv/anaaja/clip/EncouragingSillyYogurtBrokeBack-npC3FHSJKnO04B-N) | 54 | 41s |
+| 1 | MontanaBlack88 ⚠️ nicht TikTok | [GTA Fluch](https://www.twitch.tv/montanablack88/clip/TangentialStormyMinkBleedPurple-gUiBQqJRNrhW-chc) | 3.988 | 50s |
+| 2 | BauPenner | [Klettern will gelernt sein 🤣](https://www.twitch.tv/baupenner/clip/TastyFriendlyBatteryPJSugar-v_KPmoBmhzDlrT3d) | 1.814 | 12s |
+| 3 | BauPenner | [Die Kugel kommt 🤣🤣](https://www.twitch.tv/baupenner/clip/SpoopyRelatedAsteriskDBstyle-zCWqqL9VHNaMlWPk) | 1.523 | 16s |
+| 4 | BauPenner | [Wenn man nicht werfen kann 🤣🤣](https://www.twitch.tv/baupenner/clip/WiseBlueRaccoonMVGame-bfaNtT719BpWdLfM) | 1.372 | 16s |
+| 5 | BauPenner | [Anschlag auf mich 🤣](https://www.twitch.tv/baupenner/clip/MagnificentBenevolentDootOSfrog-A10JXBjIuyPU_w9y) | 1.316 | 16s |
+| 6 | MontanaBlack88 ⚠️ nicht TikTok | [D:](https://www.twitch.tv/montanablack88/clip/ShyKindHamburgerPRChase-lGeEC5ZPbEZXv_Kf) | 624 | 60s |
+| 7 | Bonjwa | [Irwie Kopflose Aktion hm](https://www.twitch.tv/bonjwa/clip/JoyousShakingOwlDoubleRainbow-poBCmU7w0oyFM0BV) | 179 | 30s |
+| 8 | Repaz | [Es passiert schon wieder](https://www.twitch.tv/repaz/clip/AlertLittleLorisBCouch-5L3KbzCzAJV7g7qg) | 140 | 60s |
+| 9 | Elquaria | [Wespe feuert komplett auf Kroko ab OHNE](https://www.twitch.tv/elquaria/clip/ObedientAnimatedLlamaNomNom-gIHsaS7u1wqYsSi_) | 124 | 60s |
+| 10 | Repaz | [Gehört alles zum Plan](https://www.twitch.tv/repaz/clip/DarkResilientKiwiKlappa-KI5Vyx0wqbwjOLef) | 99 | 57s |
+| 11 | Heideltraut | [💛🌴 Heute könnt ihr meinen Sack füllen! -> !20stunden](https://www.twitch.tv/heideltraut/clip/WealthyTenuousSharkMingLee-scTRqZXFWl-vr7wE) | 96 | 30s |
+| 12 | Heideltraut | [💛🌴 Heute könnt ihr meinen Sack füllen! -> !20stunden](https://www.twitch.tv/heideltraut/clip/SuperMiniatureMacaroniCoolStoryBob-Btnhe9fo9-5P7yST) | 93 | 47s |
+| 13 | Fibii | [Was macht er da](https://www.twitch.tv/fibii/clip/ArbitraryPlausibleJayUnSane-vd9JEOScrOWgO7zC) | 75 | 51s |
+| 14 | Repaz | [Was für ein Abgang](https://www.twitch.tv/repaz/clip/ApatheticCuriousRhinocerosDogFace-v9k7lbUtWAZ0tQBr) | 69 | 60s |
+| 15 | anaaja | [Sprengmeisterin Junkieka](https://www.twitch.tv/anaaja/clip/EncouragingSillyYogurtBrokeBack-npC3FHSJKnO04B-N) | 61 | 41s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Furo99 | 534 | GTA VI / Wie wird unser Ende enden? |
-| DerKC | 360 | GTA VI Kapitel 4 [Story 69%] - Morgen Wl wegen heutigen Nontent und Mü |
-| brateeraa | 283 | Das esrte mal GTA 6 |
-| FhexyTV | 112 | 🔴 Euer Kanal für 24/7 #GTA VI   Channel  🔴 Hauptkanal --> @Fhexy |
-| gleggmire247 | 89 | [24/7 VOD] / [DROPS AN] 🚨 GTA 6 durchsassieren🚨 / [VOD VOM 21.11.2026] |
-| zhulijeta | 87 | 🤍GTA 6 is the best game of all time!🤍] This is my fourth story playthr |
-| okamivibes | 69 | Vibes City🌴 // Nachtschicht // !dc !okami🐺🍃 |
-| DJ_E_Style | 67 | 🟥[2K/90 FPS]🟥🌴🦩🌴 Chapter 4 - 74% - RANDY GÖNNT ENDLICH🌴🦩🌴 |
-| VolkanEsmer | 65 | [2K] [!90FPS] [DLSS5] [DROPS]🌴EASTEREGG HUNTER  (NO STORY SPOILER) CIN |
-| JAMEZGAMEZ21 | 54 | 💙 GTA 6 - DAY 7 💙 Live aus den USA 🏈 !clip !discord !socials |
-| MatzesWorld | 51 | 🕯️🕯️ 2. Advent /🔴 GTA 6 / Die volle Ladung Chaos! 💥 VOD läuft – Zurück |
-| DieHimmelstuermer | 44 | WEITER GEHTS #GEILE COM🔥ENTSPANNT IN DEN ABEND❤️ |
+| lenimaria | 279 | 🤍 GTA VI süchtig HYPERS 🤍 !insta !s !holy !scuf !vilgain 🖤 |
+| Larsi | 234 | 🤑 GTA 6 - Autos klauen ➡️ !spiel / 5% PrepMyMeal !pmm / Instant-Gaming |
+| F3nixStream | 216 | ❄️Schnee in GTA6❄️ / !Holy |
+| pRactiCe | 196 | 🌴🦩 HAPPY WOCHENSTART  - Zwischen Profi & Amateur 🦩🌴 /  !pracpad  /  !e |
+| STENGERT | 170 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (39%) #014 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
+| xNikGo | 142 | ✅DROPS🚨Wir Jagen Die SELTENSTEN Tiere in GTA 6 🚨 !holy |
+| VolkanEsmer | 141 | [2K] [!90FPS] [DLSS5] [DROPS]🌴EASTEREGG HUNTER  (NO STORY SPOILER) CIN |
+| FhexyTV | 110 | 🔴 Euer Kanal für 24/7 #GTA VI   Channel  🔴 Hauptkanal --> @Fhexy |
+| Dtravelt | 95 | 🎮 GTA 6 LIVE TAG 18– Keine Ahnung, was passiert, aber wir sind dabei! |
+| JaneStrife | 73 | Nur Liebe für GTA VI 💜road to 2500 /+18/  !sm |
+| brateeraa | 61 | Das esrte mal GTA 6 |
+| MatzesWorld | 57 | 🕯️🕯️ 2. Advent /🔴 GTA 6 / Die volle Ladung Chaos! 💥 VOD läuft – Zurück |
 | CuzImLenaa | 44 | [DROPS ON] GTA VI Story weiterspielen🌸 / 4.12 Submarathon / !s !whatsa |
-| HerrBergmann__TV | 34 | GTA 6 RELEASE 🌴 Tag 1 🌴 [24/7 Herr Bergmann Rerun] |
-| diesalzigepommes | 24 | /DROPS AKTIV/ GTA6 / KEIN STORY SPOILER / #1 Bankräuber /  !dc !links |
+| thebillyyyy | 39 | 💣☢️Letz fetz💣☢️💯 GTA 6 – 100 % RUN! (Story ist beendet) JETZT JEDE MIS |
+| diesalzigepommes | 30 | /DROPS AKTIV/ GTA6 / KEIN STORY SPOILER / #1 Bankräuber /  !dc !links |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 5.899 | 4 | – | – |
-| MontanaBlack88 | 4.454 | 8 | – | – |
-| Repaz | 280 | 7 | – | – |
-| Bonjwa | 267 | 25 | – | – |
-| Fibii | 226 | 10 | – | – |
-| Heideltraut | 177 | 2 | – | – |
-| Elquaria | 153 | 18 | – | – |
-| dieserkingphil | 124 | 37 | – | – |
-| Zaman_Offiziell | 86 | 85 | 2 | 43,0 |
-| ProErsiin | 67 | 4 | – | – |
-| anaaja | 63 | 6 | – | – |
+| BauPenner | 6.025 | 4 | – | – |
+| MontanaBlack88 | 4.666 | 8 | – | – |
+| Repaz | 426 | 7 | – | – |
+| Bonjwa | 314 | 25 | – | – |
+| Fibii | 297 | 10 | – | – |
+| Elquaria | 202 | 18 | – | – |
+| Heideltraut | 189 | 2 | – | – |
+| dieserkingphil | 123 | 34 | – | – |
+| anaaja | 117 | 6 | – | – |
+| Zaman_Offiziell | 86 | 85 | – | – |
+| ProErsiin | 85 | 4 | – | – |
 | merqyy | 58 | 1 | – | – |
 | AladdinTV | 55 | 31 | – | – |
-| DerKC | 43 | 10 | 360 | 0,12 |
-| alea_saltatio | 43 | 13 | – | – |
+| lenimaria | 50 | 9 | 279 | 0,18 |
+| DerKC | 43 | 10 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
