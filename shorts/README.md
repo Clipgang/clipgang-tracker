@@ -8,7 +8,7 @@ Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett 
 | Gehaltscheck | `kanaele/gehaltscheck.py` | Renderer läuft (Szenen: hook, zahl, balken, text, ende) |
 | Ist das legal? | – | folgt |
 | Gym Fakten | `kanaele/gymfakten.py` | Renderer läuft (Mythos oder Fakt) |
-| 2-Euro-Küche | – | folgt |
+| 2-Euro-Küche | `kanaele/kochen.py` | Renderer mit Stimme + automatischer Bildsuche (Test läuft) |
 
 ## Ablauf
 

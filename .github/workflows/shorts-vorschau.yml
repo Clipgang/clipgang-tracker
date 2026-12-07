@@ -1,0 +1,56 @@
+name: Shorts Vorschau (Stimmtest)
+
+# Rendert die Testaufträge aus shorts/test/ mit mehreren Stimmen und legt die Videos
+# im Branch "shorts-vorschau" ab, damit man sie vergleichen kann.
+
+on:
+  push:
+    paths:
+      - "shorts/test/**"
+      - "shorts/engine/stimme.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-vorschau
+  cancel-in-progress: true
+
+jobs:
+  vorschau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Modelle aus dem Cache holen
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            shorts/cache
+          key: stimmen-v1
+      - name: Werkzeuge installieren
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet chatterbox-tts || echo "chatterbox-Installation fehlgeschlagen"
+          pip install --quiet piper-tts pillow numpy
+          pip list 2>/dev/null | grep -iE "torch|chatterbox|piper|numpy" || true
+      - name: Varianten rendern
+        continue-on-error: true
+        run: python -m shorts.vorschau 2>&1 | tee vorschau-lauf.txt
+      - name: In Branch shorts-vorschau ablegen
+        if: always()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p vorschau && cp vorschau-lauf.txt vorschau/ 2>/dev/null || true
+          cp -r vorschau /tmp/v && cd /tmp/v
+          git init -q && git checkout -q -b shorts-vorschau
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "Vorschau $(date -u +%F_%H%M)"
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" shorts-vorschau
