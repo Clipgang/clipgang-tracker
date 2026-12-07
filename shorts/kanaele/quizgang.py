@@ -70,8 +70,8 @@ def _korn():
     global _KORN
     if _KORN is None:
         rng = np.random.default_rng(4)
-        a = rng.uniform(0.55, 1.0, (H, B))
-        a[rng.random((H, B)) < 0.06] = 0.15
+        a = rng.uniform(0.55, 1.0, (2000, 2600))
+        a[rng.random((2000, 2600)) < 0.06] = 0.15
         _KORN = Image.fromarray((a * 255).astype(np.uint8), "L")
     return _KORN
 
@@ -107,7 +107,7 @@ def kreide(text, groesse, farbe=(245, 245, 240), max_b=880, art="hand"):
     dm = ImageDraw.Draw(maske)
     for i, z in enumerate(zeilen):
         dm.text(((w - tmp.textlength(z, font=f)) / 2, 6 + i * zh), z, font=f, fill=255)
-    ox, oy = zlib.crc32(text.encode()) % max(1, B - w), zlib.crc32(text[::-1].encode()) % max(1, H - h)
+    ox, oy = zlib.crc32(text.encode()) % max(1, 2600 - w), zlib.crc32(text[::-1].encode()) % max(1, 2000 - h)
     korn = _korn().crop((ox, oy, ox + w, oy + h))
     maske = Image.composite(korn, Image.new("L", (w, h), 0), maske).filter(ImageFilter.GaussianBlur(0.6))
     img = Image.new("RGBA", (w, h), farbe + (0,))
@@ -309,7 +309,7 @@ def render(auftrag, ausgabe, variante=None):
     bilder = [_visual(q["visual"]) for q in fr]
     tx0, ty0, tx1, ty1 = TAFEL
     tmitte = (tx0 + tx1) / 2
-    logo = kreide("RATE MAL", 46, (253, 224, 71), art="marker")
+    logo = kreide("QUIZ DES TAGES", 44, (253, 224, 71), art="marker")
     hook_k = kreide(auftrag["hook"], 96, max_b=860)
     unter_k = kreide("5 Stufen · 3 Sekunden", 58, (253, 224, 71))
     frage_k = kreide(auftrag["frage"], 66, max_b=900)
