@@ -24,3 +24,6 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
   (freigegeben/gesamt, bestes Thema), Änderungen am Upload-Pensum, wichtigste Trends (2 Zeilen), Probleme, die sie lösen muss.
   Ende: "Wenn dir ein Video nicht passt, schreib 'raus <Kanal> <Nr>'."
 - Antwortet Bre mit "raus <Kanal> <Nr>": Video aus freigabe.json nehmen und bestätigen.
+
+## Abwechslung bei Rate MAL
+Prüfe die Abwechslungsregeln aus 2_regie.md (Themenwelten, keine Wiederholung aus den letzten 4 Wochen, neues Format pro Woche). Zu ähnliche Quizze nicht freigeben, sondern durch ein anderes Thema ersetzen.

@@ -22,6 +22,17 @@ Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
 ## Auftragsformate (genau so, wie die Renderer sie lesen)
 Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
 - quizgang (`5stufen`): hook, frage, 5 fragen mit visual {typ: kennzeichen|text}, antwort, zusatz; thema
+  ABWECHSLUNG (Bres Wunsch, Pflicht): Rate MAL darf nie langweilig werden.
+  - Pro Woche mindestens 6 verschiedene Themenwelten (z. B. Erdkunde, Tiere, Essen, Marken und Logos als
+    Beschreibung, Sprache und Redewendungen, Film und Serien ohne Bilder, Sport, Körper, Geschichte, Allgemeinwissen,
+    Schätzfragen, „Was ist älter?“, „Wahr oder falsch?“, Emoji-Rätsel, Weihnachten und aktuelle Anlässe).
+  - Höchstens 2 Videos pro Woche aus derselben Themenwelt, nie zwei davon direkt hintereinander.
+  - Kein Thema wiederholen, das in den letzten 4 Wochen lief (Liste in shorts/auftraege/quizgang/ und
+    shorts/woche/*/regie.md prüfen). Fortsetzungen wie „Kennzeichen 5“ nur, wenn die Analyse zeigt, dass die Reihe läuft.
+  - Jede Woche mindestens 1 neues Format oder einen neuen visual-Typ ausprobieren (z. B. emoji, flagge_gezeichnet,
+    schaetzen mit Balken, entweder_oder, umriss eines Landes) und unter "Für den Bau" beschreiben.
+  - Schwierigkeit steigt in jedem Quiz von leicht nach schwer, die letzte Frage soll überraschen.
+  - Hooks variieren: nicht zweimal am Tag dasselbe Hook-Muster.
 - gehaltscheck: szenen [hook, zahl, balken, text, ende] mit Werten und `quelle`
 - gymfakten (`mythos_fakt`): behauptung, urteil (Mythos|Fakt), punkte (2–4), studie {quelle, aussage}, ende
 - jura (`ist_das_legal`): szene_typ, frage, szene_text, urteil (Legal|Illegal|Kommt drauf an), norm, punkte, ende
