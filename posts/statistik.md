@@ -1,4 +1,4 @@
-# YouTube-Statistik (07.12.2026 07:42)
+# YouTube-Statistik (07.12.2026 07:48)
 
 Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.
 
