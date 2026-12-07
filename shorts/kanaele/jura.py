@@ -1,4 +1,4 @@
-"""Ist das legal?: Pixel-Art-Fälle aus dem Alltag.
+"""Du hast RECHT (Format "Ist das legal?"): Pixel-Art-Fälle aus dem Alltag.
 
 Ablauf (ca. 25 s):
   hook        Pixel-Szene + Frage + "IST DAS LEGAL?"
@@ -124,8 +124,8 @@ def render(a, ausgabe, variante=None):
         txt = Image.new("RGBA", (pixel.TB, pixel.TH), (0, 0, 0, 0))
         d = ImageDraw.Draw(txt)
         # Kopfzeile
-        d.rectangle((110, 40, 250, 62), fill=(25, 25, 35))
-        pixel.pixeltext(d, (122, 43), "IST DAS LEGAL?", fill=GELB, umriss=None)
+        d.rectangle((112, 40, 248, 62), fill=(25, 25, 35))
+        pixel.pixeltext(d, (124, 43), "DU HAST RECHT", fill=GELB, umriss=None)
 
         if typ == "hook":
             d.rectangle((14, 78, 346, 178), fill=(0, 0, 0, 170))

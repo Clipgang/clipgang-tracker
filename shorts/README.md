@@ -7,7 +7,7 @@ Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett 
 | Quizgang | `kanaele/quizgang.py` | flach, kräftige Farben | keine |
 | Gehaltscheck | `kanaele/gehaltscheck.py` | dunkel, Zahlen-Animationen | optional |
 | Gym Fakten | `kanaele/gymfakten.py` | Metro Low Poly, Flat Glow (`engine/lowpoly.py`) | ja |
-| Ist das legal? | `kanaele/jura.py` | Pixel-Art (`engine/pixel.py`) | ja |
+| Du hast RECHT | `kanaele/jura.py` | Pixel-Art (`engine/pixel.py`) | ja |
 | 2-Euro-Küche | `kanaele/kochen.py` | Fotos + Preis-Sticker, Bilder automatisch (`engine/quellen.py`) | immer |
 
 Stimme: Qwen3-TTS (Apache 2.0), pro Kanal eigene Stimme, Einstellung in `einstellungen.json`.
