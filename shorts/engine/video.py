@@ -104,7 +104,11 @@ def skaliert_einfuegen(ziel, quelle, cx, cy, skala, alpha=1.0):
     if alpha < 1:
         a = q.getchannel("A").point(lambda v: int(v * alpha))
         q.putalpha(a)
-    ziel.alpha_composite(q, (int(cx - q.width / 2), int(cy - q.height / 2)))
+    pos = (int(cx - q.width / 2), int(cy - q.height / 2))
+    if ziel.mode == "RGB":
+        ziel.paste(q, pos, q)
+    else:
+        ziel.alpha_composite(q, pos)
 
 
 def kennzeichen(text):

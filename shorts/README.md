@@ -5,7 +5,7 @@ Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett 
 | Kanal | Ordner | Status |
 |---|---|---|
 | Quizgang | `kanaele/quizgang.py` | Renderer läuft (Format „5 Stufen“) |
-| Gehaltscheck | – | folgt |
+| Gehaltscheck | `kanaele/gehaltscheck.py` | Renderer läuft (Szenen: hook, zahl, balken, text, ende) |
 | Ist das legal? | – | folgt |
 | Gym Fakten | – | folgt |
 | 2-Euro-Küche | – | folgt |

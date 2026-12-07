@@ -41,6 +41,32 @@ def ding():
     return 0.5 * s * np.exp(-t * 5)
 
 
+def kaching():
+    """Kassen-Sound: zwei schnelle helle Töne."""
+    t = np.arange(int(0.6 * SR)) / SR
+    a = np.sin(2 * np.pi * 2093 * t) * np.exp(-t * 9)
+    b = np.zeros_like(a)
+    o = int(0.07 * SR)
+    b[o:] = (np.sin(2 * np.pi * 2637 * t) * np.exp(-t * 7))[: len(b) - o]
+    return 0.4 * (a + b)
+
+
+def zaehlen(dauer, start_f=500, ende_f=1500, rate=14):
+    """Schnelles Rattern beim Hochzählen einer Zahl, Tonhöhe steigt."""
+    n = int(dauer * SR)
+    out = np.zeros(n)
+    k = int(dauer * rate)
+    for i in range(k):
+        f = start_f + (ende_f - start_f) * i / max(1, k - 1)
+        tt = np.arange(int(0.03 * SR)) / SR
+        c = 0.25 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 120)
+        s = int(i / rate * SR)
+        e = min(n, s + len(c))
+        if s < n:
+            out[s:e] += c[: e - s]
+    return out
+
+
 def whoosh(dur=0.35):
     n = int(dur * SR)
     noise = np.random.default_rng(7).standard_normal(n)
@@ -120,8 +146,8 @@ class Spur:
         e = min(self.n, s + len(samples))
         self.voice[s:e] += samples[: e - s]
 
-    def schreibe(self, pfad, musik_seed=0, musik_gain=0.35):
-        m = musik(self.dauer, seed=musik_seed)[: self.n] * musik_gain
+    def schreibe(self, pfad, musik_seed=0, musik_gain=0.35, bpm=118):
+        m = musik(self.dauer, bpm=bpm, seed=musik_seed)[: self.n] * musik_gain
         # Ducking: Musik -10 dB, wo Stimme läuft
         if np.any(self.voice):
             env = np.convolve(np.abs(self.voice), np.ones(4410) / 4410, mode="same")

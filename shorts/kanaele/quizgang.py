@@ -38,7 +38,7 @@ def _visual(v):
     tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     w = int(tmp.textlength(v["text"], font=f)) + 120
     img = Image.new("RGBA", (w, 230), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
+    d = ImageDraw.Draw(img, "RGBA")
     d.rounded_rectangle((0, 0, w, 230), radius=36, fill=(255, 255, 255))
     d.text((60, 30), v["text"], font=f, fill=(20, 20, 20))
     return img
@@ -79,7 +79,8 @@ def render(auftrag, ausgabe):
         img = bg.copy()
         off = int(t * 40) % 120
         img.alpha_composite(st.crop((off, 0, off + B, H)))
-        d = ImageDraw.Draw(img)
+        img = img.convert("RGB")
+        d = ImageDraw.Draw(img, "RGBA")
 
         # Kopfzeile: Kanalname + Fortschritt
         d.text((B / 2 - d.textlength("QUIZGANG", font=font("black", 38)) / 2, 150),
@@ -113,7 +114,7 @@ def render(auftrag, ausgabe):
             pille(d, B / 2, 440, f"STUFE {i + 1} · {name}", font("black", 46), hex2rgb(farbe) + (255,))
             text_mitte(d, 530, auftrag["frage"], font("black", 64), stroke=5)
             skaliert_einfuegen(img, bilder[i], B / 2, 880, 1.08 * ease_out_back(lt / T_POP))
-            d = ImageDraw.Draw(img)
+            d = ImageDraw.Draw(img, "RGBA")
             timer_t = lt - T_POP
             if 0 <= timer_t < T_TIMER:
                 rest = 1 - timer_t / T_TIMER

@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "vergleich",
+  "musik_seed": 1,
+  "quelle": "Quelle: Bundesagentur für Arbeit, Vollzeit, Median brutto/Monat, Stand 31.12.2025",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.0,
+      "text": "Studium oder Ausbildung: Wer verdient wirklich mehr?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "DEUTSCHLAND 2025",
+      "frage": "Schätz mal: Was verdient ein Vollzeitjob im Mittel?",
+      "wert": 4217,
+      "unter": "brutto im Monat (Median)"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Nach Abschluss",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Ohne Berufsabschluss",
+          "wert": 3133,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Ausbildung",
+          "wert": 4069,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Studium",
+          "wert": 6146,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "brutto im Monat, Median"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "+2.077 €",
+      "groesse": 170,
+      "unter": "mehr im Monat für Akademiker als mit Ausbildung",
+      "hervor": "= 24.924 € im Jahr"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Lohnt sich ein Studium für dich?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "youtube": {
+    "titel": "Studium vs. Ausbildung: So viel mehr verdienst du wirklich 💸 #gehalt",
+    "beschreibung": "Medianentgelte Vollzeit 2025 laut Bundesagentur für Arbeit. Welchen Beruf soll ich als Nächstes checken?\n\n#gehalt #studium #ausbildung #geld",
+    "tags": [
+      "gehalt",
+      "studium",
+      "ausbildung",
+      "geld",
+      "karriere"
+    ]
+  }
+}
