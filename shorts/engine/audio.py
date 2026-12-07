@@ -150,7 +150,7 @@ def klopf():
 
 
 def jingle():
-    """Erkennungsmelodie von Professor Schlaumeier (immer gleich)."""
+    """Erkennungsmelodie von Professor Clever (immer gleich)."""
     out = np.zeros(int(1.3 * SR))
     for i, (f, z) in enumerate([(523.25, 0), (659.25, 0.12), (783.99, 0.24), (1046.5, 0.36)]):
         _leg(out, z, marimba(f, 0.5, 0.45))

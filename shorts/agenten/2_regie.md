@@ -21,9 +21,9 @@ Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
 
 ## Auftragsformate (genau so, wie die Renderer sie lesen)
 Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
-- quizgang = Kanal "Professor Schlaumeier" (`5stufen`, Vorlage: shorts/auftraege/quizgang/014_deutschland.json):
-  hook, frage (Thema), sprechen.hook (kurz, OHNE Intro – das Intro "Ich bin Professor Schlaumeier, und heute mache ich
-  dich zum Schlaumeier!" setzt der Renderer immer automatisch davor), 5 fragen mit: frage (eigene Frage pro Stufe),
+- quizgang = Kanal "Professor Clever" (`5stufen`, Vorlage: shorts/auftraege/quizgang/014_deutschland.json):
+  hook, frage (Thema), sprechen.hook (kurz, OHNE Intro – das Intro "Ich bin Professor Clever, und heute mache ich
+  dich auch clever!" setzt der Renderer immer automatisch davor), 5 fragen mit: frage (eigene Frage pro Stufe),
   visual {typ: text|kennzeichen|bild (suche auf Englisch, ersatz)|kreis (werte [[Name, Prozent]] oder leer = "?")
   |balken (werte [[Name, Zahl]], einheit)}, antwort, zusatz (kurz), fakt (Pflicht, max. 12 Wörter), optional
   fakt_visual (Kreis- oder Balkendiagramm, das nach der Auflösung an der Tafel erscheint).
@@ -41,7 +41,7 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
   - Schwierigkeit steigt in jedem Quiz von leicht nach schwer, die letzte Frage soll überraschen.
   - Hooks variieren: nicht zweimal am Tag dasselbe Hook-Muster.
   LERNEFFEKT (Bres Wunsch): Jede Frage bekommt ein Feld `"fakt"`: ein überraschender, belegbarer Satz zur
-  Antwort (höchstens 15 Wörter, ausformuliert, keine Ziffern), den Professor Schlaumeier nach der Auflösung sagt.
+  Antwort (höchstens 15 Wörter, ausformuliert, keine Ziffern), den Professor Clever nach der Auflösung sagt.
   Beispiel KN: "Konstanz liegt direkt am Bodensee und grenzt an die Schweiz." Quelle pro Fakt in regie.md notieren.
   Kein Fakt, wenn er nicht sicher stimmt.
 - gehaltscheck: szenen [hook, zahl, balken, text, ende] mit Werten und `quelle`

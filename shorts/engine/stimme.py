@@ -46,7 +46,7 @@ STIMMEN = {
               "telling a friend something surprising, casual standard German, not exaggerated.",
     "gehaltscheck": "A German man around thirty, curious and lively voice like the host of a popular "
                     "knowledge podcast, natural standard German, engaging rhythm.",
-    # Rate MAL: Professor Schlaumeier (Strichmännchen-Moderator, ab 07.12.2026)
+    # Rate MAL: Professor Clever (Strichmännchen-Moderator, ab 07.12.2026)
     # Stimme C aus dem Vergleich vom 07.12.2026 (von Bre ausgewählt)
     "quizgang": "A German professor around sixty with a warm, slightly raspy, deep voice, humorous and charismatic "
                 "like a famous quiz show host, strong melody in his speech, dramatic little pauses, gets excited "
