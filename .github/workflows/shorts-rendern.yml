@@ -1,0 +1,48 @@
+name: Shorts rendern
+
+# Rendert alle neuen Aufträge der Shorts-Kanäle (shorts/auftraege/<kanal>/*.json).
+# Läuft automatisch, sobald neue Aufträge gepusht werden, und jeden Sonntag als Sicherheitsnetz.
+
+on:
+  push:
+    paths:
+      - "shorts/auftraege/**"
+  schedule:
+    - cron: "17 16 * * 0"   # Sonntag ~17:17 Berlin
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-rendern
+  cancel-in-progress: false
+
+jobs:
+  rendern:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Werkzeuge installieren
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet pillow numpy
+      - name: Neue Aufträge rendern
+        run: python -m shorts.stapel
+      - name: Fertige Videos sichern
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts-fertig
+          path: shorts/fertig/
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Liste der gerenderten Aufträge speichern
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add shorts/gerendert.json
+          git diff --cached --quiet || (git commit -m "Shorts: gerendert" && git push)
