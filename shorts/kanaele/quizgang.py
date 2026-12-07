@@ -8,6 +8,7 @@ Ablauf (ca. 30 s, loop-fähig):
 Aufruf: python -m shorts.kanaele.quizgang auftrag.json ausgabe.mp4
 """
 import json
+import zlib
 import sys
 import tempfile
 
@@ -151,7 +152,10 @@ def render(auftrag, ausgabe):
         r.frame(img)
 
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as w:
-        spur.schreibe(w.name, musik_seed=auftrag.get("musik_seed", 0))
+        seed = auftrag.get("musik_seed", zlib.crc32(json.dumps(auftrag, sort_keys=True).encode()) % 1000)
+        stile = ["pop", "house", "trap"]
+        spur.schreibe(w.name, musik_seed=seed, musik_gain=0.35,
+                      stil=auftrag.get("musik_stil", stile[seed % len(stile)]))
         r.fertig(w.name)
     return ausgabe
 

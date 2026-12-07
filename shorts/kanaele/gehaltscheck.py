@@ -11,6 +11,7 @@ Unten steht in jeder Szene klein die Quelle.
 Aufruf: python -m shorts.kanaele.gehaltscheck auftrag.json ausgabe.mp4
 """
 import json
+import zlib
 import sys
 import tempfile
 
@@ -160,7 +161,10 @@ def render(auftrag, ausgabe):
         r.frame(img)
 
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as w:
-        spur.schreibe(w.name, musik_seed=auftrag.get("musik_seed", 1), musik_gain=0.3, bpm=104)
+        seed = auftrag.get("musik_seed", zlib.crc32(json.dumps(auftrag, sort_keys=True).encode()) % 1000)
+        stile = ["house", "minimal", "trap", "lofi"]
+        spur.schreibe(w.name, musik_seed=seed, musik_gain=0.3,
+                      stil=auftrag.get("musik_stil", stile[seed % len(stile)]))
         r.fertig(w.name)
     return ausgabe
 

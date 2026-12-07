@@ -1,0 +1,21 @@
+{
+  "kanal": "gymfakten",
+  "format": "mythos_fakt",
+  "behauptung": "Muskelkater = gutes Training?",
+  "urteil": "Mythos",
+  "punkte": [
+    "Muskelkater kommt vor allem von ungewohnter Belastung",
+    "Nach ein paar Wochen spürst du ihn kaum noch, die Muskeln wachsen trotzdem weiter",
+    "Besserer Maßstab: Schaffst du mehr Gewicht oder mehr Wiederholungen?"
+  ],
+  "studie": {
+    "quelle": "Schoenfeld & Contreras, 2013",
+    "aussage": "Muskelkater ist kein verlässliches Zeichen für Muskelwachstum."
+  },
+  "ende": "Welchen Gym-Mythos soll ich als Nächstes checken?",
+  "youtube": {
+    "titel": "Muskelkater = gutes Training? 💪 Mythos oder Fakt #gym",
+    "beschreibung": "Quelle: Schoenfeld & Contreras (2013), Strength and Conditioning Journal. Welchen Mythos soll ich als Nächstes checken?\n\n#gym #fitness #muskelaufbau #training",
+    "tags": ["gym", "fitness", "muskelkater", "muskelaufbau", "training"]
+  }
+}

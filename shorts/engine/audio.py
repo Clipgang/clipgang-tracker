@@ -76,52 +76,134 @@ def whoosh(dur=0.35):
     return 0.35 * smooth * env
 
 
+def wumms():
+    """Tiefer Schlag für Stempel/Einschläge."""
+    t = np.arange(int(0.5 * SR)) / SR
+    tief = np.sin(2 * np.pi * (45 + 120 * np.exp(-t * 25)) * t) * np.exp(-t * 7)
+    knall = np.random.default_rng(3).standard_normal(len(t)) * np.exp(-t * 60) * 0.4
+    return 0.8 * tief + knall
+
+
 def pop():
     t = np.arange(int(0.12 * SR)) / SR
     f = 600 * np.exp(-t * 18) + 200
     return 0.5 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 30)
 
 
-def musik(dauer, bpm=118, seed=0):
-    """Lockerer Quiz-Beat: Kick, Hi-Hat, Akkord-Pad, Bass. Endlos-Loop-tauglich."""
+STILE = ["pop", "house", "trap", "lofi", "minimal"]
+_BPM = {"pop": 118, "house": 122, "trap": 140, "lofi": 82, "minimal": 100}
+# Akkordfolgen als Halbtöne über dem Grundton (Dreiklänge/Vierklänge)
+_FOLGEN = [
+    [(0, 4, 7), (-3, 0, 4), (-7, -3, 0), (-5, -1, 2)],        # I-vi-IV-V
+    [(0, 3, 7), (-4, 0, 3), (-7, -4, 0), (-2, 2, 5)],         # i-VI-iv-VII (moll)
+    [(0, 4, 7, 11), (2, 5, 9, 12), (-3, 0, 4, 7), (-7, -3, 0, 4)],  # Maj7-Farben
+    [(0, 3, 7), (-2, 2, 5), (-4, 0, 3), (-5, -1, 2)],         # moll, treibend
+    [(-7, -3, 0), (0, 4, 7), (-5, -1, 2), (-3, 0, 4)],        # IV-I-V-vi
+    [(0, 3, 7, 10), (-2, 2, 5, 9), (-4, 0, 3, 7), (-4, 0, 3, 7)],   # lofi moll7
+]
+
+
+def _hz(halbton, grund=261.63):
+    return grund * 2 ** (halbton / 12)
+
+
+def _leg(out, zeit, sig):
+    s = int(zeit * SR)
+    if s >= len(out):
+        return
+    e = min(len(out), s + len(sig))
+    out[s:e] += sig[: e - s]
+
+
+def _tiefpass(sig, k):
+    return np.convolve(sig, np.ones(k) / k, mode="same")
+
+
+def musik(dauer, bpm=None, seed=0, stil=None):
+    """Erzeugt einen Beat im gewählten Stil. Ohne stil wird er aus dem seed gewählt,
+    Tonart und Akkordfolge wechseln ebenfalls mit dem seed -> jedes Video klingt anders."""
     rng = np.random.default_rng(seed)
+    stil = stil or STILE[seed % len(STILE)]
+    bpm = _BPM[stil] if bpm is None or stil != "pop" else bpm
     beat = 60 / bpm
     n = int(dauer * SR)
     out = np.zeros(n)
-    progressions = [
-        [(261.6, 329.6, 392.0), (220.0, 261.6, 329.6), (174.6, 220.0, 261.6), (196.0, 246.9, 293.7)],
-        [(293.7, 349.2, 440.0), (233.1, 293.7, 349.2), (261.6, 329.6, 392.0), (220.0, 277.2, 329.6)],
-    ]
-    prog = progressions[seed % len(progressions)]
+    folge = _FOLGEN[(seed * 7 + 3) % len(_FOLGEN)] if stil != "lofi" else _FOLGEN[5]
+    transp = int(rng.integers(-4, 4))
     t_bar = beat * 4
-    i = 0
-    pos = 0.0
+
+    # --- Harmonie ---
+    pos, i = 0.0, 0
     while pos < dauer:
-        chord = prog[i % len(prog)]
-        seg = sum(_note(f, t_bar, "saw") for f in chord) / 3
-        seg *= _env(len(seg), 0.05, 0.3) * 0.12
-        bass = _note(chord[0] / 2, t_bar) * _env(int(t_bar * SR), 0.01, 0.2) * 0.25
-        s, e = int(pos * SR), min(n, int(pos * SR) + len(seg))
-        out[s:e] += (seg + bass)[: e - s]
+        akk = [_hz(h + transp) for h in folge[i % len(folge)]]
+        if stil == "house":           # Akkord-Stabs auf den Offbeats
+            for b in range(4):
+                st = sum(_note(f, beat * 0.3, "saw") for f in akk) / len(akk)
+                _leg(out, pos + b * beat + beat / 2, st * _env(len(st), 0.003, 0.15) * 0.16)
+        elif stil == "minimal":       # gezupftes Arpeggio
+            for k in range(8):
+                f = akk[k % len(akk)] * (2 if k >= 4 else 1)
+                tt = np.arange(int(beat * 0.5 * SR)) / SR
+                _leg(out, pos + k * beat / 2, 0.13 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 9))
+        elif stil == "lofi":          # weiche Sinus-Akkorde, leicht verstimmt
+            seg = sum(_note(f * (1 + 0.003 * rng.standard_normal()), t_bar) for f in akk) / len(akk)
+            _leg(out, pos, seg * _env(len(seg), 0.2, 0.5) * 0.18)
+        else:                         # pop, trap: Pad
+            seg = sum(_note(f, t_bar, "saw") for f in akk) / len(akk)
+            seg = _tiefpass(seg, 24 if stil == "trap" else 8)
+            _leg(out, pos, seg * _env(len(seg), 0.05, 0.3) * (0.10 if stil == "trap" else 0.12))
+        # Bass
+        tb = np.arange(int(t_bar * SR)) / SR
+        if stil == "trap":            # 808 mit Abfall
+            bass = np.sin(2 * np.pi * akk[0] / 4 * tb) * np.exp(-tb * 1.2) * 0.45
+        else:
+            bass = _note(akk[0] / 2, t_bar) * _env(len(tb), 0.01, 0.2) * 0.22
+        _leg(out, pos, bass)
         pos += t_bar
         i += 1
-    # Drums
+
+    # --- Drums ---
     k_t = np.arange(int(0.25 * SR)) / SR
     kick = np.sin(2 * np.pi * (50 + 90 * np.exp(-k_t * 30)) * k_t) * np.exp(-k_t * 12) * 0.7
     hat = rng.standard_normal(int(0.04 * SR)) * np.exp(-np.arange(int(0.04 * SR)) / SR * 120) * 0.08
-    b = 0.0
-    step = 0
+    clap_t = np.arange(int(0.18 * SR)) / SR
+    clap = rng.standard_normal(len(clap_t)) * np.exp(-clap_t * 25) * 0.25
+    clap = _tiefpass(clap, 3)
+    b, step = 0.0, 0
     while b < dauer:
-        s = int(b * SR)
-        if step % 2 == 0:
-            e = min(n, s + len(kick))
-            out[s:e] += kick[: e - s]
-        hs = int((b + beat / 2) * SR)
-        e = min(n, hs + len(hat))
-        if hs < n:
-            out[hs:e] += hat[: e - hs]
+        takt = step % 4
+        if stil == "house":
+            _leg(out, b, kick)
+            _leg(out, b + beat / 2, hat * 1.4)
+            if takt in (1, 3):
+                _leg(out, b, clap * 0.8)
+        elif stil == "trap":
+            if takt == 0 or (takt == 2 and step % 8 >= 4):
+                _leg(out, b, kick)
+            if takt == 2:
+                _leg(out, b, clap)
+            teile = 4 if rng.random() < 0.2 else 2
+            for h in range(teile):
+                _leg(out, b + h * beat / teile, hat)
+        elif stil == "lofi":
+            if takt in (0, 2):
+                _leg(out, b + (0.5 * beat if takt == 2 else 0), _tiefpass(kick, 6) * 0.8)
+            if takt in (1, 3):
+                _leg(out, b, _tiefpass(clap, 12) * 0.6)
+            _leg(out, b + beat * 0.58, hat * 0.6)     # Swing
+        elif stil == "minimal":
+            if takt == 0:
+                _leg(out, b, kick * 0.8)
+            _leg(out, b + beat / 2, hat * 0.7)
+        else:  # pop
+            if step % 2 == 0:
+                _leg(out, b, kick)
+            _leg(out, b + beat / 2, hat)
         b += beat
         step += 1
+    if stil == "lofi":   # Vinyl-Knistern
+        knister = (rng.random(n) < 0.0004) * rng.standard_normal(n) * 0.15
+        out += knister + rng.standard_normal(n) * 0.004
     return out * 0.6
 
 
@@ -146,8 +228,8 @@ class Spur:
         e = min(self.n, s + len(samples))
         self.voice[s:e] += samples[: e - s]
 
-    def schreibe(self, pfad, musik_seed=0, musik_gain=0.35, bpm=118):
-        m = musik(self.dauer, bpm=bpm, seed=musik_seed)[: self.n] * musik_gain
+    def schreibe(self, pfad, musik_seed=0, musik_gain=0.35, bpm=None, stil=None):
+        m = musik(self.dauer, bpm=bpm, seed=musik_seed, stil=stil)[: self.n] * musik_gain
         # Ducking: Musik -10 dB, wo Stimme läuft
         if np.any(self.voice):
             env = np.convolve(np.abs(self.voice), np.ones(4410) / 4410, mode="same")

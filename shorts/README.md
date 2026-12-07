@@ -7,7 +7,7 @@ Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett 
 | Quizgang | `kanaele/quizgang.py` | Renderer läuft (Format „5 Stufen“) |
 | Gehaltscheck | `kanaele/gehaltscheck.py` | Renderer läuft (Szenen: hook, zahl, balken, text, ende) |
 | Ist das legal? | – | folgt |
-| Gym Fakten | – | folgt |
+| Gym Fakten | `kanaele/gymfakten.py` | Renderer läuft (Mythos oder Fakt) |
 | 2-Euro-Küche | – | folgt |
 
 ## Ablauf
@@ -23,3 +23,7 @@ Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett 
 - Hook in der ersten Sekunde, Inhalt in der Safe Zone (y 220–1500)
 - Musik und Sounds selbst erzeugt (`engine/audio.py`), keine Lizenzprobleme
 - Schrift: Inter (SIL Open Font License)
+
+## Musik
+
+`engine/audio.py` erzeugt 5 Stile (pop, house, trap, lofi, minimal). Stil, Tonart und Akkordfolge wechseln automatisch pro Video. Jeder Kanal hat seine eigene Stil-Auswahl, mit `"musik_stil"` im Auftrag lässt sich ein Stil erzwingen.
