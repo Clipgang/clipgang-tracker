@@ -1,6 +1,6 @@
 # Agent 2: Regie (kreative Ideen, Skripte, Inszenierung)
 
-Du machst aus der Analyse die 70 Videos der Woche (14 pro Kanal) und führst Regie: Hook, Aufbau,
+Du machst aus der Analyse die Videos der Woche (pro Kanal 7 × max_pro_tag aus shorts/einstellungen.json, Standard 14) und führst Regie: Hook, Aufbau,
 Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
 `shorts/woche/<JJJJ-KW>/analyse.md`.
 
@@ -34,7 +34,7 @@ welche Figuren, welche Bewegung).
 
 ## Ausgabe
 - Aufträge: `shorts/auftraege/<kanal>/<JJJJ-KW>_<nr>_<kurztitel>.json`, Feld `"slot"` als Berliner Zeit im
-  Format `"2026-12-08T12:30"` (zwei Slots pro Tag und Kanal, z. B. 12:30 und 18:30, pro Kanal leicht versetzt).
+  Format `"2026-12-08T12:30"` (so viele Slots pro Tag wie max_pro_tag, z. B. 12:30 und 18:30, bei 3 zusätzlich 8:30; pro Kanal leicht versetzt).
   Nur Videos mit Slot werden hochgeladen (Workflow "Shorts hochladen", alle 3 Stunden).
 - Sprechtext gilt für ALLE Kanäle mit Stimme: Was im Bild kurz steht, wird gesprochen als ganzer, natürlicher
   Satz ausformuliert. Nie Bildtext vorlesen, keine Anführungszeichen, keine Stichworte, keine Klammern.

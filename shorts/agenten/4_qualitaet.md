@@ -21,6 +21,6 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
 - `shorts/woche/<JJJJ-KW>/freigabe.json`: Liste der freigegebenen Videos mit Slot, Titel, Beschreibung, Tags.
   Der Upload-Schritt lädt nur Videos aus dieser Liste hoch.
 - Nachricht an Bre (SendUserMessage, max. 30 Zeilen): "Shorts-Woche KW <x>", pro Kanal 1 Zeile
-  (freigegeben/gesamt, bestes Thema), wichtigste Trends (2 Zeilen), Probleme, die sie lösen muss.
+  (freigegeben/gesamt, bestes Thema), Änderungen am Upload-Pensum, wichtigste Trends (2 Zeilen), Probleme, die sie lösen muss.
   Ende: "Wenn dir ein Video nicht passt, schreib 'raus <Kanal> <Nr>'."
 - Antwortet Bre mit "raus <Kanal> <Nr>": Video aus freigabe.json nehmen und bestätigen.

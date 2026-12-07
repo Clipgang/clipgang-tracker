@@ -24,6 +24,15 @@ Lies zuerst `shorts/agenten/README.md`.
 - Stand je Kanal gegen die YPP-Schwellen (Abos, Shorts-Views 90 Tage) und Hochrechnung.
 - Welche Themen bringen Affiliate-Chancen (passende Produkte), welche Nischen den höchsten Werbe-CPM.
 
+## 4. Upload-Pensum anpassen (Regel aus shorts/einstellungen.json -> pensum_regel)
+- Nur Kanäle, die seit mindestens 3 Tagen veröffentlichen, zählen. Vergleich: Median-Views pro Video (Videos älter als 72 h).
+- Der beste Kanal bekommt `max_pro_tag: 3`, wenn sein Projekt (S1/S2) dann höchstens 6 Uploads pro Tag hat.
+  S1 ist mit quizgang, gehaltscheck, kochen voll; S2 (jura, gymfakten) hat 2 freie Plätze.
+- Hat der beste Kanal keinen Platz, nimm den besten Kanal mit Platz und schreib in die Analyse, dass für mehr
+  ein drittes Google-Cloud-Projekt nötig wäre (kostenlos, Bre muss es einmal einrichten).
+- Fällt ein erhöhter Kanal danach 2 Wochen unter den Median der anderen, zurück auf 2.
+- Höchstens eine Änderung pro Woche. Änderung in shorts/einstellungen.json committen und in analyse.md begründen.
+
 ## Ausgabe
 Schreibe `shorts/woche/<JJJJ-KW>/analyse.md` mit diesen Abschnitten pro Kanal:
 Zahlen der Woche · Was funktioniert · Was nicht · Top-Trends mit Quelle (Link) · 10 Themenvorschläge,
