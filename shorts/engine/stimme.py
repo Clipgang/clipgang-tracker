@@ -231,6 +231,9 @@ def _qwen(text, kanal):
             import soundfile as sf
             ref, sr = sf.read(fest, dtype="float32")
             wavs = [ref]
+            txt = fest[:-4] + ".txt"   # Text, der in der festen Referenz gesprochen wird
+            if os.path.exists(txt):
+                ref_text = open(txt, encoding="utf-8").read().strip()
             print(f"Stimme {kanal}: feste Referenz {fest}")
         else:
             wavs, sr = _modelle["qwen_design"].generate_voice_design(text=ref_text, language="German",
@@ -240,7 +243,8 @@ def _qwen(text, kanal):
             os.replace(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), ref_pfad)
             os.makedirs(FESTE_STIMMEN, exist_ok=True)
             import shutil
-            shutil.copy(ref_pfad, fest)   # ab jetzt immer genau diese Stimme (Workflow committet sie)
+            shutil.copy(ref_pfad, fest)
+            open(fest[:-4] + ".txt", "w", encoding="utf-8").write(ref_text)   # ab jetzt immer genau diese Stimme (Workflow committet sie)
             print(f"Stimme {kanal}: neu entworfen und festgelegt -> {fest}")
         if base not in _modelle:
             _modelle[base] = Qwen3TTSModel.from_pretrained(
