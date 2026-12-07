@@ -90,6 +90,13 @@ def main():
     print(f"  Name: {pre}CLIENT_ID\n  Wert: {client_id}\n")
     print(f"  Name: {pre}CLIENT_SECRET\n  Wert: {client_secret}\n")
     print("Diese Werte nirgendwo sonst teilen, auch nicht im Chat.")
+    try:   # Mac: Refresh-Token direkt in die Zwischenablage legen
+        import subprocess
+        subprocess.run(["pbcopy"], input=tok["refresh_token"].encode(), check=True)
+        print(f"\n>>> Der Wert fuer YT_REFRESH_{kanal.upper()} ist jetzt in deiner Zwischenablage.")
+        print(">>> In GitHub einfach ins Feld klicken und Cmd + V druecken.\n")
+    except Exception:
+        pass
 
 
 if __name__ == "__main__":
