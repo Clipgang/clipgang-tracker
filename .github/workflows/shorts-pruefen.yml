@@ -1,0 +1,55 @@
+name: Shorts Verbindung prüfen
+
+# Prüft für jeden Kanal, ob der YouTube-Zugang funktioniert und zum richtigen Kanal gehört.
+# Ergebnis landet im Branch "shorts-pruefung" (Datei ergebnis.txt). Startet bei Änderung an shorts/pruefen.txt.
+
+on:
+  push:
+    paths:
+      - "shorts/pruefen.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Alle Kanäle prüfen
+        env:
+          YT_SHORTS_CLIENT_ID: ${{ secrets.YT_SHORTS_CLIENT_ID }}
+          YT_SHORTS_CLIENT_SECRET: ${{ secrets.YT_SHORTS_CLIENT_SECRET }}
+          YT_SHORTS2_CLIENT_ID: ${{ secrets.YT_SHORTS2_CLIENT_ID }}
+          YT_SHORTS2_CLIENT_SECRET: ${{ secrets.YT_SHORTS2_CLIENT_SECRET }}
+          YT_REFRESH_QUIZGANG: ${{ secrets.YT_REFRESH_QUIZGANG }}
+          YT_REFRESH_GEHALTSCHECK: ${{ secrets.YT_REFRESH_GEHALTSCHECK }}
+          YT_REFRESH_GYMFAKTEN: ${{ secrets.YT_REFRESH_GYMFAKTEN }}
+          YT_REFRESH_JURA: ${{ secrets.YT_REFRESH_JURA }}
+          YT_REFRESH_KOCHEN: ${{ secrets.YT_REFRESH_KOCHEN }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+        run: |
+          for k in quizgang gehaltscheck gymfakten jura kochen; do
+            echo "== $k" >> ergebnis.txt
+            KANAL=$k python -m shorts.hochladen --pruefen >> ergebnis.txt 2>&1 || echo "FEHLER (Exit $?)" >> ergebnis.txt
+          done
+          echo "== pexels" >> ergebnis.txt
+          if [ -n "$PEXELS_KEY" ]; then
+            curl -s -o /dev/null -w "Pexels HTTP %{http_code}\n" -H "Authorization: $PEXELS_KEY" "https://api.pexels.com/v1/search?query=food&per_page=1" >> ergebnis.txt
+          else echo "kein PEXELS_KEY" >> ergebnis.txt; fi
+          cat ergebnis.txt
+      - name: Ergebnis ablegen
+        if: always()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir /tmp/p && cp ergebnis.txt /tmp/p/ && cd /tmp/p
+          git init -q && git checkout -q -b shorts-pruefung
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "Prüfung $(date -u +%F_%H%M)"
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" shorts-pruefung
