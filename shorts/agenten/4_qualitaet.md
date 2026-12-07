@@ -25,6 +25,17 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
   Ende: "Wenn dir ein Video nicht passt, schreib 'raus <Kanal> <Nr>'."
 - Antwortet Bre mit "raus <Kanal> <Nr>": Video aus freigabe.json nehmen und bestätigen.
 
-## Abwechslung bei Rate MAL
+## Professor Clever (Quizkanal)
 Prüfe die Abwechslungsregeln aus 2_regie.md (Themenwelten, keine Wiederholung aus den letzten 4 Wochen, neues Format pro Woche). Zu ähnliche Quizze nicht freigeben, sondern durch ein anderes Thema ersetzen.
-Jeder `fakt` bei Rate MAL wird gegen eine Quelle geprüft. Falsch oder unsicher: Fakt löschen (das Video läuft dann mit Standard-Auflösung).
+Jeder `fakt` bei Professor Clever wird gegen eine Quelle geprüft. Falsch oder unsicher: Fakt löschen (das Video läuft dann mit Standard-Auflösung).
+Außerdem prüfen: Intro "Ich bin Professor Clever, …" ist drin (setzt der Renderer), pro Video mindestens 1 Bild und
+1 Diagramm, Länge etwa 60 Sekunden, Bildnachweise in `<video>.nachweise.txt`.
+
+## Upload-Kontrolle (jede Woche, alle Kanäle)
+- Läufe von "Shorts rendern" und "Shorts hochladen" der letzten 7 Tage prüfen (gh api …/actions/runs):
+  fehlgeschlagene oder hängende Läufe neu starten und die Ursache beheben.
+- `shorts/hochgeladen/<kanal>.json` gegen die Slots der Woche abgleichen: fehlt ein Video, Grund suchen
+  (nicht gerendert, Sprechtext unsauber, Zugang abgelaufen) und beheben.
+- Für die nächsten 48 Stunden muss jeder Slot ein gerendertes Video haben (`shorts/gerendert/<kanal>.json`).
+- Ist ein YouTube-Zugang abgelaufen (Fehler invalid_grant), Bre sagen, welchen Kanal sie neu verbinden muss.
+

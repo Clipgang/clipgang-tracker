@@ -29,7 +29,7 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
   fakt_visual (Kreis- oder Balkendiagramm, das nach der Auflösung an der Tafel erscheint).
   Pro Video mindestens 1 Stockbild und mindestens 1 Diagramm. Gern Statistik-Fragen ("Wie viel Prozent …?").
   Videos sollen etwa 60 Sekunden lang sein: Fragen und Fakten kurz halten.
-  ABWECHSLUNG (Bres Wunsch, Pflicht): Rate MAL darf nie langweilig werden.
+  ABWECHSLUNG (Bres Wunsch, Pflicht): Professor Clever darf nie langweilig werden.
   - Pro Woche mindestens 6 verschiedene Themenwelten (z. B. Erdkunde, Tiere, Essen, Marken und Logos als
     Beschreibung, Sprache und Redewendungen, Film und Serien ohne Bilder, Sport, Körper, Geschichte, Allgemeinwissen,
     Schätzfragen, „Was ist älter?“, „Wahr oder falsch?“, Emoji-Rätsel, Weihnachten und aktuelle Anlässe).
