@@ -91,7 +91,7 @@ def _untertitel(d, text, lt, dauer_stimme):
 
 def render(a, ausgabe, variante=None):
     from shorts.engine import quellen
-    variante = variante or a.get("stimme", "chatterbox")
+    variante = variante or a.get("stimme", "qwen")
     szenen = a["szenen"]
 
     # 1) Stimme pro Szene -> Dauer
@@ -101,7 +101,7 @@ def render(a, ausgabe, variante=None):
             stimmen.append(None)
             continue
         from shorts.engine import stimme
-        stimmen.append(stimme.sprich(s["sprechen"], variante))
+        stimmen.append(stimme.fuer_szenen([s["sprechen"]], variante, "kochen")[0])
     dauern = []
     for s, st in zip(szenen, stimmen):
         lang = (len(st) / audio.SR + 0.35) if st is not None else 0
@@ -216,6 +216,9 @@ def render(a, ausgabe, variante=None):
     # Bildnachweise für die YouTube-Beschreibung
     with open(ausgabe + ".nachweise.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(nachweise))
+    from shorts.engine import stimme as _st
+    with open(ausgabe + ".sprechtext.txt", "w", encoding="utf-8") as f:
+        f.write(" ".join(_st.sprechbar(s["sprechen"]) for s, v in zip(szenen, stimmen) if v is not None))
     return ausgabe
 
 

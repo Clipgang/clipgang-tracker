@@ -69,6 +69,12 @@ def commons_bild(suche, min_breite=900, quer_ok=True):
         b, h = info.get("width", 0), info.get("height", 0)
         if b < min_breite:
             continue
+        # Titel muss zur Suche passen (sonst kommen Gemälde, Festwagen usw.)
+        titel = seite["title"].lower()
+        worte = [w for w in suche.lower().split() if len(w) > 2]
+        treffer = sum(1 for w in worte if w in titel)
+        if treffer < min(2, len(worte)):
+            continue
         autor = re.sub("<[^>]+>", "", meta.get("Artist", {}).get("value", "unbekannt")).strip()
         nachweis = f"{seite['title'].replace('File:', '')} – {autor} – {lizenz} (Wikimedia Commons)"
         # Hochformat oder großes Querformat bevorzugen, Suchrang beachten

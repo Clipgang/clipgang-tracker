@@ -22,27 +22,24 @@ from shorts.engine import audio
 from shorts.engine.video import (B, FPS, H, Render, clamp, ease_out_back, ease_out_cubic,
                                  font, pille, skaliert_einfuegen, text_mitte)
 
-LIME = (198, 255, 0)
-ROT = (255, 59, 59)
-GRUEN = (34, 197, 94)
+from shorts.engine import lowpoly as lp
+from PIL import ImageChops
+
+LIME = lp.CYAN
+ROT = lp.NEON_ROT
+GRUEN = lp.NEON_GRUEN
+NETZ = lp.Netz()
 T = {"hook": 2.2, "abstimmung": 2.5, "stempel": 2.0, "punkt": 3.2, "studie": 3.4, "ende": 3.0}
 
 
-def _hintergrund(t):
-    img = Image.new("RGB", (B, H), (10, 10, 12))
-    d = ImageDraw.Draw(img, "RGBA")
-    # Speed-Lines: wirken wie Bewegung im Gym, halten das Bild lebendig
-    for i in range(14):
-        y = (i * 151 + 37) % H
-        laenge = 180 + (i * 97) % 260
-        x = ((t * (500 + i * 40) + i * 233) % (B + laenge)) - laenge
-        d.rounded_rectangle((x, y, x + laenge, y + 6), radius=3, fill=LIME + (22,))
-    # Vignette unten/oben
-    for k in range(0, 260, 20):
-        a = int(70 * (1 - k / 260))
-        d.rectangle((0, k, B, k + 20), fill=(0, 0, 0, a))
-        d.rectangle((0, H - k - 20, B, H - k), fill=(0, 0, 0, a))
-    return img, d
+def _hintergrund(t, athlet=None):
+    """Low-Poly-Netz, optional mit glühendem Athleten (athlet = (cx, boden, skala))."""
+    img = NETZ.bild(t)
+    if athlet:
+        tiefe = 0.55 * (1 - math.cos(t * 2 * math.pi / 1.6)) / 2      # 1,6 s pro Kniebeuge
+        f, l = lp.athlet(athlet[0], athlet[1], tiefe, lp.CYAN, athlet[2])
+        img = lp.glow(ImageChops.lighter(img, f), l)
+    return img, ImageDraw.Draw(img, "RGBA")
 
 
 def _kopf(d):
@@ -67,8 +64,32 @@ def _zeitplan(a):
     return plan
 
 
-def render(a, ausgabe):
+def _sprechtexte(a, plan):
+    texte = []
+    for typ, _, idx in plan:
+        if typ == "hook":
+            texte.append(a["behauptung"])
+        elif typ == "abstimmung":
+            texte.append("Was denkst du: Mythos oder Fakt?")
+        elif typ == "stempel":
+            texte.append(a["urteil"] + "!")
+        elif typ == "punkt":
+            texte.append(a["punkte"][idx])
+        elif typ == "studie":
+            q = a["studie"]["quelle"].replace(",", " aus dem Jahr")
+            texte.append(f"Eine Studie von {q} zeigt: {a['studie']['aussage']}")
+        else:
+            texte.append(a.get("ende", "") + " Schreib's in die Kommentare.")
+    return texte
+
+
+def render(a, ausgabe, variante=None):
+    from shorts.engine import stimme
     plan = _zeitplan(a)
+    texte = _sprechtexte(a, plan)
+    stimmen = stimme.fuer_szenen(texte, variante or a.get("stimme", "keine"), "gymfakten")
+    plan = [(typ, max(dd, len(st) / audio.SR + 0.55) if st is not None else dd, idx)
+            for (typ, dd, idx), st in zip(plan, stimmen)]
     dauer = sum(p[1] for p in plan)
     mythos = a["urteil"].upper() == "MYTHOS"
     farbe = ROT if mythos else GRUEN
@@ -76,8 +97,10 @@ def render(a, ausgabe):
     spur = audio.Spur(dauer)
     t0 = 0.0
     starts = []
-    for typ, dd, i in plan:
+    for (typ, dd, i), st in zip(plan, stimmen):
         starts.append(t0)
+        if st is not None:
+            spur.stimme(t0 + (0.3 if typ == "stempel" else 0.15), st)
         if typ in ("hook", "punkt", "studie", "ende"):
             spur.setze(t0 + 0.03, audio.pop(), 0.9)
         if typ == "abstimmung":
@@ -95,18 +118,19 @@ def render(a, ausgabe):
         k = max(j for j, st in enumerate(starts) if st <= t)
         typ, dd, idx = plan[k]
         lt = t - starts[k]
-        img, d = _hintergrund(t)
+        athl = (540, 1540, 0.8) if typ in ("hook", "ende") else None
+        img, d = _hintergrund(t, athl)
         _kopf(d)
 
         if typ == "hook":
             p = ease_out_back(lt / 0.45)
             eb = Image.new("RGBA", (B, 800), (0, 0, 0, 0))
             text_mitte(ImageDraw.Draw(eb), 40, a["behauptung"], font("black", 112), stroke=8)
-            skaliert_einfuegen(img, eb, B / 2, 860, max(0.01, p))
+            skaliert_einfuegen(img, eb, B / 2, 620, max(0.01, p))
             if lt > 0.6:
                 al = int(255 * clamp((lt - 0.6) / 0.25))
-                pille(d, B / 2, 1290, "MYTHOS ODER FAKT?", font("black", 52), LIME + (al,),
-                      text_fill=(10, 10, 12, al))
+                pille(d, B / 2, 900, "MYTHOS ODER FAKT?", font("black", 52), LIME + (al,),
+                      text_fill=(8, 12, 30, al))
 
         elif typ == "abstimmung":
             text_mitte(d, 420, a["behauptung"], font("black", 72), stroke=5)
@@ -145,7 +169,7 @@ def render(a, ausgabe):
                 al = 255 if j < idx else int(255 * clamp(lt / 0.25))
                 dx = 0 if j < idx else 60 * (1 - ease_out_cubic(lt / 0.3))
                 gedimmt = j < idx
-                d.ellipse((90 + dx, y, 160 + dx, y + 70), fill=(LIME if not gedimmt else (90, 110, 30)) + (al,))
+                d.ellipse((90 + dx, y, 160 + dx, y + 70), fill=(LIME if not gedimmt else (0, 90, 110)) + (al,))
                 fz = font("black", 44)
                 d.text((125 + dx - d.textlength(str(j + 1), font=fz) / 2, y + 8), str(j + 1), font=fz,
                        fill=(10, 10, 12, al))
@@ -193,7 +217,7 @@ def render(a, ausgabe):
             yb = text_mitte(de, 40, a.get("ende", "Welchen Mythos soll ich als Nächstes checken?"),
                             font("black", 96), stroke=6)
             text_mitte(de, yb + 40, "Schreib's in die Kommentare", font("bold", 54), fill=LIME)
-            skaliert_einfuegen(img, eb, B / 2, 900, max(0.01, p))
+            skaliert_einfuegen(img, eb, B / 2, 640, max(0.01, p))
         r.frame(img)
 
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as w:
@@ -202,9 +226,11 @@ def render(a, ausgabe):
         spur.schreibe(w.name, musik_seed=seed, musik_gain=0.33,
                       stil=a.get("musik_stil", stile[seed % len(stile)]))
         r.fertig(w.name)
+    with open(ausgabe + ".sprechtext.txt", "w", encoding="utf-8") as f:
+        f.write(" ".join(stimme.sprechbar(t) for t, st in zip(texte, stimmen) if st is not None))
     return ausgabe
 
 
 if __name__ == "__main__":
     with open(sys.argv[1], encoding="utf-8") as f:
-        render(json.load(f), sys.argv[2])
+        render(json.load(f), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)

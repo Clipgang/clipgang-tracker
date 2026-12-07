@@ -3,27 +3,75 @@
   "format": "unter2",
   "musik_stil": "lofi",
   "szenen": [
-    {"typ": "hook", "bild": "dal lentil curry bowl", "titel": "Linsen-Dal für 67 Cent", "sticker": "0,67 € pro Portion",
-     "sprechen": "Satt werden für siebenundsechzig Cent pro Portion? Das geht. Ich zeig dir, wie."},
-    {"typ": "zutaten", "bild": "red lentils", "titel": "Für 4 Portionen",
-     "liste": [
-       {"name": "250 g rote Linsen", "preis": 0.75},
-       {"name": "Kokosmilch, 400 ml", "preis": 0.89},
-       {"name": "Gehackte Tomaten, 400 g", "preis": 0.59},
-       {"name": "1 Zwiebel, 2 Knoblauchzehen", "preis": 0.25},
-       {"name": "Currypulver, Salz", "preis": 0.20}
-     ],
-     "sprechen": "Du brauchst rote Linsen, eine Dose Kokosmilch, gehackte Tomaten, eine Zwiebel, etwas Knoblauch und Currypulver."},
-    {"typ": "schritt", "nr": 1, "bild": "onion frying pan", "titel": "Anbraten",
-     "sprechen": "Zwiebel und Knoblauch klein schneiden und kurz anbraten. Dann das Curry dazu."},
-    {"typ": "schritt", "nr": 2, "bild": "lentils cooking pot", "titel": "Köcheln",
-     "sprechen": "Linsen, Tomaten und Kokosmilch rein, mit etwas Wasser auffüllen und fünfzehn Minuten köcheln lassen."},
-    {"typ": "schritt", "nr": 3, "bild": "dal", "titel": "Abschmecken",
-     "sprechen": "Mit Salz abschmecken. Fertig ist ein cremiges Dal, das richtig satt macht."},
-    {"typ": "summe", "bild": "dal lentil curry bowl", "gesamt": 2.68, "pro_portion": 0.67,
-     "hinweis": "Preise Aldi Süd, Linsen im Angebot, Gewürze anteilig",
-     "sprechen": "Alles zusammen kostet zwei Euro achtundsechzig. Das sind siebenundsechzig Cent pro Portion."},
-    {"typ": "ende", "bild": "dal lentil curry bowl", "text": "Was soll ich als Nächstes für unter 2 € kochen?",
-     "sprechen": "Was soll ich als Nächstes für unter zwei Euro kochen? Schreib's in die Kommentare."}
+    {
+      "typ": "hook",
+      "bild": "lentil soup",
+      "titel": "Linsen-Dal für 67 Cent",
+      "sticker": "0,67 € pro Portion",
+      "sprechen": "Satt werden für siebenundsechzig Cent pro Portion? Das geht. Ich zeig dir, wie."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "red lentils",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "250 g rote Linsen",
+          "preis": 0.75
+        },
+        {
+          "name": "Kokosmilch, 400 ml",
+          "preis": 0.89
+        },
+        {
+          "name": "Gehackte Tomaten, 400 g",
+          "preis": 0.59
+        },
+        {
+          "name": "1 Zwiebel, 2 Knoblauchzehen",
+          "preis": 0.25
+        },
+        {
+          "name": "Currypulver, Salz",
+          "preis": 0.2
+        }
+      ],
+      "sprechen": "Du brauchst rote Linsen, eine Dose Kokosmilch, gehackte Tomaten, eine Zwiebel, etwas Knoblauch und Currypulver."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "chopped onion",
+      "titel": "Anbraten",
+      "sprechen": "Zwiebel und Knoblauch klein schneiden und kurz anbraten. Dann das Curry dazu."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "lentil soup pot",
+      "titel": "Köcheln",
+      "sprechen": "Linsen, Tomaten und Kokosmilch rein, mit etwas Wasser auffüllen und fünfzehn Minuten köcheln lassen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "lentil soup",
+      "titel": "Abschmecken",
+      "sprechen": "Mit Salz abschmecken. Fertig ist ein cremiges Dal, das richtig satt macht."
+    },
+    {
+      "typ": "summe",
+      "bild": "lentil soup",
+      "gesamt": 2.68,
+      "pro_portion": 0.67,
+      "hinweis": "Preise Aldi Süd, Linsen im Angebot, Gewürze anteilig",
+      "sprechen": "Alles zusammen kostet zwei Euro achtundsechzig. Das sind siebenundsechzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "lentil soup",
+      "text": "Was soll ich als Nächstes für unter 2 € kochen?",
+      "sprechen": "Was soll ich als Nächstes für unter zwei Euro kochen? Schreib's in die Kommentare."
+    }
   ]
 }

@@ -1,14 +1,17 @@
-"""Kostenlose deutsche Stimmen, lokal erzeugt (in GitHub Actions).
+"""Kostenlose deutsche Stimmen, lokal erzeugt (in GitHub Actions, CPU).
 
 Varianten:
-  chatterbox       Chatterbox Multilingual (MIT-Lizenz), Standardstimme, Sprache de
-  chatterbox_klon  Chatterbox, geklont von einer Thorsten-Referenz (Thorsten-Voice ist
-                   ausdrücklich für freie Sprachsynthese freigegeben)
-  piper            Piper mit der Stimme de_DE-thorsten-high (schnell, etwas glatter)
+  qwen             Qwen3-TTS (Apache 2.0): pro Kanal wird eine eigene Stimme per Beschreibung
+                   entworfen (VoiceDesign) und dann für alle Sätze geklont -> gleichbleibende Stimme
+  chatterbox_echt  Chatterbox Multilingual (MIT), geklont von echten Aufnahmen der
+                   Thorsten-Voice-Datenbank (CC0, ausdrücklich für Sprachsynthese freigegeben)
+  chatterbox       Chatterbox Standardstimme
+  piper            Piper de_DE-thorsten-high (schnell, Rückfallebene)
 
-Ergebnis immer: numpy-Array, mono, 44,1 kHz, Pegel normalisiert.
+Ergebnis immer: numpy-Array, mono, 44,1 kHz. Text wird vorher sprechfreundlich gemacht.
 """
 import os
+import re
 import subprocess
 import tempfile
 import urllib.request
@@ -21,9 +24,44 @@ CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "cache")
 PIPER_BASIS = "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high/"
 _modelle = {}
 
+# Stimmen-Design pro Kanal (Qwen VoiceDesign)
+STIMMEN = {
+    "kochen": "A young German woman in her mid-twenties. Warm, friendly, relaxed voice, casual and "
+              "conversational like talking to a good friend in the kitchen. Natural standard German, "
+              "lively but not rushed.",
+    "gymfakten": "A German man in his late twenties, energetic and motivating fitness coach voice, clear, "
+                 "direct and confident, natural standard German, slightly upbeat.",
+    "jura": "A young German woman, calm, confident and likeable voice with a slightly playful undertone, "
+            "speaks clearly like a law student explaining something to friends, natural standard German.",
+    "gehaltscheck": "A German man around thirty, curious and lively voice like the host of a popular "
+                    "knowledge podcast, natural standard German, engaging rhythm.",
+    "standard": "A young German speaker with a natural, friendly and clear voice, standard German.",
+}
+REF_TEXT = ("Hallo und herzlich willkommen! Heute schauen wir uns etwas an, das wirklich jeder kennt, "
+            "und ich erkläre dir in wenigen Sekunden, worauf es ankommt.")
+
+
+def sprechbar(text):
+    """Zeichen, die TTS-Modelle oft falsch lesen, ausschreiben."""
+    t = text
+    def _betrag(m):
+        e, c = int(m.group(1)), int(m.group(2))
+        return f"{c} Cent" if e == 0 else (f"{e} Euro {c}" if c else f"{e} Euro")
+    t = re.sub(r"(\d+),(\d{2}) ?€", _betrag, t)
+    ersetzen = [("€", " Euro"), ("§§", "Paragrafen"), ("§", "Paragraf "), ("&", " und "), ("=", " gleich "),
+                ("%", " Prozent"), ("Abs.", "Absatz"), ("StVO", "Straßenverkehrsordnung"), ("z. B.", "zum Beispiel"),
+                ("\"", ""), ("...", "."), ("…", ".")]
+    for a, b in ersetzen:
+        t = t.replace(a, b)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _saetze(text):
+    teile = re.split(r"(?<=[.!?])\s+", text)
+    return [s for s in teile if s.strip()]
+
 
 def _wav_lesen(pfad):
-    """Beliebige WAV per ffmpeg auf 44,1 kHz mono bringen und als float laden."""
     ziel = pfad + ".44k.wav"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", pfad, "-ac", "1", "-ar", str(SR),
                     "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
@@ -31,11 +69,33 @@ def _wav_lesen(pfad):
                     ziel], check=True)
     with wave.open(ziel) as w:
         roh = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
-    spitze = max(1e-4, np.max(np.abs(roh)))
-    return roh / spitze * 0.85
+    return roh / max(1e-4, np.max(np.abs(roh))) * 0.85
 
 
-def _piper_modell():
+def _np_wav(arr, sr):
+    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as t:
+        pfad = t.name
+    pcm = (np.clip(arr, -1, 1) * 32767).astype(np.int16)
+    with wave.open(pfad, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(pcm.tobytes())
+    return pfad
+
+
+def _verbinden(stuecke, pause=0.18):
+    stille = np.zeros(int(pause * SR), dtype=np.float32)
+    out = []
+    for i, s in enumerate(stuecke):
+        out.append(s)
+        if i < len(stuecke) - 1:
+            out.append(stille)
+    return np.concatenate(out) if out else np.zeros(1, dtype=np.float32)
+
+
+# ---------------- Piper ----------------
+def _piper(text, pfad):
     if "piper" not in _modelle:
         os.makedirs(CACHE, exist_ok=True)
         for endung in (".onnx", ".onnx.json"):
@@ -44,47 +104,119 @@ def _piper_modell():
                 urllib.request.urlretrieve(PIPER_BASIS + "de_DE-thorsten-high" + endung, ziel)
         from piper import PiperVoice
         _modelle["piper"] = PiperVoice.load(os.path.join(CACHE, "de_DE-thorsten-high.onnx"))
-    return _modelle["piper"]
-
-
-def _piper(text, pfad):
-    stimme = _piper_modell()
+    stimme = _modelle["piper"]
     with wave.open(pfad, "wb") as w:
-        if hasattr(stimme, "synthesize_wav"):      # piper-tts >= 1.3
+        if hasattr(stimme, "synthesize_wav"):
             stimme.synthesize_wav(text, w)
-        else:                                      # ältere Versionen
+        else:
             stimme.synthesize(text, w)
 
 
-def _chatterbox(text, pfad, referenz=None, emotion=0.5):
+# ---------------- Thorsten-Referenz (echte Aufnahmen, CC0) ----------------
+def thorsten_echt():
+    """Holt 3-4 echte Aufnahmen aus der Thorsten-Voice-Datenbank und hängt sie zu ~12 s zusammen."""
+    ziel = os.path.join(CACHE, "referenz_thorsten_echt.wav")
+    if os.path.exists(ziel):
+        return ziel
+    from huggingface_hub import hf_hub_download, list_repo_files
+    repo = "Thorsten-Voice/TV-44kHz-Full"
+    dateien = list_repo_files(repo, repo_type="dataset")
+    wavs = [f for f in dateien if f.endswith(".wav") and "Neutral" in f]
+    stuecke = []
+    if wavs:
+        for f in wavs[:40:10]:
+            stuecke.append(_wav_lesen(hf_hub_download(repo, f, repo_type="dataset")))
+    else:   # Datensatz als Parquet
+        import io
+        import pyarrow.parquet as pq
+        pq_datei = next(f for f in dateien if f.endswith(".parquet") and "Neutral" in f)
+        tabelle = pq.read_table(hf_hub_download(repo, pq_datei, repo_type="dataset")).to_pylist()
+        for zeile in tabelle[:4]:
+            audio = next(v for v in zeile.values() if isinstance(v, dict) and "bytes" in v)
+            tmp = _np_wav(np.zeros(1), SR)
+            with open(tmp, "wb") as fh:
+                fh.write(audio["bytes"])
+            stuecke.append(_wav_lesen(tmp))
+    ref = _verbinden(stuecke, 0.3)[: SR * 14]
+    os.makedirs(CACHE, exist_ok=True)
+    os.replace(_np_wav(ref, SR), ziel)
+    return ziel
+
+
+# ---------------- Chatterbox ----------------
+def _chatterbox(text, referenz=None):
     if "cb" not in _modelle:
         from chatterbox.mtl_tts import ChatterboxMultilingualTTS
         _modelle["cb"] = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    import torchaudio
     m = _modelle["cb"]
-    kw = {"language_id": "de", "exaggeration": emotion, "cfg_weight": 0.5}
-    if referenz:
-        kw["audio_prompt_path"] = referenz
-    wav = m.generate(text, **kw)
-    torchaudio.save(pfad, wav, m.sr)
+    stuecke = []
+    for satz in _saetze(text):     # Satzweise: verhindert abgeschnittene Enden
+        kw = {"language_id": "de", "exaggeration": 0.4, "cfg_weight": 0.35, "temperature": 0.7}
+        if referenz:
+            kw["audio_prompt_path"] = referenz
+        wav = m.generate(satz, **kw)
+        stuecke.append(_wav_lesen(_np_wav(wav.squeeze().cpu().numpy(), m.sr)))
+    return _verbinden(stuecke)
 
 
-def thorsten_referenz():
-    """10-s-Referenz für das Klonen, mit Piper aus der freien Thorsten-Stimme erzeugt."""
-    pfad = os.path.join(CACHE, "referenz_thorsten.wav")
-    if not os.path.exists(pfad):
-        _piper("Hallo und willkommen in der Küche. Heute kochen wir etwas richtig Leckeres, "
-               "und zwar so günstig, dass du kaum glauben wirst, wie wenig es kostet.", pfad)
-    return pfad
+# ---------------- Qwen3-TTS ----------------
+def _qwen(text, kanal):
+    import torch
+    from qwen_tts import Qwen3TTSModel
+    key = "qwen_prompt_" + kanal
+    if key not in _modelle:
+        if "qwen_design" not in _modelle:
+            _modelle["qwen_design"] = Qwen3TTSModel.from_pretrained(
+                "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
+        wavs, sr = _modelle["qwen_design"].generate_voice_design(
+            text=REF_TEXT, language="German", instruct=STIMMEN.get(kanal, STIMMEN["standard"]))
+        ref_pfad = os.path.join(CACHE, f"referenz_{kanal}_qwen.wav")
+        os.makedirs(CACHE, exist_ok=True)
+        os.replace(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), ref_pfad)
+        if "qwen_base" not in _modelle:
+            _modelle["qwen_base"] = Qwen3TTSModel.from_pretrained(
+                "Qwen/Qwen3-TTS-12Hz-0.6B-Base", device_map="cpu", dtype=torch.float32)
+        _modelle[key] = _modelle["qwen_base"].create_voice_clone_prompt(
+            ref_audio=(np.asarray(wavs[0], dtype=np.float32), sr), ref_text=REF_TEXT)
+    stuecke = []
+    for satz in _saetze(text):
+        wavs, sr = _modelle["qwen_base"].generate_voice_clone(
+            text=satz, language="German", voice_clone_prompt=_modelle[key])
+        stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr)))
+    return _verbinden(stuecke)
 
 
-def sprich(text, variante="chatterbox"):
+def sprich(text, variante="qwen", kanal="standard"):
+    text = sprechbar(text)
+    if variante == "qwen":
+        return _qwen(text, kanal)
+    if variante == "chatterbox_echt":
+        return _chatterbox(text, thorsten_echt())
+    if variante == "chatterbox":
+        return _chatterbox(text)
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as t:
         pfad = t.name
-    if variante == "piper":
-        _piper(text, pfad)
-    elif variante == "chatterbox_klon":
-        _chatterbox(text, pfad, referenz=thorsten_referenz())
-    else:
-        _chatterbox(text, pfad)
+    _piper(text, pfad)
     return _wav_lesen(pfad)
+
+
+def fuer_szenen(texte, variante, kanal):
+    """Stimme für jede Szene (None, wenn kein Text oder keine Stimme gewünscht).
+    Fällt eine Variante aus, wird Piper versucht, sonst ohne Stimme weitergemacht."""
+    if not variante or variante == "keine":
+        return [None] * len(texte)
+    out = []
+    for t in texte:
+        if not t:
+            out.append(None)
+            continue
+        try:
+            out.append(sprich(t, variante, kanal))
+        except Exception as e:
+            print(f"Stimme '{variante}' fehlgeschlagen ({e}), versuche Piper")
+            try:
+                out.append(sprich(t, "piper", kanal))
+            except Exception as e2:
+                print(f"Piper auch fehlgeschlagen ({e2}), Szene ohne Stimme")
+                out.append(None)
+    return out
