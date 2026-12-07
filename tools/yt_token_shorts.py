@@ -4,7 +4,7 @@
 
 Kanaele: quizgang, gehaltscheck, gymfakten (Projekt S1) | jura, kochen (Projekt S2)
 
-Es oeffnet sich der Browser: mit dem Clipgang-Google-Konto anmelden und den Clipgang-Kanal
+Es oeffnet sich der Browser: mit dem Clipgang-Google-Konto anmelden und den jeweiligen Shorts-Kanal
 auswaehlen. Danach zeigt das Skript drei Werte, die du in GitHub als Secrets eintraegst.
 Braucht nur Python, keine Zusatzpakete.
 """
@@ -79,9 +79,9 @@ def main():
     items = json.load(urllib.request.urlopen(req)).get("items", [])
     name = items[0]["snippet"]["title"] if items else "(kein Kanal gefunden)"
     print(f"Verbundener Kanal: {name}")
-    if "clipgang" not in name.lower():
-        sys.exit("\nACHTUNG: Das ist nicht der Clipgang-Kanal. Nichts eintragen, Skript nochmal starten "
-                 "und das Clipgang-Konto bzw. den Clipgang-Kanal auswaehlen.")
+    if "clipgang" in name.lower():
+        sys.exit("\nACHTUNG: Das ist der Clipgang-Kanal, nicht der Shorts-Kanal. Nichts eintragen, Skript "
+                 "nochmal starten und im Browser den richtigen Shorts-Kanal auswaehlen.")
 
     print("\nJetzt in GitHub eintragen: Repository -> Settings -> Secrets and variables -> Actions")
     print("-> 'New repository secret':\n")
