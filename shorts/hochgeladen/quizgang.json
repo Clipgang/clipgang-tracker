@@ -1,0 +1,20 @@
+{
+ "auftraege/quizgang/001_kennzeichen.json": {
+  "video": "bjjzU65VaPQ",
+  "slot": "2026-12-07T22:30:00+01:00",
+  "titel": "Erkennst du alle 5 Kennzeichen? 🚗 #quiz #kennzeichen",
+  "hochgeladen": "2026-12-07T20:32:15.664166+00:00"
+ },
+ "auftraege/quizgang/002_hauptstaedte_europa.json": {
+  "video": "VkqAWUqS6nA",
+  "slot": "2026-12-08T12:30:00+01:00",
+  "titel": "Schaffst du alle 5 Hauptstädte? 🌍 #quiz #hauptstadt",
+  "hochgeladen": "2026-12-07T20:32:15.664166+00:00"
+ },
+ "auftraege/quizgang/003_kennzeichen_2.json": {
+  "video": "9DkNJz8Kq9c",
+  "slot": "2026-12-08T18:30:00+01:00",
+  "titel": "Kennzeichen-Quiz Teil 2: Wie weit kommst du? 🚗 #quiz",
+  "hochgeladen": "2026-12-07T20:32:15.664166+00:00"
+ }
+}
