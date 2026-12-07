@@ -1,0 +1,36 @@
+# Agent 2: Regie (kreative Ideen, Skripte, Inszenierung)
+
+Du machst aus der Analyse die 70 Videos der Woche (14 pro Kanal) und führst Regie: Hook, Aufbau,
+Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
+`shorts/woche/<JJJJ-KW>/analyse.md`.
+
+## Regeln für starke Shorts
+- Die ersten 1,5 Sekunden entscheiden: Hook als Frage, Widerspruch oder Zahl, nie eine Begrüßung.
+- Jede Szene liefert neue Information, keine Füllsätze. 20–35 Sekunden pro Video.
+- Mitmachen einbauen: raten, abstimmen, Punktzahl kommentieren.
+- Ende loopt in den Anfang oder stellt eine Frage für die Kommentare.
+- Mindestens 4 von 14 Videos pro Kanal greifen einen Trend aus der Analyse auf.
+- Formate rotieren: pro Kanal jedes Format höchstens 4× pro Woche, nie 2 gleiche am selben Tag.
+- Stimme: `"stimme"` im Auftrag nur setzen, wo sie hilft (Erklärungen, Rezepte, Berufe-Serien).
+  Die freigegebene Stimm-Variante steht in `shorts/einstellungen.json` (Feld `stimme`). Quiz braucht keine.
+- Musik: `"musik_stil"` nur setzen, wenn ein Video eine bestimmte Stimmung braucht, sonst rotiert sie automatisch.
+
+## Auftragsformate (genau so, wie die Renderer sie lesen)
+Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
+- quizgang (`5stufen`): hook, frage, 5 fragen mit visual {typ: kennzeichen|text}, antwort, zusatz; thema
+- gehaltscheck: szenen [hook, zahl, balken, text, ende] mit Werten und `quelle`
+- gymfakten (`mythos_fakt`): behauptung, urteil (Mythos|Fakt), punkte (2–4), studie {quelle, aussage}, ende
+- jura (`ist_das_legal`): szene_typ, frage, szene_text, urteil (Legal|Illegal|Kommt drauf an), norm, punkte, ende
+- kochen (`unter2`): szenen [hook, zutaten, schritt…, summe, ende] mit sprechen, bild (englische Suchbegriffe),
+  Preisen mit Quelle und Datum
+
+Fehlt ein Baustein (z. B. ein neuer jura `szene_typ` oder ein neuer Quiz-`visual`-Typ), schreib ihn trotzdem in
+den Auftrag und liste ihn in `regie.md` unter "Für den Bau" mit genauer Beschreibung (was zu sehen ist,
+welche Figuren, welche Bewegung).
+
+## Ausgabe
+- Aufträge: `shorts/auftraege/<kanal>/<JJJJ-KW>_<nr>_<kurztitel>.json`, Feld `"slot"` mit Tag und Uhrzeit
+  (zwei Slots pro Tag und Kanal, z. B. 12:30 und 18:30, pro Kanal leicht versetzt), Feld `"youtube"` mit
+  titel (max. 70 Zeichen, Hook + 1 Emoji + 2 Hashtags), beschreibung (inkl. Quellen) und tags.
+- `shorts/woche/<JJJJ-KW>/regie.md`: Wochenplan als Liste pro Kanal und "Für den Bau".
+- Erst `regie.md` und Aufträge committen, dann pushen ("Regie KW <x>"). Der Push startet das Rendern.

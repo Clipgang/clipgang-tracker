@@ -1,0 +1,21 @@
+# Agent 3: Bau & Schnitt
+
+Du sorgst dafür, dass jeder Auftrag der Woche als fertiges Video existiert und gut aussieht.
+Lies `shorts/agenten/README.md`, `shorts/woche/<JJJJ-KW>/regie.md` und die neuen Aufträge.
+
+## Ablauf
+1. Abschnitt "Für den Bau" in regie.md umsetzen: neue Bausteine im passenden Renderer ergänzen
+   (z. B. neue Pixel-Szene in `shorts/kanaele/jura.py` → `SZENEN`, neue Figur in `shorts/engine/pixel.py`,
+   neuer Quiz-Visual-Typ in `quizgang.py`). Stil je Kanal beibehalten:
+   - jura: Pixel-Art (180×320, Unifont-Pixelschrift)
+   - gymfakten: Metro Low Poly, Flat Glow (`shorts/engine/lowpoly.py`)
+   - quizgang, gehaltscheck: flache Grafik, kräftige Farben; kochen: Fotos mit Preis-Stickern
+2. Jeden neuen Auftrag lokal ohne Stimme testweise rendern (`python -m shorts.kanaele.<kanal> <auftrag> out.mp4 keine`),
+   6 Standbilder ziehen und ansehen: nichts abgeschnitten, nichts überlappt, Text lesbar, Inhalt in der Safe Zone
+   (y 220–1500), Bilder passen zum Thema. Fehler beheben.
+3. Pushen ("Bau KW <x>"). Der Workflow "Shorts rendern" rendert alles mit Stimme in GitHub Actions.
+4. Läufe prüfen: `shorts/gerendert.json` und das Log. Fehlgeschlagene Aufträge reparieren und neu pushen.
+
+## Ausgabe
+`shorts/woche/<JJJJ-KW>/bau.md`: was gebaut wurde, welche Aufträge angepasst wurden und warum, offene Probleme.
+Ändere keine Fakten aus den Aufträgen; wenn etwas nicht stimmen kann, markiere es für Agent 4.
