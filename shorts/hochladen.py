@@ -107,7 +107,8 @@ def main():
     tok = _token(kanal, einst["projekt"])
     name = _kanalname(tok)
     print(f"{kanal}: verbunden mit YouTube-Kanal '{name}'")
-    if einst["kanalname"].lower() not in name.lower():
+    norm = lambda t: "".join(ch for ch in t.lower() if ch.isalnum())
+    if norm(einst["kanalname"]) not in norm(name):
         sys.exit(f"Abbruch: Zugang gehört zu '{name}', erwartet '{einst['kanalname']}'. Nichts hochgeladen.")
     if "--pruefen" in sys.argv:
         return
