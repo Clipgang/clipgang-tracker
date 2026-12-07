@@ -24,3 +24,4 @@
 | 06.12. 09:02 | 06.12. 16:30 | DIBONIDAS stößt in GTA 6 mit Jason an 😭 #gta6 #shorts | https://youtube.com/shorts/DV3YOYN8jp8 | private, uploaded |
 | 06.12. 09:04 | 06.12. 19:30 | Paul Fregge knockt in GTA 6 einen Cop aus 😂 #gta6 #shorts | https://youtube.com/shorts/fOZNRZFEi-U | private, uploaded |
 | 07.12. 07:57 | 07.12. 12:30 | Anaaja wird in GTA 6 zur Sprengmeisterin 💀 #gta6 #shorts | https://youtube.com/shorts/2pBag2mazoc | private, uploaded |
+| 07.12. 07:59 | 07.12. 16:30 | Torros Krokodil-Stunt in GTA 6 🐊 #gta6 #shorts | https://youtube.com/shorts/U_PSjew5u18 | private, uploaded |
