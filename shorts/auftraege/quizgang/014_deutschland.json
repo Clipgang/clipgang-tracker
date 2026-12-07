@@ -1,0 +1,107 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Deutschland-Quiz: Kennst du dein Land?",
+  "frage": "Deutschland-Quiz",
+  "sprechen": {
+    "hook": "Heute: Deutschland! Fünf Fragen, schaffst du alle?"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt dieses Bauwerk?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Brandenburg Gate Berlin",
+        "ersatz": "Berlin"
+      },
+      "antwort": "Brandenburger Tor",
+      "zusatz": "Berlin",
+      "fakt": "Es steht schon seit siebzehnhunderteinundneunzig."
+    },
+    {
+      "frage": "Wie heißt der höchste Berg Deutschlands?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Zugspitze mountain",
+        "ersatz": "Höchster Berg"
+      },
+      "antwort": "Zugspitze",
+      "zusatz": "2.962 Meter",
+      "fakt": "Sie liegt direkt an der Grenze zu Österreich."
+    },
+    {
+      "frage": "Wie viele Nachbarländer hat Deutschland?",
+      "visual": {
+        "typ": "text",
+        "text": "Nachbarländer"
+      },
+      "antwort": "9",
+      "zusatz": "von Dänemark bis Österreich",
+      "fakt": "Die längste Grenze haben wir mit Österreich."
+    },
+    {
+      "frage": "Welches Bundesland hat die meisten Einwohner?",
+      "visual": {
+        "typ": "text",
+        "text": "Einwohner"
+      },
+      "antwort": "Nordrhein-Westfalen",
+      "zusatz": "rund 18 Millionen",
+      "fakt": "Hier lebt gut jeder Fünfte in Deutschland.",
+      "fakt_visual": {
+        "typ": "balken",
+        "einheit": "Mio.",
+        "werte": [
+          [
+            "NRW",
+            18.1
+          ],
+          [
+            "Bayern",
+            13.4
+          ],
+          [
+            "Baden-W.",
+            11.3
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Wie viel Prozent von Deutschland ist Wald?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Rund 32 %",
+      "zusatz": "fast ein Drittel",
+      "fakt": "Fast ein Drittel des ganzen Landes ist Wald.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Wald",
+            32
+          ],
+          [
+            "Rest",
+            68
+          ]
+        ]
+      }
+    }
+  ],
+  "slot": "2026-12-07T23:50",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Deutschland-Quiz: Wie gut kennst du dein Land? 🇩🇪 #quiz",
+    "beschreibung": "Doktor Allwissend testet dein Wissen über Deutschland. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst immer etwas dazu.\n\n#quiz #deutschland #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "deutschland",
+      "allgemeinwissen",
+      "lernen",
+      "doktor allwissend"
+    ]
+  }
+}

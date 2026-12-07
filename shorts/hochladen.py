@@ -136,7 +136,11 @@ def main():
         publish_at = (slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
                       if slot > jetzt + timedelta(minutes=15) else None)
         ki = bool(auftrag.get("stimme", auftrag["kanal"] in ("kochen", "quizgang")))
-        vid = _upload(tok, pfad_video, auftrag["youtube"], publish_at, ki)
+        yt = dict(auftrag["youtube"])
+        nachweis = pfad_video + ".nachweise.txt"   # Bildnachweise (CC BY verlangt Namensnennung)
+        if os.path.exists(nachweis) and open(nachweis, encoding="utf-8").read().strip():
+            yt["beschreibung"] = yt.get("beschreibung", "") + "\n\nBilder:\n" + open(nachweis, encoding="utf-8").read().strip()
+        vid = _upload(tok, pfad_video, yt, publish_at, ki)
         protokoll[key] = {"video": vid, "slot": slot.isoformat(), "titel": auftrag["youtube"]["titel"],
                           "hochgeladen": jetzt.isoformat()}
         hochgeladen += 1

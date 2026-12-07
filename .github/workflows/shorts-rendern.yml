@@ -64,7 +64,7 @@ jobs:
           ls shorts/fertig/*.mp4 >/dev/null 2>&1 || exit 0
           URL="https://x-access-token:${TOKEN}@github.com/${{ github.repository }}"
           mkdir -p /tmp/lager
-          git clone -q --depth 1 --branch "shorts-lager-$K" "$URL" /tmp/alt 2>/dev/null && cp /tmp/alt/*.mp4 /tmp/lager/ 2>/dev/null || true
+          git clone -q --depth 1 --branch "shorts-lager-$K" "$URL" /tmp/alt 2>/dev/null && cp /tmp/alt/*.mp4 /tmp/alt/*.txt /tmp/lager/ 2>/dev/null || true
           cp shorts/fertig/*.mp4 /tmp/lager/
           cp shorts/fertig/*.txt /tmp/lager/ 2>/dev/null || true
           cd /tmp/lager && git init -q && git checkout -q -b "shorts-lager-$K"
@@ -75,7 +75,7 @@ jobs:
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          git add shorts/gerendert/
+          git add shorts/gerendert/ shorts/assets/stimmen/ 2>/dev/null || git add shorts/gerendert/
           git diff --cached --quiet && exit 0
           git commit -m "Shorts: ${{ matrix.kanal }} gerendert"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 5)); done

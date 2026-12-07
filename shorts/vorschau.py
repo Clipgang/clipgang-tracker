@@ -62,6 +62,9 @@ def main():
         except Exception:
             log.append(f"FEHLER {ziel}\n{traceback.format_exc()}")
         print(log[-1], flush=True)
+    import shutil
+    for ref in glob.glob("shorts/cache/referenz_*.wav"):   # Stimm-Referenzen zum Festlegen mitliefern
+        shutil.copy(ref, "vorschau/")
     with open("vorschau/log.txt", "w") as f:
         f.write("\n".join(log))
 

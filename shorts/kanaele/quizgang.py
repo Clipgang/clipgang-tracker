@@ -32,9 +32,9 @@ ANSAGE = ["Stufe eins, ganz leicht. {frage}", "Stufe zwei, mittel.", "Stufe drei
 AUFLOESUNG = ["Richtig ist {a}.", "Die Lösung: {a}!", "Gesucht war {a}.",
               "Die Antwort lautet {a}. Respekt, wenn du das wusstest!",
               "{a}! Wer das wusste, ist jetzt offiziell allwissend."]
-AUFLOESUNG_FAKT = ["Richtig ist {a}.", "Die Lösung: {a}!", "Gesucht war {a}.", "Die Antwort lautet {a}.", "{a}!"]
+AUFLOESUNG_FAKT = ["Richtig: {a}.", "Die Lösung: {a}!", "Gesucht war: {a}.", "Die Antwort lautet: {a}.", "{a}!"]
 INTRO = "Ich bin Doktor Allwissend, und heute mache ich dich auch allwissend!"
-HOOK_STANDARD = "Fünf Fragen, von leicht bis unmöglich. Schaffst du alle?"
+HOOK_STANDARD = "Fünf Fragen, schaffst du alle?"
 ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
 
 TAFEL = (52, 290, 1028, 990)          # Innenfläche der Tafel
@@ -45,6 +45,9 @@ T_TIMER = 3.0
 # ---------- Sprechtexte ----------
 def _sprech_antwort(a):
     from num2words import num2words
+    a = a.replace("%", " Prozent").replace("  ", " ")
+    a = re.sub(r"(\d+)\.(\d{3})", r"\1\2", a)   # 1.000 -> 1000
+    a = re.sub(r"\d+,\d+", lambda m: num2words(float(m.group().replace(",", ".")), lang="de"), a)
     return re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="de"), a)
 
 
@@ -52,10 +55,12 @@ def sprechtexte(auftrag):
     """Alle gesprochenen Sätze: hook, 5 Ansagen, 5 Auflösungen, ende (ausformuliert, ohne Ziffern)."""
     sp = auftrag.get("sprechen", {})
     fr = auftrag["fragen"][:5]
-    ansagen = sp.get("ansagen") or [ANSAGE[i].format(frage=auftrag["frage"]) for i in range(len(fr))]
+    ansagen = sp.get("ansagen") or [
+        (("Stufe eins. " if i == 0 else "Stufe fünf! " if i == 4 else "") + q["frage"]) if q.get("frage")
+        else ANSAGE[i].format(frage=auftrag["frage"]) for i, q in enumerate(fr)]
     # Mit "fakt" lernt man etwas dazu: kurze Auflösung + ein Satz Wissen statt Lob
     loes = sp.get("antworten") or [
-        (AUFLOESUNG_FAKT[i].format(a=_sprech_antwort(q["antwort"])) + " " + q["fakt"]) if q.get("fakt")
+        (_sprech_antwort(q["antwort"]) + "! " + q["fakt"]) if q.get("fakt")
         else AUFLOESUNG[i].format(a=_sprech_antwort(q["antwort"])) for i, q in enumerate(fr)]
     loes = [x[:1].upper() + x[1:] for x in loes]
     return {"hook": INTRO + " " + sp.get("hook", HOOK_STANDARD), "ansagen": ansagen, "antworten": loes,
@@ -145,10 +150,90 @@ def _hintergrund():
     return img
 
 
-def _visual(v):
+_VIS_Y = 668
+VIS_MAX = (780, 235)   # Platz für Bilder und Grafiken auf der Tafel
+
+
+def _foto(v, nachweise):
+    """Stockfoto (Pexels/Wikimedia Commons) als Polaroid mit Klebestreifen."""
+    from shorts.engine import quellen
+    pfad, nachweis = quellen.bild(v["suche"])
+    if not pfad:
+        return _visual({"typ": "text", "text": v.get("ersatz", v["suche"])}, nachweise)
+    if nachweis and nachweis not in nachweise:
+        nachweise.append(nachweis)
+    foto = Image.open(pfad).convert("RGB")
+    zw, zh = 480, 250
+    q = max(zw / foto.width, zh / foto.height)
+    foto = foto.resize((int(foto.width * q) + 1, int(foto.height * q) + 1), Image.LANCZOS)
+    l, o = (foto.width - zw) // 2, (foto.height - zh) // 2
+    foto = foto.crop((l, o, l + zw, o + zh))
+    img = Image.new("RGBA", (zw + 28, zh + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle((0, 8, zw + 28, zh + 40), fill=(252, 250, 244))
+    img.paste(foto, (14, 20))
+    d.rectangle((zw // 2 - 50, 0, zw // 2 + 90, 30), fill=(250, 240, 200, 210))
+    return img.rotate(1.8, expand=True, resample=Image.BICUBIC)
+
+
+def _kreis(v):
+    """Kreisdiagramm in Kreide. werte: [[Name, Anteil], ...]; ohne Werte nur ein Fragezeichen-Kreis."""
+    werte = v.get("werte", [])
+    w, h = (760 if werte else 300), 285
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    cx, cy, r = 150, 142, 132
+    werte = v.get("werte", [])
+    farben = [(253, 224, 71), (134, 239, 172), (147, 197, 253), (252, 165, 165), (216, 180, 254)]
+    summe = sum(x[1] for x in werte) or 1
+    start = -90
+    for k, (name, anteil) in enumerate(werte):
+        ende = start + 360 * anteil / max(summe, 100 if v.get("prozent", True) else summe)
+        d.pieslice((cx - r, cy - r, cx + r, cy + r), start, ende, fill=farben[k % 5] + (215,))
+        start = ende
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(245, 245, 240, 230), width=7)
+    if not werte:
+        f = font("marker", 120)
+        d.text((cx - d.textlength("?", font=f) / 2, cy - 85), "?", font=f, fill=(245, 245, 240))
+    y = 142 - 52 * len(werte) / 2
+    for k, (name, anteil) in enumerate(werte):
+        d.rounded_rectangle((320, y + 8, 352, y + 40), radius=6, fill=farben[k % 5] + (230,))
+        f = font("hand", 44)
+        txt = f"{name} {anteil:g} %".replace(".", ",") if v.get("prozent", True) else f"{name} {anteil:g}"
+        d.text((366, y), txt, font=f, fill=(245, 245, 240))
+        y += 52
+    return img
+
+
+def _balken(v):
+    """Balkendiagramm in Kreide. werte: [[Name, Zahl], ...], optional einheit."""
+    werte = v["werte"][:4]
+    w, h = 760, 285
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    groesst = max(x[1] for x in werte) or 1
+    f, fz = font("hand", 40), font("marker", 40)
+    farben = [(253, 224, 71), (134, 239, 172), (147, 197, 253), (252, 165, 165), (216, 180, 254)]
+    zeile = (h - 20) / len(werte)
+    for k, (name, zahl) in enumerate(werte):
+        y = 10 + k * zeile
+        d.text((0, y + zeile / 2 - 26), name, font=f, fill=(245, 245, 240))
+        lang = (w - 400) * zahl / groesst
+        d.rounded_rectangle((230, y + zeile * 0.2, 230 + lang, y + zeile * 0.8), radius=10, fill=farben[k % 5] + (215,))
+        txt = f"{zahl:g} {v.get('einheit', '')}".replace(".", ",").strip()
+        d.text((245 + lang, y + zeile / 2 - 28), txt, font=fz, fill=(245, 245, 240))
+    return img
+
+
+def _visual(v, nachweise=None):
+    nachweise = nachweise if nachweise is not None else []
     if v["typ"] == "kennzeichen":
         k = kennzeichen(v["text"])
         return k.resize((int(k.width * 0.86), int(k.height * 0.86)))
+    if v["typ"] in ("bild", "kreis", "balken"):
+        img = {"bild": lambda: _foto(v, nachweise), "kreis": lambda: _kreis(v), "balken": lambda: _balken(v)}[v["typ"]]()
+        q = min(1.0, VIS_MAX[0] / img.width, VIS_MAX[1] / img.height)
+        return img.resize((int(img.width * q), int(img.height * q)), Image.LANCZOS) if q < 1 else img
     # Text als Zettel, der an die Tafel geklebt ist
     tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     g = 110
@@ -306,16 +391,20 @@ def render(auftrag, ausgabe, variante=None):
 
     # ---- Bild ----
     bg = _hintergrund()
-    bilder = [_visual(q["visual"]) for q in fr]
+    nachweise = []
+    bilder = [_visual(q["visual"], nachweise) for q in fr]
+    fakt_bilder = [_visual(q["fakt_visual"], nachweise) if q.get("fakt_visual") else None for q in fr]
+    fragen_k = [kreide(q.get("frage", auftrag["frage"]), 54, max_b=920) for q in fr]
+    vis_y = [max(_VIS_Y, TAFEL[1] + 165 + fk.height + 6 + max(b.height, (fb.height if fb else 0)) / 2)
+             for fk, b, fb in zip(fragen_k, bilder, fakt_bilder)]
     tx0, ty0, tx1, ty1 = TAFEL
     tmitte = (tx0 + tx1) / 2
     logo = kreide("QUIZ DES TAGES", 44, (253, 224, 71), art="marker")
     hook_k = kreide(auftrag["hook"], 96, max_b=860)
     unter_k = kreide("5 Stufen · 3 Sekunden", 58, (253, 224, 71))
-    frage_k = kreide(auftrag["frage"], 66, max_b=900)
     stufe_k = [kreide(f"Stufe {i + 1} · {STUFEN[i][0]}", 56, STUFEN[i][1], art="marker") for i in range(n5)]
-    antw_k = [kreide(q["antwort"], 88, (255, 255, 255), max_b=640, art="marker") for q in fr]
-    zus_k = [kreide(q.get("zusatz", ""), 46, (200, 230, 210), max_b=640) if q.get("zusatz") else None for q in fr]
+    antw_k = [kreide(q["antwort"], 80, (255, 255, 255), max_b=640, art="marker") for q in fr]
+    zus_k = [kreide(q.get("zusatz", ""), 42, (200, 230, 210), max_b=640) if q.get("zusatz") else None for q in fr]
     ende_k = kreide(auftrag.get("ende", "Wie viele hattest du?"), 100, max_b=860)
     ende2_k = kreide("Schreib's in die Kommentare!", 60, (253, 224, 71))
     zahlen_k = [kreide(z, 170, (255, 255, 255), art="marker") for z in ("3", "2", "1")]
@@ -350,17 +439,23 @@ def render(auftrag, ausgabe, variante=None):
             _, i, start, ende, timer, aufl = szene
             lt = t - start
             img.paste(stufe_k[i], (int(tmitte - stufe_k[i].width / 2), ty0 + 90), stufe_k[i])
-            img.paste(frage_k, (int(tmitte - frage_k.width / 2), ty0 + 170), frage_k)
-            skaliert_einfuegen(img, bilder[i], tmitte, 665, max(0.01, ease_out_back(clamp(lt / 0.35))))
+            fk = fragen_k[i]
+            img.paste(fk, (int(tmitte - fk.width / 2), ty0 + 165), fk)
+            # Nach der Auflösung wechselt das Bild zur Erklär-Grafik (z. B. Kreisdiagramm), wenn es eine gibt
+            wechsel = aufl + 1.3
+            if fakt_bilder[i] is not None and t >= wechsel:
+                skaliert_einfuegen(img, fakt_bilder[i], tmitte, vis_y[i], max(0.01, ease_out_back(clamp((t - wechsel) / 0.35))))
+            else:
+                skaliert_einfuegen(img, bilder[i], tmitte, vis_y[i], max(0.01, ease_out_back(clamp(lt / 0.35))))
             d = ImageDraw.Draw(img, "RGBA")
             if t < timer:
-                pose, zeiger = "zeigen", (tmitte - 150, 665)
+                pose, zeiger = "zeigen", (tmitte - 150, vis_y[i])
             elif t < aufl:
                 pose = "denken"
                 tt = t - timer
                 k = min(2, int(tt))
                 puls = 1 + 0.22 * (1 - ease_out_cubic(clamp((tt % 1) / 0.3)))
-                skaliert_einfuegen(img, zahlen_k[k], tmitte - 90, 865, puls)
+                skaliert_einfuegen(img, zahlen_k[k], tmitte - 90, 890, puls)
                 d = ImageDraw.Draw(img, "RGBA")
                 rest = 1 - tt / T_TIMER
                 d.line([(tx0 + 90, 962), (tx0 + 90 + (tx1 - tx0 - 400) * rest, 962)],
@@ -368,19 +463,19 @@ def render(auftrag, ausgabe, variante=None):
             else:
                 rt = t - aufl
                 pose = "jubel" if rt < 0.9 else "reden"
-                _einblenden(img, antw_k[i], tmitte - 90, 850, rt / 0.45)
+                _einblenden(img, antw_k[i], tmitte - 90, 890, rt / 0.45)
                 if zus_k[i] is not None:
-                    _einblenden(img, zus_k[i], tmitte - 90, 945, (rt - 0.4) / 0.4)
+                    _einblenden(img, zus_k[i], tmitte - 90, 964, (rt - 0.4) / 0.4)
                 # Kreide-Haken neben der Antwort
                 if rt > 0.45:
                     hx = tmitte - 90 + antw_k[i].width / 2 + 30
                     p = clamp((rt - 0.45) / 0.25)
-                    pts = [(hx, 850), (hx + 22, 875), (hx + 70, 810)]
+                    pts = [(hx, 890), (hx + 22, 915), (hx + 70, 850)]
                     if p < 0.4:
-                        pts = [pts[0], (hx + 22 * p / 0.4, 850 + 25 * p / 0.4)]
+                        pts = [pts[0], (hx + 22 * p / 0.4, 890 + 25 * p / 0.4)]
                     else:
                         q = (p - 0.4) / 0.6
-                        pts = [pts[0], pts[1], (hx + 22 + 48 * q, 875 - 65 * q)]
+                        pts = [pts[0], pts[1], (hx + 22 + 48 * q, 915 - 65 * q)]
                     d.line(pts, fill=(134, 239, 172, 240), width=12, joint="curve")
         else:
             lt = t - szene[2]
@@ -406,6 +501,8 @@ def render(auftrag, ausgabe, variante=None):
         seed = auftrag.get("musik_seed", zlib.crc32(json.dumps(auftrag, sort_keys=True).encode()) % 1000)
         spur.schreibe(w.name, musik_seed=seed, musik_gain=0.3, stil=auftrag.get("musik_stil", "professor"))
         r.fertig(w.name)
+    with open(ausgabe + ".nachweise.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(nachweise))
     if any(s is not None for s in stimmen):
         from shorts.engine import stimme
         with open(ausgabe + ".sprechtext.txt", "w", encoding="utf-8") as f:

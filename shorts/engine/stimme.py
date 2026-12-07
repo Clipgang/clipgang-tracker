@@ -20,6 +20,7 @@ import wave
 import numpy as np
 
 SR = 44100
+FESTE_STIMMEN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "stimmen")
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "cache")
 PIPER_BASIS = "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high/"
 _modelle = {}
@@ -46,9 +47,10 @@ STIMMEN = {
     "gehaltscheck": "A German man around thirty, curious and lively voice like the host of a popular "
                     "knowledge podcast, natural standard German, engaging rhythm.",
     # Rate MAL: Doktor Allwissend (Strichmännchen-Moderator, ab 07.12.2026)
-    "quizgang": "A German man in his sixties, a warm, witty and enthusiastic university professor who loves "
-                "quizzes. Friendly, slightly playful and expressive, clear standard German, natural lively pace, "
-                "never shouting.",
+    # Stimme C aus dem Vergleich vom 07.12.2026 (von Bre ausgewählt)
+    "quizgang": "A German professor around sixty with a warm, slightly raspy, deep voice, humorous and charismatic "
+                "like a famous quiz show host, strong melody in his speech, dramatic little pauses, gets excited "
+                "and proud when revealing an answer, natural standard German.",
     "quizgang_a": "An older German university professor in his sixties, very expressive and animated, wide pitch "
                   "variation, playful and theatrical, enthusiastic like a beloved TV science presenter, sometimes "
                   "dramatic, clear standard German.",
@@ -72,6 +74,7 @@ REF_TEXT = ("Hallo und herzlich willkommen! Heute schauen wir uns etwas an, das 
 REF_LEBHAFT = ("Na, da bist du ja! Wunderbar! Heute wird es richtig spannend. Ich verrate dir etwas, das kaum "
                "jemand weiß, und du wirst staunen. Aha, wusste ich es doch!")
 MODUS = {
+    "quizgang": {"ref": REF_LEBHAFT, "base": "1.7B"},
     "quizgang_a": {"direkt": True},
     "quizgang_b": {"ref": REF_LEBHAFT, "base": "1.7B"},
     "quizgang_c": {"ref": REF_LEBHAFT, "base": "1.7B"},
@@ -208,7 +211,8 @@ def _qwen(text, kanal):
     from qwen_tts import Qwen3TTSModel
     cfg = MODUS.get(kanal, {})
     instruct = STIMMEN.get(kanal, STIMMEN["standard"])
-    if "qwen_design" not in _modelle:
+    if "qwen_design" not in _modelle and (cfg.get("direkt") or not os.path.exists(
+            os.path.join(FESTE_STIMMEN, f"{kanal}.wav"))):
         _modelle["qwen_design"] = Qwen3TTSModel.from_pretrained(
             "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
     if cfg.get("direkt"):
@@ -221,10 +225,23 @@ def _qwen(text, kanal):
     ref_text = cfg.get("ref", REF_TEXT)
     base = "qwen_base_" + cfg.get("base", "0.6B")
     if key not in _modelle:
-        wavs, sr = _modelle["qwen_design"].generate_voice_design(text=ref_text, language="German", instruct=instruct)
-        ref_pfad = os.path.join(CACHE, f"referenz_{kanal}_qwen.wav")
-        os.makedirs(CACHE, exist_ok=True)
-        os.replace(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), ref_pfad)
+        # Feste Stimme: liegt eine Referenz im Repo, wird immer genau diese Stimme geklont.
+        fest = os.path.join(FESTE_STIMMEN, f"{kanal}.wav")
+        if os.path.exists(fest):
+            import soundfile as sf
+            ref, sr = sf.read(fest, dtype="float32")
+            wavs = [ref]
+            print(f"Stimme {kanal}: feste Referenz {fest}")
+        else:
+            wavs, sr = _modelle["qwen_design"].generate_voice_design(text=ref_text, language="German",
+                                                                     instruct=instruct)
+            ref_pfad = os.path.join(CACHE, f"referenz_{kanal}_qwen.wav")
+            os.makedirs(CACHE, exist_ok=True)
+            os.replace(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), ref_pfad)
+            os.makedirs(FESTE_STIMMEN, exist_ok=True)
+            import shutil
+            shutil.copy(ref_pfad, fest)   # ab jetzt immer genau diese Stimme (Workflow committet sie)
+            print(f"Stimme {kanal}: neu entworfen und festgelegt -> {fest}")
         if base not in _modelle:
             _modelle[base] = Qwen3TTSModel.from_pretrained(
                 f"Qwen/Qwen3-TTS-12Hz-{cfg.get('base', '0.6B')}-Base", device_map="cpu", dtype=torch.float32)

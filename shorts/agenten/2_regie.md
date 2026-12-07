@@ -21,7 +21,14 @@ Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
 
 ## Auftragsformate (genau so, wie die Renderer sie lesen)
 Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
-- quizgang (`5stufen`): hook, frage, 5 fragen mit visual {typ: kennzeichen|text}, antwort, zusatz; thema
+- quizgang = Kanal "Doktor Allwissend" (`5stufen`, Vorlage: shorts/auftraege/quizgang/014_deutschland.json):
+  hook, frage (Thema), sprechen.hook (kurz, OHNE Intro – das Intro "Ich bin Doktor Allwissend, und heute mache ich
+  dich auch allwissend!" setzt der Renderer immer automatisch davor), 5 fragen mit: frage (eigene Frage pro Stufe),
+  visual {typ: text|kennzeichen|bild (suche auf Englisch, ersatz)|kreis (werte [[Name, Prozent]] oder leer = "?")
+  |balken (werte [[Name, Zahl]], einheit)}, antwort, zusatz (kurz), fakt (Pflicht, max. 12 Wörter), optional
+  fakt_visual (Kreis- oder Balkendiagramm, das nach der Auflösung an der Tafel erscheint).
+  Pro Video mindestens 1 Stockbild und mindestens 1 Diagramm. Gern Statistik-Fragen ("Wie viel Prozent …?").
+  Videos sollen etwa 60 Sekunden lang sein: Fragen und Fakten kurz halten.
   ABWECHSLUNG (Bres Wunsch, Pflicht): Rate MAL darf nie langweilig werden.
   - Pro Woche mindestens 6 verschiedene Themenwelten (z. B. Erdkunde, Tiere, Essen, Marken und Logos als
     Beschreibung, Sprache und Redewendungen, Film und Serien ohne Bilder, Sport, Körper, Geschichte, Allgemeinwissen,
