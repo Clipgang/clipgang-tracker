@@ -8,13 +8,32 @@
   "norm": "§ 12 StVO",
   "punkte": [
     "Wer aussteigt, parkt. Egal wie kurz.",
-    "Auf dem Gehweg nur, wenn ein Schild es erlaubt (Zeichen 315).",
+    "Auf dem Gehweg nur, wenn ein Verkehrsschild es erlaubt.",
     "Kostet 55 €. Behinderst du Fußgänger: 70 € und 1 Punkt."
   ],
   "ende": "Welchen Alltagsfall soll ich als Nächstes checken?",
   "youtube": {
     "titel": "Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht",
     "beschreibung": "§ 12 Abs. 2 und 4 StVO, Bußgeldkatalog: Parken auf Geh- und Radwegen 55 €, mit Behinderung 70 € + 1 Punkt.\nAllgemeine Information, keine Rechtsberatung.\n\n#recht #stvo #parken #istdaslegal",
-    "tags": ["recht", "stvo", "parken", "bußgeld", "jura"]
-  }
+    "tags": [
+      "recht",
+      "stvo",
+      "parken",
+      "bußgeld",
+      "jura"
+    ]
+  },
+  "sprechen": {
+    "hook": "Nur kurz auf dem Gehweg parken, um schnell zum Bäcker zu gehen. Ist das erlaubt?",
+    "szene": "Bin in einer Minute zurück!",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib's in die Kommentare.",
+    "urteil": "Illegal!",
+    "punkte": [
+      "Laut Paragraf zwölf der Straßenverkehrsordnung gilt: Wer aussteigt, der parkt. Egal wie kurz.",
+      "Auf dem Gehweg parken darfst du nur, wenn ein Verkehrsschild es ausdrücklich erlaubt.",
+      "Sonst kostet dich das fünfundfünfzig Euro. Behinderst du dabei Fußgänger, sind es siebzig Euro und ein Punkt in Flensburg."
+    ],
+    "ende": "Welchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare."
+  },
+  "stimme": true
 }

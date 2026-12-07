@@ -13,6 +13,10 @@ Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
 - Formate rotieren: pro Kanal jedes Format höchstens 4× pro Woche, nie 2 gleiche am selben Tag.
 - Stimme: `"stimme"` im Auftrag nur setzen, wo sie hilft (Erklärungen, Rezepte, Berufe-Serien).
   Die freigegebene Stimm-Variante steht in `shorts/einstellungen.json` (Feld `stimme`). Quiz braucht keine.
+- Sprechtext: Jeder Auftrag mit Stimme bekommt ein Feld `"sprechen"` mit dem gesprochenen Text pro Szene
+  (Vorlage: `shorts/auftraege/jura/001_gehweg_baecker.json`). Dort Zahlen immer ausschreiben und grammatisch
+  richtig beugen ("in einer Minute", "ein Punkt", "fünfundfünfzig Euro"), nie Ziffern, nie Symbole:
+  "§ 12 StVO" wird "Paragraf zwölf der Straßenverkehrsordnung". Ganze, natürliche Sätze wie gesprochen.
 - Musik: `"musik_stil"` nur setzen, wenn ein Video eine bestimmte Stimmung braucht, sonst rotiert sie automatisch.
 
 ## Auftragsformate (genau so, wie die Renderer sie lesen)

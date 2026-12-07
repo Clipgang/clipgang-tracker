@@ -81,7 +81,14 @@ def render(a, ausgabe, variante=None):
                       "urteil": a["urteil"] + "!",
                       "ende": a.get("ende", "") + " Schreib's in die Kommentare."}.get(typ)
                      if typ != "punkt" else a["punkte"][idx])
-    stimmen = stimme.fuer_szenen(texte, variante or a.get("stimme", "keine"), "jura")
+    # Eigener Sprechtext hat Vorrang: Zahlen ausgeschrieben, § als "Paragraf", ganze Sätze
+    sp = a.get("sprechen", {})
+    for i, (typ, _, idx) in enumerate(plan):
+        if typ == "punkt" and sp.get("punkte"):
+            texte[i] = sp["punkte"][idx]
+        elif typ in sp and isinstance(sp[typ], str):
+            texte[i] = sp[typ]
+    stimmen = stimme.fuer_szenen(texte, variante or a.get("stimme", "keine"), a.get("stimm_design", "jura"))
     plan = [(typ, max(dd, len(st) / audio.SR + 0.55) if st is not None else dd, idx)
             for (typ, dd, idx), st in zip(plan, stimmen)]
     dauer = sum(p[1] for p in plan)

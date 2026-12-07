@@ -11,7 +11,8 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
    oder überdeckt, Bilder passen zum Thema (kein falsches Foto), Safe Zone eingehalten.
 3. **Ton**: Lautheit -16 bis -13 LUFS (`ffmpeg -af ebur128`), Stimme verständlich: Whisper-Vergleich
    wie in `shorts/vorschau.py` (Verständlichkeit unter 85 % = Stimme neu erzeugen oder Szene ohne Stimme).
-4. **Regeln**: kein fremdes Material, Bildnachweise in der Beschreibung (`*.nachweise.txt`),
+4. **Sprechtext**: im Feld `"sprechen"` keine Ziffern, kein §, keine Abkürzungen. Sonst korrigieren und neu rendern.
+5. **Regeln**: kein fremdes Material, Bildnachweise in der Beschreibung (`*.nachweise.txt`),
    kein Template-Gefühl (gleiche Formate nicht am selben Tag), Titel max. 70 Zeichen.
 
 ## Ausgabe

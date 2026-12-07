@@ -33,6 +33,13 @@ STIMMEN = {
                  "direct and confident, natural standard German, slightly upbeat.",
     "jura": "A young German woman, calm, confident and likeable voice with a slightly playful undertone, "
             "speaks clearly like a law student explaining something to friends, natural standard German.",
+    "jura_a": "A German woman in her late twenties with a warm, clear and natural voice, like a friendly radio "
+              "presenter. Relaxed conversational pace, precise articulation, standard German without accent, "
+              "no theatrical acting.",
+    "jura_b": "A German man around thirty with a calm, friendly and trustworthy voice, like a popular explainer "
+              "podcast host. Natural conversational rhythm, clear standard German without accent.",
+    "jura_c": "A young German woman in her early twenties, bright, lively and natural voice, speaks like she is "
+              "telling a friend something surprising, casual standard German, not exaggerated.",
     "gehaltscheck": "A German man around thirty, curious and lively voice like the host of a popular "
                     "knowledge podcast, natural standard German, engaging rhythm.",
     "standard": "A young German speaker with a natural, friendly and clear voice, standard German.",
