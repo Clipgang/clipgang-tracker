@@ -29,8 +29,10 @@ STIMMEN = {
     "kochen": "A young German woman in her mid-twenties. Warm, friendly, relaxed voice, casual and "
               "conversational like talking to a good friend in the kitchen. Natural standard German, "
               "lively but not rushed.",
-    "gymfakten": "A German man in his late twenties, energetic and motivating fitness coach voice, clear, "
-                 "direct and confident, natural standard German, slightly upbeat.",
+    # Gym: ruhiger als die erste Version (07.12.2026: "etwas überdreht, gefühlt schreit er")
+    "gymfakten": "A German man in his late twenties with a calm, grounded and friendly voice, like an experienced "
+                 "personal trainer explaining something one-on-one. Relaxed moderate pace, warm and confident, "
+                 "soft-spoken, never shouting or hyped, natural standard German without accent.",
     # Jura: Stimme B aus dem Vergleich vom 07.12.2026 (von Bre ausgewählt)
     "jura": "A German man around thirty with a calm, friendly and trustworthy voice, like a popular explainer "
             "podcast host. Natural conversational rhythm, clear standard German without accent.",
