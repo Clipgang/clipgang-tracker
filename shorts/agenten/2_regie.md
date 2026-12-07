@@ -33,6 +33,10 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
     schaetzen mit Balken, entweder_oder, umriss eines Landes) und unter "Für den Bau" beschreiben.
   - Schwierigkeit steigt in jedem Quiz von leicht nach schwer, die letzte Frage soll überraschen.
   - Hooks variieren: nicht zweimal am Tag dasselbe Hook-Muster.
+  LERNEFFEKT (Bres Wunsch): Jede Frage bekommt ein Feld `"fakt"`: ein überraschender, belegbarer Satz zur
+  Antwort (höchstens 15 Wörter, ausformuliert, keine Ziffern), den Doktor Allwissend nach der Auflösung sagt.
+  Beispiel KN: "Konstanz liegt direkt am Bodensee und grenzt an die Schweiz." Quelle pro Fakt in regie.md notieren.
+  Kein Fakt, wenn er nicht sicher stimmt.
 - gehaltscheck: szenen [hook, zahl, balken, text, ende] mit Werten und `quelle`
 - gymfakten (`mythos_fakt`): behauptung, urteil (Mythos|Fakt), punkte (2–4), studie {quelle, aussage}, ende
 - jura (`ist_das_legal`): szene_typ, frage, szene_text, urteil (Legal|Illegal|Kommt drauf an), norm, punkte, ende

@@ -27,3 +27,4 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
 
 ## Abwechslung bei Rate MAL
 Prüfe die Abwechslungsregeln aus 2_regie.md (Themenwelten, keine Wiederholung aus den letzten 4 Wochen, neues Format pro Woche). Zu ähnliche Quizze nicht freigeben, sondern durch ein anderes Thema ersetzen.
+Jeder `fakt` bei Rate MAL wird gegen eine Quelle geprüft. Falsch oder unsicher: Fakt löschen (das Video läuft dann mit Standard-Auflösung).

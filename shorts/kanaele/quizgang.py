@@ -32,6 +32,7 @@ ANSAGE = ["Stufe eins, ganz leicht. {frage}", "Stufe zwei, mittel.", "Stufe drei
 AUFLOESUNG = ["Richtig ist {a}.", "Die Lösung: {a}!", "Gesucht war {a}.",
               "Die Antwort lautet {a}. Respekt, wenn du das wusstest!",
               "{a}! Wer das wusste, ist jetzt offiziell allwissend."]
+AUFLOESUNG_FAKT = ["Richtig ist {a}.", "Die Lösung: {a}!", "Gesucht war {a}.", "Die Antwort lautet {a}.", "{a}!"]
 INTRO = "Ich bin Doktor Allwissend, und heute mache ich dich auch allwissend!"
 HOOK_STANDARD = "Fünf Fragen, von leicht bis unmöglich. Schaffst du alle?"
 ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
@@ -52,8 +53,10 @@ def sprechtexte(auftrag):
     sp = auftrag.get("sprechen", {})
     fr = auftrag["fragen"][:5]
     ansagen = sp.get("ansagen") or [ANSAGE[i].format(frage=auftrag["frage"]) for i in range(len(fr))]
-    loes = sp.get("antworten") or [AUFLOESUNG[i].format(a=_sprech_antwort(q["antwort"]))
-                                   for i, q in enumerate(fr)]
+    # Mit "fakt" lernt man etwas dazu: kurze Auflösung + ein Satz Wissen statt Lob
+    loes = sp.get("antworten") or [
+        (AUFLOESUNG_FAKT[i].format(a=_sprech_antwort(q["antwort"])) + " " + q["fakt"]) if q.get("fakt")
+        else AUFLOESUNG[i].format(a=_sprech_antwort(q["antwort"])) for i, q in enumerate(fr)]
     loes = [x[:1].upper() + x[1:] for x in loes]
     return {"hook": INTRO + " " + sp.get("hook", HOOK_STANDARD), "ansagen": ansagen, "antworten": loes,
             "ende": sp.get("ende", ENDE_STANDARD)}
