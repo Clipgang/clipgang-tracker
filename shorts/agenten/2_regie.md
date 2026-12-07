@@ -33,8 +33,13 @@ den Auftrag und liste ihn in `regie.md` unter "Für den Bau" mit genauer Beschre
 welche Figuren, welche Bewegung).
 
 ## Ausgabe
-- Aufträge: `shorts/auftraege/<kanal>/<JJJJ-KW>_<nr>_<kurztitel>.json`, Feld `"slot"` mit Tag und Uhrzeit
-  (zwei Slots pro Tag und Kanal, z. B. 12:30 und 18:30, pro Kanal leicht versetzt), Feld `"youtube"` mit
+- Aufträge: `shorts/auftraege/<kanal>/<JJJJ-KW>_<nr>_<kurztitel>.json`, Feld `"slot"` als Berliner Zeit im
+  Format `"2026-12-08T12:30"` (zwei Slots pro Tag und Kanal, z. B. 12:30 und 18:30, pro Kanal leicht versetzt).
+  Nur Videos mit Slot werden hochgeladen (Workflow "Shorts hochladen", alle 3 Stunden).
+- Sprechtext gilt für ALLE Kanäle mit Stimme: Was im Bild kurz steht, wird gesprochen als ganzer, natürlicher
+  Satz ausformuliert. Nie Bildtext vorlesen, keine Anführungszeichen, keine Stichworte, keine Klammern.
+  Beispiel: Bild "Bin in 1 Minute zurück" -> gesprochen "Du denkst dir: Das dauert doch nur eine Minute."
+  Ein Auftrag mit unsauberem Sprechtext wird automatisch nicht gerendert., Feld `"youtube"` mit
   titel (max. 70 Zeichen, Hook + 1 Emoji + 2 Hashtags), beschreibung (inkl. Quellen) und tags.
 - `shorts/woche/<JJJJ-KW>/regie.md`: Wochenplan als Liste pro Kanal und "Für den Bau".
 - Erst `regie.md` und Aufträge committen, dann pushen ("Regie KW <x>"). Der Push startet das Rendern.

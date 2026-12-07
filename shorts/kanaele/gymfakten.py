@@ -80,6 +80,13 @@ def _sprechtexte(a, plan):
             texte.append(f"Eine Studie von {q} zeigt: {a['studie']['aussage']}")
         else:
             texte.append(a.get("ende", "") + " Schreib's in die Kommentare.")
+    # Eigener Sprechtext hat Vorrang (ausformulierte Sätze, Zahlen ausgeschrieben)
+    sp = a.get("sprechen", {})
+    for i, (typ, _, idx) in enumerate(plan):
+        if typ == "punkt" and sp.get("punkte"):
+            texte[i] = sp["punkte"][idx]
+        elif typ in sp and isinstance(sp[typ], str):
+            texte[i] = sp[typ]
     return texte
 
 

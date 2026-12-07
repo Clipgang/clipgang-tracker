@@ -31,8 +31,9 @@ STIMMEN = {
               "lively but not rushed.",
     "gymfakten": "A German man in his late twenties, energetic and motivating fitness coach voice, clear, "
                  "direct and confident, natural standard German, slightly upbeat.",
-    "jura": "A young German woman, calm, confident and likeable voice with a slightly playful undertone, "
-            "speaks clearly like a law student explaining something to friends, natural standard German.",
+    # Jura: Stimme B aus dem Vergleich vom 07.12.2026 (von Bre ausgewählt)
+    "jura": "A German man around thirty with a calm, friendly and trustworthy voice, like a popular explainer "
+            "podcast host. Natural conversational rhythm, clear standard German without accent.",
     "jura_a": "A German woman in her late twenties with a warm, clear and natural voice, like a friendly radio "
               "presenter. Relaxed conversational pace, precise articulation, standard German without accent, "
               "no theatrical acting.",
@@ -60,7 +61,8 @@ def sprechbar(text, variante="qwen"):
     t = re.sub(r"(\d+),(\d{2}) ?€", _betrag, t)
     ersetzen = [("€", " Euro"), ("§§", "Paragrafen"), ("§", "Paragraf "), ("&", " und "), ("=", " gleich "),
                 ("%", " Prozent"), ("Abs.", "Absatz"), ("StVO", "Straßenverkehrsordnung"), ("z. B.", "zum Beispiel"),
-                ("\"", ""), ("...", "."), ("…", ".")]
+                ("\"", ""), ("„", ""), ("“", ""), ("”", ""), ("‚", ""), ("‘", ""), ("»", ""), ("«", ""),
+                ("...", "."), ("…", "."), (" - ", ", "), (" – ", ", ")]
     for a, b in ersetzen:
         t = t.replace(a, b)
     # Aussprache-Hilfen für Wörter, die TTS-Modelle falsch lesen (Agent 4 ergänzt die Liste)
@@ -235,3 +237,16 @@ def fuer_szenen(texte, variante, kanal):
                 print(f"Piper auch fehlgeschlagen ({e2}), Szene ohne Stimme")
                 out.append(None)
     return out
+
+
+def sprechtext_pruefen(text):
+    """Findet Stellen, an denen ein Sprecher stolpern würde. Leere Liste = sauber."""
+    probleme = []
+    if re.search(r"\d", text):
+        probleme.append("Ziffern (Zahlen ausschreiben)")
+    for zeichen in ("§", "€", "%", "=", "&", "\"", "„", "“", "/", "(", ")", "#"):
+        if zeichen in text:
+            probleme.append(f"Zeichen {zeichen}")
+    if re.search(r"\b(z\.B|bzw|ca|usw|Abs|Nr|StVO|BGB|StGB)\b", text):
+        probleme.append("Abkürzung")
+    return probleme

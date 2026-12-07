@@ -16,6 +16,25 @@
   "youtube": {
     "titel": "Muskelkater = gutes Training? 💪 Mythos oder Fakt #gym",
     "beschreibung": "Quelle: Schoenfeld & Contreras (2013), Strength and Conditioning Journal. Welchen Mythos soll ich als Nächstes checken?\n\n#gym #fitness #muskelaufbau #training",
-    "tags": ["gym", "fitness", "muskelkater", "muskelaufbau", "training"]
+    "tags": [
+      "gym",
+      "fitness",
+      "muskelkater",
+      "muskelaufbau",
+      "training"
+    ]
+  },
+  "stimme": true,
+  "sprechen": {
+    "hook": "Starker Muskelkater heißt, dass dein Training richtig gut war. Stimmt das?",
+    "abstimmung": "Was denkst du: Mythos oder Fakt?",
+    "stempel": "Das ist ein Mythos!",
+    "punkte": [
+      "Muskelkater entsteht vor allem dann, wenn dein Körper eine Belastung nicht gewohnt ist.",
+      "Machst du die Übungen ein paar Wochen lang, spürst du ihn kaum noch. Deine Muskeln wachsen aber trotzdem weiter.",
+      "Viel besser ist diese Frage: Schaffst du mehr Gewicht oder mehr Wiederholungen als letzte Woche?"
+    ],
+    "studie": "Das zeigt auch eine Übersichtsarbeit von Schoenfeld und Contreras aus dem Jahr zweitausenddreizehn: Muskelkater ist kein verlässliches Zeichen für Muskelwachstum.",
+    "ende": "Welchen Gym-Mythos soll ich als Nächstes checken? Schreib es in die Kommentare."
   }
 }

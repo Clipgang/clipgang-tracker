@@ -78,7 +78,7 @@ def render(a, ausgabe, variante=None):
     for typ, _, idx in plan:
         texte.append({"hook": a["frage"], "szene": a.get("szene_text", ""),
                       "abstimmung": "Legal oder illegal? Schreib's in die Kommentare.",
-                      "urteil": a["urteil"] + "!",
+                      "urteil": f"Die Antwort: {a['urteil'].lower()}!",
                       "ende": a.get("ende", "") + " Schreib's in die Kommentare."}.get(typ)
                      if typ != "punkt" else a["punkte"][idx])
     # Eigener Sprechtext hat Vorrang: Zahlen ausgeschrieben, § als "Paragraf", ganze Sätze

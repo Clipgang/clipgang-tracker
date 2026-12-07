@@ -17,6 +17,23 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 ZIEL = os.path.join(HIER, "fertig")
 
 
+def sprechtext_probleme(auftrag):
+    """Mit Stimme nur rendern, wenn es einen sauberen, ausformulierten Sprechtext gibt."""
+    from shorts.engine.stimme import sprechtext_pruefen
+    if auftrag["kanal"] == "kochen":
+        texte = [s.get("sprechen", "") for s in auftrag["szenen"]]
+    else:
+        sp = auftrag.get("sprechen")
+        if not sp:
+            return ["Feld 'sprechen' fehlt"]
+        texte = [v for v in sp.values() if isinstance(v, str)] + list(sp.get("punkte", []))
+    out = []
+    for t in texte:
+        for p in sprechtext_pruefen(t):
+            out.append(f"{p}: '{t[:40]}...'")
+    return out
+
+
 def main():
     kanal_filter = os.environ.get("KANAL")
     einstellungen = json.load(open(os.path.join(HIER, "einstellungen.json")))
@@ -35,6 +52,12 @@ def main():
             stimme = auftrag.get("stimme", True if kanal == "kochen" else None)
             variante = einstellungen["stimme"] if stimme is True else (stimme or "keine")
             name = f"{kanal}_{os.path.splitext(os.path.basename(pfad))[0]}.mp4"
+            if variante != "keine":
+                probleme = sprechtext_probleme(auftrag)
+                if probleme:
+                    fehler += 1
+                    print(f"NICHT GERENDERT {key}: Sprechtext unsauber -> {probleme}")
+                    continue
             try:
                 modul = importlib.import_module(f"shorts.kanaele.{auftrag['kanal']}")
                 modul.render(auftrag, os.path.join(ZIEL, name), variante)

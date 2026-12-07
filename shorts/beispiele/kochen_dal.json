@@ -8,7 +8,7 @@
       "bild": "lentil soup",
       "titel": "Linsen-Dal für 67 Cent",
       "sticker": "0,67 € pro Portion",
-      "sprechen": "Satt werden für siebenundsechzig Cent pro Portion? Das geht. Ich zeig dir, wie."
+      "sprechen": "Richtig satt werden für siebenundsechzig Cent pro Portion? Das geht, und ich zeig dir wie."
     },
     {
       "typ": "zutaten",
@@ -36,28 +36,28 @@
           "preis": 0.2
         }
       ],
-      "sprechen": "Du brauchst rote Linsen, eine Dose Kokosmilch, gehackte Tomaten, eine Zwiebel, etwas Knoblauch und Currypulver."
+      "sprechen": "Du brauchst rote Linsen, eine Dose Kokosmilch, eine Dose gehackte Tomaten, eine Zwiebel, ein bisschen Knoblauch und Currypulver."
     },
     {
       "typ": "schritt",
       "nr": 1,
       "bild": "chopped onion",
       "titel": "Anbraten",
-      "sprechen": "Zwiebel und Knoblauch klein schneiden und kurz anbraten. Dann das Curry dazu."
+      "sprechen": "Schneide Zwiebel und Knoblauch klein und brate beides kurz an. Dann kommt das Curry dazu."
     },
     {
       "typ": "schritt",
       "nr": 2,
       "bild": "lentil soup pot",
       "titel": "Köcheln",
-      "sprechen": "Linsen, Tomaten und Kokosmilch rein, mit etwas Wasser auffüllen und fünfzehn Minuten köcheln lassen."
+      "sprechen": "Jetzt Linsen, Tomaten und Kokosmilch in den Topf, etwas Wasser dazu, und alles fünfzehn Minuten köcheln lassen."
     },
     {
       "typ": "schritt",
       "nr": 3,
       "bild": "lentil soup",
       "titel": "Abschmecken",
-      "sprechen": "Mit Salz abschmecken. Fertig ist ein cremiges Dal, das richtig satt macht."
+      "sprechen": "Zum Schluss mit Salz abschmecken. Fertig ist ein cremiges Dal, das richtig satt macht."
     },
     {
       "typ": "summe",
@@ -65,13 +65,13 @@
       "gesamt": 2.68,
       "pro_portion": 0.67,
       "hinweis": "Preise Aldi Süd, Linsen im Angebot, Gewürze anteilig",
-      "sprechen": "Alles zusammen kostet zwei Euro achtundsechzig. Das sind siebenundsechzig Cent pro Portion."
+      "sprechen": "Alles zusammen kostet zwei Euro achtundsechzig. Das sind nur siebenundsechzig Cent pro Portion."
     },
     {
       "typ": "ende",
       "bild": "lentil soup",
       "text": "Was soll ich als Nächstes für unter 2 € kochen?",
-      "sprechen": "Was soll ich als Nächstes für unter zwei Euro kochen? Schreib's in die Kommentare."
+      "sprechen": "Was soll ich als Nächstes für unter zwei Euro kochen? Schreib es mir in die Kommentare."
     }
   ]
 }

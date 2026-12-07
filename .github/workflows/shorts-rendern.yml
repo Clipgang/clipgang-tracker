@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: shorts-rendern
+  group: shorts-lager
   cancel-in-progress: false
 
 jobs:
@@ -60,6 +60,21 @@ jobs:
           path: shorts/fertig/
           if-no-files-found: ignore
           retention-days: 30
+      - name: Videos ins Lager legen (Branch shorts-lager-<kanal>)
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          K: ${{ matrix.kanal }}
+        run: |
+          ls shorts/fertig/*.mp4 >/dev/null 2>&1 || exit 0
+          URL="https://x-access-token:${TOKEN}@github.com/${{ github.repository }}"
+          mkdir -p /tmp/lager
+          git clone -q --depth 1 --branch "shorts-lager-$K" "$URL" /tmp/alt 2>/dev/null && cp /tmp/alt/*.mp4 /tmp/lager/ 2>/dev/null || true
+          cp shorts/fertig/*.mp4 /tmp/lager/
+          cp shorts/fertig/*.txt /tmp/lager/ 2>/dev/null || true
+          cd /tmp/lager && git init -q && git checkout -q -b "shorts-lager-$K"
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "Lager $K $(date -u +%F_%H%M)"
+          git push -f -q "$URL" "shorts-lager-$K"
       - name: Liste der gerenderten Aufträge speichern
         run: |
           git config user.name "shorts-bot"

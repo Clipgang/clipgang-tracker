@@ -24,16 +24,16 @@
     ]
   },
   "sprechen": {
-    "hook": "Nur kurz auf dem Gehweg parken, um schnell zum Bäcker zu gehen. Ist das erlaubt?",
-    "szene": "Bin in einer Minute zurück!",
-    "abstimmung": "Was meinst du: legal oder illegal? Schreib's in die Kommentare.",
-    "urteil": "Illegal!",
+    "hook": "Du willst nur schnell Brötchen holen und stellst dein Auto dafür kurz auf den Gehweg. Ist das erlaubt?",
+    "szene": "Du denkst dir: Das dauert doch nur eine Minute.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist illegal!",
     "punkte": [
-      "Laut Paragraf zwölf der Straßenverkehrsordnung gilt: Wer aussteigt, der parkt. Egal wie kurz.",
-      "Auf dem Gehweg parken darfst du nur, wenn ein Verkehrsschild es ausdrücklich erlaubt.",
+      "Laut Paragraf zwölf der Straßenverkehrsordnung parkst du, sobald du aussteigst. Egal wie kurz.",
+      "Auf dem Gehweg parken darfst du nur, wenn ein Verkehrsschild das ausdrücklich erlaubt.",
       "Sonst kostet dich das fünfundfünfzig Euro. Behinderst du dabei Fußgänger, sind es siebzig Euro und ein Punkt in Flensburg."
     ],
-    "ende": "Welchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare."
+    "ende": "Welchen Alltagsfall soll ich als Nächstes checken? Schreib es in die Kommentare."
   },
   "stimme": true
 }

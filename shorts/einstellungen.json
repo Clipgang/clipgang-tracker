@@ -1,4 +1,32 @@
 {
   "stimme": "qwen",
-  "hinweis": "Freigegebene Stimme: Qwen3-TTS (Apache 2.0), pro Kanal eigene entworfene Stimme (engine/stimme.py -> STIMMEN). Stimmtest 07.12.2026: Verständlichkeit 97 % (Gym, Jura), 84 % (Kochen). Rückfallebene: piper."
+  "hinweis": "Freigegebene Stimme: Qwen3-TTS (Apache 2.0), pro Kanal eigene entworfene Stimme (engine/stimme.py -> STIMMEN). Stimmtest 07.12.2026: Verständlichkeit 97 % (Gym, Jura), 84 % (Kochen). Rückfallebene: piper.",
+  "upload": {
+    "quizgang": {
+      "kanalname": "Quizgang",
+      "projekt": "S1",
+      "max_pro_tag": 2
+    },
+    "gehaltscheck": {
+      "kanalname": "Gehaltscheck",
+      "projekt": "S1",
+      "max_pro_tag": 2
+    },
+    "gymfakten": {
+      "kanalname": "Gym Fakten",
+      "projekt": "S1",
+      "max_pro_tag": 2
+    },
+    "jura": {
+      "kanalname": "Ist das legal",
+      "projekt": "S2",
+      "max_pro_tag": 2
+    },
+    "kochen": {
+      "kanalname": "2-Euro-Küche",
+      "projekt": "S2",
+      "max_pro_tag": 2
+    }
+  },
+  "upload_hinweis": "kanalname = Teil des echten YouTube-Kanalnamens (Sicherung gegen falschen Kanal). S1/S2 = Google-Cloud-Projekt (je ca. 6 Uploads pro Tag)."
 }

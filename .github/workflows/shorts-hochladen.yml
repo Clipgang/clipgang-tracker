@@ -1,0 +1,76 @@
+name: Shorts hochladen
+
+# Lädt alle 3 Stunden die Videos hoch, deren Slot in den nächsten 26 Stunden liegt (geplant mit publishAt).
+# Kanäle ohne Zugangsdaten werden übersprungen. Hochgeladene Videos fliegen danach aus dem Lager.
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-lager
+  cancel-in-progress: false
+
+jobs:
+  hochladen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        kanal: [quizgang, gehaltscheck, gymfakten, jura, kochen]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Lager holen
+        id: lager
+        run: |
+          git clone -q --depth 1 --branch "shorts-lager-${{ matrix.kanal }}" \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" lager \
+            && echo "da=1" >> "$GITHUB_OUTPUT" || echo "Noch keine Videos für ${{ matrix.kanal }}"
+      - name: Hochladen
+        if: steps.lager.outputs.da == '1'
+        env:
+          KANAL: ${{ matrix.kanal }}
+          LAGER: lager
+          YT_SHORTS_CLIENT_ID: ${{ secrets.YT_SHORTS_CLIENT_ID }}
+          YT_SHORTS_CLIENT_SECRET: ${{ secrets.YT_SHORTS_CLIENT_SECRET }}
+          YT_SHORTS2_CLIENT_ID: ${{ secrets.YT_SHORTS2_CLIENT_ID }}
+          YT_SHORTS2_CLIENT_SECRET: ${{ secrets.YT_SHORTS2_CLIENT_SECRET }}
+          YT_REFRESH_QUIZGANG: ${{ secrets.YT_REFRESH_QUIZGANG }}
+          YT_REFRESH_GEHALTSCHECK: ${{ secrets.YT_REFRESH_GEHALTSCHECK }}
+          YT_REFRESH_GYMFAKTEN: ${{ secrets.YT_REFRESH_GYMFAKTEN }}
+          YT_REFRESH_JURA: ${{ secrets.YT_REFRESH_JURA }}
+          YT_REFRESH_KOCHEN: ${{ secrets.YT_REFRESH_KOCHEN }}
+        run: python -m shorts.hochladen
+      - name: Protokoll speichern und Lager aufräumen
+        if: steps.lager.outputs.da == '1'
+        env:
+          K: ${{ matrix.kanal }}
+          URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
+        run: |
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          if [ -n "$(git status --porcelain shorts/hochgeladen)" ]; then
+            git add shorts/hochgeladen && git commit -q -m "Shorts: $K hochgeladen"
+            for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i * 5)); done
+            python - <<'PY'
+          import json, os
+          k = os.environ["K"]
+          g = json.load(open(f"shorts/gerendert/{k}.json"))
+          h = json.load(open(f"shorts/hochgeladen/{k}.json"))
+          for key in h:
+              for f in (g.get(key, ""), g.get(key, "") + ".nachweise.txt", g.get(key, "") + ".sprechtext.txt"):
+                  if f and os.path.exists(f"lager/{f}"):
+                      os.remove(f"lager/{f}")
+          PY
+            cd lager && rm -rf .git && git init -q && git checkout -q -b "shorts-lager-$K"
+            git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+            git add -A && git commit -q -m "Lager $K aufgeräumt" && git push -f -q "$URL" "shorts-lager-$K"
+          fi
