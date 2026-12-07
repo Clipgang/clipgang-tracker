@@ -1,7 +1,7 @@
-"""Rate MAL: Professor Alleswisser stellt 5 Fragen (leicht bis unmöglich) an der Tafel.
+"""Rate MAL: Doktor Allwissend stellt 5 Fragen (leicht bis unmöglich) an der Tafel.
 
 Look: Klassenzimmer, grüne Kreidetafel, handgezeichneter Strichmännchen-Professor mit Doktorhut,
-Fliege und Schild "ALLESWISSER". Er spricht (Qwen-Stimme), sein Text steht zusätzlich in einer
+Fliege und Schild "DR. ALLWISSEND". Jedes Video beginnt mit seinem Spruch (INTRO). Er spricht (Qwen-Stimme), sein Text steht zusätzlich in einer
 Sprechblase (viele schauen ohne Ton). Erkennungs-Jingle, Kreide- und Marimba-Sounds.
 
 Ablauf pro Stufe: Ansage (Professor zeigt auf die Tafel) -> 3-Sekunden-Countdown (er überlegt,
@@ -31,7 +31,8 @@ ANSAGE = ["Stufe eins, ganz leicht. {frage}", "Stufe zwei, mittel.", "Stufe drei
           "Stufe vier, nur für Experten.", "Und jetzt Stufe fünf, fast unmöglich!"]
 AUFLOESUNG = ["Richtig ist {a}.", "Die Lösung: {a}!", "Gesucht war {a}.",
               "Die Antwort lautet {a}. Respekt, wenn du das wusstest!",
-              "{a}! Wer das wusste, ist ein echter Alleswisser."]
+              "{a}! Wer das wusste, ist jetzt offiziell allwissend."]
+INTRO = "Ich bin Doktor Allwissend, und heute mache ich dich auch allwissend!"
 HOOK_STANDARD = "Fünf Fragen, von leicht bis unmöglich. Schaffst du alle?"
 ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
 
@@ -54,7 +55,7 @@ def sprechtexte(auftrag):
     loes = sp.get("antworten") or [AUFLOESUNG[i].format(a=_sprech_antwort(q["antwort"]))
                                    for i, q in enumerate(fr)]
     loes = [x[:1].upper() + x[1:] for x in loes]
-    return {"hook": sp.get("hook", HOOK_STANDARD), "ansagen": ansagen, "antworten": loes,
+    return {"hook": INTRO + " " + sp.get("hook", HOOK_STANDARD), "ansagen": ansagen, "antworten": loes,
             "ende": sp.get("ende", ENDE_STANDARD)}
 
 

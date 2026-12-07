@@ -1,4 +1,4 @@
-"""Professor Alleswisser: handgezeichnete Strichmännchen-Figur für Rate MAL.
+"""Doktor Allwissend: handgezeichnete Strichmännchen-Figur für Rate MAL.
 
 Die Linien "zittern" leicht (alle 3 Frames neu), wie bei gezeichneten Animationen.
 Posen: reden, zeigen, denken, jubel. Der Mund folgt der Lautstärke der Stimme.
@@ -58,18 +58,18 @@ class Stift:
 
 def _schild_bild():
     if not hasattr(_schild_bild, "img"):
-        img = Image.new("RGBA", (300, 92), (0, 0, 0, 0))
+        img = Image.new("RGBA", (340, 92), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
-        d.rounded_rectangle((4, 4, 296, 88), radius=12, fill=SCHILD, outline=STRICH, width=6)
-        f = font("marker", 38)
-        t = "ALLESWISSER"
-        d.text((150 - d.textlength(t, font=f) / 2, 20), t, font=f, fill=STRICH)
+        d.rounded_rectangle((4, 4, 336, 88), radius=12, fill=SCHILD, outline=STRICH, width=6)
+        f = font("marker", 34)
+        t = "DR. ALLWISSEND"
+        d.text((170 - d.textlength(t, font=f) / 2, 22), t, font=f, fill=STRICH)
         _schild_bild.img = img
     return _schild_bild.img
 
 
 def professor(img, cx, fuss, s, t, pose="reden", mund=0.0, frame=0, zeiger_ziel=None):
-    """Zeichnet Professor Alleswisser auf img (RGB). mund 0..1 = wie weit der Mund offen ist."""
+    """Zeichnet Doktor Allwissend auf img (RGB). mund 0..1 = wie weit der Mund offen ist."""
     d = ImageDraw.Draw(img, "RGBA")
     st = Stift(d, cx, fuss, s, seed=frame // 3)
     hop = 0
@@ -165,7 +165,7 @@ def professor(img, cx, fuss, s, t, pose="reden", mund=0.0, frame=0, zeiger_ziel=
     st.flaeche([(fx, fy), (fx - 26, fy - 14), (fx - 26, fy + 14)], FLIEGE, breite=4)
     st.flaeche([(fx, fy), (fx + 26, fy - 14), (fx + 26, fy + 14)], FLIEGE, breite=4)
 
-    # Schild "ALLESWISSER" an einer Schnur um den Hals
+    # Schild "DR. ALLWISSEND" an einer Schnur um den Hals
     sch = _schild_bild()
     sw, sh = int(sch.width * s * 0.82), int(sch.height * s * 0.82)
     neig = math.sin(t * 1.7) * 2.5
