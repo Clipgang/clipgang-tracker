@@ -43,7 +43,7 @@ def verstaendlichkeit(video, skript):
 def main():
     os.makedirs("vorschau", exist_ok=True)
     log = [f"Stimme: {VARIANTE}"]
-    for pfad in sorted(glob.glob("shorts/test/*.json")):
+    for pfad in sorted(glob.glob(os.environ.get("TESTS", "shorts/test/*.json"))):
         a = json.load(open(pfad, encoding="utf-8"))
         modul = importlib.import_module(f"shorts.kanaele.{a['kanal']}")
         ziel = f"vorschau/{os.path.splitext(os.path.basename(pfad))[0]}_{VARIANTE}.mp4"

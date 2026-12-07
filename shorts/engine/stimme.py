@@ -49,6 +49,15 @@ STIMMEN = {
     "quizgang": "A German man in his sixties, a warm, witty and enthusiastic university professor who loves "
                 "quizzes. Friendly, slightly playful and expressive, clear standard German, natural lively pace, "
                 "never shouting.",
+    "quizgang_a": "An older German university professor in his sixties, very expressive and animated, wide pitch "
+                  "variation, playful and theatrical, enthusiastic like a beloved TV science presenter, sometimes "
+                  "dramatic, clear standard German.",
+    "quizgang_b": "An older German university professor in his sixties, very expressive and animated, wide pitch "
+                  "variation, playful and theatrical, enthusiastic like a beloved TV science presenter, sometimes "
+                  "dramatic, clear standard German.",
+    "quizgang_c": "A German professor around sixty with a warm, slightly raspy, deep voice, humorous and charismatic "
+                  "like a famous quiz show host, strong melody in his speech, dramatic little pauses, gets excited "
+                  "and proud when revealing an answer, natural standard German.",
     "standard": "A young German speaker with a natural, friendly and clear voice, standard German.",
 }
 AUSSPRACHE = {"Currypulver": "Körrypulver", "Curry": "Körry", "Dal": "Daal", "Schoenfeld": "Schönfeld",
@@ -56,6 +65,17 @@ AUSSPRACHE = {"Currypulver": "Körrypulver", "Curry": "Körry", "Dal": "Daal", "
 IMMER = {"Zeichen 315": "Zeichen dreihundertfünfzehn", "pro Portion": "pro Por-tion"}
 REF_TEXT = ("Hallo und herzlich willkommen! Heute schauen wir uns etwas an, das wirklich jeder kennt, "
             "und ich erkläre dir in wenigen Sekunden, worauf es ankommt.")
+
+
+# Wie eine Stimme erzeugt wird: "direkt" = VoiceDesign spricht jeden Satz selbst (lebendiger),
+# sonst wird die entworfene Stimme geklont ("ref" = Referenztext, "base" = Modellgröße).
+REF_LEBHAFT = ("Na, da bist du ja! Wunderbar! Heute wird es richtig spannend. Ich verrate dir etwas, das kaum "
+               "jemand weiß, und du wirst staunen. Aha, wusste ich es doch!")
+MODUS = {
+    "quizgang_a": {"direkt": True},
+    "quizgang_b": {"ref": REF_LEBHAFT, "base": "1.7B"},
+    "quizgang_c": {"ref": REF_LEBHAFT, "base": "1.7B"},
+}
 
 
 def sprechbar(text, variante="qwen"):
@@ -186,24 +206,33 @@ def _chatterbox(text, referenz=None):
 def _qwen(text, kanal):
     import torch
     from qwen_tts import Qwen3TTSModel
+    cfg = MODUS.get(kanal, {})
+    instruct = STIMMEN.get(kanal, STIMMEN["standard"])
+    if "qwen_design" not in _modelle:
+        _modelle["qwen_design"] = Qwen3TTSModel.from_pretrained(
+            "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
+    if cfg.get("direkt"):
+        stuecke = []
+        for satz in _saetze(text):
+            wavs, sr = _modelle["qwen_design"].generate_voice_design(text=satz, language="German", instruct=instruct)
+            stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr)))
+        return _verbinden(stuecke)
     key = "qwen_prompt_" + kanal
+    ref_text = cfg.get("ref", REF_TEXT)
+    base = "qwen_base_" + cfg.get("base", "0.6B")
     if key not in _modelle:
-        if "qwen_design" not in _modelle:
-            _modelle["qwen_design"] = Qwen3TTSModel.from_pretrained(
-                "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
-        wavs, sr = _modelle["qwen_design"].generate_voice_design(
-            text=REF_TEXT, language="German", instruct=STIMMEN.get(kanal, STIMMEN["standard"]))
+        wavs, sr = _modelle["qwen_design"].generate_voice_design(text=ref_text, language="German", instruct=instruct)
         ref_pfad = os.path.join(CACHE, f"referenz_{kanal}_qwen.wav")
         os.makedirs(CACHE, exist_ok=True)
         os.replace(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), ref_pfad)
-        if "qwen_base" not in _modelle:
-            _modelle["qwen_base"] = Qwen3TTSModel.from_pretrained(
-                "Qwen/Qwen3-TTS-12Hz-0.6B-Base", device_map="cpu", dtype=torch.float32)
-        _modelle[key] = _modelle["qwen_base"].create_voice_clone_prompt(
-            ref_audio=(np.asarray(wavs[0], dtype=np.float32), sr), ref_text=REF_TEXT)
+        if base not in _modelle:
+            _modelle[base] = Qwen3TTSModel.from_pretrained(
+                f"Qwen/Qwen3-TTS-12Hz-{cfg.get('base', '0.6B')}-Base", device_map="cpu", dtype=torch.float32)
+        _modelle[key] = _modelle[base].create_voice_clone_prompt(
+            ref_audio=(np.asarray(wavs[0], dtype=np.float32), sr), ref_text=ref_text)
     stuecke = []
     for satz in _saetze(text):
-        wavs, sr = _modelle["qwen_base"].generate_voice_clone(
+        wavs, sr = _modelle[base].generate_voice_clone(
             text=satz, language="German", voice_clone_prompt=_modelle[key])
         stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr)))
     return _verbinden(stuecke)

@@ -47,5 +47,6 @@
   "frage": "Woher kommt dieses Kennzeichen?",
   "thema": "petrol",
   "ende": "Wie viele hattest du?",
-  "musik_seed": 7
+  "musik_seed": 7,
+  "stimm_design": "quizgang_c"
 }

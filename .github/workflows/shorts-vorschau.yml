@@ -20,11 +20,12 @@ concurrency:
 jobs:
   vorschau:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     strategy:
       fail-fast: false
       matrix:
         variante: [qwen]
+        teil: [a, b, c]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,6 +52,7 @@ jobs:
         continue-on-error: true
         env:
           VARIANTE: ${{ matrix.variante }}
+          TESTS: shorts/test/*_${{ matrix.teil }}.json
         run: python -m shorts.vorschau 2>&1 | grep -v "Sampling:" | tee vorschau-lauf.txt
       - name: In Branch ablegen
         if: always()
@@ -59,7 +61,7 @@ jobs:
         run: |
           mkdir -p vorschau && cp vorschau-lauf.txt vorschau/ 2>/dev/null || true
           cp -r vorschau /tmp/v && cd /tmp/v
-          git init -q && git checkout -q -b "shorts-vorschau-${{ matrix.variante }}"
+          git init -q && git checkout -q -b "shorts-vorschau-${{ matrix.variante }}-${{ matrix.teil }}"
           git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
-          git add -A && git commit -q -m "Vorschau ${{ matrix.variante }} $(date -u +%F_%H%M)"
-          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" "shorts-vorschau-${{ matrix.variante }}"
+          git add -A && git commit -q -m "Vorschau ${{ matrix.variante }}-${{ matrix.teil }} $(date -u +%F_%H%M)"
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" "shorts-vorschau-${{ matrix.variante }}-${{ matrix.teil }}"

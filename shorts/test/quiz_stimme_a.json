@@ -1,0 +1,52 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "fragen": [
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "B"
+      },
+      "antwort": "Berlin",
+      "zusatz": "Hauptstadt"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "HB"
+      },
+      "antwort": "Bremen",
+      "zusatz": "Hansestadt"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "KN"
+      },
+      "antwort": "Konstanz",
+      "zusatz": "Baden-Württemberg"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "OD"
+      },
+      "antwort": "Bad Oldesloe",
+      "zusatz": "Schleswig-Holstein"
+    },
+    {
+      "visual": {
+        "typ": "kennzeichen",
+        "text": "NES"
+      },
+      "antwort": "Bad Neustadt",
+      "zusatz": "Bayern, Rhön-Grabfeld"
+    }
+  ],
+  "hook": "Kennzeichen-Quiz Teil 3",
+  "frage": "Woher kommt dieses Kennzeichen?",
+  "thema": "petrol",
+  "ende": "Wie viele hattest du?",
+  "musik_seed": 7,
+  "stimm_design": "quizgang_a"
+}

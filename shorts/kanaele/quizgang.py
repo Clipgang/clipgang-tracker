@@ -251,7 +251,7 @@ def render(auftrag, ausgabe, variante=None):
     stimmen = [None] * len(reihe)
     if variante and variante != "keine":
         from shorts.engine import stimme
-        stimmen = stimme.fuer_szenen(reihe, variante, "quizgang")
+        stimmen = stimme.fuer_szenen(reihe, variante, auftrag.get("stimm_design", "quizgang"))
 
     def _dauer(k, txt):
         st = stimmen[k]
