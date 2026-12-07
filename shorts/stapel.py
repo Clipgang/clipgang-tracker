@@ -5,7 +5,7 @@ gerendert (der Workflow startet die 5 Kanäle parallel). Bereits gerenderte Auft
 shorts/gerendert/<kanal>.json, damit nichts doppelt läuft. Fehlerhafte Aufträge werden übersprungen.
 
 Stimme: "stimme": true im Auftrag = freigegebene Stimme aus shorts/einstellungen.json,
-"stimme": "<variante>" = genau diese, fehlt das Feld = ohne Stimme (Kochen: immer mit Stimme).
+"stimme": "<variante>" = genau diese, fehlt das Feld = ohne Stimme (Kochen und Rate MAL: immer mit Stimme).
 """
 import glob
 import importlib
@@ -22,6 +22,10 @@ def sprechtext_probleme(auftrag):
     from shorts.engine.stimme import sprechtext_pruefen
     if auftrag["kanal"] == "kochen":
         texte = [s.get("sprechen", "") for s in auftrag["szenen"]]
+    elif auftrag["kanal"] == "quizgang":
+        from shorts.kanaele.quizgang import sprechtexte
+        sp = sprechtexte(auftrag)
+        texte = [sp["hook"], sp["ende"]] + sp["ansagen"] + sp["antworten"]
     else:
         sp = auftrag.get("sprechen")
         if not sp:
@@ -49,7 +53,7 @@ def main():
             if key in erledigt:
                 continue
             auftrag = json.load(open(pfad, encoding="utf-8"))
-            stimme = auftrag.get("stimme", True if kanal == "kochen" else None)
+            stimme = auftrag.get("stimme", True if kanal in ("kochen", "quizgang") else None)
             variante = einstellungen["stimme"] if stimme is True else (stimme or "keine")
             name = f"{kanal}_{os.path.splitext(os.path.basename(pfad))[0]}.mp4"
             if variante != "keine":

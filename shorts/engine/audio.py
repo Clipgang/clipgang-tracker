@@ -119,9 +119,105 @@ def _tiefpass(sig, k):
     return np.convolve(sig, np.ones(k) / k, mode="same")
 
 
+# ---------- Professor-Sounds (Rate MAL) ----------
+def marimba(freq, dur=0.6, laut=0.5):
+    t = np.arange(int(dur * SR)) / SR
+    s = np.sin(2 * np.pi * freq * t) * np.exp(-t * 7) + 0.35 * np.sin(2 * np.pi * freq * 4 * t) * np.exp(-t * 30)
+    return laut * s * _env(len(t), 0.002, 0.05)
+
+
+def kreide(dur=0.5, seed=1):
+    """Kreide auf der Tafel: kurze, kratzige Striche."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    noise = rng.standard_normal(n)
+    hell = noise - np.convolve(noise, np.ones(6) / 6, mode="same")
+    huelle = np.zeros(n)
+    pos = 0
+    while pos < n:
+        lang = int(rng.uniform(0.05, 0.14) * SR)
+        e = min(n, pos + lang)
+        huelle[pos:e] = np.sin(np.linspace(0, np.pi, e - pos)) * rng.uniform(0.5, 1)
+        pos = e + int(rng.uniform(0.01, 0.05) * SR)
+    rau = 1 + 0.5 * np.sin(2 * np.pi * rng.uniform(25, 45) * np.arange(n) / SR)
+    return 0.22 * hell * huelle * rau
+
+
+def klopf():
+    """Holz-Klopfen für den Countdown."""
+    t = np.arange(int(0.12 * SR)) / SR
+    return 0.55 * (np.sin(2 * np.pi * 880 * t) + 0.5 * np.sin(2 * np.pi * 1760 * t)) * np.exp(-t * 55)
+
+
+def jingle():
+    """Erkennungsmelodie von Professor Alleswisser (immer gleich)."""
+    out = np.zeros(int(1.3 * SR))
+    for i, (f, z) in enumerate([(523.25, 0), (659.25, 0.12), (783.99, 0.24), (1046.5, 0.36)]):
+        _leg(out, z, marimba(f, 0.5, 0.45))
+    for f in (523.25, 659.25, 783.99, 1046.5):
+        _leg(out, 0.55, marimba(f, 0.75, 0.22))
+    return out
+
+
+def richtig():
+    out = np.zeros(int(0.8 * SR))
+    for z, f in [(0, 783.99), (0.07, 987.77), (0.14, 1174.66), (0.21, 1567.98)]:
+        _leg(out, z, marimba(f, 0.5, 0.4))
+    return out
+
+
+def glocke():
+    t = np.arange(int(0.9 * SR)) / SR
+    s = sum(np.sin(2 * np.pi * f * t) * w for f, w in [(1760, 1), (2637, 0.5), (3520, 0.3)])
+    return 0.35 * s * (0.6 + 0.4 * np.sin(2 * np.pi * 22 * t)) * np.exp(-t * 3.5)
+
+
+def _professor_musik(dauer, seed):
+    """Verspielte Marimba-Musik mit Zupfbass. Tempo, Tonart und Muster wechseln mit dem seed."""
+    rng = np.random.default_rng(seed + 11)
+    bpm = int(rng.integers(100, 118))
+    beat = 60 / bpm
+    n = int(dauer * SR)
+    out = np.zeros(n)
+    folge = [_FOLGEN[0], _FOLGEN[4], _FOLGEN[2]][seed % 3]
+    transp = int(rng.integers(-3, 4))
+    muster = [[0, 1, 2, 1, 0, 2, 1, 2], [0, 2, 1, 2, 0, 1, 2, 3], [0, 1, 2, 3, 2, 1, 0, 2]][seed % 3]
+    pos, i = 0.0, 0
+    while pos < dauer:
+        akk = [_hz(h + transp) for h in folge[i % len(folge)]]
+        for k, idx in enumerate(muster):
+            if rng.random() < 0.12:
+                continue
+            f = akk[idx % len(akk)] * (2 if idx >= len(akk) else 1)
+            _leg(out, pos + k * beat / 2, marimba(f * 2, 0.35, 0.14))
+        for b in (0, 2):
+            tb = np.arange(int(beat * 0.9 * SR)) / SR
+            f = akk[0] / 2 if b == 0 else akk[-1 if len(akk) == 3 else 2] / 2
+            _leg(out, pos + b * beat, 0.3 * np.sin(2 * np.pi * f * tb) * np.exp(-tb * 5))
+        pos += beat * 4
+        i += 1
+    k_t = np.arange(int(0.2 * SR)) / SR
+    kick = np.sin(2 * np.pi * (55 + 70 * np.exp(-k_t * 30)) * k_t) * np.exp(-k_t * 14) * 0.45
+    snap_t = np.arange(int(0.08 * SR)) / SR
+    snap = rng.standard_normal(len(snap_t)) * np.exp(-snap_t * 70) * 0.18
+    hat = rng.standard_normal(int(0.03 * SR)) * np.exp(-np.arange(int(0.03 * SR)) / SR * 150) * 0.05
+    b, step = 0.0, 0
+    while b < dauer:
+        if step % 4 == 0:
+            _leg(out, b, kick)
+        if step % 2 == 1:
+            _leg(out, b, snap)
+        _leg(out, b + beat / 2, hat)
+        b += beat
+        step += 1
+    return out * 0.6
+
+
 def musik(dauer, bpm=None, seed=0, stil=None):
     """Erzeugt einen Beat im gewählten Stil. Ohne stil wird er aus dem seed gewählt,
     Tonart und Akkordfolge wechseln ebenfalls mit dem seed -> jedes Video klingt anders."""
+    if stil == "professor":
+        return _professor_musik(dauer, seed)
     rng = np.random.default_rng(seed)
     stil = stil or STILE[seed % len(STILE)]
     bpm = _BPM[stil] if bpm is None or stil != "pop" else bpm

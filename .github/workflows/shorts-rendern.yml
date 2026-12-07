@@ -42,12 +42,8 @@ jobs:
       - name: Werkzeuge installieren
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox > /dev/null
-          if [ "${{ matrix.kanal }}" = "quizgang" ]; then
-            pip install --quiet pillow numpy
-          else
-            pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-            pip install --quiet qwen-tts soundfile piper-tts pillow huggingface_hub
-          fi
+          pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet qwen-tts soundfile piper-tts pillow huggingface_hub num2words
       - name: Neue Aufträge rendern
         env:
           KANAL: ${{ matrix.kanal }}

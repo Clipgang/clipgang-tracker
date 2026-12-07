@@ -134,7 +134,7 @@ def main():
             continue
         publish_at = (slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
                       if slot > jetzt + timedelta(minutes=15) else None)
-        ki = auftrag.get("stimme") or auftrag["kanal"] == "kochen"
+        ki = bool(auftrag.get("stimme", auftrag["kanal"] in ("kochen", "quizgang")))
         vid = _upload(tok, pfad_video, auftrag["youtube"], publish_at, ki)
         protokoll[key] = {"video": vid, "slot": slot.isoformat(), "titel": auftrag["youtube"]["titel"],
                           "hochgeladen": jetzt.isoformat()}

@@ -18,7 +18,8 @@ _font_cache = {}
 
 
 def font(gewicht, groesse):
-    datei = {"black": "Inter-Black.otf", "bold": "Inter-Bold.otf"}[gewicht]
+    datei = {"black": "Inter-Black.otf", "bold": "Inter-Bold.otf", "hand": "PatrickHand-Regular.ttf",
+             "marker": "PermanentMarker-Regular.ttf"}[gewicht]
     key = (datei, groesse)
     if key not in _font_cache:
         _font_cache[key] = ImageFont.truetype(os.path.join(FONTS, datei), groesse)

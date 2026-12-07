@@ -1,174 +1,414 @@
-"""Quizgang: Format "5 Stufen" (leicht bis unmöglich).
+"""Rate MAL: Professor Alleswisser stellt 5 Fragen (leicht bis unmöglich) an der Tafel.
 
-Ablauf (ca. 30 s, loop-fähig):
-  0,0–1,6 s  Hook groß, poppt rein
-  je Stufe 5,0 s: Bild poppt rein, 3-s-Timer mit Ticks, Auflösung mit Ding
-  Ende 3 s   "Wie viele hattest du?" + Kommentar-Aufforderung
+Look: Klassenzimmer, grüne Kreidetafel, handgezeichneter Strichmännchen-Professor mit Doktorhut,
+Fliege und Schild "ALLESWISSER". Er spricht (Qwen-Stimme), sein Text steht zusätzlich in einer
+Sprechblase (viele schauen ohne Ton). Erkennungs-Jingle, Kreide- und Marimba-Sounds.
 
-Aufruf: python -m shorts.kanaele.quizgang auftrag.json ausgabe.mp4
+Ablauf pro Stufe: Ansage (Professor zeigt auf die Tafel) -> 3-Sekunden-Countdown (er überlegt,
+tippt mit dem Fuß) -> Antwort wird mit Kreide an die Tafel geschrieben, er jubelt und sagt sie.
+
+Aufruf: python -m shorts.kanaele.quizgang auftrag.json ausgabe.mp4 [stimme]
 """
 import json
-import zlib
+import math
+import re
 import sys
 import tempfile
+import zlib
 
-from PIL import Image, ImageDraw
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
 
 from shorts.engine import audio
-from shorts.engine.video import (B, FPS, H, Render, clamp, ease_out_back, ease_out_cubic,
-                                 font, hex2rgb, kennzeichen, pille, skaliert_einfuegen,
-                                 text_mitte, verlauf)
+from shorts.engine.stickman import professor
+from shorts.engine.video import (B, FPS, H, Render, clamp, ease_out_back, ease_out_cubic, font,
+                                 kennzeichen, skaliert_einfuegen)
 
-STUFEN = [("LEICHT", "#22c55e"), ("MITTEL", "#eab308"), ("SCHWER", "#f97316"),
-          ("EXPERTE", "#ef4444"), ("UNMÖGLICH", "#a855f7")]
-THEMEN = {
-    "lila": ("#1b1446", "#4a0f6b"),
-    "blau": ("#0b1d4a", "#0f4c81"),
-    "petrol": ("#062b30", "#0d5c55"),
-    "rot": ("#2a0a12", "#6b1027"),
-}
-T_HOOK, T_STUFE, T_ENDE = 1.6, 5.0, 3.0
-T_POP, T_TIMER = 0.4, 3.0
+STUFEN = [("LEICHT", (134, 239, 172)), ("MITTEL", (253, 224, 71)), ("SCHWER", (253, 186, 116)),
+          ("EXPERTE", (252, 165, 165)), ("UNMÖGLICH", (216, 180, 254))]
+STUFE_WORT = ["eins", "zwei", "drei", "vier", "fünf"]
+ANSAGE = ["Stufe eins, ganz leicht. {frage}", "Stufe zwei, mittel.", "Stufe drei, jetzt wird es schwer.",
+          "Stufe vier, nur für Experten.", "Und jetzt Stufe fünf, fast unmöglich!"]
+AUFLOESUNG = ["Richtig ist {a}.", "Die Lösung: {a}!", "Gesucht war {a}.",
+              "Die Antwort lautet {a}. Respekt, wenn du das wusstest!",
+              "{a}! Wer das wusste, ist ein echter Alleswisser."]
+HOOK_STANDARD = "Fünf Fragen, von leicht bis unmöglich. Schaffst du alle?"
+ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
+
+TAFEL = (52, 290, 1028, 990)          # Innenfläche der Tafel
+PROF_X, PROF_FUSS, PROF_S = 872, 1500, 1.2
+T_TIMER = 3.0
+
+
+# ---------- Sprechtexte ----------
+def _sprech_antwort(a):
+    from num2words import num2words
+    return re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="de"), a)
+
+
+def sprechtexte(auftrag):
+    """Alle gesprochenen Sätze: hook, 5 Ansagen, 5 Auflösungen, ende (ausformuliert, ohne Ziffern)."""
+    sp = auftrag.get("sprechen", {})
+    fr = auftrag["fragen"][:5]
+    ansagen = sp.get("ansagen") or [ANSAGE[i].format(frage=auftrag["frage"]) for i in range(len(fr))]
+    loes = sp.get("antworten") or [AUFLOESUNG[i].format(a=_sprech_antwort(q["antwort"]))
+                                   for i, q in enumerate(fr)]
+    loes = [x[:1].upper() + x[1:] for x in loes]
+    return {"hook": sp.get("hook", HOOK_STANDARD), "ansagen": ansagen, "antworten": loes,
+            "ende": sp.get("ende", ENDE_STANDARD)}
+
+
+# ---------- Kreide und Tafel ----------
+_KORN = None
+
+
+def _korn():
+    global _KORN
+    if _KORN is None:
+        rng = np.random.default_rng(4)
+        a = rng.uniform(0.55, 1.0, (H, B))
+        a[rng.random((H, B)) < 0.06] = 0.15
+        _KORN = Image.fromarray((a * 255).astype(np.uint8), "L")
+    return _KORN
+
+
+_kreide_cache = {}
+
+
+def kreide(text, groesse, farbe=(245, 245, 240), max_b=880, art="hand"):
+    """Text als Kreide-Schrift (umgebrochen, zentriert) -> RGBA-Bild."""
+    key = (text, groesse, farbe, max_b, art)
+    if key in _kreide_cache:
+        return _kreide_cache[key]
+    f = font(art, groesse)
+    tmp = ImageDraw.Draw(Image.new("L", (1, 1)))
+    while True:
+        zeilen, z = [], ""
+        for w in text.split():
+            t = (z + " " + w).strip()
+            if tmp.textlength(t, font=f) <= max_b or not z:
+                z = t
+            else:
+                zeilen.append(z)
+                z = w
+        zeilen.append(z)
+        breit = max(tmp.textlength(z, font=f) for z in zeilen)
+        if breit <= max_b or groesse <= 34:
+            break
+        groesse -= 4
+        f = font(art, groesse)
+    zh = int(f.size * 1.15)
+    w, h = int(breit) + 20, zh * len(zeilen) + 20
+    maske = Image.new("L", (w, h), 0)
+    dm = ImageDraw.Draw(maske)
+    for i, z in enumerate(zeilen):
+        dm.text(((w - tmp.textlength(z, font=f)) / 2, 6 + i * zh), z, font=f, fill=255)
+    ox, oy = zlib.crc32(text.encode()) % max(1, B - w), zlib.crc32(text[::-1].encode()) % max(1, H - h)
+    korn = _korn().crop((ox, oy, ox + w, oy + h))
+    maske = Image.composite(korn, Image.new("L", (w, h), 0), maske).filter(ImageFilter.GaussianBlur(0.6))
+    img = Image.new("RGBA", (w, h), farbe + (0,))
+    img.putalpha(maske)
+    _kreide_cache[key] = img
+    return img
+
+
+def _hintergrund():
+    img = Image.new("RGB", (B, H))
+    d = ImageDraw.Draw(img)
+    for y in range(H):   # warme Klassenzimmer-Wand
+        k = y / H
+        d.line([(0, y), (B, y)], fill=(int(238 - 20 * k), int(224 - 26 * k), int(196 - 30 * k)))
+    d.rectangle((0, 1430, B, H), fill=(150, 104, 62))    # Holzboden
+    for y in range(1440, H, 46):
+        d.line([(0, y), (B, y)], fill=(126, 86, 50), width=3)
+    x0, y0, x1, y1 = TAFEL
+    d.rounded_rectangle((x0 - 26, y0 - 26, x1 + 26, y1 + 26), radius=18, fill=(122, 76, 38))
+    d.rounded_rectangle((x0 - 26, y0 - 26, x1 + 26, y1 + 26), radius=18, outline=(92, 56, 28), width=5)
+    d.rectangle((x0, y0, x1, y1), fill=(44, 74, 58))
+    # Wischspuren auf der Tafel
+    rng = np.random.default_rng(9)
+    wisch = Image.new("L", (x1 - x0, y1 - y0), 0)
+    dw = ImageDraw.Draw(wisch)
+    for _ in range(14):
+        cx, cy = rng.uniform(0, x1 - x0), rng.uniform(0, y1 - y0)
+        dw.ellipse((cx - 200, cy - 40, cx + 200, cy + 40), fill=int(rng.uniform(8, 20)))
+    wisch = wisch.filter(ImageFilter.GaussianBlur(30))
+    img.paste((230, 240, 235), (x0, y0), wisch)
+    # Kreideablage mit Kreidestücken
+    d.rectangle((x0 - 30, y1 + 22, x1 + 30, y1 + 42), fill=(102, 62, 30))
+    d.rounded_rectangle((180, y1 + 10, 240, y1 + 24), radius=6, fill=(245, 245, 240))
+    d.rounded_rectangle((268, y1 + 12, 306, y1 + 24), radius=6, fill=(253, 224, 71))
+    return img
 
 
 def _visual(v):
     if v["typ"] == "kennzeichen":
-        return kennzeichen(v["text"])
-    # Fallback: großes Wort auf Karte, Schrift schrumpft bei langen Wörtern
+        k = kennzeichen(v["text"])
+        return k.resize((int(k.width * 0.86), int(k.height * 0.86)))
+    # Text als Zettel, der an die Tafel geklebt ist
     tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    groesse = 130
-    f = font("black", groesse)
-    while tmp.textlength(v["text"], font=f) > 820 and groesse > 60:
-        groesse -= 6
-        f = font("black", groesse)
-    w = int(tmp.textlength(v["text"], font=f)) + 120
-    img = Image.new("RGBA", (w, 230), (0, 0, 0, 0))
+    g = 110
+    f = font("marker", g)
+    while tmp.textlength(v["text"], font=f) > 740 and g > 50:
+        g -= 6
+        f = font("marker", g)
+    w = int(tmp.textlength(v["text"], font=f)) + 110
+    img = Image.new("RGBA", (w, 214), (0, 0, 0, 0))
     d = ImageDraw.Draw(img, "RGBA")
-    d.rounded_rectangle((0, 0, w, 230), radius=36, fill=(255, 255, 255))
-    d.text((60, 115 - f.size * 0.62), v["text"], font=f, fill=(20, 20, 20))
-    return img
+    d.rectangle((6, 16, w - 6, 208), fill=(255, 251, 235))
+    d.text((55, 112 - g * 0.72), v["text"], font=f, fill=(30, 30, 40))
+    for x in (30, w - 110):   # Klebestreifen
+        d.rectangle((x, 0, x + 80, 34), fill=(250, 240, 200, 200))
+    return img.rotate(-1.5, expand=True, resample=Image.BICUBIC)
 
 
-def _streifen_vorlage():
-    st = Image.new("RGBA", (B + 240, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(st)
-    for x in range(-H, B + H + 240, 120):
-        d.polygon([(x, 0), (x + 40, 0), (x + 40 - H, H), (x - H, H)], fill=(255, 255, 255, 12))
-    return st
+def _blase(img, text, kopf, a, skala):
+    """Sprechblase links unten neben dem Professor, Zipfel zeigt auf seinen Kopf."""
+    if a <= 0.01:
+        return
+    f = font("hand", 54)
+    tmp = ImageDraw.Draw(Image.new("L", (1, 1)))
+
+    def umbruch(f):
+        zeilen, z = [], ""
+        for w in text.split():
+            t = (z + " " + w).strip()
+            if tmp.textlength(t, font=f) <= 500 or not z:
+                z = t
+            else:
+                zeilen.append(z)
+                z = w
+        return zeilen + [z]
+    zeilen = umbruch(f)
+    if len(zeilen) > 4:
+        f = font("hand", 44)
+        zeilen = umbruch(f)
+    zh = int(f.size * 1.12)
+    bw = int(max(tmp.textlength(z, font=f) for z in zeilen)) + 70
+    bh = zh * len(zeilen) + 46
+    oy = 1000
+    ebene = Image.new("RGBA", (B, 500), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ebene)
+    bx, by = 30, 1040 - oy
+    # Zipfel: von der rechten Blasenkante zum Kopf
+    spitze = (kopf[0] - 100, kopf[1] + 24 - oy)
+    basis = [(bx + bw - 10, by + 34), (bx + bw - 10, by + 96)]
+    d.polygon([basis[0], spitze, basis[1]], fill=(255, 255, 255), outline=(34, 30, 38))
+    d.line([basis[0], spitze, basis[1]], fill=(34, 30, 38), width=6, joint="curve")
+    d.rounded_rectangle((bx, by, bx + bw, by + bh), radius=36, fill=(255, 255, 255), outline=(34, 30, 38), width=6)
+    d.polygon([(basis[0][0] - 4, basis[0][1] + 6), (spitze[0] - 14, spitze[1] + 2),
+               (basis[1][0] - 4, basis[1][1] - 6)], fill=(255, 255, 255))
+    for i, zl in enumerate(zeilen):
+        d.text((bx + (bw - tmp.textlength(zl, font=f)) / 2, by + 18 + i * zh), zl, font=f, fill=(34, 30, 38))
+    if skala < 0.999:   # kleines Aufploppen aus Richtung Professor
+        ebene = ebene.resize((int(B * skala), int(500 * skala)))
+        x, y = int(spitze[0] * (1 - skala)), int(oy + spitze[1] * (1 - skala))
+    else:
+        x, y = 0, oy
+    if a < 1:
+        ebene.putalpha(ebene.getchannel("A").point(lambda v: int(v * a)))
+    img.paste(ebene, (x, y), ebene)
+
+
+def _einblenden(img, bild, cx, cy, fortschritt, alpha=1.0):
+    """Kreide-Text von links nach rechts "schreiben"."""
+    if fortschritt <= 0:
+        return
+    w = int(bild.width * clamp(fortschritt))
+    if w <= 0:
+        return
+    teil = bild.crop((0, 0, w, bild.height))
+    if alpha < 1:
+        teil.putalpha(teil.getchannel("A").point(lambda v: int(v * alpha)))
+    img.paste(teil, (int(cx - bild.width / 2), int(cy - bild.height / 2)), teil)
+
+
+# ---------- Zeitplan ----------
+def _zeitplan(dauern):
+    """dauern: Sprechdauer je Satz. Gibt Szenen mit Start/Ende zurück."""
+    plan, t = [], 0.0
+    d_hook = max(2.4, dauern["hook"] + 0.5)
+    plan.append(("hook", 0, t, t + d_hook))
+    t += d_hook
+    for i in range(len(dauern["ansagen"])):
+        start = t
+        timer = start + max(0.9, dauern["ansagen"][i] + 0.2)
+        aufl = timer + T_TIMER
+        ende = aufl + max(1.6, dauern["antworten"][i] + 0.5)
+        plan.append(("stufe", i, start, ende, timer, aufl))
+        t = ende
+    d_ende = max(3.0, dauern["ende"] + 0.9)
+    plan.append(("ende", 0, t, t + d_ende))
+    return plan, t + d_ende
 
 
 def render(auftrag, ausgabe, variante=None):
     fr = auftrag["fragen"][:5]
-    dauer = T_HOOK + len(fr) * T_STUFE + T_ENDE
-    oben, unten = THEMEN.get(auftrag.get("thema", "lila"), THEMEN["lila"])
-    bg = verlauf(oben, unten).convert("RGBA")
-    st = _streifen_vorlage()
-    bilder = [_visual(q["visual"]) for q in fr]
+    texte = sprechtexte(auftrag)
+    reihe = [texte["hook"]] + texte["ansagen"] + texte["antworten"] + [texte["ende"]]
 
+    stimmen = [None] * len(reihe)
+    if variante and variante != "keine":
+        from shorts.engine import stimme
+        stimmen = stimme.fuer_szenen(reihe, variante, "quizgang")
+
+    def _dauer(k, txt):
+        st = stimmen[k]
+        return len(st) / audio.SR if st is not None else 0.062 * len(txt) + 0.3
+
+    n5 = len(fr)
+    dauern = {"hook": _dauer(0, reihe[0]),
+              "ansagen": [_dauer(1 + i, reihe[1 + i]) for i in range(n5)],
+              "antworten": [_dauer(1 + n5 + i, reihe[1 + n5 + i]) for i in range(n5)],
+              "ende": _dauer(len(reihe) - 1, reihe[-1])}
+    plan, dauer = _zeitplan(dauern)
+
+    # Wann spricht der Professor was? (start, dauer, text, stimm-index)
+    reden = [(0.35, dauern["hook"], reihe[0], 0)]
+    for sz in plan:
+        if sz[0] == "stufe":
+            i = sz[1]
+            reden.append((sz[2] + 0.15, dauern["ansagen"][i], reihe[1 + i], 1 + i))
+            reden.append((sz[5] + 0.35, dauern["antworten"][i], reihe[1 + n5 + i], 1 + n5 + i))
+        elif sz[0] == "ende":
+            reden.append((sz[2] + 0.2, dauern["ende"], reihe[-1], len(reihe) - 1))
+
+    # ---- Ton ----
     spur = audio.Spur(dauer)
-    spur.setze(0.05, audio.pop(), 1.0)
-    spur.setze(T_HOOK - 0.3, audio.whoosh(), 1.0)
-    for i in range(len(fr)):
-        t0 = T_HOOK + i * T_STUFE
-        spur.setze(t0 + 0.02, audio.pop(), 0.9)
-        for k in range(3):
-            spur.setze(t0 + T_POP + k, audio.tick(), 0.9)
-        spur.setze(t0 + T_POP + T_TIMER, audio.ding(), 0.8)
-        spur.setze(t0 + T_STUFE - 0.3, audio.whoosh(), 0.8)
-    spur.setze(dauer - T_ENDE + 0.05, audio.pop(), 1.0)
+    spur.setze(0.0, audio.jingle(), 0.9)
+    spur.setze(0.25, audio.kreide(0.9, 1), 0.8)
+    for sz in plan:
+        if sz[0] == "stufe":
+            _, i, start, ende, timer, aufl = sz
+            spur.setze(start + 0.02, audio.pop(), 0.7)
+            spur.setze(start + 0.05, audio.kreide(0.5, 10 + i), 0.7)
+            for k in range(3):
+                spur.setze(timer + k, audio.klopf(), 0.9)
+            spur.setze(aufl, audio.richtig(), 0.75)
+            spur.setze(aufl + 0.05, audio.kreide(0.55, 20 + i), 0.8)
+            spur.setze(ende - 0.25, audio.whoosh(), 0.5)
+        elif sz[0] == "ende":
+            spur.setze(sz[2] + 0.05, audio.glocke(), 0.7)
+            spur.setze(sz[2] + 0.1, audio.kreide(0.9, 3), 0.7)
+    for (t0, _, _, k) in reden:
+        if stimmen[k] is not None:
+            spur.stimme(t0, stimmen[k])
+    # Lautstärke-Kurve der Stimme für die Mundbewegung
+    fenster = audio.SR // FPS
+    lautheit = np.array([np.sqrt(np.mean(spur.voice[i * fenster:(i + 1) * fenster] ** 2) + 1e-12)
+                         for i in range(int(dauer * FPS) + 1)])
+    lautheit = np.clip(lautheit / (np.percentile(lautheit[lautheit > 1e-4], 90) if np.any(lautheit > 1e-4) else 1),
+                       0, 1)
+
+    # ---- Bild ----
+    bg = _hintergrund()
+    bilder = [_visual(q["visual"]) for q in fr]
+    tx0, ty0, tx1, ty1 = TAFEL
+    tmitte = (tx0 + tx1) / 2
+    logo = kreide("RATE MAL", 46, (253, 224, 71), art="marker")
+    hook_k = kreide(auftrag["hook"], 96, max_b=860)
+    unter_k = kreide("5 Stufen · 3 Sekunden", 58, (253, 224, 71))
+    frage_k = kreide(auftrag["frage"], 66, max_b=900)
+    stufe_k = [kreide(f"Stufe {i + 1} · {STUFEN[i][0]}", 56, STUFEN[i][1], art="marker") for i in range(n5)]
+    antw_k = [kreide(q["antwort"], 88, (255, 255, 255), max_b=640, art="marker") for q in fr]
+    zus_k = [kreide(q.get("zusatz", ""), 46, (200, 230, 210), max_b=640) if q.get("zusatz") else None for q in fr]
+    ende_k = kreide(auftrag.get("ende", "Wie viele hattest du?"), 100, max_b=860)
+    ende2_k = kreide("Schreib's in die Kommentare!", 60, (253, 224, 71))
+    zahlen_k = [kreide(z, 170, (255, 255, 255), art="marker") for z in ("3", "2", "1")]
 
     r = Render(ausgabe, dauer)
-    n = int(dauer * FPS)
-    for fi in range(n):
+    for fi in range(int(dauer * FPS)):
         t = fi / FPS
         img = bg.copy()
-        off = int(t * 40) % 120
-        img.alpha_composite(st.crop((off, 0, off + B, H)))
-        img = img.convert("RGB")
         d = ImageDraw.Draw(img, "RGBA")
-
-        # Kopfzeile: Kanalname + Fortschritt
-        d.text((B / 2 - d.textlength("RATE MAL", font=font("black", 38)) / 2, 150),
-               "RATE MAL", font=font("black", 38), fill=(255, 255, 255, 200))
-        aktiv = int((t - T_HOOK) // T_STUFE) if t >= T_HOOK else -1
-        seg_b, gap, x0 = 150, 14, (B - (5 * 150 + 4 * 14)) / 2
+        img.paste(logo, (tx0 + 24, ty0 + 14), logo)
+        # Fortschritt: 5 Kreide-Kreise oben rechts
+        szene = next(s for s in plan if s[2] <= t < s[3]) if t < plan[-1][3] else plan[-1]
+        fertig = 0
+        for s in plan:
+            if s[0] == "stufe" and t >= s[5]:
+                fertig += 1
         for k in range(5):
-            x = x0 + k * (seg_b + gap)
-            farbe = hex2rgb(STUFEN[k][1])
-            fuell = farbe + (255,) if k < aktiv or (k == aktiv and t >= T_HOOK + k * T_STUFE + T_POP + T_TIMER) \
-                else (255, 255, 255, 50)
-            if k == aktiv and fuell[3] == 50:
-                fuell = farbe + (140,)
-            d.rounded_rectangle((x, 225, x + seg_b, 241), radius=8, fill=fuell)
+            cx, cy = tx1 - 250 + k * 50, ty0 + 46
+            if k < fertig:
+                d.ellipse((cx - 16, cy - 16, cx + 16, cy + 16), fill=STUFEN[k][1] + (230,))
+            else:
+                d.ellipse((cx - 16, cy - 16, cx + 16, cy + 16), outline=(235, 235, 230, 150), width=4)
 
-        if t < T_HOOK:
-            p = ease_out_back(t / 0.45)
-            ebene = Image.new("RGBA", (B, 700), (0, 0, 0, 0))
-            de = ImageDraw.Draw(ebene)
-            text_mitte(de, 40, auftrag["hook"], font("black", 104), stroke=8, stroke_fill=(0, 0, 0))
-            skaliert_einfuegen(img, ebene, B / 2, 880, max(0.01, p))
-            if t > 0.5:
-                a = int(255 * clamp((t - 0.5) / 0.3))
-                pille(d, B / 2, 1290, "5 STUFEN · 3 SEKUNDEN", font("black", 44), (255, 255, 255, a),
-                      text_fill=hex2rgb(oben) + (a,))
-        elif t < dauer - T_ENDE:
-            i = aktiv
-            q = fr[i]
-            lt = t - (T_HOOK + i * T_STUFE)
-            name, farbe = STUFEN[i]
-            pille(d, B / 2, 440, f"STUFE {i + 1} · {name}", font("black", 46), hex2rgb(farbe) + (255,))
-            text_mitte(d, 530, auftrag["frage"], font("black", 64), stroke=5)
-            skaliert_einfuegen(img, bilder[i], B / 2, 880, 1.08 * ease_out_back(lt / T_POP))
+        pose, zeiger = "reden", None
+        if szene[0] == "hook":
+            lt = t - szene[2]
+            _einblenden(img, hook_k, tmitte, 540, lt / 0.7)
+            _einblenden(img, unter_k, tmitte, 760, (lt - 0.8) / 0.5)
+            pose = "zeigen" if 0.9 < lt < 1.8 else "reden"
+            zeiger = (tmitte, 600)
+        elif szene[0] == "stufe":
+            _, i, start, ende, timer, aufl = szene
+            lt = t - start
+            img.paste(stufe_k[i], (int(tmitte - stufe_k[i].width / 2), ty0 + 90), stufe_k[i])
+            img.paste(frage_k, (int(tmitte - frage_k.width / 2), ty0 + 170), frage_k)
+            skaliert_einfuegen(img, bilder[i], tmitte, 665, max(0.01, ease_out_back(clamp(lt / 0.35))))
             d = ImageDraw.Draw(img, "RGBA")
-            timer_t = lt - T_POP
-            if 0 <= timer_t < T_TIMER:
-                rest = 1 - timer_t / T_TIMER
-                d.rounded_rectangle((140, 1090, 940, 1120), radius=15, fill=(255, 255, 255, 60))
-                d.rounded_rectangle((140, 1090, 140 + 800 * rest, 1120), radius=15, fill=hex2rgb(farbe) + (255,))
-                zahl = str(3 - int(timer_t))
-                puls = 1 + 0.25 * (1 - ease_out_cubic((timer_t % 1) / 0.35))
-                zf = font("black", int(150 * puls))
-                d.text((B / 2 - d.textlength(zahl, font=zf) / 2, 1280 - zf.size / 2), zahl, font=zf,
-                       fill=(255, 255, 255), stroke_width=6, stroke_fill=(0, 0, 0))
-            elif timer_t >= T_TIMER:
-                rt = timer_t - T_TIMER
-                y = 1250 + 120 * (1 - ease_out_cubic(rt / 0.3))
-                karte = Image.new("RGBA", (860, 260), (0, 0, 0, 0))
-                dk = ImageDraw.Draw(karte)
-                dk.rounded_rectangle((0, 0, 860, 260), radius=40, fill=(34, 197, 94))
-                ga = 96
-                fa = font("black", ga)
-                while dk.textlength(q["antwort"], font=fa) > 800 and ga > 48:
-                    ga -= 6
-                    fa = font("black", ga)
-                dk.text((430 - dk.textlength(q["antwort"], font=fa) / 2, 40 + (96 - ga) * 0.55), q["antwort"], font=fa,
-                        fill="white")
-                if q.get("zusatz"):
-                    fz = font("bold", 42)
-                    dk.text((430 - dk.textlength(q["zusatz"], font=fz) / 2, 170), q["zusatz"], font=fz,
-                            fill=(255, 255, 255, 230))
-                skaliert_einfuegen(img, karte, B / 2, y, 1.0, alpha=clamp(rt / 0.2))
+            if t < timer:
+                pose, zeiger = "zeigen", (tmitte - 150, 665)
+            elif t < aufl:
+                pose = "denken"
+                tt = t - timer
+                k = min(2, int(tt))
+                puls = 1 + 0.22 * (1 - ease_out_cubic(clamp((tt % 1) / 0.3)))
+                skaliert_einfuegen(img, zahlen_k[k], tmitte - 90, 865, puls)
+                d = ImageDraw.Draw(img, "RGBA")
+                rest = 1 - tt / T_TIMER
+                d.line([(tx0 + 90, 962), (tx0 + 90 + (tx1 - tx0 - 400) * rest, 962)],
+                       fill=STUFEN[i][1] + (220,), width=12)
+            else:
+                rt = t - aufl
+                pose = "jubel" if rt < 0.9 else "reden"
+                _einblenden(img, antw_k[i], tmitte - 90, 850, rt / 0.45)
+                if zus_k[i] is not None:
+                    _einblenden(img, zus_k[i], tmitte - 90, 945, (rt - 0.4) / 0.4)
+                # Kreide-Haken neben der Antwort
+                if rt > 0.45:
+                    hx = tmitte - 90 + antw_k[i].width / 2 + 30
+                    p = clamp((rt - 0.45) / 0.25)
+                    pts = [(hx, 850), (hx + 22, 875), (hx + 70, 810)]
+                    if p < 0.4:
+                        pts = [pts[0], (hx + 22 * p / 0.4, 850 + 25 * p / 0.4)]
+                    else:
+                        q = (p - 0.4) / 0.6
+                        pts = [pts[0], pts[1], (hx + 22 + 48 * q, 875 - 65 * q)]
+                    d.line(pts, fill=(134, 239, 172, 240), width=12, joint="curve")
         else:
-            et = t - (dauer - T_ENDE)
-            p = ease_out_back(et / 0.45)
-            ebene = Image.new("RGBA", (B, 900), (0, 0, 0, 0))
-            de = ImageDraw.Draw(ebene)
-            yb = text_mitte(de, 40, auftrag.get("ende", "Wie viele hattest du?"), font("black", 110),
-                            stroke=8)
-            text_mitte(de, yb + 40, "Schreib deine Punktzahl in die Kommentare", font("bold", 54),
-                       fill=(255, 255, 255))
-            skaliert_einfuegen(img, ebene, B / 2, 940, max(0.01, p))
+            lt = t - szene[2]
+            _einblenden(img, ende_k, tmitte, 520, lt / 0.6)
+            _einblenden(img, ende2_k, tmitte, 740, (lt - 0.7) / 0.5)
+            pose = "jubel" if lt > dauern["ende"] + 0.2 else "reden"
+
+        mund = float(lautheit[min(fi, len(lautheit) - 1)])
+        spricht = None
+        for (t0, dd, txt, k) in reden:
+            if t0 <= t < t0 + dd + 0.35:
+                spricht = (t0, dd, txt)
+        if stimmen[0] is None and spricht and t < spricht[0] + spricht[1]:
+            mund = 0.5 + 0.5 * math.sin(t * 26)
+        kopf = professor(img, PROF_X, PROF_FUSS, PROF_S, t, pose, mund, fi, zeiger)
+        if spricht:
+            ein = clamp((t - spricht[0]) / 0.2)
+            aus = clamp((spricht[0] + spricht[1] + 0.35 - t) / 0.2)
+            _blase(img, spricht[2], kopf, min(ein, aus), 0.85 + 0.15 * ease_out_back(ein))
         r.frame(img)
 
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as w:
         seed = auftrag.get("musik_seed", zlib.crc32(json.dumps(auftrag, sort_keys=True).encode()) % 1000)
-        stile = ["pop", "house", "trap"]
-        spur.schreibe(w.name, musik_seed=seed, musik_gain=0.35,
-                      stil=auftrag.get("musik_stil", stile[seed % len(stile)]))
+        spur.schreibe(w.name, musik_seed=seed, musik_gain=0.3, stil=auftrag.get("musik_stil", "professor"))
         r.fertig(w.name)
+    if any(s is not None for s in stimmen):
+        from shorts.engine import stimme
+        with open(ausgabe + ".sprechtext.txt", "w", encoding="utf-8") as f:
+            f.write(" ".join(stimme.sprechbar(x) for x, st in zip(reihe, stimmen) if st is not None))
     return ausgabe
 
 
 if __name__ == "__main__":
     with open(sys.argv[1], encoding="utf-8") as f:
-        render(json.load(f), sys.argv[2])
+        render(json.load(f), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)

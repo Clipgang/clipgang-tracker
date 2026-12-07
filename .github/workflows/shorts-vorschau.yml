@@ -45,7 +45,7 @@ jobs:
             qwen) pip install --quiet qwen-tts soundfile ;;
             chatterbox*) pip install --quiet chatterbox-tts ;;
           esac
-          pip install --quiet piper-tts pillow faster-whisper huggingface_hub "pyarrow<17"
+          pip install --quiet piper-tts pillow faster-whisper huggingface_hub num2words "pyarrow<17"
           pip list 2>/dev/null | grep -iE "torch|chatterbox|qwen|piper|transformers|whisper" || true
       - name: Testvideos rendern und prüfen
         continue-on-error: true

@@ -45,6 +45,10 @@ STIMMEN = {
               "telling a friend something surprising, casual standard German, not exaggerated.",
     "gehaltscheck": "A German man around thirty, curious and lively voice like the host of a popular "
                     "knowledge podcast, natural standard German, engaging rhythm.",
+    # Rate MAL: Professor Alleswisser (Strichmännchen-Moderator, ab 07.12.2026)
+    "quizgang": "A German man in his sixties, a warm, witty and enthusiastic university professor who loves "
+                "quizzes. Friendly, slightly playful and expressive, clear standard German, natural lively pace, "
+                "never shouting.",
     "standard": "A young German speaker with a natural, friendly and clear voice, standard German.",
 }
 AUSSPRACHE = {"Currypulver": "Körrypulver", "Curry": "Körry", "Dal": "Daal", "Schoenfeld": "Schönfeld",
