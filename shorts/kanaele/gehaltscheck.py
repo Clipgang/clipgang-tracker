@@ -34,7 +34,7 @@ def _zaehl(p):
     return ease_out_cubic(clamp(p))
 
 
-def render(auftrag, ausgabe):
+def render(auftrag, ausgabe, variante=None):
     szenen = auftrag["szenen"]
     dauer = sum(s["dauer"] for s in szenen)
     bg = verlauf("#05090f", "#0c1a14").convert("RGBA")

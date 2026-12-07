@@ -83,8 +83,12 @@ def _untertitel(d, text, lt, dauer_stimme):
         if lt < acc:
             aktiv = i
             break
-    f = font("black", 72)
     txt = teile[aktiv]
+    groesse = 72
+    f = font("black", groesse)
+    while d.textlength(txt, font=f) > 960 and groesse > 44:
+        groesse -= 4
+        f = font("black", groesse)
     w = d.textlength(txt, font=f)
     d.text((B / 2 - w / 2, 1330), txt, font=f, fill=GELB, stroke_width=7, stroke_fill=(0, 0, 0))
 

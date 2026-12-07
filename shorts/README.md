@@ -2,19 +2,22 @@
 
 Fünf automatisierte YouTube-Shorts-Kanäle nach dem Clipgang-Prinzip, komplett kostenlos.
 
-| Kanal | Ordner | Status |
-|---|---|---|
-| Quizgang | `kanaele/quizgang.py` | Renderer läuft (Format „5 Stufen“) |
-| Gehaltscheck | `kanaele/gehaltscheck.py` | Renderer läuft (Szenen: hook, zahl, balken, text, ende) |
-| Ist das legal? | – | folgt |
-| Gym Fakten | `kanaele/gymfakten.py` | Renderer läuft (Mythos oder Fakt) |
-| 2-Euro-Küche | `kanaele/kochen.py` | Renderer mit Stimme + automatischer Bildsuche (Test läuft) |
+| Kanal | Renderer | Stil | Stimme |
+|---|---|---|---|
+| Quizgang | `kanaele/quizgang.py` | flach, kräftige Farben | keine |
+| Gehaltscheck | `kanaele/gehaltscheck.py` | dunkel, Zahlen-Animationen | optional |
+| Gym Fakten | `kanaele/gymfakten.py` | Metro Low Poly, Flat Glow (`engine/lowpoly.py`) | ja |
+| Ist das legal? | `kanaele/jura.py` | Pixel-Art (`engine/pixel.py`) | ja |
+| 2-Euro-Küche | `kanaele/kochen.py` | Fotos + Preis-Sticker, Bilder automatisch (`engine/quellen.py`) | immer |
+
+Stimme: Qwen3-TTS (Apache 2.0), pro Kanal eigene Stimme, Einstellung in `einstellungen.json`.
+Die 4 Agenten (Analyse, Regie, Bau, Qualität) stehen in `agenten/` und laufen jeden Sonntag.
 
 ## Ablauf
 
 1. Claude legt pro Woche 14 Aufträge pro Kanal als JSON in `auftraege/<kanal>/` ab.
 2. Der Workflow **„Shorts rendern“** startet beim Push automatisch und rendert alles Neue.
-3. Fertige Videos liegen beim Lauf unter **Artifacts → shorts-fertig**.
+3. Fertige Videos liegen beim Lauf unter **Artifacts → shorts-<kanal>**. Alle 5 Kanäle rendern parallel.
 4. Upload pro Kanal folgt, sobald die Kanäle verbunden sind.
 
 ## Standards (alle Kanäle)

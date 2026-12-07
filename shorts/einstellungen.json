@@ -1,4 +1,4 @@
 {
-  "stimme": "piper",
-  "hinweis": "Freigegebene Stimm-Variante fuer alle Auftraege mit Stimme. Wird nach dem Stimmtest angepasst."
+  "stimme": "qwen",
+  "hinweis": "Freigegebene Stimme: Qwen3-TTS (Apache 2.0), pro Kanal eigene entworfene Stimme (engine/stimme.py -> STIMMEN). Stimmtest 07.12.2026: Verständlichkeit 97 % (Gym, Jura), 84 % (Kochen). Rückfallebene: piper."
 }

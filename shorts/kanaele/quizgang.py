@@ -53,7 +53,7 @@ def _streifen_vorlage():
     return st
 
 
-def render(auftrag, ausgabe):
+def render(auftrag, ausgabe, variante=None):
     fr = auftrag["fragen"][:5]
     dauer = T_HOOK + len(fr) * T_STUFE + T_ENDE
     oben, unten = THEMEN.get(auftrag.get("thema", "lila"), THEMEN["lila"])

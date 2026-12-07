@@ -37,11 +37,14 @@ STIMMEN = {
                     "knowledge podcast, natural standard German, engaging rhythm.",
     "standard": "A young German speaker with a natural, friendly and clear voice, standard German.",
 }
+AUSSPRACHE = {"Currypulver": "Körrypulver", "Curry": "Körry", "Dal": "Daal", "Schoenfeld": "Schönfeld",
+              "Contreras": "Kontreras", "Mealprep": "Miel-Präp", "Workout": "Wörkaut", "Gym": "Dschimm"}
+IMMER = {"Zeichen 315": "Zeichen dreihundertfünfzehn", "pro Portion": "pro Por-tion"}
 REF_TEXT = ("Hallo und herzlich willkommen! Heute schauen wir uns etwas an, das wirklich jeder kennt, "
             "und ich erkläre dir in wenigen Sekunden, worauf es ankommt.")
 
 
-def sprechbar(text):
+def sprechbar(text, variante="qwen"):
     """Zeichen, die TTS-Modelle oft falsch lesen, ausschreiben."""
     t = text
     def _betrag(m):
@@ -52,6 +55,11 @@ def sprechbar(text):
                 ("%", " Prozent"), ("Abs.", "Absatz"), ("StVO", "Straßenverkehrsordnung"), ("z. B.", "zum Beispiel"),
                 ("\"", ""), ("...", "."), ("…", ".")]
     for a, b in ersetzen:
+        t = t.replace(a, b)
+    # Aussprache-Hilfen für Wörter, die TTS-Modelle falsch lesen (Agent 4 ergänzt die Liste)
+    for a, b in (AUSSPRACHE if variante == "piper" else {}).items():
+        t = re.sub(rf"\b{a}", b, t)
+    for a, b in IMMER.items():
         t = t.replace(a, b)
     return re.sub(r"\s+", " ", t).strip()
 
@@ -187,7 +195,7 @@ def _qwen(text, kanal):
 
 
 def sprich(text, variante="qwen", kanal="standard"):
-    text = sprechbar(text)
+    text = sprechbar(text, variante)
     if variante == "qwen":
         return _qwen(text, kanal)
     if variante == "chatterbox_echt":
