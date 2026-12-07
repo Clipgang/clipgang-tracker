@@ -1,0 +1,27 @@
+[0;93m2026-12-07 21:44:27.019236983 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 66.61it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+OK   vorschau/quiz_stimme_a_qwen.mp4  Länge 65.0 s, Renderzeit 490 s, Verständlichkeit 71 %
+     gehört: Ich bin Dr. Allwissend und heute mache ich dich auch Allwissend.  Fünf Fragen, von leicht bis unmöglich.  Schaffst du alle?  Stufe 1, ganz leicht!  Woher kommt dieses Kinnzeichen?  Richtig ist Berlin.  Stufe 2, Mitte.  Die Lösung, Bremen!  Stufe 3, jetzt wird es schwer.  Gesucht war Konstanz.  Stufe 4, nur für Experten.  Die Antwort lautet, but all the slow.  Respekt, wenn du das wusstest.  Und jetzt, Stufe 5, fast unmöglich.  Wart Neustadt!  Wer das wusste, ist jetzt offiziell Allwissend!  Na, wie viele hattest du?  Schreib es in die Kommentare.
