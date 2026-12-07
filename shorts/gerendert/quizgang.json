@@ -1,1 +1,15 @@
-{}
+{
+ "auftraege/quizgang/001_kennzeichen.json": "quizgang_001_kennzeichen.mp4",
+ "auftraege/quizgang/002_hauptstaedte_europa.json": "quizgang_002_hauptstaedte_europa.mp4",
+ "auftraege/quizgang/003_kennzeichen_2.json": "quizgang_003_kennzeichen_2.mp4",
+ "auftraege/quizgang/004_landeshauptstaedte.json": "quizgang_004_landeshauptstaedte.mp4",
+ "auftraege/quizgang/005_wie_viele.json": "quizgang_005_wie_viele.mp4",
+ "auftraege/quizgang/006_hauptstaedte_welt.json": "quizgang_006_hauptstaedte_welt.mp4",
+ "auftraege/quizgang/007_kennzeichen_3.json": "quizgang_007_kennzeichen_3.mp4",
+ "auftraege/quizgang/008_tierbabys.json": "quizgang_008_tierbabys.mp4",
+ "auftraege/quizgang/009_landeshauptstaedte_2.json": "quizgang_009_landeshauptstaedte_2.mp4",
+ "auftraege/quizgang/010_hauptstaedte_europa_2.json": "quizgang_010_hauptstaedte_europa_2.mp4",
+ "auftraege/quizgang/011_wie_viele_2.json": "quizgang_011_wie_viele_2.mp4",
+ "auftraege/quizgang/012_tierbabys_2.json": "quizgang_012_tierbabys_2.mp4",
+ "auftraege/quizgang/013_kennzeichen_4.json": "quizgang_013_kennzeichen_4.mp4"
+}
