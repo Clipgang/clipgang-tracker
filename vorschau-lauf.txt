@@ -1,0 +1,29 @@
+[0;93m2026-12-07 21:48:49.856572093 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2360.99it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  5.08it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.05s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.05s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+OK   vorschau/quiz_stimme_c_qwen.mp4  Länge 57.3 s, Renderzeit 721 s, Verständlichkeit 73 %
+     gehört: Ich bin Doktor Al-Wissend und heute mache ich dich auch Al-Wissend.  Fünf Fragen von leicht bis unmöglich.  Schaffst du alle?  Stufe 1. Ganz leicht.  Woher kommt dieses Kennzeichen?  Richtig ist Berlin.  Stufe 2. Mittel.  Die Lösung. Bremen.  Stufe 3. Jetzt wird es schwer.  Gesucht war konstanz.  Stufe 4. Nur für Experten.  Die Antwort lautet Bad Oldeslow.  Respekt, wenn du das wusstest.  Und jetzt Stufe 5. Fast unmöglich.  Bad Neustadt.  Wer das wusste, ist jetzt offiziell Al-Wissend.  Na, wie viele hattest du?  Schreib es in die Kommentare.
