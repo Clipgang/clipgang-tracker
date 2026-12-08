@@ -1,0 +1,91 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Musik-Quiz: Hast du das richtige Gehör?",
+  "frage": "Musik-Quiz",
+  "sprechen": {
+    "hook": "Heute dreht sich alles um Musik! Bist du bereit?"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt dieses Instrument?",
+      "visual": {
+        "typ": "bild",
+        "suche": "grand piano",
+        "ersatz": "Instrument"
+      },
+      "antwort": "Klavier",
+      "zusatz": "88 Tasten",
+      "fakt": "Erfunden wurde es um siebzehnhundert in Florenz."
+    },
+    {
+      "frage": "Wie viele Saiten hat eine normale Gitarre?",
+      "visual": {
+        "typ": "bild",
+        "suche": "acoustic guitar",
+        "ersatz": "Gitarre"
+      },
+      "antwort": "6",
+      "zusatz": "E A D G H E",
+      "fakt": "Die tiefste und die höchste Saite sind beide auf E gestimmt."
+    },
+    {
+      "frage": "Wer komponierte die Ode an die Freude?",
+      "visual": {
+        "typ": "text",
+        "text": "Ode an die Freude"
+      },
+      "antwort": "Beethoven",
+      "zusatz": "9. Sinfonie, 1824",
+      "fakt": "Als er sie schrieb, war Beethoven schon fast taub."
+    },
+    {
+      "frage": "Wie viele der Klaviertasten sind schwarz?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "36",
+      "zusatz": "von 88",
+      "fakt": "Die weißen Tasten sind mit zweiundfünfzig klar in der Überzahl.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "prozent": false,
+        "werte": [
+          [
+            "Weiß",
+            52
+          ],
+          [
+            "Schwarz",
+            36
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Nach welchem Instrument stimmt sich ein Orchester meistens?",
+      "visual": {
+        "typ": "text",
+        "text": "Stimmton A"
+      },
+      "antwort": "Oboe",
+      "zusatz": "spielt das A vor",
+      "fakt": "Ihr klarer Ton ist im ganzen Orchester gut zu hören."
+    }
+  ],
+  "slot": "2026-12-08T15:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Musik-Quiz: Hast du das richtige Gehör? 🎹 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über Musik. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #musik #instrumente #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "musik",
+      "instrumente",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}
