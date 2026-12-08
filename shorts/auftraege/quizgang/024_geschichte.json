@@ -1,0 +1,92 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Geschichts-Quiz: Nur Profis schaffen alle!",
+  "frage": "Geschichts-Quiz",
+  "sprechen": {
+    "hook": "Heute reisen wir durch die Geschichte! Nur Profis schaffen alle."
+  },
+  "fragen": [
+    {
+      "frage": "In welchem Land stehen diese Pyramiden?",
+      "visual": {
+        "typ": "bild",
+        "suche": "pyramids of Giza",
+        "ersatz": "Pyramiden"
+      },
+      "antwort": "Ägypten",
+      "zusatz": "Gizeh",
+      "fakt": "Rund dreitausendachthundert Jahre war sie das höchste Bauwerk."
+    },
+    {
+      "frage": "Wer war der erste Bundeskanzler?",
+      "visual": {
+        "typ": "text",
+        "text": "Bundeskanzler"
+      },
+      "antwort": "Konrad Adenauer",
+      "zusatz": "ab 1949",
+      "fakt": "Bei seinem Amtsantritt war er schon dreiundsiebzig Jahre alt."
+    },
+    {
+      "frage": "Wer war die erste Frau im Weltall?",
+      "visual": {
+        "typ": "text",
+        "text": "Erste Frau im All"
+      },
+      "antwort": "Tereschkowa",
+      "zusatz": "Valentina, 1963",
+      "fakt": "Sie umkreiste die Erde achtundvierzig Mal."
+    },
+    {
+      "frage": "Welche antike Stadt begrub der Vesuv unter Asche?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Pompeii ruins Vesuvius",
+        "ersatz": "Antike Stadt"
+      },
+      "antwort": "Pompeji",
+      "zusatz": "im Jahr 79",
+      "fakt": "Ausgegraben wird die Stadt erst seit siebzehnhundertachtundvierzig."
+    },
+    {
+      "frage": "Wie lange dauerte der Hundertjährige Krieg?",
+      "visual": {
+        "typ": "text",
+        "text": "100 Jahre?"
+      },
+      "antwort": "116 Jahre",
+      "zusatz": "1337 bis 1453",
+      "fakt": "Gekämpft haben vor allem England und Frankreich.",
+      "fakt_visual": {
+        "typ": "balken",
+        "einheit": "J.",
+        "werte": [
+          [
+            "Hundertj.",
+            116
+          ],
+          [
+            "Dreißigj.",
+            30
+          ]
+        ]
+      }
+    }
+  ],
+  "slot": "2026-12-13T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Geschichts-Quiz: Nur Profis schaffen alle! 🏛️ #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über Geschichte. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #geschichte #history #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "geschichte",
+      "history",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

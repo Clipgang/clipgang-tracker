@@ -1,0 +1,90 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Weltall-Quiz: Wie weit reicht dein Wissen?",
+  "frage": "Weltall-Quiz",
+  "sprechen": {
+    "hook": "Heute fliegen wir hinaus ins Weltall!"
+  },
+  "fragen": [
+    {
+      "frage": "Welcher Planet ist das?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Saturn planet rings",
+        "ersatz": "Planet"
+      },
+      "antwort": "Saturn",
+      "zusatz": "der Ringplanet",
+      "fakt": "Seine Ringe bestehen vor allem aus Eis."
+    },
+    {
+      "frage": "Welcher Planet ist der Sonne am nächsten?",
+      "visual": {
+        "typ": "text",
+        "text": "Planeten"
+      },
+      "antwort": "Merkur",
+      "zusatz": "der kleinste Planet",
+      "fakt": "Ein Jahr dauert dort nur achtundachtzig Tage."
+    },
+    {
+      "frage": "Wie viel Prozent der Masse unseres Sonnensystems steckt in der Sonne?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Über 99 %",
+      "zusatz": "99,86 %",
+      "fakt": "Alle Planeten zusammen sind dagegen fast nichts.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Sonne",
+            99.8
+          ],
+          [
+            "Rest",
+            0.2
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Wie lange braucht das Sonnenlicht bis zur Erde?",
+      "visual": {
+        "typ": "bild",
+        "suche": "sunrise over earth from space",
+        "ersatz": "Sonnenlicht"
+      },
+      "antwort": "Rund 8 Minuten",
+      "zusatz": "8 Min. 20 Sek.",
+      "fakt": "Du siehst die Sonne also immer, wie sie vor acht Minuten war."
+    },
+    {
+      "frage": "Auf welchem Planeten dauert ein Tag länger als ein Jahr?",
+      "visual": {
+        "typ": "text",
+        "text": "Tag > Jahr"
+      },
+      "antwort": "Venus",
+      "zusatz": "1 Tag = 243 Erdtage",
+      "fakt": "Dort geht die Sonne im Westen auf."
+    }
+  ],
+  "slot": "2026-12-11T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über das Weltall. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #weltall #planeten #astronomie #lernen",
+    "tags": [
+      "quiz",
+      "weltall",
+      "planeten",
+      "astronomie",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

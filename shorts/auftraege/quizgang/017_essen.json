@@ -1,0 +1,90 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Essens-Quiz: Weißt du, was du isst?",
+  "frage": "Essens-Quiz",
+  "sprechen": {
+    "hook": "Heute wird es lecker! Weißt du, was du isst?"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt diese Frucht?",
+      "visual": {
+        "typ": "bild",
+        "suche": "avocado halves",
+        "ersatz": "Frucht"
+      },
+      "antwort": "Avocado",
+      "zusatz": "grün und cremig",
+      "fakt": "Botanisch gesehen ist die Avocado eine Beere."
+    },
+    {
+      "frage": "Aus welcher Stadt stammt die Pizza Margherita?",
+      "visual": {
+        "typ": "bild",
+        "suche": "pizza margherita",
+        "ersatz": "Pizza"
+      },
+      "antwort": "Neapel",
+      "zusatz": "Italien",
+      "fakt": "Die neapolitanische Pizzabäckerkunst ist UNESCO-Kulturerbe."
+    },
+    {
+      "frage": "Wie viel Prozent einer Gurke sind Wasser?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Rund 95 %",
+      "zusatz": "fast nur Wasser",
+      "fakt": "Damit gehört die Gurke zu den wasserreichsten Gemüsen.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Wasser",
+            95
+          ],
+          [
+            "Rest",
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Woher stammt die Kakaopflanze ursprünglich?",
+      "visual": {
+        "typ": "text",
+        "text": "Kakao"
+      },
+      "antwort": "Südamerika",
+      "zusatz": "Amazonasgebiet",
+      "fakt": "Die ältesten Spuren fand man am oberen Amazonas."
+    },
+    {
+      "frage": "Welches Lebensmittel wird praktisch nie schlecht?",
+      "visual": {
+        "typ": "text",
+        "text": "Hält ewig?"
+      },
+      "antwort": "Honig",
+      "zusatz": "richtig gelagert",
+      "fakt": "Er enthält so wenig Wasser, dass Bakterien kaum wachsen."
+    }
+  ],
+  "slot": "2026-12-09T18:30",
+  "ende": "Wie viele hattest du richtig?",
+  "youtube": {
+    "titel": "Essens-Quiz: Weißt du, was du isst? 🍕 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über Essen. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #essen #lebensmittel #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "essen",
+      "lebensmittel",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

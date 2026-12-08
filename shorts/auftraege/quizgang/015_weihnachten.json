@@ -1,0 +1,91 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Weihnachts-Quiz: Bist du in Festtagsform?",
+  "frage": "Weihnachts-Quiz",
+  "sprechen": {
+    "hook": "Heute geht es um Weihnachten! Bist du in Festtagsform?"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt dieses Weihnachtsgebäck?",
+      "visual": {
+        "typ": "bild",
+        "suche": "christmas stollen",
+        "ersatz": "Weihnachtsgebäck"
+      },
+      "antwort": "Stollen",
+      "zusatz": "Dresdner Christstollen",
+      "fakt": "Der Dresdner Stollen wurde schon vierzehnhundertvierundsiebzig erwähnt."
+    },
+    {
+      "frage": "Wie viele Türchen hat ein klassischer Adventskalender?",
+      "visual": {
+        "typ": "text",
+        "text": "Türchen"
+      },
+      "antwort": "24",
+      "zusatz": "vom 1. bis 24. Dezember",
+      "fakt": "Gedruckte Adventskalender gibt es seit Anfang des zwanzigsten Jahrhunderts."
+    },
+    {
+      "frage": "Welcher Weihnachtsbaum ist in Deutschland am beliebtesten?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Nordmann fir christmas tree",
+        "ersatz": "Weihnachtsbaum"
+      },
+      "antwort": "Nordmanntanne",
+      "zusatz": "rund 83 %",
+      "fakt": "Ursprünglich stammt sie aus dem Kaukasus.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Nordmann",
+            83
+          ],
+          [
+            "Andere",
+            17
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "In welchem Land liegt das Weihnachtsmanndorf am Polarkreis?",
+      "visual": {
+        "typ": "text",
+        "text": "Polarkreis"
+      },
+      "antwort": "Finnland",
+      "zusatz": "Rovaniemi, Lappland",
+      "fakt": "Dort kommen jedes Jahr Briefe aus aller Welt an."
+    },
+    {
+      "frage": "Wer hat die Melodie von Stille Nacht komponiert?",
+      "visual": {
+        "typ": "text",
+        "text": "Stille Nacht"
+      },
+      "antwort": "Franz Xaver Gruber",
+      "zusatz": "1818, Oberndorf",
+      "fakt": "Zum ersten Mal erklang das Lied in Oberndorf bei Salzburg."
+    }
+  ],
+  "slot": "2026-12-08T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Weihnachts-Quiz: Bist du in Festtagsform? 🎄 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über Weihnachten. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #weihnachten #advent #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "weihnachten",
+      "advent",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

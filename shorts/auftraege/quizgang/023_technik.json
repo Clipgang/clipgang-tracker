@@ -1,0 +1,90 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Technik-Quiz: Bist du ein Erfinder-Genie?",
+  "frage": "Technik-Quiz",
+  "sprechen": {
+    "hook": "Heute: Erfindungen und Technik! Bist du ein Genie?"
+  },
+  "fragen": [
+    {
+      "frage": "Welche Firma hat das iPhone herausgebracht?",
+      "visual": {
+        "typ": "bild",
+        "suche": "smartphone on desk",
+        "ersatz": "Smartphone"
+      },
+      "antwort": "Apple",
+      "zusatz": "Januar 2007",
+      "fakt": "Steve Jobs stellte es in San Francisco vor."
+    },
+    {
+      "frage": "Wer baute das erste Auto mit Verbrennungsmotor?",
+      "visual": {
+        "typ": "bild",
+        "suche": "vintage car",
+        "ersatz": "Erstes Auto"
+      },
+      "antwort": "Carl Benz",
+      "zusatz": "Patent 1886",
+      "fakt": "Seine Frau Bertha machte damit die erste lange Autofahrt."
+    },
+    {
+      "frage": "Wie viel Prozent unseres Stroms kamen zweitausendfünfundzwanzig aus Erneuerbaren?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Rund 59 %",
+      "zusatz": "58,6 % (Destatis)",
+      "fakt": "Die wichtigste Quelle war dabei die Windkraft.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Erneuerbare",
+            58.6
+          ],
+          [
+            "Rest",
+            41.4
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Wer hat das World Wide Web erfunden?",
+      "visual": {
+        "typ": "text",
+        "text": "www"
+      },
+      "antwort": "Tim Berners-Lee",
+      "zusatz": "am CERN, 1989",
+      "fakt": "Er entwickelte es am Forschungszentrum CERN in der Schweiz."
+    },
+    {
+      "frage": "In welchem Land lief der erste programmierbare Computer?",
+      "visual": {
+        "typ": "text",
+        "text": "Erster Computer"
+      },
+      "antwort": "Deutschland",
+      "zusatz": "Zuse Z3, 1941",
+      "fakt": "Konrad Zuse baute ihn neunzehnhunderteinundvierzig in Berlin."
+    }
+  ],
+  "slot": "2026-12-12T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Technik-Quiz: Bist du ein Erfinder-Genie? 💡 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über Technik und Erfindungen. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #technik #erfindungen #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "technik",
+      "erfindungen",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

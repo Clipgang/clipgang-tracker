@@ -1,0 +1,90 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Sprach-Quiz: Wie gut ist dein Deutsch?",
+  "frage": "Sprach-Quiz",
+  "sprechen": {
+    "hook": "Heute geht es um unsere Sprache! Wie gut ist dein Deutsch?"
+  },
+  "fragen": [
+    {
+      "frage": "Welches deutsche Wort benutzen auch Engländer für die Vorschule?",
+      "visual": {
+        "typ": "bild",
+        "suche": "kindergarten children playing",
+        "ersatz": "Vorschule"
+      },
+      "antwort": "Kindergarten",
+      "zusatz": "auch im Englischen",
+      "fakt": "Friedrich Fröbel gab dem Kindergarten in Thüringen seinen Namen."
+    },
+    {
+      "frage": "Wie viele Buchstaben hat das Alphabet ohne Umlaute und Eszett?",
+      "visual": {
+        "typ": "text",
+        "text": "ABC"
+      },
+      "antwort": "26",
+      "zusatz": "mit Ä, Ö, Ü, ß: 30",
+      "fakt": "Mit den Umlauten und dem Eszett sind es dreißig."
+    },
+    {
+      "frage": "Welcher Buchstabe kommt im Deutschen am häufigsten vor?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "E",
+      "zusatz": "rund 17 %",
+      "fakt": "Fast jeder sechste Buchstabe in deutschen Texten ist ein E.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "E",
+            17
+          ],
+          [
+            "Rest",
+            83
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Seit wann gibt es das große Eszett offiziell?",
+      "visual": {
+        "typ": "text",
+        "text": "SS oder ß?"
+      },
+      "antwort": "Seit 2017",
+      "zusatz": "Rechtschreibrat",
+      "fakt": "Vorher schrieb man in Großbuchstaben statt Eszett einfach Doppel-S."
+    },
+    {
+      "frage": "Aus welcher Sprache stammt das Wort Roboter?",
+      "visual": {
+        "typ": "bild",
+        "suche": "vintage robot toy",
+        "ersatz": "Roboter"
+      },
+      "antwort": "Tschechisch",
+      "zusatz": "von robota = Arbeit",
+      "fakt": "Bekannt wurde es durch ein tschechisches Theaterstück über Maschinenmenschen."
+    }
+  ],
+  "slot": "2026-12-11T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Sprach-Quiz: Wie gut ist dein Deutsch? 🔤 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über die deutsche Sprache. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #deutsch #sprache #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "deutsch",
+      "sprache",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

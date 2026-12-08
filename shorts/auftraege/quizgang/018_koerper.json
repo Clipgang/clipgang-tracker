@@ -1,0 +1,90 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Körper-Quiz: Kennst du dich selbst?",
+  "frage": "Körper-Quiz",
+  "sprechen": {
+    "hook": "Heute geht es um deinen eigenen Körper!"
+  },
+  "fragen": [
+    {
+      "frage": "Welches Organ pumpt das Blut durch deinen Körper?",
+      "visual": {
+        "typ": "bild",
+        "suche": "human heart anatomical model",
+        "ersatz": "Organ"
+      },
+      "antwort": "Herz",
+      "zusatz": "ein Muskel",
+      "fakt": "Es schlägt etwa hunderttausend Mal am Tag."
+    },
+    {
+      "frage": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "visual": {
+        "typ": "bild",
+        "suche": "human skeleton model",
+        "ersatz": "Skelett"
+      },
+      "antwort": "206",
+      "zusatz": "beim Erwachsenen",
+      "fakt": "Babys haben mehr Knochen, einige wachsen später zusammen."
+    },
+    {
+      "frage": "Wie viel Prozent deines Körpers sind Wasser?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Bis zu 60 %",
+      "zusatz": "mehr als die Hälfte",
+      "fakt": "Gehirn und Herz bestehen sogar zu fast drei Vierteln aus Wasser.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Wasser",
+            60
+          ],
+          [
+            "Rest",
+            40
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Wie heißt der kleinste Knochen im Körper?",
+      "visual": {
+        "typ": "text",
+        "text": "Kleinster Knochen"
+      },
+      "antwort": "Steigbügel",
+      "zusatz": "im Mittelohr",
+      "fakt": "Er sitzt im Ohr und ist nur wenige Millimeter groß."
+    },
+    {
+      "frage": "Welches ist das größte Organ des Menschen?",
+      "visual": {
+        "typ": "text",
+        "text": "Größtes Organ"
+      },
+      "antwort": "Die Haut",
+      "zusatz": "mehrere Kilo schwer",
+      "fakt": "Bei Erwachsenen wiegt sie mehrere Kilogramm."
+    }
+  ],
+  "slot": "2026-12-10T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Körper-Quiz: Kennst du dich selbst? 🫀 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über deinen Körper. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #körper #biologie #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "körper",
+      "biologie",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

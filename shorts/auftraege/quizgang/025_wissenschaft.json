@@ -1,0 +1,94 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Wissenschafts-Quiz: Das schafft fast keiner!",
+  "frage": "Wissenschafts-Quiz",
+  "sprechen": {
+    "hook": "Heute wird es richtig knifflig: Wissenschaft!"
+  },
+  "fragen": [
+    {
+      "frage": "Aus welchem Element bestehen Diamanten?",
+      "visual": {
+        "typ": "bild",
+        "suche": "diamond gemstone",
+        "ersatz": "Diamant"
+      },
+      "antwort": "Kohlenstoff",
+      "zusatz": "wie Bleistiftminen",
+      "fakt": "Auch das Graphit in Bleistiften ist reiner Kohlenstoff."
+    },
+    {
+      "frage": "Welches Gas macht den größten Teil unserer Luft aus?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Stickstoff",
+      "zusatz": "rund 78 %",
+      "fakt": "Sauerstoff macht nur rund ein Fünftel der Luft aus.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Stickstoff",
+            78
+          ],
+          [
+            "Sauerstoff",
+            21
+          ],
+          [
+            "Rest",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Welches Metall ist bei Zimmertemperatur flüssig?",
+      "visual": {
+        "typ": "bild",
+        "suche": "mercury liquid metal",
+        "ersatz": "Flüssiges Metall"
+      },
+      "antwort": "Quecksilber",
+      "zusatz": "Zeichen Hg",
+      "fakt": "Früher steckte es in vielen Fieberthermometern."
+    },
+    {
+      "frage": "Bei wie viel Grad kocht Wasser auf dem Mount Everest?",
+      "visual": {
+        "typ": "text",
+        "text": "Kochpunkt"
+      },
+      "antwort": "Rund 70 Grad",
+      "zusatz": "statt 100 Grad",
+      "fakt": "Je dünner die Luft, desto früher kocht Wasser."
+    },
+    {
+      "frage": "Welches Element wurde zuerst auf der Sonne entdeckt?",
+      "visual": {
+        "typ": "text",
+        "text": "Element?"
+      },
+      "antwort": "Helium",
+      "zusatz": "1868",
+      "fakt": "Sein Name kommt vom griechischen Wort für Sonne."
+    }
+  ],
+  "slot": "2026-12-13T18:30",
+  "ende": "Wie viele hattest du? Respekt bei fünf!",
+  "youtube": {
+    "titel": "Wissenschafts-Quiz: Das schafft fast keiner! 🧪 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über Wissenschaft. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #wissenschaft #chemie #physik #lernen",
+    "tags": [
+      "quiz",
+      "wissenschaft",
+      "chemie",
+      "physik",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

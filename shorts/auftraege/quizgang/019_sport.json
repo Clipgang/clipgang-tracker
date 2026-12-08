@@ -1,0 +1,96 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Sport-Quiz: Bist du ein echter Fan?",
+  "frage": "Sport-Quiz",
+  "sprechen": {
+    "hook": "Heute: Sport! Wie fit ist dein Wissen?"
+  },
+  "fragen": [
+    {
+      "frage": "Wie viele Spieler hat ein Fußballteam auf dem Feld?",
+      "visual": {
+        "typ": "bild",
+        "suche": "soccer ball on grass field",
+        "ersatz": "Fußball"
+      },
+      "antwort": "11",
+      "zusatz": "mit Torwart",
+      "fakt": "Mit weniger als sieben Spielern darf nicht gespielt werden."
+    },
+    {
+      "frage": "Wie viele Spieler stehen beim Basketball pro Team auf dem Feld?",
+      "visual": {
+        "typ": "bild",
+        "suche": "basketball hoop",
+        "ersatz": "Basketball"
+      },
+      "antwort": "5",
+      "zusatz": "pro Team",
+      "fakt": "Erfunden hat Basketball ein Sportlehrer in den USA.",
+      "fakt_visual": {
+        "typ": "balken",
+        "einheit": "",
+        "werte": [
+          [
+            "Fußball",
+            11
+          ],
+          [
+            "Volleyball",
+            6
+          ],
+          [
+            "Basketball",
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Wie lang ist ein Marathon?",
+      "visual": {
+        "typ": "text",
+        "text": "Marathon"
+      },
+      "antwort": "Gut 42 Kilometer",
+      "zusatz": "genau 42,195 km",
+      "fakt": "Die krumme Länge geht auf Olympia in London zurück."
+    },
+    {
+      "frage": "Wo fanden die ersten Olympischen Spiele der Neuzeit statt?",
+      "visual": {
+        "typ": "text",
+        "text": "Olympia"
+      },
+      "antwort": "Athen",
+      "zusatz": "1896",
+      "fakt": "Frauen durften erst vier Jahre später mitmachen."
+    },
+    {
+      "frage": "Wie lange dauerte das längste Tennismatch der Geschichte?",
+      "visual": {
+        "typ": "text",
+        "text": "Längstes Match"
+      },
+      "antwort": "Über 11 Stunden",
+      "zusatz": "Wimbledon 2010",
+      "fakt": "Das Match zog sich über drei Tage hin."
+    }
+  ],
+  "slot": "2026-12-10T18:30",
+  "ende": "Wie viele hattest du? Ab in die Kommentare!",
+  "youtube": {
+    "titel": "Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über Sport. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #sport #olympia #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "sport",
+      "olympia",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}

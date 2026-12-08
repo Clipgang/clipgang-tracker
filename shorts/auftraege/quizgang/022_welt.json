@@ -1,0 +1,90 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "stimme": true,
+  "hook": "Welt-Quiz: Kennst du unseren Planeten?",
+  "frage": "Welt-Quiz",
+  "sprechen": {
+    "hook": "Heute reisen wir einmal rund um die Welt!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt der höchste Berg der Welt?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Mount Everest",
+        "ersatz": "Höchster Berg"
+      },
+      "antwort": "Mount Everest",
+      "zusatz": "8.849 Meter",
+      "fakt": "Er wächst jedes Jahr noch um ein paar Millimeter."
+    },
+    {
+      "frage": "Wie viel Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Rund 71 %",
+      "zusatz": "fast drei Viertel",
+      "fakt": "Fast das ganze Wasser der Erde ist salziges Meerwasser.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Wasser",
+            71
+          ],
+          [
+            "Land",
+            29
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Welcher ist der größte Ozean der Erde?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Pacific ocean waves aerial",
+        "ersatz": "Ozean"
+      },
+      "antwort": "Pazifik",
+      "zusatz": "Stiller Ozean",
+      "fakt": "Er ist größer als alle Kontinente zusammen."
+    },
+    {
+      "frage": "Welches ist das flächengrößte Land der Welt?",
+      "visual": {
+        "typ": "text",
+        "text": "Größtes Land"
+      },
+      "antwort": "Russland",
+      "zusatz": "über 17 Mio. km²",
+      "fakt": "Das Land erstreckt sich über elf Zeitzonen."
+    },
+    {
+      "frage": "Welches Land hat die meisten Zeitzonen?",
+      "visual": {
+        "typ": "text",
+        "text": "Zeitzonen"
+      },
+      "antwort": "Frankreich",
+      "zusatz": "12 Zeitzonen",
+      "fakt": "Grund sind die vielen Überseegebiete rund um den Globus."
+    }
+  ],
+  "slot": "2026-12-12T12:30",
+  "ende": "Hättest du das gedacht?",
+  "youtube": {
+    "titel": "Welt-Quiz: Kennst du unseren Planeten? 🌍 #quiz",
+    "beschreibung": "Professor Clever testet dein Wissen über unsere Erde. Wie viele hattest du? Schreib es in die Kommentare! Jeden Tag neue Fragen, und du lernst bei jeder Antwort etwas dazu.\n\n#quiz #erdkunde #welt #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "erdkunde",
+      "welt",
+      "allgemeinwissen",
+      "lernen",
+      "professor clever"
+    ]
+  }
+}
