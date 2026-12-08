@@ -33,7 +33,7 @@ AUFLOESUNG = ["Richtig ist {a}.", "Die Lösung: {a}!", "Gesucht war {a}.",
               "Die Antwort lautet {a}. Respekt, wenn du das wusstest!",
               "{a}! Wer das wusste, ist richtig clever."]
 AUFLOESUNG_FAKT = ["Richtig: {a}.", "Die Lösung: {a}!", "Gesucht war: {a}.", "Die Antwort lautet: {a}.", "{a}!"]
-INTRO = "Ich bin Professor Clever, und heute mache ich dich auch clever!"
+INTRO = "Professor Clever hier!"   # kurz halten: schnell zur ersten Frage (Bres Wunsch 08.12.2026)
 HOOK_STANDARD = "Fünf Fragen, schaffst du alle?"
 ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
 

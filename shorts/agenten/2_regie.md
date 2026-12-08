@@ -22,8 +22,8 @@ Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
 ## Auftragsformate (genau so, wie die Renderer sie lesen)
 Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
 - quizgang = Kanal "Professor Clever" (`5stufen`, Vorlage: shorts/auftraege/quizgang/014_deutschland.json):
-  hook, frage (Thema), sprechen.hook (kurz, OHNE Intro – das Intro "Ich bin Professor Clever, und heute mache ich
-  dich auch clever!" setzt der Renderer immer automatisch davor), 5 fragen mit: frage (eigene Frage pro Stufe),
+  hook, frage (Thema), sprechen.hook (höchstens 4 Wörter, z. B. "Heute: Weltall!", OHNE Intro – das kurze Intro
+  "Professor Clever hier!" setzt der Renderer davor; Bres Wunsch: schnell zur ersten Frage, damit niemand abspringt), 5 fragen mit: frage (eigene Frage pro Stufe),
   visual {typ: text|kennzeichen|bild (suche auf Englisch, ersatz)|kreis (werte [[Name, Prozent]] oder leer = "?")
   |balken (werte [[Name, Zahl]], einheit)}, antwort, zusatz (kurz), fakt (Pflicht, max. 12 Wörter), optional
   fakt_visual (Kreis- oder Balkendiagramm, das nach der Auflösung an der Tafel erscheint).

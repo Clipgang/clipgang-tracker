@@ -5,7 +5,7 @@
   "hook": "Essens-Quiz: Weißt du, was du isst?",
   "frage": "Essens-Quiz",
   "sprechen": {
-    "hook": "Heute wird es lecker! Weißt du, was du isst?"
+    "hook": "Heute: Essen!"
   },
   "fragen": [
     {
