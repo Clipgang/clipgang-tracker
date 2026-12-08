@@ -147,7 +147,35 @@ def _hintergrund():
     d.rectangle((x0 - 30, y1 + 22, x1 + 30, y1 + 42), fill=(102, 62, 30))
     d.rounded_rectangle((180, y1 + 10, 240, y1 + 24), radius=6, fill=(245, 245, 240))
     d.rounded_rectangle((268, y1 + 12, 306, y1 + 24), radius=6, fill=(253, 224, 71))
+    schild = _banner(BANNER_TEXT)
+    img.paste(schild, ((B - schild.width) // 2, 104), schild)
     return img
+
+
+BANNER_TEXT = "Wissen to go"
+
+
+def _banner(text):
+    """Kleines Papierschild über der Tafel (Kanal-Slogan), im Stil der Zettel auf der Tafel."""
+    f = font("marker", 62)
+    tmp = ImageDraw.Draw(Image.new("L", (1, 1)))
+    tw = int(tmp.textlength(text.upper(), font=f))
+    becher = 70                                   # gezeichneter Kaffeebecher links
+    w, h = tw + becher + 90, 112
+    img = Image.new("RGBA", (w, h + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle((4, 12, w - 4, h + 12), fill=(255, 251, 235), outline=(122, 76, 38), width=4)
+    # Kaffeebecher
+    bx, by = 34, 38
+    d.polygon([(bx, by), (bx + 44, by), (bx + 38, by + 54), (bx + 6, by + 54)], fill=(200, 60, 50))
+    d.rectangle((bx - 3, by - 8, bx + 47, by), fill=(60, 40, 30))
+    d.rectangle((bx + 6, by + 18, bx + 38, by + 30), fill=(255, 251, 235))
+    for k, x in enumerate((bx + 12, bx + 26)):     # Dampf
+        d.arc((x - 6, by - 34, x + 6, by - 14), 90 if k else 270, 270 if k else 90, fill=(122, 76, 38), width=3)
+    d.text((becher + 50, 12 + h / 2 - f.size * 0.62), text.upper(), font=f, fill=(30, 30, 40))
+    for x in (24, w - 104):                        # Klebestreifen
+        d.rectangle((x, 0, x + 80, 28), fill=(250, 240, 200, 210))
+    return img.rotate(1.2, expand=True, resample=Image.BICUBIC)
 
 
 _VIS_Y = 668
