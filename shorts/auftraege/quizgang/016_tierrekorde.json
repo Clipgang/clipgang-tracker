@@ -46,7 +46,7 @@
         "typ": "text",
         "text": "Tragzeit"
       },
-      "antwort": "Rund 22 Monate",
+      "antwort": "22 Monate",
       "zusatz": "fast 2 Jahre",
       "fakt": "Das ist die längste Tragzeit aller Säugetiere.",
       "fakt_visual": {
@@ -74,8 +74,8 @@
         "typ": "text",
         "text": "Für immer jung?"
       },
-      "antwort": "Unsterbliche Qualle",
-      "zusatz": "Turritopsis dohrnii",
+      "antwort": "Qualle",
+      "zusatz": "„unsterbliche“ Qualle",
       "fakt": "Bei Stress wird sie wieder zum Polypen und beginnt neu."
     }
   ],

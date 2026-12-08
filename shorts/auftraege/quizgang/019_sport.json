@@ -54,7 +54,7 @@
         "typ": "text",
         "text": "Marathon"
       },
-      "antwort": "Gut 42 Kilometer",
+      "antwort": "42 Kilometer",
       "zusatz": "genau 42,195 km",
       "fakt": "Die krumme Länge geht auf Olympia in London zurück."
     },
@@ -74,8 +74,8 @@
         "typ": "text",
         "text": "Längstes Match"
       },
-      "antwort": "Über 11 Stunden",
-      "zusatz": "Wimbledon 2010",
+      "antwort": "11 Stunden",
+      "zusatz": "11 h 5 min, Wimbledon 2010",
       "fakt": "Das Match zog sich über drei Tage hin."
     }
   ],
