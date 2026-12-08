@@ -27,3 +27,4 @@
 | 07.12. 07:59 | 07.12. 16:30 | Torros Krokodil-Stunt in GTA 6 🐊 #gta6 #shorts | https://youtube.com/shorts/U_PSjew5u18 | private, uploaded |
 | 07.12. 08:01 | 07.12. 19:30 | Bonjwas kopflose Aktion in GTA 6 😭 #gta6 #shorts | https://youtube.com/shorts/gyL_WuNhPEQ | private, uploaded |
 | 08.12. 07:58 | 08.12. 12:30 | Aimbrot will in GTA 6 nur nicht crashen 😳 #gta6 #shorts | https://youtube.com/shorts/t426At0D488 | private, uploaded |
+| 08.12. 08:00 | 08.12. 16:30 | Rixordo findet in GTA 6 einen Hund 🐶 #gta6 #shorts | https://youtube.com/shorts/Xn6fllvInRc | private, uploaded |
