@@ -17,7 +17,10 @@ Lies zuerst `shorts/agenten/README.md`.
   - gehaltscheck: neue Gehalts-/Tarifzahlen, Mindestlohn, Ausbildungsstart, Berufe in den News
   - gymfakten: neue Studien (PubMed), virale Fitness-Mythen, Saison (Neujahrsvorsätze, Sommerfigur)
   - kochen: aktuelle Supermarkt-Angebote (Aldi, Lidl, Kaufland), Saisongemüse, Preisänderungen
-  - quizgang: Feiertage, große Events, Themen, über die gerade alle reden
+  - quizgang (Bres Wunsch, 08.12.2026: Hauptgrundlage für alle Quizze): Was ist gerade aktuell und spannend?
+    Deutsche Google-Trends und YouTube-Trends, große News, Sport-Events, Filme/Serien/Games-Starts, virale
+    Themen auf TikTok/Shorts, Feiertage. Mindestens 10 konkrete Trendthemen mit Quelle und Datum, je mit
+    Quiz-Idee. Zeitlose Schul-Themen (Instrumente, Alphabet …) wirken langweilig und sind nur Lückenfüller.
 - Saison und Kalender der kommenden 7 Tage.
 
 ## 3. Monetarisierung
@@ -31,6 +34,7 @@ Lies zuerst `shorts/agenten/README.md`.
 - Hat der beste Kanal keinen Platz, nimm den besten Kanal mit Platz und schreib in die Analyse, dass für mehr
   ein drittes Google-Cloud-Projekt nötig wäre (kostenlos, Bre muss es einmal einrichten).
 - Fällt ein erhöhter Kanal danach 2 Wochen unter den Median der anderen, zurück auf 2.
+- Ausnahme: quizgang (Professor Clever) bleibt bei `max_pro_tag: 2` (Bres Wunsch, 08.12.2026).
 - Höchstens eine Änderung pro Woche. Änderung in shorts/einstellungen.json committen und in analyse.md begründen.
 
 ## Ausgabe

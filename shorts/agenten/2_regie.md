@@ -29,6 +29,11 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
   fakt_visual (Kreis- oder Balkendiagramm, das nach der Auflösung an der Tafel erscheint).
   Pro Video mindestens 1 Stockbild und mindestens 1 Diagramm. Gern Statistik-Fragen ("Wie viel Prozent …?").
   Videos sollen etwa 60 Sekunden lang sein: Fragen und Fakten kurz halten.
+  AKTUELL (Bres Wunsch, 08.12.2026, Pflicht): Quizze vor allem zu aktuellen, spannenden Trendthemen aus
+    analyse.md (News, Events, Filme/Serien/Games, virale Themen, Sport, Feiertage). Mindestens 2 von 3
+    Quizzen brauchen einen klaren Bezug zu etwas, worüber gerade geredet wird (im Hook nennen). Zeitlose
+    Schul-Themen wie Musikinstrumente oder Alphabet nur als seltene Lückenfüller. Höchstens 2 Videos pro Tag.
+    Fehlt analyse.md, selbst eine Trend-Recherche (letzte 14 Tage) machen.
   ABWECHSLUNG (Bres Wunsch, Pflicht): Professor Clever darf nie langweilig werden.
   - Pro Woche mindestens 6 verschiedene Themenwelten (z. B. Erdkunde, Tiere, Essen, Marken und Logos als
     Beschreibung, Sprache und Redewendungen, Film und Serien ohne Bilder, Sport, Körper, Geschichte, Allgemeinwissen,
