@@ -31,3 +31,4 @@
 | 08.12. 08:02 | 08.12. 19:30 | Zarbex hat in GTA 6 sechs Sterne 😳 #gta6 #shorts | https://youtube.com/shorts/6xy2Kxljx-I | private, uploaded |
 | 09.12. 07:58 | 09.12. 12:30 | Schradin flüchtet in GTA 6 mit dem Boot 😳 #gta6 #shorts | https://youtube.com/shorts/9FwWVntFyPg | private, uploaded |
 | 09.12. 08:01 | 09.12. 16:30 | Repaz parkt in GTA 6 wie ein Profi 😭 #gta6 #shorts | https://youtube.com/shorts/s4zDyhpRKKg | private, uploaded |
+| 09.12. 08:03 | 09.12. 19:30 | Rewinside bricht sich in GTA 6 das Steißbein 💀 #gta6 #shorts | https://youtube.com/shorts/McDGK1-mRPs | private, uploaded |
