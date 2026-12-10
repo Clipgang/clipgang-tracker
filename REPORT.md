@@ -1,63 +1,63 @@
-# Clipgang Report – 10.12.2026 09:02 Uhr
+# Clipgang Report – 10.12.2026 11:51 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Der Sprung 🤣🤣](https://www.twitch.tv/baupenner/clip/OutstandingAgreeableWaspMikeHogu-mK1w2vzrSgnunIsh) | 1.101 | 18s |
-| 2 | BauPenner | [Überraschung 🤣🤣](https://www.twitch.tv/baupenner/clip/SpicyHonorableHamburgerSpicyBoy-bUNIPQZbkq4swmSA) | 1.053 | 17s |
-| 3 | BauPenner | [Krokodile Dandy iss da 😅](https://www.twitch.tv/baupenner/clip/HomelyAlertMangoMau5-bsf9yXcbQoiFru6q) | 1.033 | 17s |
-| 4 | xrOzzzzz | [Lucias Fahrkünste betrachten](https://www.twitch.tv/xrozzzzz/clip/EasySuperPonyUnSane-nZb9K56HlF5iRILD) | 164 | 17s |
-| 5 | Repaz | [o7](https://www.twitch.tv/repaz/clip/LazyResilientGnatEagleEye-RefYv0gHQLqE8w8-) | 156 | 30s |
-| 6 | gerBrowny | [Vorsicht Jason!](https://www.twitch.tv/gerbrowny/clip/InexpensiveGiantNewtUWot-gseXbioBoyBTdylz) | 128 | 18s |
-| 7 | gerBrowny | [DA ist Wasser!](https://www.twitch.tv/gerbrowny/clip/LongTenderChamoisEagleEye-pLceCYT4BjgJlft7) | 97 | 28s |
-| 8 | LPMassive | [Guter Fahrer LUL](https://www.twitch.tv/lpmassive/clip/TubularHorriblePartridgePraiseIt-EQBnHSEsvxIiINDg) | 70 | 15s |
-| 9 | anaaja | [🟣 Heute Mainstory Grind 🟣 GTA VI Platin Run [82/100%] 🟣 ACHTUNG 🟣  !Weihnachtspo](https://www.twitch.tv/anaaja/clip/SpunkySuaveCrowRlyTho-vp8b_a-7EMNzJ9Hi) | 56 | 30s |
-| 10 | itsceydi | [totes ende](https://www.twitch.tv/itsceydi/clip/DepressedColdbloodedHorseradishMingLee-w2jknn1eWzWGZ11m) | 54 | 30s |
-| 11 | Heideltraut | [💛🌴 Heute gibt es ein XXL-Stream -> !20stunden](https://www.twitch.tv/heideltraut/clip/FitRamshackleLampResidentSleeper-X4Uq9fwEP-Em4Z66) | 40 | 30s |
-| 12 | Raportagen | [Digga oder Dicke? Kappa](https://www.twitch.tv/raportagen/clip/ConcernedColdbloodedHedgehogWOOP-6Pltn-yWCGjc_QZk) | 40 | 17s |
-| 13 | Ranzratte | [😈 GTA 6! (Keine Main-Story) / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/ResourcefulImpossibleButterflyYouWHY-iLO-3arQrG4kOkif) | 35 | 30s |
-| 14 | guirlyyy | [Clip by inStreamly](https://www.twitch.tv/guirlyyy/clip/DoubtfulFilthyClipzPrimeMe-rIxs8aPwIKtL9-sY) | 33 | 25s |
-| 15 | Raportagen | [die sieges cohiba](https://www.twitch.tv/raportagen/clip/SplendidRelievedTitanNerfBlueBlaster-ucuTp8DkDsMjYLob) | 31 | 41s |
+| 1 | BauPenner | [Der Sprung 🤣🤣](https://www.twitch.tv/baupenner/clip/OutstandingAgreeableWaspMikeHogu-mK1w2vzrSgnunIsh) | 1.123 | 18s |
+| 2 | BauPenner | [Überraschung 🤣🤣](https://www.twitch.tv/baupenner/clip/SpicyHonorableHamburgerSpicyBoy-bUNIPQZbkq4swmSA) | 1.071 | 17s |
+| 3 | BauPenner | [Krokodile Dandy iss da 😅](https://www.twitch.tv/baupenner/clip/HomelyAlertMangoMau5-bsf9yXcbQoiFru6q) | 1.046 | 17s |
+| 4 | Repaz | [o7](https://www.twitch.tv/repaz/clip/LazyResilientGnatEagleEye-RefYv0gHQLqE8w8-) | 175 | 30s |
+| 5 | gerBrowny | [Vorsicht Jason!](https://www.twitch.tv/gerbrowny/clip/InexpensiveGiantNewtUWot-gseXbioBoyBTdylz) | 133 | 18s |
+| 6 | gerBrowny | [DA ist Wasser!](https://www.twitch.tv/gerbrowny/clip/LongTenderChamoisEagleEye-pLceCYT4BjgJlft7) | 100 | 28s |
+| 7 | LPMassive | [Guter Fahrer LUL](https://www.twitch.tv/lpmassive/clip/TubularHorriblePartridgePraiseIt-EQBnHSEsvxIiINDg) | 83 | 15s |
+| 8 | anaaja | [🟣 Heute Mainstory Grind 🟣 GTA VI Platin Run [82/100%] 🟣 ACHTUNG 🟣  !Weihnachtspo](https://www.twitch.tv/anaaja/clip/SpunkySuaveCrowRlyTho-vp8b_a-7EMNzJ9Hi) | 72 | 30s |
+| 9 | itsceydi | [totes ende](https://www.twitch.tv/itsceydi/clip/DepressedColdbloodedHorseradishMingLee-w2jknn1eWzWGZ11m) | 67 | 30s |
+| 10 | Ranzratte | [😈 GTA 6! (Keine Main-Story) / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/ResourcefulImpossibleButterflyYouWHY-iLO-3arQrG4kOkif) | 59 | 30s |
+| 11 | Heideltraut | [💛🌴 Heute gibt es ein XXL-Stream -> !20stunden](https://www.twitch.tv/heideltraut/clip/FitRamshackleLampResidentSleeper-X4Uq9fwEP-Em4Z66) | 47 | 30s |
+| 12 | MrsRoni | [🩷 LATENIGHT GTA VI 🩷 // 1,5k = 12er // !nyfter !holy !spotify !socials #Werbung](https://www.twitch.tv/mrsroni/clip/BoredNaiveHerdAsianGlow-AU6cP4JytGHNr81S) | 42 | 30s |
+| 13 | Raportagen | [Digga oder Dicke? Kappa](https://www.twitch.tv/raportagen/clip/ConcernedColdbloodedHedgehogWOOP-6Pltn-yWCGjc_QZk) | 41 | 17s |
+| 14 | Raportagen | [die sieges cohiba](https://www.twitch.tv/raportagen/clip/SplendidRelievedTitanNerfBlueBlaster-ucuTp8DkDsMjYLob) | 32 | 41s |
+| 15 | rayydc | [fataler tot](https://www.twitch.tv/rayydc/clip/IcyInterestingDelicataCorgiDerp-murZZtgUeqONRfYi) | 31 | 22s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| MasterTay | 734 | 🎄 ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻 !hitech / 📦 !Grove |
-| WhoizSaint | 391 | GER 🌴🦩 KURZ VOR STORY ENDE 🌴🦩 GTA 6 ONLINE BALD DA ?  🦩🌴  !Discord !Ti |
-| xNikGo | 324 | 🚨Ich Raube SOLO Jede Gang aus 🚨 !holy |
-| urluvkami | 248 | 💸🌴 GTA 6 GAMEPLAY / ( 90% ) !insta !tiktok !watchtime !prime 🌴💸 |
-| F3nixStream | 211 | 🌴GTA Finale + Statement später🦩 / !Holy |
-| Larsi | 207 | GTA 6 - Bissl rumdümpeln ➡️ !spiel / 5% PrepMyMeal !pmm / Instant-Gami |
-| STENGERT | 180 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (39%) #018 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
-| JaneStrife | 119 | Nur Liebe für GTA VI 💜road to 2500 /+18/  !sm |
+| MasterTay | 1.050 | 🎄 ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻 !hitech / 📦 !Grove |
+| xNikGo | 468 | 🚨Ich Raube SOLO Jede Gang aus 🚨 !holy |
+| Larsi | 319 | GTA 6 - Bissl rumdümpeln ➡️ !spiel / 5% PrepMyMeal !pmm / Instant-Gami |
+| FloydSchov | 260 | [80%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung |
+| F3nixStream | 180 | 🌴GTA Finale + Statement später🦩 / !Holy |
+| guirlyyy | 131 | 🌴STREAM OHNE WERBUNG! / ROAD TO PLATIN / 30/55 Trophys / +280H ingame🌴 |
+| katebionic | 113 | Mein ERSTES GTA (garantiert LOST) - Robohand goes GTA VI (Kapitel 4) |
 | FhexyTV | 112 | 🔴 Euer Kanal für 24/7 #GTA VI   Channel  🔴 Hauptkanal --> @Fhexy |
-| Skuuii | 78 | Ist GELD was wert in GTA6? !video !controlplay ON / !prepmymeal !holy  |
-| mrnipsn | 61 | ✨ROAD 2 Twitch Partner? ✨ / GTA 6🔥 / !hype !liebe !rage !dc |
-| pabblotv | 57 | Morgen-Stream ➡ GTA 6 Vice City, baby! 🏝️ ➡ !socials !archiv |
-| DJ_E_Style | 56 | 🟥[2K/90 FPS]🟥🌴🦩Kapitel 4 - 74% - 180 h🦩🌴 |
-| SteveNoo | 46 | Grand Theft Auto 6  / SteveNoo / !dc !tiktok !spende   #WERBUNG |
-| CuzImLenaa | 40 | Sellout Stream🌸 / LENASMP RELEASE / !s !whatsapp !smp / 24/7 ohne Paus |
+| Skuuii | 100 | Ist GELD was wert in GTA6? !video !controlplay ON / !prepmymeal !holy  |
+| mediumskillz | 83 | [GTA 6] EOWA Action! 2200 SUBS = 12 STD STREAM |
+| mrnipsn | 69 | ✨ROAD 2 Twitch Partner? ✨ / GTA 6🔥 / !hype !liebe !rage !dc |
+| Nyraluz | 67 | Den Psycho rauslassen   // !spank !würfeln !sm |
+| DJ_E_Style | 58 | 🟥[2K/90 FPS]🟥🌴🦩Kapitel 4 - 74% - 180 h🦩🌴 |
+| AeriStrife | 48 | [BLIND] VICE CITY - 021 - Wir spielen Entspannt - KAPITEL 3 (57%) /  ( |
+| Nightcup16 | 46 | [Weihnachtskalender] Danach GTA6  !DC !fußballtalk !gtarp / !server |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 3.187 | 3 | – | – |
-| gerBrowny | 226 | 3 | – | – |
-| xrOzzzzz | 164 | 1 | – | – |
-| Repaz | 156 | 1 | – | – |
-| Heideltraut | 90 | 3 | – | – |
-| LPMassive | 76 | 5 | – | – |
-| SteveNoo | 76 | 44 | 46 | 1,65 |
-| Raportagen | 72 | 3 | – | – |
-| xNikGo | 57 | 4 | 324 | 0,18 |
-| anaaja | 56 | 1 | – | – |
-| itsceydi | 54 | 1 | – | – |
+| BauPenner | 3.244 | 4 | 15 | 216,27 |
+| gerBrowny | 234 | 3 | – | – |
+| Repaz | 175 | 1 | – | – |
+| LPMassive | 112 | 5 | – | – |
+| Heideltraut | 105 | 3 | – | – |
+| SteveNoo | 76 | 44 | – | – |
+| Raportagen | 74 | 3 | – | – |
+| anaaja | 72 | 1 | – | – |
+| itsceydi | 67 | 1 | – | – |
+| Ranzratte | 62 | 3 | – | – |
 | Kowinjo | 46 | 17 | – | – |
-| guirlyyy | 44 | 2 | – | – |
-| Ranzratte | 38 | 3 | – | – |
-| rayydc | 36 | 9 | – | – |
+| MrsRoni | 45 | 4 | – | – |
+| rayydc | 42 | 9 | – | – |
+| Karagorni | 42 | 6 | 40 | 1,05 |
+| Herr_Currywurst | 34 | 3 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
