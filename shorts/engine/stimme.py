@@ -270,10 +270,10 @@ def _qwen(text, kanal, base_groesse=None, am_stueck=None):
         grenze = 1.5 + 0.11 * len(satz)
         bestes = None
         for versuch in range(3):
-            try:   # Länge begrenzen, damit ein Verhaspler nicht minutenlang weiterläuft
+            try:   # Länge begrenzen, damit ein Verhaspler nicht minutenlang weiterläuft (letzter Versuch ohne)
+                extra = {"max_new_tokens": int(grenze * 13) + 40} if versuch < 2 else {}
                 wavs, sr = _modelle[base].generate_voice_clone(
-                    text=satz, language="German", voice_clone_prompt=_modelle[key],
-                    max_new_tokens=int(grenze * 13) + 12)
+                    text=satz, language="German", voice_clone_prompt=_modelle[key], **extra)
             except TypeError:
                 wavs, sr = _modelle[base].generate_voice_clone(
                     text=satz, language="German", voice_clone_prompt=_modelle[key])
@@ -281,7 +281,7 @@ def _qwen(text, kanal, base_groesse=None, am_stueck=None):
             if 0.25 < len(x) / SR <= grenze:
                 bestes = x
                 break
-            if bestes is None or (len(x) and abs(len(x) / SR - grenze / 2) < abs(len(bestes) / SR - grenze / 2)):
+            if bestes is None or not len(bestes) or (len(x) and abs(len(x) / SR - grenze / 2) < abs(len(bestes) / SR - grenze / 2)):
                 bestes = x
             print(f"Satz neu erzeugt ({len(x) / SR:.1f}s, Grenze {grenze:.1f}s): {satz[:40]}")
         stuecke.append(bestes[: int(grenze * SR)])
