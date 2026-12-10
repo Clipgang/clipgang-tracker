@@ -76,7 +76,7 @@ REF_LEBHAFT = ("Na, da bist du ja! Wunderbar! Heute wird es richtig spannend. Ic
 MODUS = {
     # Natürlicher: großes Modell, weiche Satzenden, natürliche Pausen, leichter Raumklang
     "quizgang": {"ref": REF_LEBHAFT, "base": "1.7B", "am_stueck": True, "raum": True},
-    "jura": {"base": "1.7B", "am_stueck": True, "raum": True},
+    "jura": {"base": "0.6B", "am_stueck": True, "raum": True},   # 1.7B verhaspelt sich mit der Jura-Referenz
     "quizgang_a": {"direkt": True},
     "quizgang_b": {"ref": REF_LEBHAFT, "base": "1.7B"},
     "quizgang_c": {"ref": REF_LEBHAFT, "base": "1.7B"},
@@ -270,8 +270,13 @@ def _qwen(text, kanal, base_groesse=None, am_stueck=None):
         grenze = 1.5 + 0.11 * len(satz)
         bestes = None
         for versuch in range(3):
-            wavs, sr = _modelle[base].generate_voice_clone(
-                text=satz, language="German", voice_clone_prompt=_modelle[key])
+            try:   # Länge begrenzen, damit ein Verhaspler nicht minutenlang weiterläuft
+                wavs, sr = _modelle[base].generate_voice_clone(
+                    text=satz, language="German", voice_clone_prompt=_modelle[key],
+                    max_new_tokens=int(grenze * 13) + 12)
+            except TypeError:
+                wavs, sr = _modelle[base].generate_voice_clone(
+                    text=satz, language="German", voice_clone_prompt=_modelle[key])
             x = _wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), weich=am_stueck)
             if 0.25 < len(x) / SR <= grenze:
                 bestes = x
