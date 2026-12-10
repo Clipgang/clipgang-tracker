@@ -32,7 +32,6 @@ jobs:
         with:
           python-version: "3.11"
       - name: Stimm-Modelle aus dem Cache holen
-        if: matrix.kanal != 'quizgang'
         uses: actions/cache@v4
         with:
           path: |

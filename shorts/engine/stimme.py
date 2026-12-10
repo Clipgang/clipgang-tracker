@@ -206,7 +206,7 @@ def _chatterbox(text, referenz=None):
 
 
 # ---------------- Qwen3-TTS ----------------
-def _qwen(text, kanal):
+def _qwen(text, kanal, base_groesse=None, am_stueck=None):
     import torch
     from qwen_tts import Qwen3TTSModel
     cfg = MODUS.get(kanal, {})
@@ -223,7 +223,9 @@ def _qwen(text, kanal):
         return _verbinden(stuecke)
     key = "qwen_prompt_" + kanal
     ref_text = cfg.get("ref", REF_TEXT)
-    base = "qwen_base_" + cfg.get("base", "0.6B")
+    groesse = base_groesse or cfg.get("base", "0.6B")
+    base = "qwen_base_" + groesse
+    key = key + "_" + groesse
     if key not in _modelle:
         # Feste Stimme: liegt eine Referenz im Repo, wird immer genau diese Stimme geklont.
         fest = os.path.join(FESTE_STIMMEN, f"{kanal}.wav")
@@ -248,15 +250,44 @@ def _qwen(text, kanal):
             print(f"Stimme {kanal}: neu entworfen und festgelegt -> {fest}")
         if base not in _modelle:
             _modelle[base] = Qwen3TTSModel.from_pretrained(
-                f"Qwen/Qwen3-TTS-12Hz-{cfg.get('base', '0.6B')}-Base", device_map="cpu", dtype=torch.float32)
+                f"Qwen/Qwen3-TTS-12Hz-{groesse}-Base", device_map="cpu", dtype=torch.float32)
         _modelle[key] = _modelle[base].create_voice_clone_prompt(
             ref_audio=(np.asarray(wavs[0], dtype=np.float32), sr), ref_text=ref_text)
+    am_stueck = cfg.get("am_stueck", False) if am_stueck is None else am_stueck
+    # am_stueck: bis zu 3 Sätze in einem Rutsch sprechen lassen -> natürlicher Satzfluss und Pausen
+    teile = _bloecke(text) if am_stueck else _saetze(text)
     stuecke = []
-    for satz in _saetze(text):
+    for satz in teile:
         wavs, sr = _modelle[base].generate_voice_clone(
             text=satz, language="German", voice_clone_prompt=_modelle[key])
         stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr)))
-    return _verbinden(stuecke)
+    return _verbinden(stuecke, pause=0.32 if am_stueck else 0.18)
+
+
+def _bloecke(text, max_saetze=3, max_zeichen=220):
+    bloecke, akt = [], []
+    for satz in _saetze(text):
+        if akt and (len(akt) >= max_saetze or len(" ".join(akt + [satz])) > max_zeichen):
+            bloecke.append(" ".join(akt))
+            akt = []
+        akt.append(satz)
+    if akt:
+        bloecke.append(" ".join(akt))
+    return bloecke
+
+
+def raum(x, staerke=0.10, seed=3):
+    """Leichter Raumklang + warme Höhenabsenkung, damit die Stimme weniger trocken/künstlich wirkt."""
+    rng = np.random.default_rng(seed)
+    n = int(0.28 * SR)
+    t = np.arange(n) / SR
+    ir = rng.standard_normal(n) * np.exp(-t * 16)
+    ir[: int(0.012 * SR)] = 0
+    ir /= np.sqrt(np.sum(ir ** 2)) + 1e-9
+    hall = np.convolve(x, ir)[: len(x)]
+    weich = np.convolve(x, np.ones(3) / 3, mode="same")
+    y = 0.85 * x + 0.15 * weich + staerke * hall
+    return (y / (np.max(np.abs(y)) + 1e-9) * np.max(np.abs(x))).astype(np.float32)
 
 
 def sprich(text, variante="qwen", kanal="standard"):
