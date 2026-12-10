@@ -118,6 +118,8 @@ def _wav_lesen(pfad, weich=False):
                     "-af", filt, ziel], check=True)
     with wave.open(ziel) as w:
         roh = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    if not len(roh):
+        return np.zeros(0, dtype=np.float32)
     return roh / max(1e-4, np.max(np.abs(roh))) * 0.85
 
 
@@ -258,13 +260,15 @@ def _qwen(text, kanal, base_groesse=None, am_stueck=None):
             ref_audio=(np.asarray(wavs[0], dtype=np.float32), sr), ref_text=ref_text)
     am_stueck = cfg.get("am_stueck", False) if am_stueck is None else am_stueck
     # am_stueck: bis zu 3 Sätze in einem Rutsch sprechen lassen -> natürlicher Satzfluss und Pausen
-    teile = _bloecke(text) if am_stueck else _saetze(text)
+    # Mehrere Sätze am Stück brechen mit kurzen Referenzen oft ab -> Satz für Satz, aber Satzenden weich lassen
+    teile = _saetze(text)
     stuecke = []
     for satz in teile:
         wavs, sr = _modelle[base].generate_voice_clone(
             text=satz, language="German", voice_clone_prompt=_modelle[key])
         stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), weich=am_stueck))
-    return _verbinden(stuecke, pause=0.22 if am_stueck else 0.18)
+    stuecke = [x for x in stuecke if len(x)]
+    return _verbinden(stuecke, pause=0.3 if am_stueck else 0.18)
 
 
 def _bloecke(text, max_saetze=3, max_zeichen=220):
