@@ -92,15 +92,19 @@ def recht(w, h, profil):
         for y in range(100):
             d.line((0, y, 100, y), fill=(30+y//4, 30+y//5, 60+y//3))
         d.fontmode = '1'
-        f = pixel.schrift(64)
+        f = pixel.schrift(48)
         tw = d.textlength('§', font=f)
         for dx, dy in ((-2,0),(2,0),(0,-2),(0,2),(3,3)):
-            d.text((50-tw/2+dx, 8+dy), '§', font=f, fill=(0,0,0))
-        d.text((50-tw/2, 8), '§', font=f, fill=(255,210,63))
-        d.rectangle((14, 80, 86, 92), fill=(214,48,49))
+            d.text((50-tw/2+dx, 2+dy), '§', font=f, fill=(0,0,0))
+        d.text((50-tw/2, 2), '§', font=f, fill=(255,210,63))
         f2 = pixel.schrift(16)
+        t = 'DU HAST'; tw2 = d.textlength(t, font=f2)
+        for dx, dy in ((-1,0),(1,0),(0,-1),(0,1)):
+            d.text((50-tw2/2+dx, 51+dy), t, font=f2, fill=(0,0,0))
+        d.text((50-tw2/2, 51), t, font=f2, fill=(255,255,255))
+        d.rectangle((18, 70, 82, 86), fill=(214,48,49))
         t = 'RECHT'; tw2 = d.textlength(t, font=f2)
-        d.text((50-tw2/2, 77), t, font=f2, fill=(255,255,255))
+        d.text((50-tw2/2, 69), t, font=f2, fill=(255,255,255))
         return s.resize((800, 800), Image.NEAREST)
     sz = pixel.strasse(True, 0.0)               # 180x320
     band = sz.crop((0, 60, 180, 161)).resize((180*2, 101*2), Image.NEAREST)  # Häuserzeile
