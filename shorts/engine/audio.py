@@ -326,10 +326,10 @@ class Spur:
 
     def schreibe(self, pfad, musik_seed=0, musik_gain=0.35, bpm=None, stil=None):
         m = musik(self.dauer, bpm=bpm, seed=musik_seed, stil=stil)[: self.n] * musik_gain
-        # Ducking: Musik -10 dB, wo Stimme läuft
+        # Ducking: Musik etwa -6 dB, wo Stimme läuft (bleibt hörbar und macht die Stimme weniger "nackt")
         if np.any(self.voice):
             env = np.convolve(np.abs(self.voice), np.ones(4410) / 4410, mode="same")
-            duck = 1 - 0.68 * np.clip(env * 20, 0, 1)
+            duck = 1 - 0.5 * np.clip(env * 20, 0, 1)
             m = m * duck
         mix = m + self.fx + self.voice
         # Fade-out der letzten 0,3 s für sauberen Loop

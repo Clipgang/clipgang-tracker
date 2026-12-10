@@ -24,9 +24,14 @@ for kanal, text in TEXTE.items():
     if not os.path.exists(f"shorts/assets/stimmen/{kanal}.wav"):
         continue
     t = stimme.sprechbar(text)
-    jetzt = stimme._qwen(t, kanal)
-    fluessig = stimme._qwen(t, kanal, base_groesse="1.7B", am_stueck=True)
-    for name, x in (("A_wie_jetzt", jetzt), ("B_fluessiger", fluessig), ("C_fluessiger_mit_Raum", stimme.raum(fluessig))):
+    neu = stimme._qwen(t, kanal)   # neue Standardeinstellung: weich, Raum, Sicherung
+    from shorts.engine import audio
+    sp = audio.Spur(len(neu) / audio.SR + 1.0)
+    sp.stimme(0.4, neu)
+    mitmusik = f"/tmp/{kanal}_mix.wav"
+    sp.schreibe(mitmusik, musik_seed=7, musik_gain=0.3, stil="professor" if kanal == "quizgang" else None)
+    mix, _ = sf.read(mitmusik, dtype="float32")
+    for name, x in (("neu_nur_Stimme", neu), ("neu_mit_Musik", mix.mean(axis=1))):
         wav = f"/tmp/{kanal}_{name}.wav"
         sf.write(wav, x, stimme.SR)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-16",

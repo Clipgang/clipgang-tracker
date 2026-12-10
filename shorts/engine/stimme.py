@@ -74,7 +74,9 @@ REF_TEXT = ("Hallo und herzlich willkommen! Heute schauen wir uns etwas an, das 
 REF_LEBHAFT = ("Na, da bist du ja! Wunderbar! Heute wird es richtig spannend. Ich verrate dir etwas, das kaum "
                "jemand weiß, und du wirst staunen. Aha, wusste ich es doch!")
 MODUS = {
-    "quizgang": {"ref": REF_LEBHAFT, "base": "1.7B"},
+    # Natürlicher: großes Modell, weiche Satzenden, natürliche Pausen, leichter Raumklang
+    "quizgang": {"ref": REF_LEBHAFT, "base": "1.7B", "am_stueck": True, "raum": True},
+    "jura": {"base": "1.7B", "am_stueck": True, "raum": True},
     "quizgang_a": {"direkt": True},
     "quizgang_b": {"ref": REF_LEBHAFT, "base": "1.7B"},
     "quizgang_c": {"ref": REF_LEBHAFT, "base": "1.7B"},
@@ -264,11 +266,23 @@ def _qwen(text, kanal, base_groesse=None, am_stueck=None):
     teile = _saetze(text)
     stuecke = []
     for satz in teile:
-        wavs, sr = _modelle[base].generate_voice_clone(
-            text=satz, language="German", voice_clone_prompt=_modelle[key])
-        stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), weich=am_stueck))
+        # Sicherung: Verhaspelt sich das Modell (viel zu lang oder leer), wird der Satz neu erzeugt
+        grenze = 1.5 + 0.11 * len(satz)
+        bestes = None
+        for versuch in range(3):
+            wavs, sr = _modelle[base].generate_voice_clone(
+                text=satz, language="German", voice_clone_prompt=_modelle[key])
+            x = _wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), weich=am_stueck)
+            if 0.25 < len(x) / SR <= grenze:
+                bestes = x
+                break
+            if bestes is None or (len(x) and abs(len(x) / SR - grenze / 2) < abs(len(bestes) / SR - grenze / 2)):
+                bestes = x
+            print(f"Satz neu erzeugt ({len(x) / SR:.1f}s, Grenze {grenze:.1f}s): {satz[:40]}")
+        stuecke.append(bestes[: int(grenze * SR)])
     stuecke = [x for x in stuecke if len(x)]
-    return _verbinden(stuecke, pause=0.3 if am_stueck else 0.18)
+    out = _verbinden(stuecke, pause=0.3 if am_stueck else 0.18)
+    return raum(out) if cfg.get("raum") else out
 
 
 def _bloecke(text, max_saetze=3, max_zeichen=220):
