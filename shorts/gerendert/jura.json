@@ -1,3 +1,9 @@
 {
- "auftraege/jura/001_gehweg_baecker.json": "jura_001_gehweg_baecker.mp4"
+ "auftraege/jura/001_gehweg_baecker.json": "jura_001_gehweg_baecker.mp4",
+ "auftraege/jura/002_motor_warmlaufen.json": "jura_002_motor_warmlaufen.mp4",
+ "auftraege/jura/003_umtausch_geschenk.json": "jura_003_umtausch_geschenk.mp4",
+ "auftraege/jura/004_zweitschluessel.json": "jura_004_zweitschluessel.mp4",
+ "auftraege/jura/005_krank_weihnachtsmarkt.json": "jura_005_krank_weihnachtsmarkt.mp4",
+ "auftraege/jura/006_apfel_nachbar.json": "jura_006_apfel_nachbar.mp4",
+ "auftraege/jura/007_paket_unbestellt.json": "jura_007_paket_unbestellt.mp4"
 }
