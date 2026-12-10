@@ -107,12 +107,15 @@ def _saetze(text):
     return [s for s in teile if s.strip()]
 
 
-def _wav_lesen(pfad):
+def _wav_lesen(pfad, weich=False):
     ziel = pfad + ".44k.wav"
+    # weich: Satzende nicht hart abschneiden (Ausklingen und Absenken der Stimme bleibt hörbar)
+    filt = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,"
+            "silenceremove=start_periods=1:start_threshold=-55dB:start_silence=0.15,areverse") if weich else (
+            "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+            "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", pfad, "-ac", "1", "-ar", str(SR),
-                    "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                           "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
-                    ziel], check=True)
+                    "-af", filt, ziel], check=True)
     with wave.open(ziel) as w:
         roh = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
     return roh / max(1e-4, np.max(np.abs(roh))) * 0.85
@@ -260,8 +263,8 @@ def _qwen(text, kanal, base_groesse=None, am_stueck=None):
     for satz in teile:
         wavs, sr = _modelle[base].generate_voice_clone(
             text=satz, language="German", voice_clone_prompt=_modelle[key])
-        stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr)))
-    return _verbinden(stuecke, pause=0.32 if am_stueck else 0.18)
+        stuecke.append(_wav_lesen(_np_wav(np.asarray(wavs[0], dtype=np.float32), sr), weich=am_stueck))
+    return _verbinden(stuecke, pause=0.22 if am_stueck else 0.18)
 
 
 def _bloecke(text, max_saetze=3, max_zeichen=220):
