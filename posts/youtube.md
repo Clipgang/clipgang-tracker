@@ -32,3 +32,4 @@
 | 09.12. 07:58 | 09.12. 12:30 | Schradin flüchtet in GTA 6 mit dem Boot 😳 #gta6 #shorts | https://youtube.com/shorts/9FwWVntFyPg | private, uploaded |
 | 09.12. 08:01 | 09.12. 16:30 | Repaz parkt in GTA 6 wie ein Profi 😭 #gta6 #shorts | https://youtube.com/shorts/s4zDyhpRKKg | private, uploaded |
 | 09.12. 08:03 | 09.12. 19:30 | Rewinside bricht sich in GTA 6 das Steißbein 💀 #gta6 #shorts | https://youtube.com/shorts/McDGK1-mRPs | private, uploaded |
+| 10.12. 08:00 | 10.12. 12:30 | GerBrowny springt in GTA 6 von der Brücke 😭 #gta6 #shorts | https://youtube.com/shorts/dWjfklg7HFI | private, uploaded |
