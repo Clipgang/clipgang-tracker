@@ -1,0 +1,43 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "umtausch",
+  "frage": "Das Geschenk passt nicht. Darf der Laden den Umtausch ablehnen?",
+  "szene_text": "\"Ich habe doch den Kassenbon!\"",
+  "urteil": "Legal",
+  "norm": "Nur Kulanz",
+  "punkte": [
+    "Ist die Ware in Ordnung, gibt es im Laden kein Umtauschrecht.",
+    "Es ist Kulanz. Lass dir den Umtausch vorher zusichern.",
+    "Online gekauft? 14 Tage Widerruf. Kaputt? 2 Jahre Gewährleistung."
+  ],
+  "ende": "Wurde dir schon mal ein Umtausch verweigert?",
+  "quellen": [
+    "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/umtausch-und-reklamation-unerwuenschter-oder-defekter-geschenke-10498"
+  ],
+  "youtube": {
+    "titel": "Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten",
+    "beschreibung": "Im Laden gekauft und mangelfrei: kein gesetzliches Umtauschrecht, nur Kulanz oder schriftliche Zusage. Online: in der Regel 14 Tage Widerruf (Ausnahmen möglich). Bei Mängeln: 2 Jahre Gewährleistung.\nQuellen: https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/umtausch-und-reklamation-unerwuenschter-oder-defekter-geschenke-10498\nAllgemeine Information, keine Rechtsberatung.\n\n#recht #istdaslegal #umtausch #weihnachten #geschenke",
+    "tags": [
+      "recht",
+      "umtausch",
+      "weihnachten",
+      "geschenke",
+      "verbraucherrecht"
+    ]
+  },
+  "sprechen": {
+    "hook": "Der neue Pullover passt nicht, aber der Laden nimmt ihn einfach nicht zurück. Darf der das?",
+    "szene": "Du denkst dir: Ich habe doch den Kassenbon dabei.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist legal!",
+    "punkte": [
+      "Ist die Ware in Ordnung, hast du im Laden kein Recht auf Umtausch. Da hilft auch der Kassenbon nicht.",
+      "Der Umtausch ist reine Kulanz. Lass ihn dir deshalb am besten schon beim Kauf schriftlich zusichern.",
+      "Online bestellte Sachen kannst du meistens vierzehn Tage lang widerrufen. Und ist etwas kaputt, hast du zwei Jahre Gewährleistung."
+    ],
+    "ende": "Wurde dir schon mal ein Umtausch verweigert? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-11T18:30"
+}

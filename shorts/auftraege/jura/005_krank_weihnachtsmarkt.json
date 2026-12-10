@@ -1,0 +1,44 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "weihnachtsmarkt",
+  "frage": "Krankgeschrieben, aber auf dem Weihnachtsmarkt. Ist das erlaubt?",
+  "szene_text": "\"Bloß nicht dem Chef begegnen!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "Arbeitsrecht",
+  "punkte": [
+    "Krank heißt nicht Bettruhe. Raus darfst du, wenn es der Heilung nicht schadet.",
+    "Im Einzelfall war vor Gericht sogar ein Marathon okay.",
+    "Verzögerst du die Heilung, drohen Lohnausfall und Kündigung."
+  ],
+  "ende": "Würdest du krankgeschrieben rausgehen?",
+  "quellen": [
+    "https://www.igmetall.de/service/ratgeber/krankgeschrieben--was-darf-ich",
+    "https://www.test.de/Krankschreibung-Was-trotzdem-erlaubt-ist-4515916-0/"
+  ],
+  "youtube": {
+    "titel": "Krankgeschrieben auf den Weihnachtsmarkt: Legal? 🤒 #recht #arbeit",
+    "beschreibung": "Erlaubt ist, was die Genesung nicht gefährdet. Marathon im Einzelfall zulässig: LAG Baden-Württemberg, 14 Sa 15/11. Kündigung bestätigt bei Skikurs trotz Hirnhautentzündung: BAG, 2 AZR 53/05.\nQuellen: https://www.igmetall.de/service/ratgeber/krankgeschrieben--was-darf-ich , https://www.test.de/Krankschreibung-Was-trotzdem-erlaubt-ist-4515916-0/\nAllgemeine Information, keine Rechtsberatung.\n\n#recht #istdaslegal #arbeitsrecht #krankgeschrieben #weihnachtsmarkt",
+    "tags": [
+      "recht",
+      "arbeitsrecht",
+      "krankgeschrieben",
+      "weihnachtsmarkt",
+      "job"
+    ]
+  },
+  "sprechen": {
+    "hook": "Du bist krankgeschrieben und stehst trotzdem auf dem Weihnachtsmarkt. Ist das erlaubt?",
+    "szene": "Und dann läuft dir ausgerechnet dein Chef über den Weg.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Es kommt drauf an!",
+    "punkte": [
+      "Krankgeschrieben heißt nicht, dass du im Bett bleiben musst. Du darfst raus, solange es deiner Heilung nicht schadet.",
+      "Bei einer Läuferin fand ein Gericht sogar einen Marathon trotz Krankschreibung in Ordnung.",
+      "Wirst du durch den Ausflug aber später gesund, riskierst du deinen Lohn und im schlimmsten Fall sogar die Kündigung."
+    ],
+    "ende": "Würdest du krankgeschrieben rausgehen? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-12T18:30"
+}

@@ -1,0 +1,44 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "zweitschluessel",
+  "frage": "Darf dein Vermieter heimlich einen Schlüssel zu deiner Wohnung behalten?",
+  "szene_text": "\"Ich bin doch der Eigentümer!\"",
+  "urteil": "Illegal",
+  "norm": "Mietrecht",
+  "punkte": [
+    "Ohne dein Okay darf er keinen Ersatzschlüssel behalten.",
+    "Rein darf er nur mit deiner Zustimmung. Ausnahme: akuter Notfall.",
+    "Schloss tauschen? Darfst du meist. Das alte einfach aufheben."
+  ],
+  "ende": "Hat dein Vermieter einen Schlüssel?",
+  "quellen": [
+    "https://www.berliner-mieterverein.de/magazin/online/mm1214/121424a.htm",
+    "https://www.hausundgrund.de/zweitschluessel-was-darf-der-vermieter"
+  ],
+  "youtube": {
+    "titel": "Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete",
+    "beschreibung": "Der Vermieter darf ohne Erlaubnis des Mieters keinen Ersatzschlüssel behalten und die Wohnung nur mit Zustimmung betreten (Ausnahme: akuter Notfall). Das Schloss darf der Mieter laut Haus & Grund für die Mietdauer tauschen; bei baulichen Eingriffen oder Schließanlagen vorher fragen.\nQuellen: https://www.berliner-mieterverein.de/magazin/online/mm1214/121424a.htm , https://www.hausundgrund.de/zweitschluessel-was-darf-der-vermieter\nAllgemeine Information, keine Rechtsberatung.\n\n#recht #istdaslegal #mietrecht #vermieter #wohnung",
+    "tags": [
+      "recht",
+      "mietrecht",
+      "vermieter",
+      "wohnung",
+      "schlüssel"
+    ]
+  },
+  "sprechen": {
+    "hook": "Dein Vermieter hat heimlich noch einen Schlüssel zu deiner Wohnung behalten. Darf er das?",
+    "szene": "Er sagt: Das ist schließlich mein Eigentum.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist illegal!",
+    "punkte": [
+      "Ohne deine Erlaubnis darf dein Vermieter keinen Ersatzschlüssel behalten. Auch nicht für den Notfall.",
+      "In deine Wohnung darf er nur, wenn du zustimmst. Die Ausnahme ist ein akuter Notfall, zum Beispiel ein Gasleck.",
+      "Meistens darfst du sogar das Schloss austauschen. Heb das alte aber gut auf, für den Auszug."
+    ],
+    "ende": "Hat dein Vermieter noch einen Schlüssel? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-12T12:30"
+}

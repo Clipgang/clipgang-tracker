@@ -1,0 +1,44 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "paket_unbestellt",
+  "frage": "Ein Paket, das du nie bestellt hast: Behalten, ohne zu zahlen?",
+  "szene_text": "\"Das habe ich nie bestellt!\"",
+  "urteil": "Legal",
+  "norm": "§ 241a BGB",
+  "punkte": [
+    "Nichts bestellt? Dann musst du nicht zahlen.",
+    "Zurückschicken musst du auch nichts.",
+    "Ausnahme: Das Paket war für jemand anderen oder ein Versehen."
+  ],
+  "ende": "Was war dein kuriosestes Paket?",
+  "quellen": [
+    "https://www.gesetze-im-internet.de/bgb/__241a.html",
+    "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/nicht-bestellte-ware-erhalten-was-tun-25001"
+  ],
+  "youtube": {
+    "titel": "Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket",
+    "beschreibung": "§ 241a BGB: Liefert ein Unternehmer unbestellte Ware, entsteht kein Anspruch gegen den Verbraucher. Ausnahme: erkennbar falscher Empfänger oder irrtümliche Bestellung, dann muss die Ware auf Verlangen zurück. Die Verbraucherzentrale rät, sie rund sechs Monate aufzuheben.\nQuellen: https://www.gesetze-im-internet.de/bgb/__241a.html , https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/nicht-bestellte-ware-erhalten-was-tun-25001\nAllgemeine Information, keine Rechtsberatung.\n\n#recht #istdaslegal #paket #onlineshopping #bgb",
+    "tags": [
+      "recht",
+      "paket",
+      "onlineshopping",
+      "bgb",
+      "verbraucherrecht"
+    ]
+  },
+  "sprechen": {
+    "hook": "Ein Händler schickt dir ein Paket, das du nie bestellt hast. Darfst du es behalten, ohne zu bezahlen?",
+    "szene": "Dein Name steht drauf, aber du hast gar nichts gekauft.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist legal!",
+    "punkte": [
+      "Wer nichts bestellt hat, muss auch nichts bezahlen. Das steht im Bürgerlichen Gesetzbuch.",
+      "Du musst das Paket nicht einmal zurückschicken, selbst wenn der Händler Druck macht.",
+      "Anders ist es, wenn das Paket erkennbar für jemand anderen war oder der Händler sich vertan hat. Dann darf er es zurückverlangen."
+    ],
+    "ende": "Was war das kurioseste Paket, das du je bekommen hast? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-13T18:30"
+}

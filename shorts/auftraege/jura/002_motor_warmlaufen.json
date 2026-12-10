@@ -1,0 +1,45 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "motor_warmlaufen",
+  "frage": "Motor laufen lassen, während du die Scheiben freikratzt?",
+  "szene_text": "\"Dann wird es drinnen schön warm!\"",
+  "urteil": "Illegal",
+  "norm": "§ 30 StVO",
+  "punkte": [
+    "Motor unnötig laufen lassen ist verboten.",
+    "Eiskratzen zählt nicht als Grund.",
+    "Kostet 80 €. Mehr als Parken auf dem Gehweg!"
+  ],
+  "ende": "Lässt du beim Kratzen den Motor laufen?",
+  "quellen": [
+    "https://www.adac.de/verkehr/verkehrsvorschriften-verkehrssicherheit/sicher-unterwegs-wetter/motor-warmlaufen-lassen/",
+    "https://www.bussgeldkatalog.org/motor-laufen-lassen/"
+  ],
+  "youtube": {
+    "titel": "Motor beim Eiskratzen laufen lassen: Ist das legal? ❄️ #recht #auto",
+    "beschreibung": "§ 30 Abs. 1 StVO: Es ist verboten, Fahrzeugmotoren unnötig laufen zu lassen. Bußgeld: 80 €.\nQuellen: https://www.adac.de/verkehr/verkehrsvorschriften-verkehrssicherheit/sicher-unterwegs-wetter/motor-warmlaufen-lassen/ , https://www.bussgeldkatalog.org/motor-laufen-lassen/\nAllgemeine Information, keine Rechtsberatung.\n\n#recht #istdaslegal #stvo #winter #auto",
+    "tags": [
+      "recht",
+      "stvo",
+      "winter",
+      "auto",
+      "bußgeld",
+      "eiskratzen"
+    ]
+  },
+  "sprechen": {
+    "hook": "Es ist eiskalt, deine Scheiben sind zugefroren, und du lässt beim Kratzen schon mal den Motor laufen. Ist das erlaubt?",
+    "szene": "Du denkst dir: Dann wird es drinnen wenigstens schön warm.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist illegal!",
+    "punkte": [
+      "Laut Paragraf dreißig der Straßenverkehrsordnung darfst du den Motor nicht unnötig laufen lassen.",
+      "Und Eiskratzen zählt nicht als guter Grund, denn dabei fährst du ja noch gar nicht.",
+      "Das kann dich achtzig Euro kosten. Das ist sogar mehr, als einfach auf dem Gehweg zu parken."
+    ],
+    "ende": "Mal ehrlich: Lässt du beim Kratzen den Motor laufen? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-11T12:30"
+}

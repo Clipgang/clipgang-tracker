@@ -142,3 +142,95 @@ def strasse(baeckerei=True, t=0.0):
         d.rectangle((x + 4, 285, x + 16, 287), fill=(240, 240, 240))
     d.rectangle((0, 306, SB, SH), fill=(30, 32, 40))
     return s
+
+
+# ---------------------------------------------------------------- wiederverwendbare Bausteine
+PAKET = [
+    "NNNNOONNNN", "NooooooooN", "NoooOOoooN", "NoooOOoooN", "NoooOOoooN", "NoooooowwN", "NoooooowwN", "NNNNNNNNNN",
+]
+GESCHENK = [
+    "..YY..YY..", "...YYYY...", "RRRRYYRRRR", "RRRRYYRRRR", "rrrrYYrrrr", "RRRRYYRRRR", "RRRRYYRRRR", "rrrrYYrrrr",
+]
+SCHLUESSEL = [".YYY......", "YY.YY.....", "Y...YYYYYY", "YY.YY..Y.Y", ".YYY...Y.Y"]
+APFEL = ["..N.", ".Ng.", "RRwR", "RRRR", "rRRr", ".rr."]
+ZETTEL = ["wwwww", "wGGGw", "wwwww", "wGGGw", "wwwww", "wGGww", "wwwww"]
+PALETTE.update({"o": (200, 150, 95)})
+
+
+def figur(s, x, fuss, muster=None, geht=False, skala=3, spiegeln=False, palette=None, t=0.0):
+    """Figur mit den Füßen auf Höhe `fuss`; geht=True lässt sie laufen. Gibt (x, oberkante) zurück."""
+    m = muster or MENSCH
+    if geht and muster is None and int(t * 6) % 2 == 0:
+        m = MENSCH_GEHT
+    img = sprite(m, spiegeln=spiegeln, palette=palette, skala=skala)
+    y = int(fuss - img.height)
+    setze(s, img, x, y)
+    return int(x), y
+
+
+def setze(s, img, x, y):
+    """alpha_composite, das auch außerhalb des Bildrands funktioniert."""
+    s.paste(img, (int(x), int(y)), img)
+
+
+def wort(d, x, y, text, fill=(255, 255, 255)):
+    """Kurzes Wort direkt in der Szene (Schilder)."""
+    d.fontmode = "1"
+    d.text((x, y), text, font=schrift(16), fill=fill)
+
+
+def blase(s, x, y, text, fill=(20, 20, 20), versatz=0):
+    """Sprechblase mit kurzem Text, Spitze unten links bei (x, y)."""
+    d = ImageDraw.Draw(s)
+    w = int(d.textlength(text, font=schrift(16))) + 8
+    x0 = int(max(2, min(SB - w - 2, x - versatz)))
+    d.rectangle((x0, y - 26, x0 + w, y - 6), fill=(255, 255, 255), outline=(20, 20, 24))
+    d.polygon(((x + 5, y - 6), (x + 12, y - 6), (x + 5, y)), fill=(255, 255, 255))
+    wort(d, x0 + 5, y - 24, text, fill)
+
+
+def himmel(d, oben, unten, bis=180):
+    for y in range(0, bis):
+        q = y / bis
+        d.line((0, y, SB, y), fill=tuple(int(a + (b - a) * q) for a, b in zip(oben, unten)))
+
+
+def haus(d, x0, y0, x1, y1, wand, dach=(120, 60, 50), licht=(250, 230, 150)):
+    d.rectangle((x0, y0, x1, y1), fill=wand)
+    d.rectangle((x0 - 2, y0 - 5, x1 + 2, y0), fill=dach)
+    for fy in range(y0 + 10, y1 - 34, 34):
+        for fx in range(x0 + 7, x1 - 16, 24):
+            d.rectangle((fx, fy, fx + 13, fy + 18), fill=licht, outline=(60, 50, 50))
+            d.line((fx + 6, fy, fx + 6, fy + 18), fill=(60, 50, 50))
+
+
+def schnee(s, t, anzahl=45):
+    d = ImageDraw.Draw(s)
+    for i in range(anzahl):
+        x = (i * 53 + int(6 * ((i % 5) - 2) * t / 3)) % SB
+        y = (i * 37 + int(t * (16 + i % 4 * 6))) % 306
+        d.rectangle((x, y, x + i % 2, y + i % 2), fill=(255, 255, 255))
+
+
+def baum(d, x, fuss, hoehe=110, breite=80):
+    """Laubbaum: Stamm bei x, Krone aus Klötzen."""
+    d.rectangle((x - 6, fuss - hoehe + 30, x + 6, fuss), fill=(105, 70, 45))
+    d.rectangle((x - 6, fuss - hoehe + 30, x - 3, fuss), fill=(80, 52, 34))
+    oy, r = fuss - hoehe, breite // 2
+    for dx, dy, w, h, c in ((-r, 14, breite, 34, (58, 130, 62)), (-r + 8, 2, breite - 16, 54, (70, 150, 70)),
+                            (-r + 18, -8, breite - 36, 30, (86, 168, 80)), (-r + 10, 20, 14, 6, (100, 185, 92)),
+                            (6, 6, 16, 6, (110, 195, 100)), (-8, 34, 20, 6, (52, 120, 58))):
+        d.rectangle((x + dx, oy + dy, x + dx + w, oy + dy + h), fill=c)
+
+
+def innenraum(wand=(205, 185, 160), boden=(140, 100, 70), leiste=(110, 80, 60), grund=246):
+    s = Image.new("RGBA", (SB, SH), wand + (255,))
+    d = ImageDraw.Draw(s)
+    heller = tuple(min(255, c + 10) for c in wand)
+    for x in range(0, SB, 20):
+        d.rectangle((x, 0, x + 9, grund), fill=heller)
+    d.rectangle((0, grund, SB, SH), fill=boden)
+    for y in range(grund + 8, SH, 14):
+        d.line((0, y, SB, y), fill=tuple(int(c * 0.85) for c in boden))
+    d.rectangle((0, grund - 4, SB, grund), fill=leiste)
+    return s

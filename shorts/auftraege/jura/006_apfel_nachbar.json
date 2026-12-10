@@ -1,0 +1,45 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "apfel_nachbar",
+  "frage": "Nachbars Apfelbaum hängt über deinen Zaun. Darfst du pflücken?",
+  "szene_text": "\"Hängt doch über meinem Garten!\"",
+  "urteil": "Illegal",
+  "norm": "§ 911 BGB",
+  "punkte": [
+    "Was am Ast hängt, gehört deinem Nachbarn. Auch über deinem Garten.",
+    "Fällt der Apfel von selbst zu dir, gehört er dir.",
+    "Schütteln gilt nicht! Dann musst du ihn zurückgeben."
+  ],
+  "ende": "Pflücken oder warten, bis er fällt?",
+  "quellen": [
+    "https://www.lexetius.com/BGB/911",
+    "https://www.ergo.de/de/rechtsportal/mietrecht/obst-wem-gehoert-der-uerberhang",
+    "https://www.haufe.de/id/beitrag/baum-und-pflanzenwuchs-im-nachbarrecht-9-rechtslage-bei-fallobst-HI628993.html"
+  ],
+  "youtube": {
+    "titel": "Nachbars Äpfel über deinem Zaun pflücken: Legal? 🍎 #recht #nachbarn",
+    "beschreibung": "§ 911 BGB: Früchte, die auf ein Nachbargrundstück hinüberfallen, gelten als Früchte dieses Grundstücks. Pflücken oder Abschütteln ist nicht erlaubt. Gilt nicht bei Grundstücken für den öffentlichen Gebrauch.\nQuellen: https://www.lexetius.com/BGB/911 , https://www.ergo.de/de/rechtsportal/mietrecht/obst-wem-gehoert-der-uerberhang , https://www.haufe.de/id/beitrag/baum-und-pflanzenwuchs-im-nachbarrecht-9-rechtslage-bei-fallobst-HI628993.html\nAllgemeine Information, keine Rechtsberatung.\n\n#recht #istdaslegal #nachbarn #garten #bgb",
+    "tags": [
+      "recht",
+      "nachbarn",
+      "garten",
+      "bgb",
+      "nachbarrecht"
+    ]
+  },
+  "sprechen": {
+    "hook": "Der Apfelbaum deines Nachbarn hängt weit über deinen Zaun. Darfst du dir da einfach einen Apfel pflücken?",
+    "szene": "Du denkst dir: Der hängt doch über meinem Garten.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist illegal!",
+    "punkte": [
+      "Solange der Apfel am Ast hängt, gehört er deinem Nachbarn. Auch wenn er über deinem Rasen baumelt.",
+      "Aber jetzt kommt es: Fällt er von selbst zu dir rüber, gehört er laut Paragraf neunhundertelf im Bürgerlichen Gesetzbuch dir.",
+      "Am Baum schütteln gilt übrigens nicht. Dann musst du die Äpfel wieder zurückgeben."
+    ],
+    "ende": "Würdest du pflücken oder warten, bis er fällt? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-13T12:30"
+}
