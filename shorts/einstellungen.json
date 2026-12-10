@@ -13,7 +13,7 @@
     },
     "gehaltscheck": {
       "kanalname": "Lohn LOGIK",
-      "projekt": "S1",
+      "projekt": "S2",
       "max_pro_tag": 2
     },
     "gymfakten": {
@@ -23,15 +23,15 @@
     },
     "jura": {
       "kanalname": "Du hast RECHT",
-      "projekt": "S2",
+      "projekt": "S1",
       "max_pro_tag": 2
     },
     "kochen": {
       "kanalname": "Kochen für LAU",
-      "projekt": "S1",
+      "projekt": "S2",
       "max_pro_tag": 2
     }
   },
-  "upload_hinweis": "kanalname = Teil des echten YouTube-Kanalnamens (Sicherung gegen falschen Kanal). S1/S2 = Google-Cloud-Projekt, je max. 6 Uploads pro Tag. S1: quizgang, gehaltscheck, kochen (voll). S2: jura, gymfakten (2 Plätze frei für Erhöhungen).",
+  "upload_hinweis": "kanalname = Teil des echten YouTube-Kanalnamens (Sicherung gegen falschen Kanal). S1/S2 = Google-Cloud-Projekt, je max. 6 Uploads pro Tag. S1 (Shorts 1, existiert): quizgang, jura = 4/Tag, 2 Plätze frei für Erhöhungen. S2 (Shorts 2, noch anzulegen): gehaltscheck, kochen, gymfakten = 6/Tag.",
   "pensum_regel": "Erst wenn ein Kanal mindestens 3 Tage Videos veröffentlicht hat: Der Kanal mit den besten Median-Views pro Video (nur Videos älter als 72 h) bekommt max_pro_tag 3, wenn sein Projekt noch Platz hat (Summe max_pro_tag pro Projekt höchstens 6). Höchstens eine Erhöhung pro Woche, Bre wird informiert."
 }

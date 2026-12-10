@@ -2,7 +2,7 @@
 
     python3 yt_token_shorts.py ~/Downloads/client_secret_S1.json quizgang
 
-Kanaele: quizgang, gehaltscheck, kochen (Projekt S1) | jura, gymfakten (Projekt S2)
+Kanaele: quizgang, jura (Projekt S1) | gehaltscheck, kochen, gymfakten (Projekt S2)
 
 Es oeffnet sich der Browser: mit dem Clipgang-Google-Konto anmelden und den jeweiligen Shorts-Kanal
 auswaehlen. Danach zeigt das Skript drei Werte, die du in GitHub als Secrets eintraegst.
@@ -25,7 +25,7 @@ def main():
     if len(sys.argv) < 3:
         sys.exit("Aufruf: python3 yt_token_shorts.py <client_secret-Datei.json> <kanal>")
     kanal = sys.argv[2].lower()
-    pre = "YT_SHORTS_" if kanal in ("quizgang", "gehaltscheck", "kochen") else "YT_SHORTS2_"
+    pre = "YT_SHORTS_" if kanal in ("quizgang", "jura") else "YT_SHORTS2_"
     cfg = json.load(open(sys.argv[1]))
     cfg = cfg.get("installed") or cfg.get("web") or cfg
     client_id, client_secret = cfg["client_id"], cfg["client_secret"]
