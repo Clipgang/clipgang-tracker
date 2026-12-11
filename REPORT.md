@@ -1,69 +1,63 @@
-# Clipgang Report – 11.12.2026 02:46 Uhr
+# Clipgang Report – 11.12.2026 05:47 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Wenn man wieder nur Mist im Kopf hat 🤣🤣🤣](https://www.twitch.tv/baupenner/clip/ResilientDrabDoveEagleEye-39nRVApuogWzpBRH) | 985 | 15s |
-| 2 | BauPenner | [Mit BMX in die Militärbasis 🤣🤣](https://www.twitch.tv/baupenner/clip/ResilientYummyWerewolfFreakinStinkin-_e_quhOQdQeQDGmL) | 899 | 21s |
-| 3 | BauPenner | [Mit BOOT in die Militärbasis 🤣](https://www.twitch.tv/baupenner/clip/JoyousPeppyTardigradePeoplesChamp-KzMsp1Q5ILzzcsNg) | 803 | 18s |
-| 4 | rixordo | [vorsicht Mauer](https://www.twitch.tv/rixordo/clip/RoundTolerantTrayHeyGirl-QjyOHPic95_J3nSk) | 633 | 21s |
-| 5 | rixordo | [Nene keine unfälle](https://www.twitch.tv/rixordo/clip/LaconicEntertainingGoblinResidentSleeper-hqOWdfa9ySEQOJbK) | 509 | 28s |
-| 6 | rixordo | [Clean](https://www.twitch.tv/rixordo/clip/SmoggyHonorableHerbsPRChase-O0PKU_dk-In0rTAq) | 467 | 24s |
-| 7 | rixordo | [ab in den lesekurs](https://www.twitch.tv/rixordo/clip/ExquisiteTalentedJayRitzMitz-FE3iUVr7irAevAxD) | 136 | 5s |
-| 8 | MrsRoni | [🩷 LATENIGHT GTA VI 🩷 // 1,5k = 12er // !nyfter !holy !spotify !socials #Werbung](https://www.twitch.tv/mrsroni/clip/BoredNaiveHerdAsianGlow-AU6cP4JytGHNr81S) | 129 | 30s |
-| 9 | MrsRoni | [🩷 LATENIGHT GTA VI 🩷 // 1,5k = 12er // !nyfter !holy !spotify !socials #Werbung](https://www.twitch.tv/mrsroni/clip/FuriousEagerGooseBCWarrior-3e26dzSqf-TUnuhM) | 97 | 30s |
-| 10 | gerBrowny | ["Ye!"](https://www.twitch.tv/gerbrowny/clip/AbnegateOptimisticDiamondSpicyBoy-HlxpdggzdTr1C6NO) | 65 | 37s |
-| 11 | MrsRoni | [🩷 LATENIGHT GTA VI 🩷 // 1,5k = 12er // !nyfter !holy !spotify !socials #Werbung](https://www.twitch.tv/mrsroni/clip/ElegantArtisticSaladOSkomodo-sBOUJSYeJfFDBohb) | 43 | 30s |
-| 12 | SmallCurlyFry | [GTA VI von und mit der (fast) echten Lucia! !nclip !snocks](https://www.twitch.tv/smallcurlyfry/clip/SparklingAgilePorcupineEleGiggle-yGVhh_faGOYwflDq) | 39 | 30s |
-| 13 | FloydSchov | [[80%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung](https://www.twitch.tv/floydschov/clip/BeautifulChillyAlligatorDxAbomb-FJguFrCReTmvShU0) | 34 | 30s |
-| 14 | MrsRoni | [🩷 LATENIGHT GTA VI 🩷 // 1,5k = 12er // !nyfter !holy !spotify !socials #Werbung](https://www.twitch.tv/mrsroni/clip/SparklyBreakableMageTBTacoLeft-6uozcaqGB5xdm9np) | 33 | 30s |
-| 15 | DerKC | [😂😂😂](https://www.twitch.tv/derkc/clip/ResilientGlutenFreeQueleaBigBrother-0YMG7HqvLU3q7ZBS) | 33 | 60s |
+| 1 | BauPenner | [Wenn man wieder nur Mist im Kopf hat 🤣🤣🤣](https://www.twitch.tv/baupenner/clip/ResilientDrabDoveEagleEye-39nRVApuogWzpBRH) | 1.002 | 15s |
+| 2 | BauPenner | [Mit BMX in die Militärbasis 🤣🤣](https://www.twitch.tv/baupenner/clip/ResilientYummyWerewolfFreakinStinkin-_e_quhOQdQeQDGmL) | 914 | 21s |
+| 3 | BauPenner | [Mit BOOT in die Militärbasis 🤣](https://www.twitch.tv/baupenner/clip/JoyousPeppyTardigradePeoplesChamp-KzMsp1Q5ILzzcsNg) | 812 | 18s |
+| 4 | rixordo | [vorsicht Mauer](https://www.twitch.tv/rixordo/clip/RoundTolerantTrayHeyGirl-QjyOHPic95_J3nSk) | 651 | 21s |
+| 5 | rixordo | [Nene keine unfälle](https://www.twitch.tv/rixordo/clip/LaconicEntertainingGoblinResidentSleeper-hqOWdfa9ySEQOJbK) | 545 | 28s |
+| 6 | rixordo | [Clean](https://www.twitch.tv/rixordo/clip/SmoggyHonorableHerbsPRChase-O0PKU_dk-In0rTAq) | 482 | 24s |
+| 7 | rixordo | [ab in den lesekurs](https://www.twitch.tv/rixordo/clip/ExquisiteTalentedJayRitzMitz-FE3iUVr7irAevAxD) | 140 | 5s |
+| 8 | gerBrowny | ["Ye!"](https://www.twitch.tv/gerbrowny/clip/AbnegateOptimisticDiamondSpicyBoy-HlxpdggzdTr1C6NO) | 69 | 37s |
+| 9 | schiddii | [Mein Schatzzzpfgl](https://www.twitch.tv/schiddii/clip/FuriousRefinedHumanChefFrank-Gvb8RBtqc7a0RTxi) | 36 | 8s |
+| 10 | FloydSchov | [[80%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung](https://www.twitch.tv/floydschov/clip/BeautifulChillyAlligatorDxAbomb-FJguFrCReTmvShU0) | 34 | 30s |
+| 11 | Ragnaar | [Wunschlisten](https://www.twitch.tv/ragnaar/clip/PolishedResolutePartridgeDansGame-NnRQViVsMTsp_Ywx) | 27 | 20s |
+| 12 | F3nixStream | [13 Jahre btw :D](https://www.twitch.tv/f3nixstream/clip/AbrasiveDepressedPotatoSuperVinlin-uuzpSnsYzK3fEU2L) | 26 | 30s |
+| 13 | fregepaul | [Lucia knallt gegen stange omE](https://www.twitch.tv/fregepaul/clip/PlainSpikyGarlicCclamChamp-Ka1zIMo2Ppv7X6M8) | 26 | 8s |
+| 14 | guirlyyy | [🌴STREAM OHNE WERBUNG! / ROAD TO PLATIN / 30/55 Trophys / +280H ingame🌴🚗](https://www.twitch.tv/guirlyyy/clip/StrangeBovineEchidnaPupper-Y2_jkHEVXqHgW9AX) | 24 | 30s |
+| 15 | WhiteyDude | [früher noch](https://www.twitch.tv/whiteydude/clip/HorriblePatientSangChocolateRain-RuNhcVzs-Bx3e8Dp) | 24 | 13s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| LPMassive | 1.287 | Storyfinale auf 100% / Morgen 30+ Stunden Stream! [120FPS DLSS5 - PS5  |
-| Ernesto | 673 | GTA 6 weiter spielen!! 🔥🔥🔥 |
-| WhoizSaint | 389 | GER 🌴 GTA ONLINE OMG  🌴🌴  !Discord !Tiktok  !Doloris |
-| zhulijeta | 272 | 🤍GTA6 IS THE BEST GAME OF ALL TIME!🤍] THIS IS MY FIFTH STORY PLAYTHROU |
-| SmallCurlyFry | 260 | Chillen mit Lucia und Chät !snocks |
-| MrsRoni | 195 | 🩷 LATENIGHT GTA VI 🩷 // 1,3k = 12er // !nyfter !holy !spotify !socials |
-| urluvkami | 142 | 💸🌴 GTA 6 GAMEPLAY / ( 98% ) !insta !tiktok !watchtime !prime 🌴💸 |
-| Wolverous | 96 | 77,6% GTA 6 / Road To 100% / TAG 19 🔴 VICE CITY MEINE HEIMAT ❤️ RAUBER |
-| rayydc | 86 | cleane Überfälle meistern (57%) / 5 Subs = Glücksrad / !socials |
-| amsterdam81 | 75 | Erst Vice City dann Los Santos |
-| VolkanEsmer | 58 | [2K] [!90FPS] [DLSS5]🍿ULTRA REALSTIC GRAPHICS🍿🌴EASTEREGG HUNTER🌴!AIM ! |
-| soviasoela | 51 | 🌴 GTA 6 🌴 |
-| MatzesWorld | 48 | VOD für euch 17- 18 uhr gehts weiter mit fortnite #nurliebe !info !str |
-| budibros | 45 | Weiter mit der Vape Sekte, wo sind die Vermissten, wat is mit Yago? |
-| Doalumar | 41 | WIR STARTEN VON VORNE!🌴🔴 Kein Mitleid mit Lucia - Mal sehen wo das all |
-
-## Story-Fortschritt laut Stream-Titel
-
-| Streamer | Fortschritt | Zuschauer |
-|---|---|---|
-| LPMassive | 100 % | 1.287 |
+| zhulijeta | 262 | 🤍GTA6 IS THE BEST GAME OF ALL TIME!🤍] THIS IS MY FIFTH STORY PLAYTHROU |
+| urluvkami | 219 | 💸🌴 GTA 6 GAMEPLAY / ( 98% ) !insta !tiktok !watchtime !prime 🌴💸 |
+| TheReisKanzler | 152 | After GTA Awards |
+| VolkanEsmer | 67 | [2K] [!90FPS] [DLSS5]🍿ULTRA REALSTIC GRAPHICS🍿🌴EASTEREGG HUNTER🌴!AIM ! |
+| CuzImLenaa | 41 | [DROPS ON] GTA VI Story weiterspielen🌸 / 4.12 Submarathon / !s !whatsa |
+| DaWhamBam | 40 | / Kaffee & Chill / KI freier Stream! / |
+| Doalumar | 34 | WIR STARTEN VON VORNE!🌴🔴 Kein Mitleid mit Lucia - Mal sehen wo das all |
+| sefo29tv | 22 | GTA 6 #1 ROBBER EU WEST / BALD FINALE WIE WIRD MEIN ENDE?  !dc !social |
+| LenaaDE | 13 | [DROPS ON] GTA VI Story weiterspielen🌸 / 4.12 Submarathon / !s !whatsa |
+| 64DeShawn | 10 | GTA VI (Chapter 4) Spielen während ich in Florida wohne! |
+| Nythriss | 9 | [CH3 - 46%] Wir sind endlich in Vice City angekommen was nun? / NO SPO |
+| der_abi__ | 9 | Der Abi is in the HOOOOOD |
+| EzahHB | 9 | Heute GTA 6 die Sucht geht weiter / 1 Follow = 3 Liegestütze 1 SUB = 1 |
+| LadyVanoraTV | 9 | GTA VI VOD vom 21.11.26 [4/16] / Hauptkanal: @LadyVanora / !links !str |
+| mahdivice | 8 | 🔥 GTA 6 ACTION – KEINER IST SICHER |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 2.691 | 4 | – | – |
-| rixordo | 1.745 | 4 | – | – |
-| MrsRoni | 305 | 6 | 195 | 1,56 |
-| Dizzl | 151 | 55 | – | – |
-| fregepaul | 71 | 13 | – | – |
-| gerBrowny | 65 | 1 | – | – |
-| SmallCurlyFry | 46 | 6 | 260 | 0,18 |
-| guirlyyy | 41 | 8 | – | – |
-| DerKC | 40 | 3 | – | – |
-| budibros | 39 | 4 | 45 | 0,87 |
+| BauPenner | 2.732 | 4 | – | – |
+| rixordo | 1.818 | 4 | – | – |
+| fregepaul | 77 | 13 | – | – |
+| gerBrowny | 69 | 1 | – | – |
+| Dizzl | 58 | 29 | – | – |
+| guirlyyy | 50 | 8 | – | – |
+| Doalumar | 38 | 36 | 34 | 1,12 |
+| schiddii | 36 | 1 | – | – |
 | FloydSchov | 34 | 1 | – | – |
-| schiddii | 32 | 1 | – | – |
-| urluvkami | 31 | 1 | 142 | 0,22 |
 | Timgioh | 28 | 9 | – | – |
-| ViceNicoTV | 23 | 23 | 3 | 7,67 |
+| NoWayKev25 | 28 | 12 | 1 | 28,0 |
+| Ragnaar | 27 | 1 | – | – |
+| F3nixStream | 26 | 1 | – | – |
+| WhiteyDude | 24 | 1 | – | – |
+| freakingmagical | 23 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
