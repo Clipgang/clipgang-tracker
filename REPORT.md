@@ -1,69 +1,69 @@
-# Clipgang Report – 11.12.2026 17:40 Uhr
+# Clipgang Report – 11.12.2026 20:31 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | rixordo | [vorsicht Mauer](https://www.twitch.tv/rixordo/clip/RoundTolerantTrayHeyGirl-QjyOHPic95_J3nSk) | 710 | 21s |
-| 2 | rixordo | [Nene keine unfälle](https://www.twitch.tv/rixordo/clip/LaconicEntertainingGoblinResidentSleeper-hqOWdfa9ySEQOJbK) | 596 | 28s |
-| 3 | rixordo | [Clean](https://www.twitch.tv/rixordo/clip/SmoggyHonorableHerbsPRChase-O0PKU_dk-In0rTAq) | 531 | 24s |
-| 4 | rixordo | [ab in den lesekurs](https://www.twitch.tv/rixordo/clip/ExquisiteTalentedJayRitzMitz-FE3iUVr7irAevAxD) | 167 | 5s |
-| 5 | gerBrowny | ["Ye!"](https://www.twitch.tv/gerbrowny/clip/AbnegateOptimisticDiamondSpicyBoy-HlxpdggzdTr1C6NO) | 82 | 37s |
-| 6 | LPMassive | [What is happening?](https://www.twitch.tv/lpmassive/clip/OnerousSmellyPanVoteYea-NJHYPyqMEOnG_KyW) | 78 | 59s |
-| 7 | freakingmagical | [Boom!](https://www.twitch.tv/freakingmagical/clip/ConcernedVictoriousSowAMPTropPunch-gCFhG80tNpkgEydf) | 68 | 16s |
-| 8 | schiddii | [Mein Schatzzzpfgl](https://www.twitch.tv/schiddii/clip/FuriousRefinedHumanChefFrank-Gvb8RBtqc7a0RTxi) | 58 | 8s |
-| 9 | Emmo | [RIP Doggo](https://www.twitch.tv/emmo/clip/ObliviousMoistPonyFUNgineer-SvH0MxYk28Gjxz2O) | 56 | 11s |
-| 10 | ErkanUndStefan | [erkaN AM sTART !alarm !gamersupps](https://www.twitch.tv/erkanundstefan/clip/DifferentBelovedShallotArgieB8-YfM_tsFblGM5Oc-U) | 53 | 30s |
-| 11 | guirlyyy | [Jason hat kein Bock mehr](https://www.twitch.tv/guirlyyy/clip/MildPeppyHerringPoooound-sI9H1bTBoAUyYKPF) | 51 | 42s |
-| 12 | Hannahxlea | [Ragebait-Köpper vom NPC](https://www.twitch.tv/hannahxlea/clip/BreakableFantasticNeanderthalCclamChamp-KBTXYkrxCAe6c_TD) | 48 | 27s |
-| 13 | WhiteyDude | [früher noch](https://www.twitch.tv/whiteydude/clip/HorriblePatientSangChocolateRain-RuNhcVzs-Bx3e8Dp) | 40 | 13s |
-| 14 | fregepaul | [Tschüss Thomas](https://www.twitch.tv/fregepaul/clip/TsundereSmellySrirachaPoooound-I0hF1w7uNb5t3pyt) | 38 | 14s |
-| 15 | fregepaul | [Fährt wie ne 1](https://www.twitch.tv/fregepaul/clip/AmorphousQuaintCoffeeAMPTropPunch-uRpaa7d91-tkwEyI) | 37 | 31s |
+| 1 | rixordo | [ab in den lesekurs](https://www.twitch.tv/rixordo/clip/ExquisiteTalentedJayRitzMitz-FE3iUVr7irAevAxD) | 185 | 5s |
+| 2 | LPMassive | [What is happening?](https://www.twitch.tv/lpmassive/clip/OnerousSmellyPanVoteYea-NJHYPyqMEOnG_KyW) | 93 | 59s |
+| 3 | gerBrowny | ["Ye!"](https://www.twitch.tv/gerbrowny/clip/AbnegateOptimisticDiamondSpicyBoy-HlxpdggzdTr1C6NO) | 87 | 37s |
+| 4 | freakingmagical | [Boom!](https://www.twitch.tv/freakingmagical/clip/ConcernedVictoriousSowAMPTropPunch-gCFhG80tNpkgEydf) | 84 | 16s |
+| 5 | Emmo | [RIP Doggo](https://www.twitch.tv/emmo/clip/ObliviousMoistPonyFUNgineer-SvH0MxYk28Gjxz2O) | 82 | 11s |
+| 6 | ErkanUndStefan | [erkaN AM sTART !alarm !gamersupps](https://www.twitch.tv/erkanundstefan/clip/DifferentBelovedShallotArgieB8-YfM_tsFblGM5Oc-U) | 71 | 30s |
+| 7 | Heideltraut | [Lucia said "Im out"](https://www.twitch.tv/heideltraut/clip/YawningSmokyAmazonTooSpicy-bMzeFFgssEYFy2df) | 67 | 26s |
+| 8 | guirlyyy | [Jason hat kein Bock mehr](https://www.twitch.tv/guirlyyy/clip/MildPeppyHerringPoooound-sI9H1bTBoAUyYKPF) | 64 | 42s |
+| 9 | Hannahxlea | [Ragebait-Köpper vom NPC](https://www.twitch.tv/hannahxlea/clip/BreakableFantasticNeanderthalCclamChamp-KBTXYkrxCAe6c_TD) | 61 | 27s |
+| 10 | emmnasstics | [Lucia einfach Powerfrau](https://www.twitch.tv/emmnasstics/clip/UgliestBumblingRamenTTours-BP3wl36AUmER9oqA) | 50 | 27s |
+| 11 | DieHahn | [Das SCHNELLSTE Motorad finden & testen !ENEBA #Werbung](https://www.twitch.tv/diehahn/clip/HumbleCalmGnatFailFish-44TFtfyDM7tDajca) | 48 | 30s |
+| 12 | emmnasstics | [Einfach mit einer Kuh anlegen](https://www.twitch.tv/emmnasstics/clip/ObeseTenaciousBatteryThisIsSparta-3m24Y3leAZGHv85f) | 45 | 30s |
+| 13 | WhiteyDude | [früher noch](https://www.twitch.tv/whiteydude/clip/HorriblePatientSangChocolateRain-RuNhcVzs-Bx3e8Dp) | 44 | 13s |
+| 14 | Timgioh | [fgjjh](https://www.twitch.tv/timgioh/clip/NiceAmericanWombatDatBoi-XP9wAGo-5Mqs6p5_) | 41 | 30s |
+| 15 | emmnasstics | [Raus mit den Kohlen](https://www.twitch.tv/emmnasstics/clip/AntediluvianTubularHornetBIRB-Ma4xEtxKlsHDTqoP) | 39 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| anaaja | 1.093 | [89/100%] 🔴 GTA VI PSYCHO Platin Run 🔴 NEUE HAARE 🔴 NEUE STATION 🔴 / ! |
-| Heideltraut | 563 | 💛🌴 AUF NACH VICE, BABY! |
-| ProErsiin | 293 | 97% geschafft! / Platin Grind! (52/55) 🌴 / !Ausbildung / !Tipsy !Sound |
-| zhulijeta | 217 | 🤍GTA6 IS THE BEST GAME OF ALL TIME!🤍] THIS IS MY FIFTH STORY PLAYTHROU |
-| HeyStan | 215 | Gaming is großartig, Game Awards Recap, GTA 6 Platin heute? / 🏆212 Pla |
-| Panikfee | 212 | GÖNN SEBASTIAN BIER! |
-| WhiteyDude | 201 | Vice City 60 FPS Zerberstung, oida!! / !7tv / !pc / !tts / !insta |
-| Aimbrot | 195 | [70%] B-DAY! SÜCHTIG NACH GTA 6 🌴🦩🐊 Guten Morgen Vice City |
-| LadyOnlyFails | 156 | ✨ Keiner macht so schlechte Überfälle wie ich #profi✨ / !dc |
-| KavalierPirat | 149 | [2K + ↕📱] LETZTES MAL GTA6 🌴 (bis nach PC release) // CdW // Derpin! 🚨 |
-| NoahZett28 | 123 | 🏆 CHAPTER 4 / ROAD TO PLATIN – 28/55 TROPHÄEN / 69 % 🔥 HEUTE GEHT'S AB |
-| Moyanka | 102 | FREITACH - Game Awards Talk & 🌴GTA VI Story🌴Kapitel 3 / !blog |
-| RealRequzaa | 87 | Zeit für Kaffee und Kuchen |
-| BaZtii | 83 | 🟢🔵[1440p60] Kanal BaZtii im neuen Kleid🔵🟢 !seite I !socials |
-| Paddyeve | 81 | 🔴Kapitel 3 beenden 🔴/ GTA VI (59%) 110 Std. Easter 🎅Holy X - Mas / 10% |
+| anaaja | 1.082 | [89/100%] 🔴 GTA VI PSYCHO Platin Run 🔴 NEUE HAARE 🔴 NEUE STATION 🔴 / ! |
+| Ranzratte | 464 | 😈 GTA 6! (Keine Main-Story) / !musik / !studio / #Werbung |
+| Slag | 295 | GTA 6: DAS ist das ENDE! (99% Fortschritt) !holy !controller !instantg |
+| WhiteyDude | 292 | Vice City 60 FPS Zerberstung, oida!! / !7tv / !pc / !tts / !insta |
+| Sebo | 257 | ✅ PLATIN RUN GTA6 - FAST FERTIG!! #25 ✅   /  !GPORTAL / !holy / #Werbu |
+| RealMrMovement | 247 | 🎄 TÜRCHEN NR. 11 🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
+| ProErsiin | 239 | 98% geschafft! / Platin Grind! (53/55) 🌴 / !Ausbildung / !Tipsy !Sound |
+| HeyStan | 238 | Gaming is großartig, Game Awards Recap, GTA 6 Platin heute? / 🏆212 Pla |
+| ausgezahltslot | 197 | 💥 FULL SEND ZUM FEST! 🎄🎰 Wir zerlegen heute den kompletten Nordpol – s |
+| maxiliecuy | 190 | 💫 [!Badge]  [53%] GTA weitergrinden ⭐  !msi !insta !tiktok !prepmymeal |
+| Dekii | 157 | Banken ausrauben mit ChatGPT als Coach 🤯 /  !vpn !operagx !tipsy !4owl |
+| ginaumbelina | 143 | (58%) Chapter 3🌴⭐️/ !discord !pokeblindbox |
+| ipanema__ | 140 | F R E I T A G / GTA VI Kapitel 3 46% [Tag 16/ PS5Pro] |
+| Okisebi | 138 | 🔴 MISSION: GEFÄNGNIS STÜRMEN! |
+| NoahZett28 | 113 | 🏆 CHAPTER 4 / ROAD TO PLATIN – 29/55 TROPHÄEN / 69 % 🔥 HEUTE GEHT'S AB |
 
 ## Story-Fortschritt laut Stream-Titel
 
 | Streamer | Fortschritt | Zuschauer |
 |---|---|---|
-| anaaja | 89 % | 1.093 |
+| anaaja | 89 % | 1.082 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| rixordo | 2.004 | 4 | – | – |
-| emmnasstics | 121 | 4 | – | – |
-| fregepaul | 103 | 4 | – | – |
-| Emmo | 100 | 5 | – | – |
-| LPMassive | 88 | 4 | – | – |
-| ErkanUndStefan | 84 | 2 | – | – |
-| gerBrowny | 82 | 1 | – | – |
-| freakingmagical | 68 | 1 | – | – |
-| guirlyyy | 66 | 8 | – | – |
-| Dizzl | 66 | 16 | – | – |
-| Hannahxlea | 60 | 3 | – | – |
-| schiddii | 58 | 1 | – | – |
-| xNikGo | 57 | 2 | – | – |
-| Timgioh | 55 | 9 | – | – |
-| WhiteyDude | 49 | 2 | 201 | 0,24 |
+| emmnasstics | 210 | 5 | – | – |
+| rixordo | 185 | 1 | – | – |
+| Heideltraut | 125 | 4 | – | – |
+| freakingmagical | 114 | 5 | 19 | 6,0 |
+| guirlyyy | 107 | 14 | 98 | 1,09 |
+| ErkanUndStefan | 106 | 2 | – | – |
+| LPMassive | 97 | 3 | – | – |
+| Emmo | 94 | 3 | – | – |
+| gerBrowny | 87 | 1 | – | – |
+| Hannahxlea | 73 | 3 | – | – |
+| xNikGo | 69 | 2 | – | – |
+| Timgioh | 63 | 9 | – | – |
+| Dizzl | 54 | 11 | – | – |
+| WhiteyDude | 53 | 2 | 292 | 0,18 |
+| DieHahn | 48 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
