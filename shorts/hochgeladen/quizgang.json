@@ -76,5 +76,11 @@
   "slot": "2026-12-12T12:30:00+01:00",
   "titel": "Welt-Quiz: Kennst du unseren Planeten? 🌍 #quiz",
   "hochgeladen": "2026-12-11T11:00:55.917421+00:00"
+ },
+ "auftraege/quizgang/023_technik.json": {
+  "video": "PyOUvIJ3_fI",
+  "slot": "2026-12-12T18:30:00+01:00",
+  "titel": "Technik-Quiz: Bist du ein Erfinder-Genie? 💡 #quiz",
+  "hochgeladen": "2026-12-11T16:55:20.920733+00:00"
  }
 }
