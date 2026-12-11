@@ -35,3 +35,4 @@
 | 10.12. 08:00 | 10.12. 12:30 | GerBrowny springt in GTA 6 von der Brücke 😭 #gta6 #shorts | https://youtube.com/shorts/dWjfklg7HFI | private, uploaded |
 | 10.12. 08:01 | 10.12. 16:30 | Inzaynia fliegt in GTA 6 wie ein Profi 💀 #gta6 #shorts | https://youtube.com/shorts/N5XNBCVnY9Y | private, uploaded |
 | 10.12. 08:03 | 10.12. 19:30 | Lucias Fahrkünste in GTA 6 💀 #gta6 #shorts | https://youtube.com/shorts/cJlLqQEZwRM | private, uploaded |
+| 11.12. 07:57 | 11.12. 12:30 | Paul Fregge fährt in GTA 6 wie 'ne 1 😭 #gta6 #shorts | https://youtube.com/shorts/02eOJWRV2kU | private, uploaded |
