@@ -1,15 +1,15 @@
-# TikTok-Statistik (Stand 10.12.2026 21:33)
+# TikTok-Statistik (Stand 11.12.2026 21:31)
 
 - Follower: **1** von 10.000 fuer Creator Rewards (0.0 %)
-- Views der letzten 30 Tage (Videos aus diesem Zeitraum): **9415** von 100.000 (9.4 %)
-- Likes gesamt: 545 · Videos: 18
+- Views der letzten 30 Tage (Videos aus diesem Zeitraum): **9424** von 100.000 (9.4 %)
+- Likes gesamt: 546 · Videos: 18
 
 Sortiert nach Views. Engagement = (Likes + Kommentare + Shares) / Views.
 
 | Gepostet | Text | Views | Likes | Komm. | Shares | Engagement | Layout | Link |
 |---|---|---|---|---|---|---|---|---|
-| 20.11. 20:32 | sterzik und der e-roller in gta 6 💀  #gta6 #gtavi #sterzik #gta6fails  | 1681 | 97 | 1 | 9 | 6.4% | - | https://www.tiktok.com/@clipgang.de/video/7710338747656686881?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
-| 21.11. 22:04 | zarbex einfach los lassen 😭  #gta6 #gtavi #zarbex #gta6clips #twitchcl | 1490 | 123 | 1 | 14 | 9.3% | - | https://www.tiktok.com/@clipgang.de/video/7710733457541877024?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
+| 20.11. 20:32 | sterzik und der e-roller in gta 6 💀  #gta6 #gtavi #sterzik #gta6fails  | 1687 | 97 | 1 | 9 | 6.3% | - | https://www.tiktok.com/@clipgang.de/video/7710338747656686881?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
+| 21.11. 22:04 | zarbex einfach los lassen 😭  #gta6 #gtavi #zarbex #gta6clips #twitchcl | 1493 | 124 | 1 | 14 | 9.3% | - | https://www.tiktok.com/@clipgang.de/video/7710733457541877024?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
 | 20.11. 21:54 | Hänno‘s erste Mal gta6😂 #gta6 #gtavi #handofblood #haenno #gta6deutsch | 928 | 53 | 0 | 7 | 6.5% | - | https://www.tiktok.com/@clipgang.de/video/7710359936747785505?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
 | 20.11. 14:55 | papaplatte wollte heute in gta 6 mal ordentlich spielen. #gta6 #gtavi  | 867 | 24 | 0 | 6 | 3.5% | - | https://www.tiktok.com/@clipgang.de/video/7710251956337462560?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
 | 19.11. 10:53 | zarbex hat bigfoot in gta 6 gefunden?? 👣 👀 #gta6 #gtavi #bigfoot #zarb | 636 | 1 | 0 | 0 | 0.2% | - | https://www.tiktok.com/@clipgang.de/video/7709818356223724833?utm_campaign=tt4d_open_api&utm_source=sbawn39n87r24fbsc6 |
