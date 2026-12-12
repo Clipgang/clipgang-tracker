@@ -1,63 +1,69 @@
-# Clipgang Report – 12.12.2026 20:19 Uhr
+# Clipgang Report – 12.12.2026 23:22 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Bonjwa | [Gelandet wie ein Macher](https://www.twitch.tv/bonjwa/clip/EsteemedCleverChickenDancingBanana-C9BOQEkKncBricrG) | 729 | 30s |
-| 2 | anaaja | [RIP Gymbuddie o7](https://www.twitch.tv/anaaja/clip/LitigiousMoralReindeerBCouch-g2YrDEHZEISQvtH6) | 477 | 30s |
-| 3 | Ranzratte | [Das ist jetzt n Problem](https://www.twitch.tv/ranzratte/clip/VainMoistCroquettePastaThat-rXLLP7ApC0-f5nV8) | 230 | 30s |
-| 4 | Bonjwa | [No Diving!](https://www.twitch.tv/bonjwa/clip/JoyousTenaciousRingLitFam-Ln3LlmWBB0uCrxRS) | 186 | 30s |
-| 5 | Ranzratte | [Take my Money...](https://www.twitch.tv/ranzratte/clip/AntediluvianHardMilkNotATK-TxzmzbZP7xHTrYc5) | 151 | 43s |
-| 6 | Bonjwa | [Knast RP. Man kennt es.](https://www.twitch.tv/bonjwa/clip/HappyResilientBurritoNononoCat-7VOqd4rj1TIlPwND) | 105 | 14s |
-| 7 | Dekii | [drohnen glitch](https://www.twitch.tv/dekii/clip/TolerantReliableGarageUWot-bTDAIdMssnknDpdG) | 95 | 30s |
-| 8 | LesleyBunny | [Nagelneues Auto hielt 3s](https://www.twitch.tv/lesleybunny/clip/EmpathicSeductiveFlyAsianGlow-4Rx3vdhruamiVaVV) | 92 | 30s |
-| 9 | Ranzratte | [salto jump ins nichts](https://www.twitch.tv/ranzratte/clip/ZanyCuriousBubbleteaDoggo-uvIHqYmIMq2PJixZ) | 92 | 52s |
-| 10 | anaaja | [Geackert für die Duschszene](https://www.twitch.tv/anaaja/clip/RelentlessSuccessfulYogurtYouDontSay-99C_Kg4EG756TERh) | 83 | 57s |
-| 11 | Bonjwa | [GTA 6 FINALE mit Aster](https://www.twitch.tv/bonjwa/clip/AmazingAuspiciousRaisinKappa-BpBGqbnmqtBq8-VK) | 70 | 45s |
-| 12 | Sebo | [Ansage an Knister!](https://www.twitch.tv/sebo/clip/ViscousSparklySandstormDancingBanana-dO9g3BFy0li2Eei4) | 64 | 42s |
-| 13 | freakingmagical | [Er hat angefangen!](https://www.twitch.tv/freakingmagical/clip/BumblingKitschyVampireFrankerZ-dwcSgdQuGGbMeZnJ) | 63 | 32s |
-| 14 | Tiefkuehlschrank | [Ich Box Den Weg](https://www.twitch.tv/tiefkuehlschrank/clip/CogentFaithfulGrouseSMOrc-4Kzrlqir7RYMepf2) | 62 | 25s |
-| 15 | Bonjwa | [Chat-Reaktion](https://www.twitch.tv/bonjwa/clip/LightNiceSushiDendiFace-skeNpCn9a3DZ6V5s) | 62 | 45s |
+| 1 | Ranzratte | [Take my Money...](https://www.twitch.tv/ranzratte/clip/AntediluvianHardMilkNotATK-TxzmzbZP7xHTrYc5) | 231 | 43s |
+| 2 | Tiefkuehlschrank | [Ich Box Den Weg](https://www.twitch.tv/tiefkuehlschrank/clip/CogentFaithfulGrouseSMOrc-4Kzrlqir7RYMepf2) | 102 | 25s |
+| 3 | Bonjwa | [GTA 6 FINALE mit Aster](https://www.twitch.tv/bonjwa/clip/AmazingAuspiciousRaisinKappa-BpBGqbnmqtBq8-VK) | 84 | 45s |
+| 4 | ProErsiin | [Ersin dreht durch](https://www.twitch.tv/proersiin/clip/AlertEnergeticArtichokeTTours-GPRUfH6v14D1wST2) | 79 | 50s |
+| 5 | Sebo | [Ansage an Knister!](https://www.twitch.tv/sebo/clip/ViscousSparklySandstormDancingBanana-dO9g3BFy0li2Eei4) | 76 | 42s |
+| 6 | Bonjwa | [Chat-Reaktion](https://www.twitch.tv/bonjwa/clip/LightNiceSushiDendiFace-skeNpCn9a3DZ6V5s) | 71 | 45s |
+| 7 | Dekii | [-](https://www.twitch.tv/dekii/clip/UglyInterestingChowderShazBotstix-cevc-Jji4iZkSiS4) | 64 | 30s |
+| 8 | maxiliecuy | [All according to plan](https://www.twitch.tv/maxiliecuy/clip/DrabOnerousTortoiseTTours-8Es1sNIH6Q3l2_HG) | 55 | 47s |
+| 9 | der_cyberpunk | [ツ [Submarathon Vol.2 Tag 102] Das Perfekte Fluchtauto & der Große Bankraub! !Goa](https://www.twitch.tv/der_cyberpunk/clip/EasyAttractiveChickpeaPhilosoraptor-EsVJsMsGBWXeeHH7) | 52 | 30s |
+| 10 | Sebo | [Alte Oma sagt Zukunft vorraus?!](https://www.twitch.tv/sebo/clip/HungrySolidHamburgerArgieB8-XmwMkdraGXHPYP2z) | 44 | 42s |
+| 11 | earliboy | [Wie ist das möglich?](https://www.twitch.tv/earliboy/clip/TrappedScaryGoatRiPepperonis-9SkHvOAf0mUjToUB) | 41 | 30s |
+| 12 | dexus | [[Unity-Life] 🔥Morning Grind🔥 #Werbung](https://www.twitch.tv/dexus/clip/ExuberantBoxyWaspBlargNaut-q_SJEd5v1JBFe_f0) | 39 | 30s |
+| 13 | maxiliecuy | [stunt failed](https://www.twitch.tv/maxiliecuy/clip/BlithePoorChowderNerfBlueBlaster-Bky-vJni5YK2Al-Y) | 38 | 30s |
+| 14 | Dili | [And now we're stuck](https://www.twitch.tv/dili/clip/ModernPluckyCrocodileBIRB-JmDWZo8KdJvlCGFU) | 38 | 28s |
+| 15 | Meloudya | [Gute n8 - Go to hell xD](https://www.twitch.tv/meloudya/clip/LitigiousCharmingCobraKevinTurtle-lBolXjtkAR5ImshQ) | 33 | 15s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| KDRkitten | 1.330 | GUTEN MORGEN, MERRY CRIMIS I 12er  l !liebesleben !pmm #werbung |
-| Fibii | 1.259 | 🔴JASON DARF MEINE TASCHE HALTEN💅🔴GTA🔴 !gameon !juuz !dominos !jbl ᵂᴱᴿᴮ |
-| xPandorya | 1.083 | @xPandorya / Kann GTA VI Horror? (Durchgespielter Spielstand, Spoiler  |
-| Timgioh | 612 | Gute Laune ist Pflicht, Skill ist optional! |
-| Ranzratte | 454 | Hallo? / !musik / !studio / #Werbung |
-| WhoizSaint | 372 | GER 🌴 BODYCAM ZOMBIE MODUS 🌴  !Discord !Tiktok  !Doloris |
-| Inzaynia | 308 | ✨ STREAMZEMBER Tag 12/27 - HALBZEIT! - Den ganzen Tag GTA <3 ✨ !partne |
-| Sebo | 276 | ✅ PLATIN RUN GTA6 - 90%!!!!!!! Das Ende naht!  #26 ✅   /  !GPORTAL / ! |
-| HeyStan | 270 | 98% GTA 6 Platin heute? / 🏆212 Platin/100% Games / 🔗 !grover !holzkern |
-| Valle | 204 | 200€ Gewinne - Challenge vs @apudox - No Spoiler - GTA6 |
-| fisHC0p | 176 | GTA Tag 14 - Nichts außer Haupt-Missionen 😉 - PS5 (nicht pro) |
-| ApudoX | 171 | 200€ Gewinne Challenge gegen @Valle [Kein Spoiler] / !holy / !hitech / |
-| cust730 | 161 | GTA 6 erste Finale kommt |
-| LadyOnlyFails | 150 | ✨ Keiner macht so schlechte Überfälle wie ich #profi✨ / !dc |
-| Kedos | 131 | GTA VI 🌴 Finally in Kapitel 4 |
+| anaaja | 1.144 | [92/100%] 🔴 SAW EASTEREGG 🔴 GTA VI PSYCHO Platin Run 🔴 NEUE HAARE 🔴 NE |
+| Timgioh | 1.051 | Gute Laune ist Pflicht, Skill ist optional! |
+| xPandorya | 1.029 | @xPandorya / Kann GTA VI Horror? (Durchgespielter Spielstand, Spoiler  |
+| Visky | 424 | /  ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 8 / Raid Ready werden!!! !c |
+| RealMrMovement | 406 | 🎄 TÜRCHEN NR. 12🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
+| Neskanell | 390 | GOTY WIRD GEZOCKT 🔴 69% STORY - Kapitel 4 🔴 WIR MACHEN DEN ENTSPANNTEN |
+| EdenNymph | 313 | ✨Kleiner Late-Night Stream✨/ DROPS AKTIV  / !GUIDE !MEININGER |
+| HeyStan | 294 | 99% GTA 6 Platin heute? / 🏆212 Platin/100% Games / 🔗 !grover !holzkern |
+| Inzaynia | 293 | ✨ STREAMZEMBER Tag 12/27 - HALBZEIT! - Den ganzen Tag GTA <3 ✨ !partne |
+| ImBa__TV | 261 | 🔥STREAMS NOCH BIS ZUM 15. DEZEMBER🔥/🔥KAPITEL 3 + 43%🔥/ !ENEBACODE !HOL |
+| Valle | 222 | 200€ Gewinne - Challenge vs @apudox - No Spoiler - GTA6 |
+| svoozz | 201 | ERSTER STREAM MIT FACECAM! 🎥 / GTA 6 – CHAPTER V 🔥 |
+| fisHC0p | 191 | GTA Tag 14 - Nichts außer Haupt-Missionen 😉 - PS5 (nicht pro) |
+| ApudoX | 181 | 200€ Gewinne Challenge gegen @Valle [Kein Spoiler] / !holy / !hitech / |
+| Kahrilo | 175 | Chapter 3 / Leonidas Profi Duo ist wieder da (ﾉ◕ヮ◕)ﾉ*:･ﾟ// !socials✿ ! |
+
+## Story-Fortschritt laut Stream-Titel
+
+| Streamer | Fortschritt | Zuschauer |
+|---|---|---|
+| anaaja | 92 % | 1.144 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Bonjwa | 1.187 | 14 | – | – |
-| anaaja | 638 | 6 | – | – |
-| Ranzratte | 495 | 8 | 454 | 1,09 |
-| KDRkitten | 290 | 100 | 1.330 | 0,22 |
-| Timgioh | 287 | 37 | 612 | 0,47 |
-| Dekii | 172 | 5 | – | – |
-| LesleyBunny | 117 | 2 | – | – |
-| Dili | 106 | 4 | – | – |
-| Sebo | 104 | 4 | 276 | 0,38 |
-| freakingmagical | 100 | 11 | 121 | 0,83 |
-| maxiliecuy | 67 | 2 | – | – |
-| Tiefkuehlschrank | 62 | 1 | – | – |
-| WhiteyDude | 62 | 1 | – | – |
-| Meloudya | 62 | 5 | – | – |
-| der_cyberpunk | 49 | 1 | – | – |
+| KDRkitten | 349 | 102 | – | – |
+| Ranzratte | 247 | 3 | – | – |
+| Timgioh | 232 | 42 | 1.051 | 0,22 |
+| Bonjwa | 186 | 3 | – | – |
+| Sebo | 156 | 4 | – | – |
+| der_cyberpunk | 156 | 16 | 136 | 1,15 |
+| Dili | 112 | 4 | – | – |
+| Tiefkuehlschrank | 102 | 1 | – | – |
+| AladdinTV | 94 | 19 | 131 | 0,72 |
+| maxiliecuy | 93 | 2 | – | – |
+| ProErsiin | 80 | 2 | – | – |
+| Dekii | 64 | 1 | – | – |
+| Meloudya | 63 | 5 | – | – |
+| freakingmagical | 58 | 11 | 112 | 0,52 |
+| LisaIstLost | 46 | 4 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
