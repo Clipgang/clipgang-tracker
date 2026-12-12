@@ -39,3 +39,4 @@
 | 11.12. 07:58 | 11.12. 16:30 | GerBrowny in GTA 6: „Ye!“ 😭 #gta6 #shorts | https://youtube.com/shorts/vhPHnzvBVXo | private, uploaded |
 | 11.12. 08:00 | 11.12. 19:30 | Rixordos Top 3 Fahrkünste in GTA 6 💀 #gta6 #shorts | https://youtube.com/shorts/a808oRkmIh8 | private, uploaded |
 | 12.12. 07:55 | 12.12. 12:30 | LesleyBunnys neues Auto hält in GTA 6 3 Sekunden 💀 #gta6 #shorts | https://youtube.com/shorts/xZ49h0w7xx0 | private, uploaded |
+| 12.12. 07:58 | 12.12. 16:30 | Emmnasstics legt sich in GTA 6 mit einer Kuh an 🐄 #gta6 #shorts | https://youtube.com/shorts/zwQviYnOH8g | private, uploaded |
