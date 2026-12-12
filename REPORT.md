@@ -1,44 +1,44 @@
-# Clipgang Report – 12.12.2026 14:26 Uhr
+# Clipgang Report – 12.12.2026 17:16 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Bonjwa | [Gelandet wie ein Macher](https://www.twitch.tv/bonjwa/clip/EsteemedCleverChickenDancingBanana-C9BOQEkKncBricrG) | 521 | 30s |
-| 2 | anaaja | [RIP Gymbuddie o7](https://www.twitch.tv/anaaja/clip/LitigiousMoralReindeerBCouch-g2YrDEHZEISQvtH6) | 278 | 30s |
-| 3 | Heideltraut | [Lucia said "Im out"](https://www.twitch.tv/heideltraut/clip/YawningSmokyAmazonTooSpicy-bMzeFFgssEYFy2df) | 202 | 26s |
-| 4 | Heideltraut | [💛🌴 AUF NACH VICE, BABY!](https://www.twitch.tv/heideltraut/clip/AstuteBrainyNightingaleOMGScoots-1EjjQV-0mY8syJGD) | 150 | 30s |
-| 5 | Bonjwa | [No Diving!](https://www.twitch.tv/bonjwa/clip/JoyousTenaciousRingLitFam-Ln3LlmWBB0uCrxRS) | 141 | 30s |
-| 6 | Ranzratte | [Das ist jetzt n Problem](https://www.twitch.tv/ranzratte/clip/VainMoistCroquettePastaThat-rXLLP7ApC0-f5nV8) | 103 | 30s |
-| 7 | Heideltraut | [💛🌴 AUF NACH VICE, BABY!](https://www.twitch.tv/heideltraut/clip/SquareLazyCasetteShazBotstix-tfbhezVMCgjtvNoo) | 100 | 30s |
-| 8 | Bonjwa | [Knast RP. Man kennt es.](https://www.twitch.tv/bonjwa/clip/HappyResilientBurritoNononoCat-7VOqd4rj1TIlPwND) | 85 | 14s |
-| 9 | Heideltraut | [💛🌴 AUF NACH VICE, BABY!](https://www.twitch.tv/heideltraut/clip/SingleSwissRaisinSMOrc-VSiSBm9Op7hiev6h) | 82 | 30s |
-| 10 | LesleyBunny | [Nagelneues Auto hielt 3s](https://www.twitch.tv/lesleybunny/clip/EmpathicSeductiveFlyAsianGlow-4Rx3vdhruamiVaVV) | 64 | 30s |
+| 1 | Bonjwa | [Gelandet wie ein Macher](https://www.twitch.tv/bonjwa/clip/EsteemedCleverChickenDancingBanana-C9BOQEkKncBricrG) | 618 | 30s |
+| 2 | anaaja | [RIP Gymbuddie o7](https://www.twitch.tv/anaaja/clip/LitigiousMoralReindeerBCouch-g2YrDEHZEISQvtH6) | 360 | 30s |
+| 3 | Heideltraut | [Lucia said "Im out"](https://www.twitch.tv/heideltraut/clip/YawningSmokyAmazonTooSpicy-bMzeFFgssEYFy2df) | 249 | 26s |
+| 4 | Bonjwa | [No Diving!](https://www.twitch.tv/bonjwa/clip/JoyousTenaciousRingLitFam-Ln3LlmWBB0uCrxRS) | 156 | 30s |
+| 5 | Ranzratte | [Das ist jetzt n Problem](https://www.twitch.tv/ranzratte/clip/VainMoistCroquettePastaThat-rXLLP7ApC0-f5nV8) | 155 | 30s |
+| 6 | Bonjwa | [Knast RP. Man kennt es.](https://www.twitch.tv/bonjwa/clip/HappyResilientBurritoNononoCat-7VOqd4rj1TIlPwND) | 97 | 14s |
+| 7 | Ranzratte | [Take my Money...](https://www.twitch.tv/ranzratte/clip/AntediluvianHardMilkNotATK-TxzmzbZP7xHTrYc5) | 95 | 43s |
+| 8 | Dekii | [drohnen glitch](https://www.twitch.tv/dekii/clip/TolerantReliableGarageUWot-bTDAIdMssnknDpdG) | 72 | 30s |
+| 9 | LesleyBunny | [Nagelneues Auto hielt 3s](https://www.twitch.tv/lesleybunny/clip/EmpathicSeductiveFlyAsianGlow-4Rx3vdhruamiVaVV) | 72 | 30s |
+| 10 | anaaja | [Geackert für die Duschszene](https://www.twitch.tv/anaaja/clip/RelentlessSuccessfulYogurtYouDontSay-99C_Kg4EG756TERh) | 67 | 57s |
 | 11 | Bonjwa | [GTA 6 FINALE mit Aster](https://www.twitch.tv/bonjwa/clip/AmazingAuspiciousRaisinKappa-BpBGqbnmqtBq8-VK) | 64 | 45s |
-| 12 | Dekii | [drohnen glitch](https://www.twitch.tv/dekii/clip/TolerantReliableGarageUWot-bTDAIdMssnknDpdG) | 60 | 30s |
-| 13 | anaaja | [Geackert für die Duschszene](https://www.twitch.tv/anaaja/clip/RelentlessSuccessfulYogurtYouDontSay-99C_Kg4EG756TERh) | 60 | 57s |
-| 14 | Ranzratte | [Take my Money...](https://www.twitch.tv/ranzratte/clip/AntediluvianHardMilkNotATK-TxzmzbZP7xHTrYc5) | 58 | 43s |
-| 15 | Bonjwa | [Chat-Reaktion](https://www.twitch.tv/bonjwa/clip/LightNiceSushiDendiFace-skeNpCn9a3DZ6V5s) | 54 | 45s |
+| 12 | AustriansHope | [die Alte mit dem Schlitz XD](https://www.twitch.tv/austrianshope/clip/InquisitiveTacitGullTinyFace-bJ9LJG_kg5PdY5RI) | 63 | 25s |
+| 13 | Ranzratte | [salto jump ins nichts](https://www.twitch.tv/ranzratte/clip/ZanyCuriousBubbleteaDoggo-uvIHqYmIMq2PJixZ) | 63 | 52s |
+| 14 | WhiteyDude | [Nie wieder einen saufen!!!](https://www.twitch.tv/whiteydude/clip/YawningLivelyOkapiMVGame-9himFHRb-gQmKf9Y) | 56 | 15s |
+| 15 | Bonjwa | [Chat-Reaktion](https://www.twitch.tv/bonjwa/clip/LightNiceSushiDendiFace-skeNpCn9a3DZ6V5s) | 55 | 45s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
+| Fibii | 1.665 | 🔴JASON DARF MEINE TASCHE HALTEN💅🔴GTA🔴 !gameon !juuz !dominos !jbl ᵂᴱᴿᴮ |
+| KDRkitten | 1.532 | GUTEN MORGEN, MERRY CRIMIS I 12er  l !liebesleben !pmm #werbung |
 | V1nKub | 585 | 100% Platin GTA 6 Grind 👑 Danach die Sonne dunkel spucken (Incremental |
-| ProErsiin | 376 | 99% geschafft! / Platin Grind! (53/55) 🌴 / !Ausbildung / !Tipsy !Sound |
-| maxiliecuy | 344 | 💫[!Badge] [55%] GTA 6 spieli yay - Blondi am Steuer mit halsbrecherisc |
-| Dili | 201 | 💸 Es fehlen nur noch 10 % von der Story 🚔 [Tag 12] !badge |
-| FloydSchov | 172 | [90%] 🔥 120 !FPS + REAL LIFE GRAFIK 🔥 / !VPN !holy !prep !aim #werbung |
-| STENGERT | 170 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (39%) #021 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
-| Aimbrot | 164 | [70%] B-DAY! SÜCHTIG NACH GTA 6 🌴🦩🐊 Guten Morgen Vice City |
-| Moyanka | 128 | Guten Morgeeeeen!🌴GTA VI Story🌴Kapitel 3 / !blog |
-| Zornkoenigin | 122 | Happy Dezember / !holy / !ankerkraut / !hitech / !elgato |
-| malinskaa | 99 | 🔥🌴GTA 6 VICE CITY - (58%) 🌴🔥 /❗️dc ❗️insta ❗️tiktok |
-| Kowinjo | 89 | 🌴 Kap. 4 / Vice City, Baby! / GTA VI #21 |
-| LadyOnlyFails | 71 | ✨ Keiner macht so schlechte Überfälle wie ich #profi✨ / !dc |
-| MatzesWorld | 63 | 🔴 GTA 6 VOD / Banküberfälle, Easter Eggs & pures Chaos! 🔥 / Reinklicke |
-| PlanCMax | 60 | 🪓Das "X" in "Max" steht für extra viel!!☠️ /!news /!glanz |
-| PaterJudas | 60 | KEINE STORY!  / RÄTSEL & MEHR / Wann GTA VI RP?! / !server / !clip  /  |
+| ProErsiin | 359 | 99% geschafft! / Platin Grind! (53/55) 🌴 / !Ausbildung / !Tipsy !Sound |
+| D1rtyD3vil | 336 | Weiter geht die Story mit Unfug / Happy Weihnachtszeit an alle / !Patr |
+| HeyStan | 317 | 98% GTA 6 Platin heute? / 🏆212 Platin/100% Games / 🔗 !grover !holzkern |
+| DonFreez | 265 | [!Bingo]❄️"Short" Stream - LevlUp Drop - Platin Run & EasterEggs❄️!Goa |
+| Ranzratte | 218 | Hallo? / !musik / !studio / #Werbung |
+| STENGERT | 168 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (39%) #021 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
+| LadyOnlyFails | 144 | ✨ Keiner macht so schlechte Überfälle wie ich #profi✨ / !dc |
+| Zornkoenigin | 123 | Happy Dezember / !holy / !ankerkraut / !hitech / !elgato |
+| Kedos | 118 | GTA VI 🌴 Finally in Kapitel 4 |
+| ShugaKitty | 113 | 5 Tage verschwunden.. immer noch krank aber wieder da💫 //  !motorrad ! |
+| freakingmagical | 110 | Ich bin süchtig! Tag 18 / !discord !game !nc !dean !uptime |
+| sarahley | 101 | 🎄Vice City unsicher machen / 49% Story / !wishlist ᵂᴱᴿᴮᵁᴺᴳ !nyfter |
 
 ## Story-Fortschritt laut Stream-Titel
 
@@ -50,20 +50,20 @@
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Bonjwa | 896 | 14 | – | – |
-| Heideltraut | 534 | 4 | – | – |
-| anaaja | 482 | 16 | – | – |
-| Ranzratte | 231 | 12 | – | – |
-| Dekii | 87 | 5 | – | – |
-| Meloonie | 81 | 4 | – | – |
-| LesleyBunny | 64 | 1 | – | – |
-| Panikfee | 64 | 6 | – | – |
-| Sebo | 51 | 1 | – | – |
-| AustriansHope | 50 | 4 | – | – |
-| WhiteyDude | 49 | 1 | – | – |
-| TheHaagan | 44 | 1 | – | – |
-| ProErsiin | 42 | 8 | 376 | 0,11 |
-| PLIYAZ | 40 | 1 | – | – |
-| musab3201 | 38 | 1 | – | – |
+| Bonjwa | 1.023 | 14 | – | – |
+| anaaja | 541 | 14 | – | – |
+| Ranzratte | 372 | 14 | 218 | 1,71 |
+| Heideltraut | 249 | 1 | – | – |
+| KDRkitten | 235 | 87 | 1.532 | 0,15 |
+| Dekii | 115 | 5 | – | – |
+| LesleyBunny | 72 | 1 | – | – |
+| freakingmagical | 71 | 7 | 110 | 0,65 |
+| AustriansHope | 69 | 4 | – | – |
+| ProErsiin | 69 | 10 | 359 | 0,19 |
+| Meloudya | 60 | 5 | – | – |
+| WhiteyDude | 56 | 1 | – | – |
+| Sebo | 54 | 1 | – | – |
+| PLIYAZ | 48 | 1 | – | – |
+| Slag | 42 | 2 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
