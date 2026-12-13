@@ -8,5 +8,35 @@
   "dauer_s": 37.2,
   "lufs": -14.1,
   "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r01_fruehstueck_2_minuten.json": {
+  "dauer_s": 30.2,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r02_ruecken_nach_sitzen.json": {
+  "dauer_s": 44.1,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r03_einschlafen_todo_liste.json": {
+  "dauer_s": 30.4,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r04_atemuebung_stress.json": {
+  "dauer_s": 35.3,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r05_eltern_bewegungsminuten.json": {
+  "dauer_s": 35.3,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r06_zuegig_gehen_herz.json": {
+  "dauer_s": 35.8,
+  "lufs": -14.1,
+  "probleme": []
  }
 }
