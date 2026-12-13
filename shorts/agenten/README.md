@@ -22,6 +22,11 @@ Alles, was ihr plant, baut, prüft und entscheidet, richtet sich danach: mehr Ab
 laufen. Grundlage sind die echten Zahlen in `shorts/statistik/`. Jede Entscheidung kurz in analyse.md begründen;
 Bre bekommt sonntags die Zusammenfassung.
 
+**Clipgang einbeziehen:** Der GTA-Clip-Kanal Clipgang_DE (eigener Wochen-Check sonntags 18:39) hat dasselbe Ziel
+(10.000 bis 20.000 Follower, Stand 13.12.2026: 3). Lest seine Zahlen (`posts/statistik.md`, `posts/tiktok_statistik.md`,
+`posts/lernen.md`) und `shorts/agenten/erkenntnisse_clipgang.md` und übernehmt, was dort funktioniert (Titel- und
+Hook-Muster, Slots, Hashtags). Umgekehrt liest der Clipgang-Check eure `shorts/statistik/` und analyse.md.
+
 ## Gemeinsame Regeln für alle Agenten
 
 - Alles auf Deutsch. Bre wird geduzt, kurz und konkret, mit Zahlen.
