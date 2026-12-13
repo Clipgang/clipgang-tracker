@@ -39,7 +39,7 @@ ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
 
 TAFEL = (52, 290, 1028, 990)          # Innenfläche der Tafel
 PROF_X, PROF_FUSS, PROF_S = 872, 1500, 1.2
-T_TIMER = 3.0
+T_TIMER = 2.5
 EMOJI_START, EMOJI_TAKT = 0.35, 0.3
 
 
@@ -461,17 +461,17 @@ def _einblenden(img, bild, cx, cy, fortschritt, alpha=1.0):
 def _zeitplan(dauern):
     """dauern: Sprechdauer je Satz. Gibt Szenen mit Start/Ende zurück."""
     plan, t = [], 0.0
-    d_hook = max(2.4, dauern["hook"] + 0.5)
+    d_hook = max(2.0, dauern["hook"] + 0.3)
     plan.append(("hook", 0, t, t + d_hook))
     t += d_hook
     for i in range(len(dauern["ansagen"])):
         start = t
-        timer = start + max(0.9, dauern["ansagen"][i] + 0.2)
+        timer = start + max(0.7, dauern["ansagen"][i] + 0.1)
         aufl = timer + T_TIMER
-        ende = aufl + max(1.6, dauern["antworten"][i] + 0.5)
+        ende = aufl + max(1.2, dauern["antworten"][i] + 0.35)
         plan.append(("stufe", i, start, ende, timer, aufl))
         t = ende
-    d_ende = max(3.0, dauern["ende"] + 0.9)
+    d_ende = max(2.4, dauern["ende"] + 0.6)
     plan.append(("ende", 0, t, t + d_ende))
     return plan, t + d_ende
 

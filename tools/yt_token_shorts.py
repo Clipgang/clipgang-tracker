@@ -18,7 +18,8 @@ import urllib.parse
 import urllib.request
 import webbrowser
 
-SCOPE = "https://www.googleapis.com/auth/youtube"
+SCOPE = ("https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl "
+         "https://www.googleapis.com/auth/yt-analytics.readonly")  # Upload, Kommentare, Zuschauerbindung
 
 
 def main():

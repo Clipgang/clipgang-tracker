@@ -72,3 +72,25 @@ Partnerprogramm), höhere Werbeeinnahmen und Bindung der Abonnenten.
 - Slot: Samstag 17:00. An diesem Tag hat der Kanal nur 1 Short (sonst wird das Upload-Kontingent des
   Google-Projekts überschritten: höchstens 6 Uploads pro Tag und Projekt, lange Videos zählen mit).
 - Die Shorts der Woche verweisen am Ende auf das lange Video ("Die ganze Folge auf dem Kanal").
+
+## Arbeitsweise (ab 14.12.2026)
+- **Zahlen vorgerechnet:** `shorts/statistik/auswertung.md` (alle 6 h aktualisiert) enthält je Kanal Median-Aufrufe,
+  Likes und Kommentare pro 1.000 Aufrufe nach Reihe, Format, Titelmuster, Hook-Art, Uhrzeit, Länge und A/B-Test,
+  plus Top 3 und Flop 3. Nicht selbst nachrechnen, sondern damit arbeiten.
+- **Regelbuch je Kanal:** `shorts/agenten/regelbuch/<kanal>.md` = bewiesene Regeln (max. 15) und Hypothesen.
+  Vor jeder Planung lesen, nach jeder Auswertung aktualisieren (neue Belege rein, widerlegte Regeln raus).
+- **Pflichtfelder in jedem Auftrag:** `reihe` (Name der Serie/Reihe), `titel_muster` (kurzes Kürzel, z. B.
+  "situation_legal", "nur_x_prozent", "frage"), `hook_art` (z. B. "frage", "schock_zahl", "situation", "challenge").
+  Ohne diese Felder kann die Auswertung nichts zuordnen.
+- **A/B-Tests:** Pro Kanal und Woche 1 Test, z. B. `"test": {"name": "hook_frage_vs_aussage", "variante": "A"}`
+  bei der Hälfte der Videos und `"variante": "B"` bei der anderen. Hypothese und Ergebnis ins Regelbuch.
+- **Hooks:** Für jedes Video 3 Hook-Varianten formulieren und die nach Regelbuch stärkste nehmen (erste Sekunde zählt).
+- **Erster Kommentar:** Der Kanal schreibt automatisch einen ersten Kommentar mit Frage unter jedes Video
+  (Standardtext je Kanal; eigener Text über das Feld `erster_kommentar` im Auftrag, passend zum Thema).
+- **Automatische QA nach dem Rendern:** Länge und Lautheit werden ohne Claude geprüft
+  (`shorts/gerendert/<kanal>.qa.json`, Warnung bei Quiz > 50 s, sonst > 60 s, Lautheit außerhalb -17,5 bis -12,5 LUFS).
+  Agent 4 prüft nur noch Inhalt, Fakten und Bild.
+- **Rhythmus:** Sonntag 9:13 Analyse + Regie in einem Lauf, 12:13 Bau, 15:43 Qualität. Mittwoch 10:13 Zwischen-Check:
+  Zahlen der Woche ansehen, Gewinner-Themen in der zweiten Wochenhälfte verstärken, Flop-Formate ersetzen.
+- **Nachricht an Bre:** einmal pro Woche gebündelt (Sonntag, mit dem Clipgang Wochen-Check). Agent 4 schreibt seine
+  Zusammenfassung nach `shorts/woche/<KW>/zusammenfassung.md`.

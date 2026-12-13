@@ -77,6 +77,7 @@ def main():
                 modul = importlib.import_module(f"shorts.kanaele.{auftrag['kanal']}")
                 modul.render(auftrag, os.path.join(ZIEL, name), variante)
                 vorschaubild(os.path.join(ZIEL, name), auftrag)
+                qa_pruefen(os.path.join(ZIEL, name), auftrag, key)
                 erledigt[key] = name
                 print("fertig:", name, "| Stimme:", variante, flush=True)
             except Exception:
@@ -85,6 +86,32 @@ def main():
                 traceback.print_exc()
             json.dump(erledigt, open(liste, "w"), indent=1, ensure_ascii=False)
         print(f"{kanal}: {len(erledigt)} gerendert insgesamt, {fehler} Fehler in diesem Lauf")
+
+
+MAX_DAUER = {"quizgang": 50, "jura": 60, "gymfakten": 60, "gehaltscheck": 60, "kochen": 60}
+
+
+def qa_pruefen(video, auftrag, key):
+    """Automatische Prüfung ohne Claude: Länge und Lautheit. Ergebnis in shorts/gerendert/<kanal>.qa.json."""
+    import subprocess
+    kanal = auftrag["kanal"]
+    dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                  video], capture_output=True, text=True).stdout.strip() or 0)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", video, "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    m = [l for l in r.splitlines() if l.strip().startswith("I:")]
+    lufs = float(m[-1].split()[1]) if m else None
+    probleme = []
+    if auftrag.get("format") != "lang" and dauer > MAX_DAUER.get(kanal, 60):
+        probleme.append(f"zu lang ({dauer:.0f} s, Ziel max. {MAX_DAUER.get(kanal, 60)} s)")
+    if lufs is not None and not -17.5 <= lufs <= -12.5:
+        probleme.append(f"Lautheit {lufs:.1f} LUFS (Ziel -14)")
+    pfad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gerendert", f"{kanal}.qa.json")
+    qa = json.load(open(pfad)) if os.path.exists(pfad) else {}
+    qa[key] = {"dauer_s": round(dauer, 1), "lufs": lufs, "probleme": probleme}
+    json.dump(qa, open(pfad, "w"), indent=1, ensure_ascii=False)
+    for p in probleme:
+        print(f"QA-WARNUNG {key}: {p}")
 
 
 def vorschaubild(video, auftrag):

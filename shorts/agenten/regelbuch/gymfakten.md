@@ -1,0 +1,9 @@
+# Regelbuch FITWISE (gymfakten)
+Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, höchstens 15 Regeln.
+
+## Regeln
+- 13.12.2026: Konzept "Jeden Tag 1 Minute fitter" mit 4 Reihen (Mach mit, Alltags-Hack, Gym-Basics richtig,
+  30-Tage-Challenge), animierter Low-Poly-Coach (Bres Entscheidung).
+
+## Hypothesen (testen)
+- Mach-mit mit Timer hält Zuschauer länger als reine Erklärvideos.

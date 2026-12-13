@@ -19,6 +19,53 @@ KANAELE = ["quizgang", "jura", "gehaltscheck", "gymfakten", "kochen"]
 ORDNER = "shorts/statistik"
 
 
+ERSTER_KOMMENTAR = {
+    "quizgang": "Wie viele hattest du richtig? Schreib deine Punktzahl 👇",
+    "jura": "Legal oder illegal: Was hättest du gedacht? 👇",
+    "gymfakten": "Was tut dir am meisten weh? Dazu mache ich die nächste Übung 👇",
+    "gehaltscheck": "Was verdienst du in deinem Job: mehr oder weniger als gedacht? 👇",
+    "kochen": "Was soll ich als Nächstes günstig kochen? 👇",
+}
+
+
+def auswerten(kanal, name, videos):
+    """Vorgerechnete Kennzahlen je Merkmal (Reihe, Titelmuster, Hook, Uhrzeit, Länge, A/B-Test)."""
+    basis = [v for v in videos if v["status"] == "public" and v["alter_h"] >= 48 and v["format"] != "lang"]
+    out = [f"## {name} ({kanal}), {len(basis)} Shorts", ""]
+    if not basis:
+        return out + ["Noch keine Daten.", ""]
+
+    def gruppe(titel, schluessel):
+        g = {}
+        for v in basis:
+            k = schluessel(v)
+            if k not in (None, ""):
+                g.setdefault(k, []).append(v)
+        if not g:
+            return []
+        z = [f"**{titel}**", "", "| Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |", "|---|---|---|---|---|"]
+        for k, vs in sorted(g.items(), key=lambda kv: -statistics.median([v["aufrufe"] for v in kv[1]])):
+            auf = sum(v["aufrufe"] for v in vs) or 1
+            z.append(f"| {k} | {len(vs)} | {statistics.median([v['aufrufe'] for v in vs]):.0f} | "
+                     f"{1000 * sum(v['likes'] for v in vs) / auf:.1f} | {1000 * sum(v['kommentare'] for v in vs) / auf:.1f} |")
+        return z + [""]
+
+    def laenge(v):
+        d = v.get("dauer_s")
+        return None if not d else ("unter 40 s" if d < 40 else "40–55 s" if d < 55 else "über 55 s")
+    out += gruppe("Reihe", lambda v: v["reihe"])
+    out += gruppe("Format", lambda v: v["format"])
+    out += gruppe("Titelmuster", lambda v: v["titel_muster"] or ("Frage im Titel" if "?" in v["titel"] else "Aussage"))
+    out += gruppe("Hook-Art", lambda v: v["hook_art"])
+    out += gruppe("Uhrzeit (UTC+1)", lambda v: f"{v['stunde']}:00")
+    out += gruppe("Länge", laenge)
+    out += gruppe("A/B-Tests (name:variante)", lambda v: v["test"])
+    top = sorted(basis, key=lambda v: -v["aufrufe"])
+    out += ["**Top 3:** " + " | ".join(f"{v['aufrufe']} – {v['titel']}" for v in top[:3]),
+            "**Flop 3:** " + " | ".join(f"{v['aufrufe']} – {v['titel']}" for v in top[-3:]), ""]
+    return out
+
+
 def token(kanal, projekt):
     pre = "YT_SHORTS_" if projekt == "S1" else "YT_SHORTS2_"
     refresh = os.environ.get(f"YT_REFRESH_{kanal.upper()}")
@@ -44,6 +91,9 @@ def main():
     zeilen = [f"# Statistik Shorts-Kanäle (Stand {jetzt:%d.%m.%Y %H:%M} UTC)", "",
               "Aufrufe = YouTube-Aufrufe laut Data API. Median nur über Videos, die älter als 72 Stunden sind.", ""]
     warnungen = []
+    auswertung = [f"# Auswertung für die Agenten (Stand {jetzt:%d.%m.%Y %H:%M} UTC)", "",
+                  "Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.",
+                  "Gruppen mit n < 3 sind nur Hinweise, keine Belege.", ""]
     for kanal in KANAELE:
         try:
             tok = token(kanal, einst.get(kanal, {}).get("projekt", "S1"))
@@ -59,6 +109,8 @@ def main():
         except Exception as e:  # noqa: BLE001
             warnungen.append(f"- **{kanal}: Kanal nicht abrufbar** ({e}). Möglich: Kanal gesperrt oder Zugang entzogen.")
             continue
+        qa_pfad = f"shorts/gerendert/{kanal}.qa.json"
+        qa = json.load(open(qa_pfad)) if os.path.exists(qa_pfad) else {}
         protokoll = f"shorts/hochgeladen/{kanal}.json"
         hoch = json.load(open(protokoll)) if os.path.exists(protokoll) else {}
         ids = {v["video"]: (k, v) for k, v in hoch.items() if v.get("video") and not v.get("geloescht")}
@@ -83,10 +135,17 @@ def main():
                     warnungen.append(f"- {kanal}: Video ist 3 h nach dem Slot noch privat (nicht veröffentlicht?): "
                                      f"{v.get('titel')} (https://youtube.com/shorts/{it['id']})")
                 try:
-                    fmt = json.load(open(os.path.join("shorts", auftrag))).get("format", "")
+                    adat = json.load(open(os.path.join("shorts", auftrag)))
                 except Exception:  # noqa: BLE001
-                    fmt = ""
+                    adat = {}
+                fmt = adat.get("format", "")
+                test = adat.get("test") or {}
                 videos.append({"video": it["id"], "auftrag": auftrag, "format": fmt, "titel": v.get("titel", ""),
+                               "reihe": adat.get("reihe", ""), "titel_muster": adat.get("titel_muster", ""),
+                               "hook_art": adat.get("hook_art", ""),
+                               "test": f"{test.get('name', '')}:{test.get('variante', '')}" if test else "",
+                               "stunde": slot.hour, "dauer_s": qa.get(auftrag.replace("auftraege/", "auftraege/"), {}).get("dauer_s"),
+                               "kommentar_gesetzt": bool(v.get("kommentar")),
                                "slot": v["slot"],
                                "status": it.get("status", {}).get("privacyStatus"),
                                "alter_h": round((jetzt - slot).total_seconds() / 3600, 1),
@@ -110,6 +169,36 @@ def main():
         verlauf = [x for x in verlauf if x["datum"] != heute] + [stand]
         json.dump(verlauf, open(pfad, "w"), ensure_ascii=False, indent=1)
 
+        # Erster Kommentar des Kanals unter jedem öffentlichen Video (bringt Gespräche in Gang)
+        for v in videos:
+            if v["status"] != "public" or v["kommentar_gesetzt"] or v["alter_h"] < 0:
+                continue
+            eintrag = hoch[v["auftrag"]]
+            try:
+                adat = json.load(open(os.path.join("shorts", v["auftrag"])))
+            except Exception:  # noqa: BLE001
+                adat = {}
+            text = adat.get("erster_kommentar") or ERSTER_KOMMENTAR.get(kanal)
+            if not text or eintrag.get("kommentar_fehler"):
+                continue
+            try:
+                body = json.dumps({"snippet": {"channelId": ch["id"], "videoId": v["video"],
+                                               "topLevelComment": {"snippet": {"textOriginal": text}}}}).encode()
+                req = urllib.request.Request("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+                                             data=body, method="POST",
+                                             headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+                eintrag["kommentar"] = json.load(urllib.request.urlopen(req))["id"]
+                v["kommentar_gesetzt"] = True
+            except Exception as e:  # noqa: BLE001
+                fehler = e.read().decode(errors="replace")[:160] if hasattr(e, "read") else str(e)
+                eintrag["kommentar_fehler"] = fehler
+                if "insufficient" in fehler.lower() or "scope" in fehler.lower():
+                    warnungen.append(f"- {kanal}: erster Kommentar nicht möglich (Berechtigung fehlt). Kanal bei "
+                                     f"Gelegenheit neu verbinden (tools/yt_token_shorts.py), dann klappt es.")
+                    break
+        json.dump(hoch, open(protokoll, "w"), ensure_ascii=False, indent=1)
+        auswertung += auswerten(kanal, ch["snippet"]["title"], videos)
+
         alt = [v for v in videos if v["alter_h"] >= 72 and v["status"] == "public"]
         live = [v for v in videos if v["alter_h"] >= 0 and v["status"] == "public"]
         med = statistics.median([v["aufrufe"] for v in alt]) if alt else None
@@ -128,6 +217,7 @@ def main():
                 zeilen.append(f"| {v['aufrufe']} | {v['likes']} | {v['kommentare']} | {v['alter_h']:.0f} | {v['titel']} |")
         zeilen.append("")
     open(f"{ORDNER}/uebersicht.md", "w").write("\n".join(zeilen) + "\n")
+    open(f"{ORDNER}/auswertung.md", "w").write("\n".join(auswertung) + "\n")
     w = [f"# Warnungen (Stand {jetzt:%d.%m.%Y %H:%M} UTC)", ""] + (warnungen or ["Keine."])
     if os.path.isdir("shorts/pause"):
         w += ["", "## Pausierte Kanäle"] + [f"- {f[:-4]}: {open('shorts/pause/' + f).read().strip()}"
