@@ -1,14 +1,17 @@
-# YouTube-Statistik (13.12.2026 07:47)
+# YouTube-Statistik (13.12.2026 08:22)
 
 Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.
 
 | Live seit | Tag | Uhrzeit | Alter h | Views | Likes | Komm. | Layout | Status | Titel | ID | Tags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 13.12. | So | 19:30 | 0 | 0 | 0 | 0 | standard | private | ProErsiin dreht in GTA 6 beim Minigolf durch 😭 #gta6 #shorts | 6SM7Ij80WzE | ersin gta 6 gta 6 gta 6 clips gta 6 minigolf gta vi gta6 gta6 deutsch proersiin twitch clips |
+| 13.12. | So | 16:30 | 0 | 0 | 0 | 0 | vollbild | private | Sebo trifft in GTA 6 eine Wahrsager-Oma 😳 #gta6 #shorts | wrh2AU0gHqk | gta 6 gta 6 mission gta 6 story gta vi gta6 gta6 deutsch sebo sebo gta 6 twitch clips |
+| 13.12. | So | 12:30 | 0 | 0 | 0 | 0 | standard | private | Ranzratte streichelt in GTA 6 Katzen 🐱 #gta6 #shorts | I-M6Vj9Cxfw | gta 6 gta 6 details gta 6 katze gta 6 tiere gta vi gta6 gta6 deutsch ranzratte twitch clips |
 | 12.12. | Sa | 19:30 | 12 | 285 | 2 | 0 | vollbild | public | Bonjwa landet in GTA 6 wie ein Macher 😭 #gta6 #shorts | pOfvJ_rM5Lo | bonjwa bonjwa gta 6 gta 6 gta 6 fail gta 6 heli gta vi gta6 gta6 deutsch twitch clips |
-| 12.12. | Sa | 16:30 | 15 | 837 | 3 | 0 | standard | public | Emmnasstics legt sich in GTA 6 mit einer Kuh an 🐄 #gta6 #shorts | zwQviYnOH8g | emmnasstics emmnasstics gta 6 gta 6 gta 6 kuh gta 6 tiere gta vi gta6 gta6 deutsch twitch clips |
+| 12.12. | Sa | 16:30 | 15 | 838 | 3 | 0 | standard | public | Emmnasstics legt sich in GTA 6 mit einer Kuh an 🐄 #gta6 #shorts | zwQviYnOH8g | emmnasstics emmnasstics gta 6 gta 6 gta 6 kuh gta 6 tiere gta vi gta6 gta6 deutsch twitch clips |
 | 12.12. | Sa | 12:30 | 19 | 968 | 2 | 0 | standard | public | LesleyBunnys neues Auto hält in GTA 6 3 Sekunden 💀 #gta6 #shorts | xZ49h0w7xx0 | gta 6 gta 6 auto gta 6 crash gta vi gta6 gta6 deutsch lesleybunny lesleybunny gta 6 twitch clips |
 | 11.12. | Fr | 19:30 | 36 | 148 | 0 | 0 | - | public | Rixordos Top 3 Fahrkünste in GTA 6 💀 #gta6 #shorts | a808oRkmIh8 | gta 6 gta 6 fails gta 6 motorrad gta vi gta6 gta6 deutsch rixordo rixordo gta 6 twitch clips |
-| 11.12. | Fr | 16:30 | 39 | 583 | 0 | 0 | standard | public | GerBrowny in GTA 6: „Ye!“ 😭 #gta6 #shorts | vhPHnzvBVXo | gerbrowny gerbrowny gta 6 gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch twitch clips |
+| 11.12. | Fr | 16:30 | 39 | 584 | 0 | 0 | standard | public | GerBrowny in GTA 6: „Ye!“ 😭 #gta6 #shorts | vhPHnzvBVXo | gerbrowny gerbrowny gta 6 gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch twitch clips |
 | 11.12. | Fr | 12:30 | 43 | 941 | 2 | 0 | facecam | public | Paul Fregge fährt in GTA 6 wie 'ne 1 😭 #gta6 #shorts | 02eOJWRV2kU | fregepaul gta 6 gta 6 auto gta vi gta6 gta6 deutsch paul fregge paul fregge gta 6 twitch clips |
 | 10.12. | Do | 19:30 | 60 | 1008 | 5 | 0 | standard | public | Lucias Fahrkünste in GTA 6 💀 #gta6 #shorts | cJlLqQEZwRM | gta 6 gta 6 auto gta 6 fahren gta vi gta6 gta6 deutsch lucia gta 6 twitch clips xrozzzzz |
 | 10.12. | Do | 16:30 | 63 | 1079 | 1 | 0 | vollbild | public | Inzaynia fliegt in GTA 6 wie ein Profi 💀 #gta6 #shorts | N5XNBCVnY9Y | gta 6 gta 6 fail gta 6 flugzeug gta vi gta6 gta6 deutsch inzaynia inzaynia gta 6 twitch clips |
@@ -37,9 +40,9 @@ Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.
 | 01.12. | Di | 19:30 | 276 | 4 | 0 | 0 | - | public | Zarbex springt in GTA 6 und dann das 💀 #gta6 #shorts | utd_nneb0KU | gta 6 gta 6 clips gta 6 fail gta vi gta6 gta6 deutsch twitch clips zarbex zarbex gta 6 |
 | 01.12. | Di | 16:30 | 279 | 45 | 0 | 0 | - | public | So gewinnt Bonjwa ein Rennen in GTA 6 😭 #gta6 #shorts | 9AcZo1wEDCk | bonjwa bonjwa gta 6 gta 6 gta 6 clips gta 6 rennen gta vi gta6 gta6 deutsch twitch clips |
 | 01.12. | Di | 12:30 | 283 | 11 | 0 | 0 | - | public | derHardi klettert in GTA 6 wie eine Katze 😭 #gta6 #shorts | pxCxJi3ixRE | derhardi gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch hardi gta 6 twitch clips |
-| 30.11. | Mo | 22:00 | 297 | 1 | 0 | 0 | - | public | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | dmBWSqlo3dY | gta 6 gta 6 clips gta vi gta6 gta6 deutsch montanablack montanablack gta 6 monte gta 6 twitch clips |
-| 30.11. | Mo | 21:00 | 298 | 10 | 0 | 0 | - | public | xRohat kann in GTA 6 nicht mehr 😭 #gta6 #shorts | XZCXmzUOnwQ | gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch twitch clips xrohat xrohat gta 6 |
+| 30.11. | Mo | 22:00 | 298 | 1 | 0 | 0 | - | public | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | dmBWSqlo3dY | gta 6 gta 6 clips gta vi gta6 gta6 deutsch montanablack montanablack gta 6 monte gta 6 twitch clips |
+| 30.11. | Mo | 21:00 | 299 | 10 | 0 | 0 | - | public | xRohat kann in GTA 6 nicht mehr 😭 #gta6 #shorts | XZCXmzUOnwQ | gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch twitch clips xrohat xrohat gta 6 |
 | 30.11. | Mo | 19:30 | 300 | 68 | 0 | 0 | - | public | Melina erkennt Eli in GTA 6 nicht wieder 😭 #gta6 #shorts | -1FVGR_ySXU | eli gta 6 eliasn97 gta 6 gta 6 clips gta vi gta6 gta6 deutsch melina twitch clips |
 | 30.11. | Mo | 18:30 | 301 | 20 | 1 | 0 | - | public | KDRkitten ist in GTA 6 komplett empört 😳 #gta6 #shorts | WwwJUrFtZyk | gta 6 gta 6 clips gta 6 reaktion gta vi gta6 gta6 deutsch kdrkitten kdrkitten gta 6 twitch clips |
 | 30.11. | Mo | 17:30 | 302 | 5 | 0 | 0 | - | public | DIBONIDAS ultimativer Fail in GTA 6 💀 #gta6 #shorts | iD0DwVCxjvs | dibonidas dibonidas gta 6 gta 6 gta 6 clips gta 6 fail gta vi gta6 gta6 deutsch twitch clips |
-| 29.11. | So | 18:00 | 325 | 3 | 0 | 0 | - | public | BauPenner findet ein Alien in GTA 6 👽 #gta6 #shorts | DLzoQGtcFwI | baupenner gta 6 gta 6 alien gta 6 clips gta vi gta6 gta6 deutsch gta6 easter egg twitch clips |
+| 29.11. | So | 18:00 | 326 | 3 | 0 | 0 | - | public | BauPenner findet ein Alien in GTA 6 👽 #gta6 #shorts | DLzoQGtcFwI | baupenner gta 6 gta 6 alien gta 6 clips gta vi gta6 gta6 deutsch gta6 easter egg twitch clips |
