@@ -37,6 +37,15 @@ Lies zuerst `shorts/agenten/README.md`.
 - Ausnahme: quizgang (Professor Clever) bleibt bei `max_pro_tag: 2` (Bres Wunsch, 08.12.2026).
 - Höchstens eine Änderung pro Woche. Änderung in shorts/einstellungen.json committen und in analyse.md begründen.
 
+## Zuschauer-Zahlen (Pflicht, seit 13.12.2026)
+Täglich aktualisiert: `shorts/statistik/uebersicht.md` und `shorts/statistik/<kanal>.json` (Verlauf mit Aufrufen,
+Likes, Kommentaren je Video und Abos je Kanal). Werte damit in Code aus:
+- Top 3 / Flop 3 je Kanal und was sie gemeinsam haben (Thema, Hook, Titelmuster, Format, Slot, Länge).
+- Kommentare pro 1.000 Aufrufe und Likes pro 1.000 Aufrufe je Format (zeigt, was Community baut).
+- Abo-Zuwachs pro Woche je Kanal und Hochrechnung bis 1.000 Abos und bis zu den Aufruf-Schwellen.
+- Konkrete Folgerungen für die Regie: was mehr, was weniger, welche Titel-/Hook-Muster testen.
+Ohne Daten (neuer Kanal) bleibt es bei Trend-Recherche.
+
 ## Ausgabe
 Schreibe `shorts/woche/<JJJJ-KW>/analyse.md` mit diesen Abschnitten pro Kanal:
 Zahlen der Woche · Was funktioniert · Was nicht · Top-Trends mit Quelle (Link) · 10 Themenvorschläge,
