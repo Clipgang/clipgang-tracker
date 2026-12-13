@@ -24,7 +24,8 @@
   "video": "WBajq-LTLB4",
   "slot": "2026-12-08T07:30:00+01:00",
   "titel": "Deutschland-Quiz: Wie gut kennst du dein Land? 🇩🇪 #quiz",
-  "hochgeladen": "2026-12-07T23:14:09.794237+00:00"
+  "hochgeladen": "2026-12-07T23:14:09.794237+00:00",
+  "kommentar_fehler": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi"
  },
  "auftraege/quizgang/015_weihnachten.json": {
   "video": "deQRG4eCqZU",

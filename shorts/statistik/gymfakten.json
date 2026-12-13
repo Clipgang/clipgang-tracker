@@ -1,0 +1,47 @@
+[
+ {
+  "datum": "2026-12-13",
+  "abos": 0,
+  "aufrufe": 0,
+  "videos": [
+   {
+    "video": "m_Tl-pBzO2c",
+    "auftrag": "auftraege/gymfakten/2026-51_01_krafttraining_boom.json",
+    "format": "zahl",
+    "titel": "Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "test": "",
+    "stunde": 7,
+    "dauer_s": null,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-14T07:30:00+01:00",
+    "status": "private",
+    "alter_h": -7.9,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "QFpmKSPAX0E",
+    "auftrag": "auftraege/gymfakten/2026-51_02_weihnachtspause_gains.json",
+    "format": "mythos_fakt",
+    "titel": "2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "test": "",
+    "stunde": 19,
+    "dauer_s": null,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-14T19:30:00+01:00",
+    "status": "private",
+    "alter_h": -19.9,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   }
+  ]
+ }
+]
