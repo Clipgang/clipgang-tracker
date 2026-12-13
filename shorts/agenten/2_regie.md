@@ -71,12 +71,18 @@ welche Figuren, welche Bewegung).
 - `shorts/woche/<JJJJ-KW>/regie.md`: Wochenplan als Liste pro Kanal und "Für den Bau".
 - Erst `regie.md` und Aufträge committen, dann pushen ("Regie KW <x>"). Der Push startet das Rendern.
 
-## FITWISE: Alleinstellung (Bre, 13.12.2026)
-- Wissenschaft statt Bro-Science: Jede Aussage mit Studie oder offizieller Empfehlung, Kurzquelle im Bild
-  (z. B. "Studie: Schoenfeld 2013") und vollständig in der Beschreibung.
-- Feste Serie "Gym-Mythos Nr. X" mit fortlaufender Nummer und immer demselben Urteil-Stempel MYTHOS (rot) / FAKT (grün).
-- Der leuchtende Low-Poly-Athlet ist das Maskottchen und kommt in jedem Video vor.
-- Ruhige, sachliche Trainerstimme, kein Geschrei, keine Versprechen ("in 7 Tagen zum Sixpack").
-- Community: Am Ende fragen "Welchen Mythos soll ich als Nächstes checken?"; Zuschauer-Vorschläge als eigene
-  Folgen ("Euer Mythos") umsetzen und im Video erwähnen, dass er aus den Kommentaren kommt.
-
+## FITWISE: Konzept "Jeden Tag 1 Minute fitter" (Bre, 13.12.2026, ersetzt "Mythos oder Fakt")
+Zielgruppe: normale Leute ohne Zeit und ohne Studio, plus Gym-Anfänger. Abgrenzung zur Szene: kein Influencer, keine
+Körper-Show, kein Geschrei, keine leeren Versprechen. Der leuchtende Low-Poly-Coach macht jede Übung animiert vor.
+Vier Reihen, im Wechsel (pro Woche jede Reihe mindestens zweimal, nie dieselbe Reihe zweimal am selben Tag):
+1. "Mach mit": 1 bis 3 Übungen zum direkten Mitmachen mit sichtbarem Timer (z. B. Rücken nach dem Sitzen,
+   Nacken am Schreibtisch, Hüfte lösen, Mini-Workout ohne Geräte). Coach zeigt die Bewegung, Stimme zählt mit.
+2. "Alltags-Hack": kleine Gewohnheit mit großer Wirkung (Gehen nach dem Essen, Treppen, Wasser, Schlaf,
+   Sitzpausen), jede Aussage mit Studie oder offizieller Empfehlung (Kurzquelle im Bild, voll in der Beschreibung).
+3. "Gym-Basics richtig": eine Übung falsch (rot) und richtig (grün) im direkten Vergleich, Fokus auf Technik
+   und Verletzungsschutz (Kniebeuge, Kreuzheben, Bankdrücken, Rudern, Schulterdrücken, Liegestütz).
+4. "30-Tage-Challenge": durchnummerierte Serie "Tag X von 30" mit steigender Schwierigkeit, Titel immer gleich
+   aufgebaut, damit Zuschauer abonnieren, um keinen Tag zu verpassen. Startet mit Tag 1 und läuft fortlaufend.
+Schluss jedes Videos: Frage an die Zuschauer ("Was tut dir am meisten weh? Dazu mache ich die nächste Übung") und
+Vorschläge aus Kommentaren als eigene Folgen umsetzen. Gesundheits-Hinweis in jede Beschreibung
+("keine medizinische Beratung, bei Beschwerden ärztlich abklären").

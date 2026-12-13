@@ -82,7 +82,7 @@ def gym(w, h, profil):
     img = lp_glow(bg, lay, w, h)
     d = ImageDraw.Draw(img)
     ctext(d, cx, cy-160, 'FITWISE', font('black', 230), fill=(235,252,255))
-    ctext(d, cx, cy+90, 'Mythos oder Fakt? Trainiere schlauer, nicht härter.', font('bold', 58), fill=(190,240,255))
+    ctext(d, cx, cy+90, 'Jeden Tag 1 Minute fitter. Zuhause, im Büro, im Gym.', font('bold', 58), fill=(190,240,255))
     return img
 
 def lp_glow(img, lay, w, h):

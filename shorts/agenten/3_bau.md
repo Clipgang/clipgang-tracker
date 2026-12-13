@@ -19,3 +19,12 @@ Lies `shorts/agenten/README.md`, `shorts/woche/<JJJJ-KW>/regie.md` und die neuen
 ## Ausgabe
 `shorts/woche/<JJJJ-KW>/bau.md`: was gebaut wurde, welche Aufträge angepasst wurden und warum, offene Probleme.
 Ändere keine Fakten aus den Aufträgen; wenn etwas nicht stimmen kann, markiere es für Agent 4.
+
+## FITWISE neu (ab KW 52): animierter Übungs-Coach
+Baue in shorts/kanaele/gymfakten.py (mit shorts/engine/lowpoly.py, Figur `athlet`) Szenen, in denen der
+Low-Poly-Coach Übungen als Bewegungsschleife vormacht: Pose-Keyframes pro Übung (z. B. Kniebeuge, Ausfallschritt,
+Liegestütz, Plank, Brücke, Katze-Kuh, Nackendehnung, Schulterkreisen, Rudern, Kreuzheben), weich interpoliert,
+Seitenansicht. Dazu: großer Countdown-Timer (z. B. 30 s), Wiederholungszähler, Szene "falsch (rot) gegen richtig
+(grün)" nebeneinander, Tag-Anzeige "Tag X von 30" für die Challenge. Neue Szenentypen in die Auftrags-Doku
+(shorts/agenten/2_regie.md) eintragen, damit die Regie sie nutzen kann.
+
