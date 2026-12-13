@@ -33,7 +33,7 @@ klar dafür (z. B. ein Kanal hat deutlich höhere Aufrufe pro Video), darfst du 
 Harte Grenzen: höchstens 3 Videos pro Kanal und Tag, höchstens 6 Uploads pro Tag und Google-Cloud-Projekt.
 - Nur Kanäle, die seit mindestens 3 Tagen veröffentlichen, zählen. Vergleich: Median-Views pro Video (Videos älter als 72 h).
 - Der beste Kanal bekommt `max_pro_tag: 3`, wenn sein Projekt (S1/S2) dann höchstens 6 Uploads pro Tag hat.
-  S1 (quizgang, jura) hat 2 freie Plätze; S2 (gehaltscheck, kochen, gymfakten) ist voll.
+  S1 (quizgang, jura, gymfakten) ist voll; S2 (gehaltscheck, kochen) hat 2 freie Plätze. Um einen S1-Kanal zu erhöhen, einen anderen Kanal nach S2 verschieben (projekt in einstellungen.json), sobald S2 eingerichtet ist.
 - Hat der beste Kanal keinen Platz, nimm den besten Kanal mit Platz und schreib in die Analyse, dass für mehr
   ein drittes Google-Cloud-Projekt nötig wäre (kostenlos, Bre muss es einmal einrichten).
 - Fällt ein erhöhter Kanal danach 2 Wochen unter den Median der anderen, zurück auf 2.
