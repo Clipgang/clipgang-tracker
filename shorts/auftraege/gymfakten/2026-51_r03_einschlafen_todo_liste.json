@@ -1,0 +1,43 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Alltags-Hack",
+  "titel_muster": "studie_trick",
+  "hook_art": "situation",
+  "frage": "Schneller einschlafen mit 5 Minuten Zettel",
+  "punkte": [
+    "5 Minuten vor dem Schlafen",
+    "Aufschreiben, was morgen ansteht",
+    "Je genauer, desto besser"
+  ],
+  "studie": {
+    "quelle": "Scullin et al., 2018 (J Exp Psychol Gen)",
+    "aussage": "Mit To-do-Liste im Schnitt rund 9 Minuten schneller eingeschlafen."
+  },
+  "ende": "Probier es heute Abend!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Du liegst im Bett und der Kopf hört nicht auf? Dieser Trick hat im Schlaflabor funktioniert.",
+    "punkte": [
+      "Nimm dir vor dem Schlafen fünf Minuten und einen Zettel.",
+      "Schreib alles auf, was du morgen und in den nächsten Tagen erledigen musst. Nicht das, was du heute geschafft hast.",
+      "Je genauer die Liste war, desto schneller sind die Leute in der Studie eingeschlafen."
+    ],
+    "studie": "In einer Studie im Schlaflabor von Michael Scullin und Kollegen sind die Teilnehmer mit To-do-Liste im Schnitt etwa neun Minuten schneller eingeschlafen.",
+    "ende": "Leg dir heute Abend Zettel und Stift ans Bett. Und schreib mir morgen, ob es geklappt hat."
+  },
+  "erster_kommentar": "Probierst du es heute Abend? Schreib mir morgen, ob du schneller eingeschlafen bist 😴",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-15T19:30",
+  "youtube": {
+    "titel": "Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf",
+    "beschreibung": "Gedankenkarussell im Bett? 5 Minuten vor dem Schlafen aufschreiben, was morgen ansteht, so genau wie möglich. Im Schlaflabor schliefen Teilnehmer damit im Schnitt rund 9 Minuten schneller ein als mit einer Liste erledigter Aufgaben.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Scullin M. K., Krueger M. L., Ballard H. K., Pruett N., Bliwise D. L. (2018): The Effects of Bedtime Writing on Difficulty Falling Asleep: A Polysomnographic Study Comparing To-Do Lists and Completed Activity Lists. Journal of Experimental Psychology: General 147(1), 139–146. 57 junge Erwachsene, Einschlafzeit 15,8 vs. 25,1 Minuten. https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#schlaf #einschlafen #schlaftipps #fitwise",
+    "tags": [
+      "einschlafen",
+      "schneller einschlafen",
+      "schlaf tipps",
+      "to do liste",
+      "fitwise"
+    ]
+  }
+}

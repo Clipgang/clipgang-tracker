@@ -1,0 +1,43 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Alltags-Hack",
+  "titel_muster": "nur_x_minuten",
+  "hook_art": "schock_zahl",
+  "frage": "Herz stärken: 11 Minuten am Tag",
+  "punkte": [
+    "Zügig gehen: schneller atmen, reden geht noch",
+    "11 Minuten am Tag = 75 Minuten pro Woche",
+    "WHO-Ziel: mind. 150 Minuten pro Woche"
+  ],
+  "studie": {
+    "quelle": "Garcia et al., 2023 (BJSM)",
+    "aussage": "Mit 75 Minuten pro Woche wäre rund jeder 10. frühe Todesfall vermeidbar."
+  },
+  "ende": "Wo gehst du am liebsten?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Dein Herz stärken, ohne Fitnessstudio? Dafür reichen schon elf Minuten am Tag.",
+    "punkte": [
+      "Geh zügig. Das heißt: Du atmest schneller, kannst aber noch reden.",
+      "Elf Minuten am Tag sind fünfundsiebzig Minuten in der Woche. Das ist ein guter Anfang.",
+      "Die Weltgesundheitsorganisation empfiehlt mindestens hundertfünfzig Minuten pro Woche. Steiger dich langsam dahin."
+    ],
+    "studie": "Eine große Auswertung der Universität Cambridge mit über dreißig Millionen Menschen zeigt: Würden alle das schaffen, ließe sich etwa jeder zehnte frühe Todesfall vermeiden.",
+    "ende": "Geh morgen elf Minuten zügig, zum Beispiel nach dem Essen. Und schreib mir, wo du am liebsten gehst."
+  },
+  "erster_kommentar": "Schaffst du morgen 11 Minuten zügig? Schreib mir, wo du am liebsten gehst 🚶",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-19T19:30",
+  "youtube": {
+    "titel": "Herz stärken: 11 Minuten Gehen am Tag 🚶 #gehen #herz",
+    "beschreibung": "Kein Studio nötig: 11 Minuten zügig gehen am Tag (75 Minuten pro Woche). Zügig heißt: schneller atmen, aber noch reden können. Ziel der WHO: mindestens 150 Minuten pro Woche.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Garcia L., Pearce M., Abbas A., Mok A., Strain T. et al. (2023): Non-occupational physical activity and risk of cardiovascular disease, cancer and mortality outcomes: a dose-response meta-analysis of large prospective studies. British Journal of Sports Medicine. Über 30 Mio. Teilnehmende aus 94 Kohorten; 75 Min. moderate Bewegung pro Woche: rund 1 von 10 frühen Todesfällen vermeidbar. https://www.cam.ac.uk/research/news/daily-11-minute-brisk-walk-enough-to-reduce-risk-of-early-death · WHO, Faktenblatt Physical activity (mind. 150 Min. moderate Bewegung pro Woche): https://www.who.int/news-room/fact-sheets/detail/physical-activity\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#gehen #spazieren #herzgesundheit #fitwise",
+    "tags": [
+      "zügig gehen",
+      "spazieren",
+      "herz stärken",
+      "bewegung",
+      "fitwise"
+    ]
+  }
+}

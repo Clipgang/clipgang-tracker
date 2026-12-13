@@ -1,0 +1,43 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Mach mit",
+  "titel_muster": "keine_zeit",
+  "hook_art": "situation",
+  "frage": "Eltern ohne Zeit? 3 x 1 Minute Vollgas",
+  "punkte": [
+    "1 Minute Fangen spielen, richtig schnell",
+    "Einkäufe zügig die Treppe hoch",
+    "Kniebeugen beim Aufräumen"
+  ],
+  "studie": {
+    "quelle": "Stamatakis et al., 2022 (Nature Medicine)",
+    "aussage": "3 bis 4 Minuten-Schübe am Tag: bis zu 40 % geringeres Sterberisiko (Beobachtungsstudie)."
+  },
+  "ende": "Welche Minute machst du heute?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Kinder, Job, keine Zeit für Sport? Drei Minuten am Tag, verteilt, zählen schon.",
+    "punkte": [
+      "Eine Minute Fangen spielen mit dem Kind, aber richtig schnell, bis du außer Atem bist.",
+      "Die Einkäufe zügig die Treppe hochtragen, statt den Aufzug zu nehmen.",
+      "Beim Spielzeug aufräumen jedes Mal in die Kniebeuge gehen, eine Minute am Stück."
+    ],
+    "studie": "In einer großen Beobachtungsstudie mit über fünfundzwanzigtausend Menschen ohne Sport hatten die mit drei bis vier solchen Minuten am Tag ein bis zu vierzig Prozent geringeres Risiko, früh zu sterben.",
+    "ende": "Such dir heute eine dieser Minuten aus. Und schreib mir, wie alt deine Kinder sind, dann mache ich Übungen genau dafür."
+  },
+  "erster_kommentar": "Wie alt sind deine Kinder? Ich mache Mitmach-Übungen genau für euer Alter 👨‍👧",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-17T07:30",
+  "youtube": {
+    "titel": "Eltern ohne Zeit? 3 x 1 Minute reicht 🏃 #eltern #fitness",
+    "beschreibung": "Kein Sport neben Kindern und Job? Drei kurze Minuten mit Vollgas im Alltag: Fangen spielen, Einkäufe die Treppe hoch, Kniebeugen beim Aufräumen.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Stamatakis E. et al. (2022): Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality. Nature Medicine 28, 2521–2529. UK Biobank, über 25.000 Erwachsene ohne Sport, rund 7 Jahre: 3–4 kurze Aktivitätsschübe von ca. 1 Minute pro Tag gingen mit bis zu 40 % geringerer Gesamtsterblichkeit einher (Beobachtungsstudie, kein Ursache-Wirkungs-Beweis). https://www.sydney.edu.au/news-opinion/news/2022/12/09/one-minute-bursts-of-activity-during-daily-tasks-could-prolong-y.html\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#eltern #fitnessimalltag #keinezeit #fitwise",
+    "tags": [
+      "eltern fitness",
+      "sport ohne zeit",
+      "bewegung im alltag",
+      "mama fitness",
+      "fitwise"
+    ]
+  }
+}

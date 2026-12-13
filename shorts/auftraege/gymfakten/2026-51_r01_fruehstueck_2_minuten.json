@@ -1,0 +1,43 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Alltags-Hack",
+  "titel_muster": "in_x_minuten",
+  "hook_art": "situation",
+  "frage": "Gesund frühstücken in 2 Minuten",
+  "punkte": [
+    "Haferflocken in die Schüssel",
+    "Joghurt oder Milch drüber",
+    "Obst + ein paar Nüsse oben drauf"
+  ],
+  "studie": {
+    "quelle": "DGE, Ernährungsempfehlungen 2024",
+    "aussage": "Möglichst Vollkorn, täglich Milchprodukte, Obst und eine Handvoll Nüsse."
+  },
+  "ende": "Was isst du morgens?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Keine Zeit fürs Frühstück? Dieses hier ist in zwei Minuten fertig.",
+    "punkte": [
+      "Erstens: vier bis fünf Esslöffel Haferflocken in eine Schüssel. Das ist Vollkorn.",
+      "Zweitens: Naturjoghurt oder Milch drüber und kurz umrühren.",
+      "Drittens: eine Handvoll Obst oben drauf, zum Beispiel Apfel oder Beeren, und ein paar Nüsse."
+    ],
+    "studie": "Genau das empfiehlt die Deutsche Gesellschaft für Ernährung: möglichst Vollkorn, jeden Tag Milchprodukte, dazu Obst und eine kleine Handvoll Nüsse.",
+    "ende": "Mach dir das morgen früh. Und schreib mir: Was isst du gerade morgens?"
+  },
+  "erster_kommentar": "Was isst du gerade morgens? Ich mache dir eine schnelle, gesündere Variante davon 🥣",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-14T07:30",
+  "youtube": {
+    "titel": "Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund",
+    "beschreibung": "Keine Zeit fürs Frühstück? Haferflocken, Joghurt oder Milch, Obst und ein paar Nüsse: in 2 Minuten fertig, ohne Kochen.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Deutsche Gesellschaft für Ernährung (DGE), lebensmittelbezogene Ernährungsempfehlungen 2024 (Gut essen und trinken): möglichst Vollkorn, Milch und Milchprodukte täglich, rund 250 g Obst und 400 g Gemüse am Tag, täglich eine kleine Handvoll Nüsse. Zusammenfassung z. B. bei der DAK: https://www.dak.de/dak/gesundheit/essen-trinken/ernaehrungstipps/10-regeln-der-dge_17726\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#frühstück #gesundessen #haferflocken #fitwise",
+    "tags": [
+      "gesundes frühstück",
+      "haferflocken",
+      "schnelles frühstück",
+      "ernährung",
+      "fitwise"
+    ]
+  }
+}

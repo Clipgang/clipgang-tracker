@@ -1,0 +1,43 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Mach mit",
+  "titel_muster": "mach_mit_minuten",
+  "hook_art": "situation",
+  "frage": "Rücken steif vom Sitzen?",
+  "punkte": [
+    "Katze und Kuh: 1 Minute",
+    "Nach hinten strecken: 1 Minute",
+    "Hüfte dehnen: 30 s pro Seite"
+  ],
+  "studie": {
+    "quelle": "WHO, Faktenblatt Bewegung",
+    "aussage": "Sitzzeit begrenzen. Jede Bewegung zählt."
+  },
+  "ende": "Wo zwickt es bei dir?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Den ganzen Tag gesessen und der Rücken ist steif? Mach diese drei Übungen mit, das dauert drei Minuten.",
+    "punkte": [
+      "Übung eins, eine Minute: auf alle viere. Beim Einatmen den Bauch sinken lassen, beim Ausatmen den Rücken rund machen wie eine Katze. Ganz langsam.",
+      "Übung zwei, eine Minute: aufstehen, Hände in den unteren Rücken und sanft nach hinten lehnen. Kurz halten, zurück, zehnmal.",
+      "Übung drei: großer Ausfallschritt, hinteres Knie auf den Boden, Hüfte nach vorne schieben, bis es vorne leicht zieht. Dreißig Sekunden pro Seite."
+    ],
+    "studie": "Die Weltgesundheitsorganisation sagt: Sitzzeit begrenzen, denn jede Bewegung zählt. Und wichtig: Es darf ziehen, aber nie wehtun.",
+    "ende": "Mach das heute nach der Arbeit. Und schreib mir, wo es bei dir zwickt, dazu mache ich die nächste Übung."
+  },
+  "erster_kommentar": "Wo zwickt es bei dir nach dem Sitzen: Nacken, Schultern oder unterer Rücken? Dazu mache ich die nächste Übung 👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-15T07:30",
+  "youtube": {
+    "titel": "Rücken steif vom Sitzen? 3 Min. mitmachen 🧘 #rücken",
+    "beschreibung": "Den ganzen Tag gesessen? 3 einfache Übungen zum Mitmachen: Katze und Kuh, im Stehen nach hinten strecken, Hüftbeuger dehnen. Es darf ziehen, aber nicht wehtun.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Weltgesundheitsorganisation (WHO), Faktenblatt Physical activity: alle Altersgruppen sollten Sitzzeit begrenzen, jede Bewegung zählt. https://www.who.int/news-room/fact-sheets/detail/physical-activity · WHO Guidelines on physical activity and sedentary behaviour (2020): https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#rücken #büro #mobility #fitwise",
+    "tags": [
+      "rücken",
+      "übungen nach dem sitzen",
+      "büro",
+      "mobility",
+      "fitwise"
+    ]
+  }
+}

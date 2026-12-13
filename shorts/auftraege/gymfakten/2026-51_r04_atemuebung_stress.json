@@ -1,0 +1,43 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Mach mit",
+  "titel_muster": "mach_mit_minuten",
+  "hook_art": "frage",
+  "frage": "Gestresst? 5 Minuten atmen",
+  "punkte": [
+    "Durch die Nase einatmen",
+    "Kurz noch mal nachatmen",
+    "Ganz langsam durch den Mund aus"
+  ],
+  "studie": {
+    "quelle": "Balban et al., 2023 (Cell Reports Medicine)",
+    "aussage": "5 Minuten am Tag, 1 Monat: Stimmung stieg stärker als mit Meditation."
+  },
+  "ende": "Wie fühlst du dich danach?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Gestresst? Diese Atemübung hat in einer Studie die Stimmung stärker verbessert als Meditation. Mach mit.",
+    "punkte": [
+      "Atme ruhig durch die Nase ein, bis die Lunge fast voll ist.",
+      "Dann atme noch einmal kurz durch die Nase nach, bis die Lunge ganz voll ist.",
+      "Und jetzt ganz langsam durch den Mund ausatmen, bis keine Luft mehr da ist. Das Ausatmen dauert länger als das Einatmen."
+    ],
+    "studie": "Forscher der Universität Stanford um Melis Yilmaz Balban haben das getestet: fünf Minuten am Tag, einen Monat lang. Die Stimmung stieg stärker als mit Achtsamkeitsmeditation.",
+    "ende": "Mach das heute Abend fünf Minuten lang. Und schreib mir, wie du dich danach fühlst."
+  },
+  "erster_kommentar": "Hast du die 5 Minuten geschafft? Wie fühlst du dich danach? 🌬️",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-16T19:30",
+  "youtube": {
+    "titel": "Gestresst? Diese Atemübung in 5 Minuten 🌬️ #stress #atmen",
+    "beschreibung": "Zyklisches Seufzen: durch die Nase einatmen, kurz nachatmen, ganz langsam durch den Mund ausatmen. 5 Minuten am Tag. Bei Schwindel langsamer atmen oder aufhören.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Balban M. Y., Neri E., Kogon M. M., Weed L., Nouriani B., Jo B., Holl G., Zeitzer J. M., Spiegel D., Huberman A. D. (2023): Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine 4(1), 100895. Randomisierte Studie, 5 Min. täglich über 1 Monat; zyklisches Seufzen verbesserte die positive Stimmung stärker als Achtsamkeitsmeditation. https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/ · Stanford Medicine: https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#stress #atemübung #entspannung #fitwise",
+    "tags": [
+      "atemübung",
+      "stress abbauen",
+      "entspannung",
+      "atmen",
+      "fitwise"
+    ]
+  }
+}

@@ -4,6 +4,21 @@
  "hinweis": "Nur Videos in 'videos' werden hochgeladen. Entfernen per 'raus <kanal> <nr>'.",
  "videos": [
   {
+   "kanal": "gymfakten",
+   "nr": "r01",
+   "auftrag": "auftraege/gymfakten/2026-51_r01_fruehstueck_2_minuten.json",
+   "slot": "2026-12-14T07:30",
+   "titel": "Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund",
+   "beschreibung": "Keine Zeit fürs Frühstück? Haferflocken, Joghurt oder Milch, Obst und ein paar Nüsse: in 2 Minuten fertig, ohne Kochen.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Deutsche Gesellschaft für Ernährung (DGE), lebensmittelbezogene Ernährungsempfehlungen 2024 (Gut essen und trinken): möglichst Vollkorn, Milch und Milchprodukte täglich, rund 250 g Obst und 400 g Gemüse am Tag, täglich eine kleine Handvoll Nüsse. Zusammenfassung z. B. bei der DAK: https://www.dak.de/dak/gesundheit/essen-trinken/ernaehrungstipps/10-regeln-der-dge_17726\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#frühstück #gesundessen #haferflocken #fitwise",
+   "tags": [
+    "gesundes frühstück",
+    "haferflocken",
+    "schnelles frühstück",
+    "ernährung",
+    "fitwise"
+   ]
+  },
+  {
    "kanal": "kochen",
    "nr": "01",
    "auftrag": "auftraege/kochen/2026-51_01_gruenkohl_pfanne.json",
@@ -120,6 +135,21 @@
     "trainingspause",
     "muskelaufbau",
     "weihnachten",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "r02",
+   "auftrag": "auftraege/gymfakten/2026-51_r02_ruecken_nach_sitzen.json",
+   "slot": "2026-12-15T07:30",
+   "titel": "Rücken steif vom Sitzen? 3 Min. mitmachen 🧘 #rücken",
+   "beschreibung": "Den ganzen Tag gesessen? 3 einfache Übungen zum Mitmachen: Katze und Kuh, im Stehen nach hinten strecken, Hüftbeuger dehnen. Es darf ziehen, aber nicht wehtun.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Weltgesundheitsorganisation (WHO), Faktenblatt Physical activity: alle Altersgruppen sollten Sitzzeit begrenzen, jede Bewegung zählt. https://www.who.int/news-room/fact-sheets/detail/physical-activity · WHO Guidelines on physical activity and sedentary behaviour (2020): https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#rücken #büro #mobility #fitwise",
+   "tags": [
+    "rücken",
+    "übungen nach dem sitzen",
+    "büro",
+    "mobility",
     "fitwise"
    ]
   },
@@ -241,6 +271,21 @@
     "schnee",
     "haftung",
     "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "r03",
+   "auftrag": "auftraege/gymfakten/2026-51_r03_einschlafen_todo_liste.json",
+   "slot": "2026-12-15T19:30",
+   "titel": "Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf",
+   "beschreibung": "Gedankenkarussell im Bett? 5 Minuten vor dem Schlafen aufschreiben, was morgen ansteht, so genau wie möglich. Im Schlaflabor schliefen Teilnehmer damit im Schnitt rund 9 Minuten schneller ein als mit einer Liste erledigter Aufgaben.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Scullin M. K., Krueger M. L., Ballard H. K., Pruett N., Bliwise D. L. (2018): The Effects of Bedtime Writing on Difficulty Falling Asleep: A Polysomnographic Study Comparing To-Do Lists and Completed Activity Lists. Journal of Experimental Psychology: General 147(1), 139–146. 57 junge Erwachsene, Einschlafzeit 15,8 vs. 25,1 Minuten. https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#schlaf #einschlafen #schlaftipps #fitwise",
+   "tags": [
+    "einschlafen",
+    "schneller einschlafen",
+    "schlaf tipps",
+    "to do liste",
+    "fitwise"
    ]
   },
   {
@@ -376,6 +421,36 @@
     "weihnachten",
     "verbraucherrecht",
     "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "r04",
+   "auftrag": "auftraege/gymfakten/2026-51_r04_atemuebung_stress.json",
+   "slot": "2026-12-16T19:30",
+   "titel": "Gestresst? Diese Atemübung in 5 Minuten 🌬️ #stress #atmen",
+   "beschreibung": "Zyklisches Seufzen: durch die Nase einatmen, kurz nachatmen, ganz langsam durch den Mund ausatmen. 5 Minuten am Tag. Bei Schwindel langsamer atmen oder aufhören.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Balban M. Y., Neri E., Kogon M. M., Weed L., Nouriani B., Jo B., Holl G., Zeitzer J. M., Spiegel D., Huberman A. D. (2023): Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine 4(1), 100895. Randomisierte Studie, 5 Min. täglich über 1 Monat; zyklisches Seufzen verbesserte die positive Stimmung stärker als Achtsamkeitsmeditation. https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/ · Stanford Medicine: https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#stress #atemübung #entspannung #fitwise",
+   "tags": [
+    "atemübung",
+    "stress abbauen",
+    "entspannung",
+    "atmen",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "r05",
+   "auftrag": "auftraege/gymfakten/2026-51_r05_eltern_bewegungsminuten.json",
+   "slot": "2026-12-17T07:30",
+   "titel": "Eltern ohne Zeit? 3 x 1 Minute reicht 🏃 #eltern #fitness",
+   "beschreibung": "Kein Sport neben Kindern und Job? Drei kurze Minuten mit Vollgas im Alltag: Fangen spielen, Einkäufe die Treppe hoch, Kniebeugen beim Aufräumen.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Stamatakis E. et al. (2022): Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality. Nature Medicine 28, 2521–2529. UK Biobank, über 25.000 Erwachsene ohne Sport, rund 7 Jahre: 3–4 kurze Aktivitätsschübe von ca. 1 Minute pro Tag gingen mit bis zu 40 % geringerer Gesamtsterblichkeit einher (Beobachtungsstudie, kein Ursache-Wirkungs-Beweis). https://www.sydney.edu.au/news-opinion/news/2022/12/09/one-minute-bursts-of-activity-during-daily-tasks-could-prolong-y.html\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#eltern #fitnessimalltag #keinezeit #fitwise",
+   "tags": [
+    "eltern fitness",
+    "sport ohne zeit",
+    "bewegung im alltag",
+    "mama fitness",
+    "fitwise"
    ]
   },
   {
@@ -796,6 +871,21 @@
     "pflege",
     "neue gesetze 2027",
     "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "r06",
+   "auftrag": "auftraege/gymfakten/2026-51_r06_zuegig_gehen_herz.json",
+   "slot": "2026-12-19T19:30",
+   "titel": "Herz stärken: 11 Minuten Gehen am Tag 🚶 #gehen #herz",
+   "beschreibung": "Kein Studio nötig: 11 Minuten zügig gehen am Tag (75 Minuten pro Woche). Zügig heißt: schneller atmen, aber noch reden können. Ziel der WHO: mindestens 150 Minuten pro Woche.\n\nSchreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Garcia L., Pearce M., Abbas A., Mok A., Strain T. et al. (2023): Non-occupational physical activity and risk of cardiovascular disease, cancer and mortality outcomes: a dose-response meta-analysis of large prospective studies. British Journal of Sports Medicine. Über 30 Mio. Teilnehmende aus 94 Kohorten; 75 Min. moderate Bewegung pro Woche: rund 1 von 10 frühen Todesfällen vermeidbar. https://www.cam.ac.uk/research/news/daily-11-minute-brisk-walk-enough-to-reduce-risk-of-early-death · WHO, Faktenblatt Physical activity (mind. 150 Min. moderate Bewegung pro Woche): https://www.who.int/news-room/fact-sheets/detail/physical-activity\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#gehen #spazieren #herzgesundheit #fitwise",
+   "tags": [
+    "zügig gehen",
+    "spazieren",
+    "herz stärken",
+    "bewegung",
+    "fitwise"
    ]
   },
   {
