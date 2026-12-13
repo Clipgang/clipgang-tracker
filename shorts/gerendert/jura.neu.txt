@@ -1,4 +1,0 @@
-auftraege/jura/2026-51_08_eu_regeln_2027.json
-auftraege/jura/2026-51_11_lichterkette_balkon.json
-auftraege/jura/2026-51_12_ausbildung_pflege_2027.json
-auftraege/jura/2026-51_13_weihnachtsbaum_wald.json
