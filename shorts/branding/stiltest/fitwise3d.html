@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+const W = 1080, H = 1920;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.1;
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene();
+
+// Hintergrund: dunkler Verlauf in FITWISE-Farben
+const c = document.createElement('canvas'); c.width = 2; c.height = 512;
+const g = c.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+gr.addColorStop(0, '#120c2a'); gr.addColorStop(.55, '#2a1d5c'); gr.addColorStop(1, '#0d0a1e');
+g.fillStyle = gr; g.fillRect(0, 0, 2, 512);
+const bg = new THREE.CanvasTexture(c); bg.colorSpace = THREE.SRGBColorSpace; scene.background = bg;
+
+const cam = new THREE.PerspectiveCamera(34, W / H, .1, 100);
+cam.position.set(0.6, 1.9, 8.6); cam.lookAt(0, 1.25, 0);
+
+scene.add(new THREE.HemisphereLight(0xb9a8ff, 0x1a1030, .9));
+const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(4, 8, 6); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6 }); key.shadow.radius = 5;
+scene.add(key);
+const rimL = new THREE.DirectionalLight(0xff4d6d, 2.2); rimL.position.set(-6, 3, -4); scene.add(rimL);
+const rimR = new THREE.DirectionalLight(0x22e3ff, 2.4); rimR.position.set(6, 3, -4); scene.add(rimR);
+
+const flat = (col, o = {}) => new THREE.MeshStandardMaterial({ color: col, flatShading: true, roughness: .55, metalness: .05, ...o });
+
+// Low-Poly-Boden mit leuchtenden Ringen
+const floor = new THREE.Mesh(new THREE.CircleGeometry(9, 9), flat(0x1c1440));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+function ring(x, col) {
+  const m = new THREE.Mesh(new THREE.RingGeometry(1.15, 1.25, 7), new THREE.MeshBasicMaterial({ color: col }));
+  m.rotation.x = -Math.PI / 2; m.position.set(x, .01, 0); scene.add(m);
+  const l = new THREE.PointLight(col, 4, 4, 2); l.position.set(x, .3, .4); scene.add(l);
+}
+ring(0, 0x22e3ff);
+// schwebende Low-Poly-Kristalle als Deko
+for (let i = 0; i < 14; i++) {
+  const m = new THREE.Mesh(new THREE.OctahedronGeometry(.08 + Math.random() * .12), new THREE.MeshBasicMaterial({ color: i % 2 ? 0x22e3ff : 0x7b5cff }));
+  m.position.set((Math.random() - .5) * 8, 1 + Math.random() * 4, -2 - Math.random() * 3); m.rotation.set(Math.random(), Math.random(), 0); scene.add(m);
+}
+
+// Low-Poly-Coach: Gelenkkette mit Winkeln (Kniebeuge-Pose)
+function limb(len, rad, mat) {
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(rad, rad * .85, len, 6), mat);
+  m.geometry.translate(0, -len / 2, 0); m.castShadow = true; return m;
+}
+function joint(rad, mat) { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(rad, 0), mat); m.castShadow = true; return m; }
+function coach(x, korrekt) {
+  const body = flat(korrekt ? 0x2fd8f0 : 0xff5a72, { emissive: korrekt ? 0x0a4a55 : 0x55101e, emissiveIntensity: .6 });
+  const dunkel = flat(0x2b2550);
+  const haut = flat(0xf0c09a);
+  const root = new THREE.Group(); root.position.set(x, 0, 0); root.rotation.y = korrekt ? -1.05 : 1.05; scene.add(root);
+  const hipY = 1.05;
+  const pelvis = new THREE.Group(); pelvis.position.set(0, hipY, -.25); root.add(pelvis);
+  pelvis.add(joint(.26, dunkel));
+  // Beine (Oberschenkel fast waagerecht, Knie über Fuß)
+  for (const sx of [-.22, .22]) {
+    const th = new THREE.Group(); th.position.x = sx; pelvis.add(th);
+    th.rotation.x = -1.35; th.rotation.z = korrekt ? sx * .25 : -sx * .45;   // falsch: Knie fallen nach innen
+    const o = limb(.8, .13, dunkel); th.add(o);
+    const knie = new THREE.Group(); knie.position.y = -.8; th.add(knie); knie.add(joint(.13, body));
+    knie.rotation.x = 1.55; knie.rotation.z = korrekt ? 0 : sx * .9;
+    knie.add(limb(.78, .11, dunkel));
+    const fuss = new THREE.Mesh(new THREE.BoxGeometry(.18, .1, .36), flat(0xffffff)); fuss.position.set(0, -.82, .1); fuss.castShadow = true; knie.add(fuss);
+  }
+  // Oberkörper (richtig: gerade, leicht vorgeneigt; falsch: runder Rücken)
+  const torso = new THREE.Group(); pelvis.add(torso); torso.rotation.x = korrekt ? .45 : .95;
+  const rumpf = new THREE.Mesh(new THREE.CylinderGeometry(.34, .26, .95, 7), body); rumpf.position.y = .5; rumpf.castShadow = true; torso.add(rumpf);
+  const brust = new THREE.Group(); brust.position.y = 1; torso.add(brust); brust.rotation.x = korrekt ? 0 : .55;
+  const kopf = new THREE.Mesh(new THREE.IcosahedronGeometry(.27, 1), haut); kopf.position.y = .42; kopf.castShadow = true; brust.add(kopf);
+  const band = new THREE.Mesh(new THREE.CylinderGeometry(.275, .275, .07, 10), body); band.position.y = .5; brust.add(band);
+  // Arme nach vorne gestreckt
+  for (const sx of [-.4, .4]) {
+    const a = new THREE.Group(); a.position.set(sx, 0, 0); brust.add(a); a.rotation.x = korrekt ? -2.05 : -1.25;
+    a.add(limb(.65, .09, body)); const u = new THREE.Group(); u.position.y = -.65; a.add(u); u.add(limb(.55, .08, haut));
+  }
+  return root;
+}
+coach(0.1, true);
+
+r.render(scene, cam);
+window.FERTIG = true;
+</script></body></html>

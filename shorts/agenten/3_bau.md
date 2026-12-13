@@ -70,3 +70,21 @@ GitHub ohne Grafikkarte zu langsam für täglich mehrere Videos, three.js render
 Für einzelne Highlight-Szenen oder Thumbnails darf Blender auch direkt rendern (Cycles, wenige Samples + Denoiser).
 Blender MCP nur für interaktive Arbeit auf Bres Rechner, nicht in der Automatik. ShotCraft nicht verwenden (kostenpflichtig, Produktfotos).
 Ergebnis je Stufe in shorts/woche/<KW>/bau.md dokumentieren (was eingebaut, Renderzeit pro Video, Vorher/Nachher-Standbild).
+
+## Sound-Ausbau (Bre, 14.12.2026)
+Ziel: echtere, abwechslungsreichere Sounds (Reveals, Swooshes, Umgebung, Foley) zusätzlich zu engine/audio.py.
+Regel für jede Quelle: nur Lizenzen, die Monetarisierung erlauben (CC0, CC-BY mit Namensnennung, ausdrücklich
+"royalty-free, commercial use" laut Lizenztext). KEIN CC-BY-NC/ND, keine Musik mit Content-ID-Risiko. Jeder Sound kommt
+mit Quelle, Urheber und Lizenz in shorts/assets/sfx/LIZENZEN.json; CC-BY-Sounds automatisch in die Bildnachweise
+(<video>.nachweise.txt) aufnehmen. Sounds einmalig kuratiert ins Repo (shorts/assets/sfx/<kategorie>/), nicht pro Video
+live laden.
+1. **Openverse** (openverse.org, offene API, kostenlos): Audio-Suche mit Lizenzfilter (license=cc0,by), kurze Effekte
+   für Reveal, Swoosh, Klick, Tafel/Kreide, Gerichtshammer, Münzen, Kochgeräusche, Sport (Ball, Hantel, Atmung).
+   Auch als zweite Bildquelle neben Pexels nutzbar (gleiche Lizenzregel).
+2. **SFX Kit von Wyzowl** (https://github.com/wyzowl/sfx-kit, laut Anbieter 320 freie Sounds mit Anleitung für KI-Tools):
+   Lizenz im Repo prüfen; wenn kommerzielle Nutzung erlaubt, als Grundbibliothek übernehmen.
+3. **Earshot SFX** (itch.io, Paul Urmson, als royalty-free angeboten): nur übernehmen, wenn der Lizenztext im Download
+   kommerzielle Nutzung in Videos ausdrücklich erlaubt; sonst weglassen.
+Danach in engine/audio.py eine Funktion sfx(name) bauen, die passende Sounds aus der Bibliothek zieht (mit Variation,
+damit nicht jedes Video gleich klingt) und mit librosa auf den Beat legt. Vorher/Nachher-Hörprobe in bau.md vermerken.
+Perplexity: nicht einbauen (API kostenpflichtig, kein Gratis-Kontingent); Recherche läuft über WebSearch/WebFetch.
