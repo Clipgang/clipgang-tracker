@@ -42,14 +42,14 @@
       "fakt": "Der Kopf verliert nicht mehr Wärme als andere unbedeckte Stellen."
     },
     {
-      "frage": "Wahr oder falsch: In Deutschland wurden schon unter minus vierzig Grad gemessen.",
+      "frage": "Wahr oder falsch: Der offizielle Kälterekord in Deutschland liegt unter minus vierzig Grad.",
       "visual": {
         "typ": "text",
         "text": "Kälterekord?"
       },
-      "antwort": "Wahr",
-      "zusatz": "−45,9 °C, Funtensee",
-      "fakt": "Am Funtensee in Bayern waren es minus fünfundvierzig Komma neun Grad.",
+      "antwort": "Falsch",
+      "zusatz": "offiziell −37,8 °C, Hüll 1929",
+      "fakt": "Inoffiziell maß man am Funtensee sogar minus fünfundvierzig Komma neun Grad.",
       "fakt_visual": {
         "typ": "balken",
         "werte": [
@@ -81,7 +81,7 @@
   "ende": "Wie viele hattest du?",
   "youtube": {
     "titel": "Winter-Mythen: Wahr oder falsch? Frage 5 überrascht ❄️ #winter #quiz",
-    "beschreibung": "Am Montag ist Winteranfang: Wahr oder falsch? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Winteranfang 21.12.2026 (astronomisch); Kälterekord Funtensee −45,9 °C am 24.12.2001 (inoffiziell), offizieller DWD-Rekord −37,8 °C Hüll 1929 (DWD); Wärmeverlust Kopf: Vreeman & Carroll, BMJ 2008; Eisbär-Haut/Fell: Polar Bears International; Schneefarbe: NOAA/National Snow and Ice Data Center\n\n#quiz #winter #allgemeinwissen #lernen",
+    "beschreibung": "Am Montag ist Winteranfang: Wahr oder falsch? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Winteranfang 21.12.2026 (astronomisch); Kälterekord Funtensee −45,9 °C am 24.12.2001 (private Station, inoffiziell), offizieller DWD-Rekord −37,8 °C Wolnzach-Hüll 12.02.1929 (Abendzeitung München); Wärmeverlust Kopf: Vreeman & Carroll, BMJ 2008; Eisbär-Haut/Fell: Polar Bears International; Schneefarbe: NOAA/National Snow and Ice Data Center\n\n#quiz #winter #allgemeinwissen #lernen",
     "tags": [
       "winter",
       "wahr oder falsch",

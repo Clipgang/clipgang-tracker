@@ -10,8 +10,8 @@
       "typ": "hook",
       "bild": "kale potato pan",
       "titel": "Grünkohl-Pfanne",
-      "sticker": "ca. 1 € pro Portion",
-      "sprechen": "Grünkohl muss nicht stundenlang kochen. Diese Pfanne ist in zwanzig Minuten fertig und kostet rund einen Euro pro Portion."
+      "sticker": "ca. 1,10 € pro Portion",
+      "sprechen": "Grünkohl muss nicht stundenlang kochen. Diese Pfanne ist in zwanzig Minuten fertig und kostet rund einen Euro zehn pro Portion."
     },
     {
       "typ": "zutaten",
@@ -28,7 +28,7 @@
         },
         {
           "name": "200 g Speckwürfel",
-          "preis": 1.29
+          "preis": 1.59
         },
         {
           "name": "1 Zwiebel",
@@ -65,10 +65,10 @@
     {
       "typ": "summe",
       "bild": "kale potato pan",
-      "gesamt": 4.08,
-      "pro_portion": 1.02,
+      "gesamt": 4.38,
+      "pro_portion": 1.1,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
-      "sprechen": "Alles zusammen kostet vier Euro acht. Das ist rund ein Euro pro Portion."
+      "sprechen": "Alles zusammen kostet vier Euro achtunddreißig. Das sind rund ein Euro zehn pro Portion."
     },
     {
       "typ": "ende",
@@ -79,7 +79,7 @@
   ],
   "slot": "2026-12-14T11:00",
   "youtube": {
-    "titel": "Grünkohl-Pfanne für rund 1 € pro Portion 🥬 #kochen #günstig",
+    "titel": "Grünkohl-Pfanne für rund 1,10 € pro Portion 🥬 #kochen #günstig",
     "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #grünkohl",
     "tags": [
       "grünkohl",

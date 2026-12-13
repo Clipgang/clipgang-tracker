@@ -10,8 +10,8 @@
       "typ": "hook",
       "bild": "christmas butter cookies",
       "titel": "Plätzchen mit 5 Zutaten",
-      "sticker": "2 Bleche für 2,27 €",
-      "sprechen": "Plätzchen backen muss nicht teuer sein. Fünf Zutaten, zwei Bleche, unter zweieinhalb Euro."
+      "sticker": "2 Bleche für 1,47 €",
+      "sprechen": "Plätzchen backen muss nicht teuer sein. Fünf Zutaten, zwei Bleche, unter eineinhalb Euro."
     },
     {
       "typ": "zutaten",
@@ -24,7 +24,7 @@
         },
         {
           "name": "200 g Butter",
-          "preis": 1.59
+          "preis": 0.79
         },
         {
           "name": "100 g Zucker",
@@ -65,10 +65,10 @@
     {
       "typ": "summe",
       "bild": "christmas butter cookies",
-      "gesamt": 2.27,
-      "pro_portion": 1.14,
+      "gesamt": 1.47,
+      "pro_portion": 0.74,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026; Portion = 1 Blech",
-      "sprechen": "Alles zusammen kostet zwei Euro siebenundzwanzig für zwei ganze Bleche."
+      "sprechen": "Alles zusammen kostet ein Euro siebenundvierzig für zwei ganze Bleche."
     },
     {
       "typ": "ende",
@@ -79,7 +79,7 @@
   ],
   "slot": "2026-12-16T17:00",
   "youtube": {
-    "titel": "Butterplätzchen mit nur 5 Zutaten für 2,27 € 🍪 #plätzchen #advent",
+    "titel": "Butterplätzchen mit nur 5 Zutaten für 1,47 € 🍪 #plätzchen #advent",
     "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #plätzchen",
     "tags": [
       "plätzchen",

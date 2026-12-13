@@ -21,15 +21,15 @@
       "fakt": "Am Ende konnte nur eine einzige Person gewinnen."
     },
     {
-      "frage": "Wie hoch war das Preisgeld für den Sieger der ersten Staffel?",
+      "frage": "Wie hoch war das angekündigte Preisgeld der ersten Staffel?",
       "visual": {
         "typ": "bild",
         "suche": "pile of dollar bills",
         "ersatz": "Preisgeld"
       },
-      "antwort": "5 Millionen Dollar",
-      "zusatz": "Rekord laut Amazon",
-      "fakt": "Laut Amazon das höchste Einzelpreisgeld der Fernsehgeschichte."
+      "antwort": "5 Millionen",
+      "zusatz": "US-Dollar, im Finale verdoppelt",
+      "fakt": "Fünf Millionen Dollar waren angekündigt. Im Finale wurde der Preis sogar verdoppelt."
     },
     {
       "frage": "Wie hoch wäre ein Stapel aus fünf Millionen Ein-Euro-Münzen?",
@@ -50,7 +50,7 @@
       },
       "antwort": "Rund 50 Kilogramm",
       "zusatz": "ca. 1 g pro Schein",
-      "fakt": "Ein Euroschein wiegt ungefähr ein Gramm."
+      "fakt": "Ein Hundert-Euro-Schein wiegt ungefähr ein Gramm."
     },
     {
       "frage": "Wie viele Stunden müsstest du dafür mit Mindestlohn ab Januar arbeiten?",
@@ -81,7 +81,7 @@
   "ende": "Wie viele hattest du?",
   "youtube": {
     "titel": "5 Millionen Euro: Wie lange müsstest du dafür arbeiten? 💰 #quiz #geld",
-    "beschreibung": "5 Millionen Preisgeld: Wie gut kannst du schätzen? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: KinoCheck 01.12.2026: Beast Games Staffel 3 ab 16.12. bei Prime; Staffel 1: 1.000 Kandidaten, 5 Mio. $ (Amazon-Pressemitteilung Dez. 2024); 1-€-Münze 2,33 mm dick (EZB); 5 Mio. × 2,33 mm = 11,65 km; Mount Everest 8.849 m; Mindestlohn ab 01.01.2027: 14,60 € (Mindestlohnkommission); 5.000.000 / 14,60 = 342.466 h; / 2.080 h pro Jahr = 164,6 Jahre\n\n#quiz #beastgames #allgemeinwissen #lernen",
+    "beschreibung": "5 Millionen Preisgeld: Wie gut kannst du schätzen? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: KinoCheck 01.12.2026: Beast Games Staffel 3 ab 16.12. bei Prime; Staffel 1: 1.000 Kandidaten, angekündigt 5 Mio. $, im Finale auf 10 Mio. $ verdoppelt (TV Insider); 1-€-Münze 2,33 mm dick (EZB); 5 Mio. × 2,33 mm = 11,65 km; Mount Everest 8.849 m; 100-€-Schein ca. 1 g (10.000 Scheine ≈ 10,2 kg, dasFinanzen.de); Mindestlohn ab 01.01.2027: 14,60 € (Mindestlohnkommission); 5.000.000 / 14,60 = 342.466 h; / 2.080 h pro Jahr = 164,6 Jahre\n\n#quiz #beastgames #allgemeinwissen #lernen",
     "tags": [
       "beast games",
       "schätzfragen",

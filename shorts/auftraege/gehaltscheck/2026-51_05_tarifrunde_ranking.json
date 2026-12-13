@@ -1,7 +1,7 @@
 {
   "kanal": "gehaltscheck",
   "format": "ranking",
-  "quelle": "Quelle: finanz.de, Tariferhöhungen 2027, Stand 04.12.2026",
+  "quelle": "Quelle: IG Metall/DGB, IG BCE/BAVC, ver.di, GDL/DB, Stand 12/2026",
   "szenen": [
     {
       "typ": "hook",
@@ -61,7 +61,7 @@
   "slot": "2026-12-16T11:30",
   "youtube": {
     "titel": "Tarifrunde 2027: Diese Branche bekommt am meisten 📊 #gehalt #tarif",
-    "beschreibung": "Tariferhöhungen 2027: Zeitarbeit +3,5 %, GDL +2,5 %, Chemie +2,1 %, Metall +2,0 % ab 05/2027 plus Einmalzahlung 150–450 €, TV-L +2,0 %, Einzelhandel +2,0 %. Quelle: finanz.de „Tariferhöhung“, Stand 04.12.2026.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #tarifrunde2027 #geld",
+    "beschreibung": "Tariferhöhungen 2027: Zeitarbeit +3,5 % (ab 04/2027, DGB/GVP), Bahn GDL +2,5 % (ab 08/2027, DB/GDL 27.02.2026), Chemie +2,1 % (ab 01/2027, IG BCE/BAVC 26.03.2026), Metall & Elektro +2,0 % ab 05/2027 plus Einmalzahlung 150–450 € (DGB 26.11.2026), öffentlicher Dienst der Länder (TV-L) +2,0 % ab 03/2027, Einzelhandel +2,0 % ab 05/2027 (z. B. NRW, DGB).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #tarifrunde2027 #geld",
     "tags": [
       "tarifrunde 2027",
       "gehaltserhöhung",

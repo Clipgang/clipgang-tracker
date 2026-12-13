@@ -4,29 +4,29 @@
   "frage": "Abnehmspritze: Was passiert mit deinen Muskeln?",
   "punkte": [
     "Mit dem Fett verlierst du auch fettfreie Masse, z. B. Muskeln",
-    "In einer großen Studie war das fast 40 % des Gewichtsverlusts",
-    "Krafttraining und genug Eiweiß helfen, Muskeln zu halten"
+    "In einer Teilstudie (140 Personen) waren das knapp 40 % des Gewichtsverlusts",
+    "Krafttraining und genug Eiweiß können helfen, Muskeln zu halten"
   ],
   "studie": {
     "quelle": "Wilding et al., 2021 (NEJM)",
-    "aussage": "Ein großer Teil des verlorenen Gewichts war fettfreie Masse."
+    "aussage": "Knapp 40 % des verlorenen Gewichts waren fettfreie Masse (Teilstudie)."
   },
   "ende": "Was denkst du über Abnehmspritzen?",
   "stimme": true,
   "sprechen": {
     "hook": "Abnehmspritzen sind überall. Aber was passiert dabei eigentlich mit deinen Muskeln?",
     "punkte": [
-      "Wer schnell abnimmt, verliert nicht nur Fett, sondern auch fettfreie Masse, also zum Beispiel Muskeln.",
-      "In einer großen Teilstudie war das fast vierzig Prozent des verlorenen Gewichts.",
-      "Krafttraining und genug Eiweiß helfen dabei, die Muskeln zu halten. Sprich das am besten mit deiner Ärztin ab."
+      "Wer mit der Spritze abnimmt, verliert nicht nur Fett, sondern auch fettfreie Masse, also zum Beispiel Muskeln.",
+      "In einer Teilstudie mit hundertvierzig Personen war das knapp vierzig Prozent des verlorenen Gewichts.",
+      "Krafttraining und genug Eiweiß können helfen, die Muskeln zu halten. Sprich das am besten mit deiner Ärztin oder deinem Arzt ab."
     ],
-    "studie": "Das zeigt eine Studie von Wilding und Kollegen aus dem Jahr zweitausendeinundzwanzig im New England Journal of Medicine.",
+    "studie": "Das zeigt eine Studie von Wilding und Kollegen aus dem Jahr zweitausendeinundzwanzig im New England Journal of Medicine zum Wirkstoff Semaglutid.",
     "ende": "Was denkst du über Abnehmspritzen? Schreib es in die Kommentare."
   },
   "slot": "2026-12-17T07:30",
   "youtube": {
     "titel": "Abnehmspritze: Das passiert mit deinen Muskeln 💉 #fitness #gesundheit",
-    "beschreibung": "Quelle: Wilding J. P. H. et al. (2021), New England Journal of Medicine, STEP 1 (Semaglutid), DXA-Teilstudie: fettfreie Masse machte knapp 40 % des Gewichtsverlusts aus. NASM-Umfrage 10.12.2026: 69 % der Profis sehen Bedarf an Muskelerhalt bei GLP-1-Nutzern. Keine medizinische Beratung.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #abnehmspritze",
+    "beschreibung": "Quelle: Wilding J. P. H. et al. (2021), New England Journal of Medicine, STEP 1 (Semaglutid), DXA-Teilstudie (140 Personen): fettfreie Masse machte knapp 40 % des Gewichtsverlusts aus. NASM-Umfrage 10.12.2026: 69 % der Profis mit Klienten unter Abnehmmedikamenten legen mehr Gewicht auf Muskelaufbau/-erhalt. Keine medizinische Beratung.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #abnehmspritze",
     "tags": [
       "abnehmspritze",
       "muskelerhalt",

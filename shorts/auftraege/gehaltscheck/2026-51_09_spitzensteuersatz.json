@@ -1,7 +1,7 @@
 {
   "kanal": "gehaltscheck",
   "format": "schaetz_mal",
-  "quelle": "Quelle: gehaltdeutschland.de, Was ändert sich 2027 / § 32a EStG",
+  "quelle": "Quelle: Entwurf Einkommensteuerreformgesetz 2027 (BT-Drs. 21/8235), § 32a EStG",
   "szenen": [
     {
       "typ": "hook",
@@ -12,7 +12,7 @@
     {
       "typ": "zahl",
       "dauer": 3.8,
-      "label": "42 % SPITZENSTEUERSATZ 2027",
+      "label": "42 % SPITZENSTEUERSATZ 2027 (GEPLANT)",
       "frage": "Schätz mal: ab diesem Jahreseinkommen:",
       "wert": 70601,
       "unter": "zu versteuerndes Einkommen, Single"
@@ -34,7 +34,7 @@
           "farbe": "#3b82f6"
         },
         {
-          "name": "Spitzensteuer ab",
+          "name": "Spitzensteuer ab (Plan 2027)",
           "wert": 70601,
           "farbe": "#22c55e"
         }
@@ -59,7 +59,7 @@
   "slot": "2026-12-18T11:30",
   "youtube": {
     "titel": "Spitzensteuersatz: Ab wann zahlst du 42 %? 😳 #steuern #gehalt",
-    "beschreibung": "Spitzensteuersatz 42 % ab ca. 70.601 € zu versteuerndem Einkommen (Single, 2027; gehaltdeutschland.de). Vergleich: Mindestlohn 14,60 € × 173,3 h × 12 = 30.368 €; Median Vollzeit 4.217 €/Monat × 12 = 50.604 € (Bundesagentur für Arbeit, 2025). Der Satz gilt nur für den Teil über der Grenze.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #spitzensteuersatz #geld",
+    "beschreibung": "Spitzensteuersatz 42 % ab 70.601 € zu versteuerndem Einkommen (Single) – geplant für 2027 laut Gesetzentwurf Einkommensteuerreformgesetz 2027 (BT-Drs. 21/8235), Stand 13.12.2026 noch nicht beschlossen; 2026 gilt er ab 69.879 € (§ 32a EStG). Vergleich: Mindestlohn 14,60 € × 173,33 h × 12 = 30.368 € brutto; Median Vollzeit 4.217 €/Monat × 12 = 50.604 € brutto (Bundesagentur für Arbeit, Stand 31.12.2025). Der Satz gilt nur für den Teil über der Grenze.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #spitzensteuersatz #geld",
     "tags": [
       "spitzensteuersatz",
       "steuern",

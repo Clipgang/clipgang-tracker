@@ -10,8 +10,8 @@
       "typ": "hook",
       "bild": "brussels sprouts pasta",
       "titel": "Rosenkohl-Pasta",
-      "sticker": "15 Minuten, 93 Cent",
-      "sprechen": "Du hasst Rosenkohl? Dann probier ihn mal so. Fünfzehn Minuten, dreiundneunzig Cent, und sogar Kinder essen ihn.",
+      "sticker": "15 Minuten, 78 Cent",
+      "sprechen": "Du hasst Rosenkohl? Dann probier ihn mal so. Fünfzehn Minuten, achtundsiebzig Cent, und sogar Kinder essen ihn.",
       "timer": "15 Min."
     },
     {
@@ -25,11 +25,11 @@
         },
         {
           "name": "500 g Rosenkohl",
-          "preis": 1.49
+          "preis": 0.74
         },
         {
           "name": "100 g Speckwürfel",
-          "preis": 0.65
+          "preis": 0.8
         },
         {
           "name": "1 Knoblauchzehe",
@@ -66,10 +66,10 @@
     {
       "typ": "summe",
       "bild": "brussels sprouts pasta",
-      "gesamt": 3.7,
-      "pro_portion": 0.93,
+      "gesamt": 3.1,
+      "pro_portion": 0.78,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
-      "sprechen": "Alles zusammen kostet drei Euro siebzig. Das sind dreiundneunzig Cent pro Portion."
+      "sprechen": "Alles zusammen kostet drei Euro zehn. Das sind achtundsiebzig Cent pro Portion."
     },
     {
       "typ": "ende",

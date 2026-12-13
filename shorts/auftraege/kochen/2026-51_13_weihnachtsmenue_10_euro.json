@@ -24,7 +24,7 @@
         },
         {
           "name": "Rotkohl, Glas 720 ml",
-          "preis": 0.99
+          "preis": 1.19
         },
         {
           "name": "12 Kartoffelklöße (2 Pck.)",
@@ -65,10 +65,10 @@
     {
       "typ": "summe",
       "bild": "christmas dinner table",
-      "gesamt": 9.36,
-      "pro_portion": 2.34,
+      "gesamt": 9.56,
+      "pro_portion": 2.39,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
-      "sprechen": "Alles zusammen kostet neun Euro sechsunddreißig. Das sind zwei Euro vierunddreißig pro Person, mit Nachtisch."
+      "sprechen": "Alles zusammen kostet neun Euro sechsundfünfzig. Das sind zwei Euro neununddreißig pro Person, mit Nachtisch."
     },
     {
       "typ": "ende",

@@ -1,7 +1,7 @@
 {
   "kanal": "gehaltscheck",
   "format": "ranking",
-  "quelle": "Quelle: eigene Rechnung, Tarifwerte: finanz.de (04.12.2026)",
+  "quelle": "Quelle: eigene Rechnung, Median: Bundesagentur für Arbeit (31.12.2025)",
   "szenen": [
     {
       "typ": "hook",
@@ -59,7 +59,7 @@
   "slot": "2026-12-20T17:30",
   "youtube": {
     "titel": "2 % Gehaltserhöhung: So wenig ist das in Euro 🙃 #gehalt #tarif",
-    "beschreibung": "Rechenbeispiele zum Tarifplus 2027 (Metall, TV-L, Einzelhandel +2,0 %, Zeitarbeit +3,5 %, finanz.de 04.12.2026). Median Vollzeit 4.217 € brutto (Bundesagentur für Arbeit 2025): +2 % = 84 €/Monat = 1.012 €/Jahr.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #gehaltserhöhung #geld",
+    "beschreibung": "Rechenbeispiele zum Tarifplus 2027 (Metall & Elektro, TV-L, Einzelhandel +2,0 %, Zeitarbeit +3,5 %; Quellen: DGB-Tarifmeldungen, ver.di). Median Vollzeit 4.217 € brutto (Bundesagentur für Arbeit, Stand 31.12.2025): +2 % = 84 €/Monat = 1.012 €/Jahr.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #gehaltserhöhung #geld",
     "tags": [
       "gehaltserhöhung",
       "tarif",

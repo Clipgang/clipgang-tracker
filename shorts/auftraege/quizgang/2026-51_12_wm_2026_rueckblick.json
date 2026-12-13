@@ -7,7 +7,7 @@
   "hook": "Spanien ist Weltmeister: Was weißt du noch von der WM?",
   "frage": "WM 2026",
   "sprechen": {
-    "hook": "Heute: Der WM-Sommer!"
+    "hook": "Heute: Der Fußball-Sommer!"
   },
   "fragen": [
     {
@@ -29,7 +29,7 @@
       },
       "antwort": "3",
       "zusatz": "USA, Kanada, Mexiko",
-      "fakt": "So viele Gastgeberländer gab es bei einer WM noch nie."
+      "fakt": "So viele Gastgeberländer gab es bei einer Weltmeisterschaft noch nie."
     },
     {
       "frage": "Wie viele Mannschaften spielten mit?",

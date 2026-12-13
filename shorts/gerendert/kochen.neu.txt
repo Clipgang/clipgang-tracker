@@ -1,0 +1,12 @@
+auftraege/kochen/2026-51_01_gruenkohl_pfanne.json
+auftraege/kochen/2026-51_02_gans_vs_schweinebraten.json
+auftraege/kochen/2026-51_04_pfannkuchen_ohne_ei.json
+auftraege/kochen/2026-51_05_chili_mealprep.json
+auftraege/kochen/2026-51_06_plaetzchen_5_zutaten.json
+auftraege/kochen/2026-51_07_kartoffelsuppe.json
+auftraege/kochen/2026-51_08_rotkohl_selbst_vs_glas.json
+auftraege/kochen/2026-51_09_kotelett_blech.json
+auftraege/kochen/2026-51_11_linsen_bolognese.json
+auftraege/kochen/2026-51_12_pastinakensuppe.json
+auftraege/kochen/2026-51_13_weihnachtsmenue_10_euro.json
+auftraege/kochen/2026-51_14_rosenkohl_pasta.json

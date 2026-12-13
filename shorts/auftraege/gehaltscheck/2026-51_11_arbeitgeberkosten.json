@@ -1,7 +1,7 @@
 {
   "kanal": "gehaltscheck",
   "format": "brutto_netto",
-  "quelle": "Quelle: gehalts-tipp.de (Netto), AG-Anteil ca. 21 % (SV-Beiträge 2026)",
+  "quelle": "Quelle: gehalts-tipp.de (Netto), AG-Anteil ca. 21 % (Beitragssätze 2027)",
   "szenen": [
     {
       "typ": "hook",
@@ -14,7 +14,7 @@
       "dauer": 3.8,
       "label": "MINDESTLOHN 2027, VOLLZEIT",
       "frage": "Das zahlt dein Chef ungefähr:",
-      "wert": 3062,
+      "wert": 3066,
       "unter": "pro Monat inkl. Arbeitgeberanteil"
     },
     {
@@ -35,7 +35,7 @@
         },
         {
           "name": "Kosten für den Chef",
-          "wert": 3062,
+          "wert": 3066,
           "farbe": "#22c55e"
         }
       ],
@@ -44,7 +44,7 @@
     {
       "typ": "text",
       "dauer": 3.6,
-      "text": "+1.275 €",
+      "text": "+1.279 €",
       "groesse": 170,
       "unter": "zwischen deinem Netto und dem, was der Chef zahlt",
       "hervor": "Steuern + Sozialabgaben"
@@ -59,7 +59,7 @@
   "slot": "2026-12-19T11:30",
   "youtube": {
     "titel": "Brutto, Netto, Chef-Kosten: Wo bleibt dein Geld? 🧾 #gehalt #netto",
-    "beschreibung": "Mindestlohn 2027 Vollzeit: 2.531 € brutto, ca. 1.787 € netto (StKl 1, gehalts-tipp.de). Arbeitgeberanteile zur Sozialversicherung ca. 21 % (Rente 9,3 %, Kranken ca. 8,7 % inkl. halbem Zusatzbeitrag, Pflege 1,8 %, Arbeitslosen 1,3 %; Beitragssätze 2026) = ca. 3.062 €. Umlagen und Berufsgenossenschaft kommen noch dazu.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #bruttonetto #geld",
+    "beschreibung": "Mindestlohn 2027 Vollzeit: 2.531 € brutto, ca. 1.787 € netto (StKl 1, kinderlos, gehalts-tipp.de). Arbeitgeberanteile zur Sozialversicherung ca. 21 % (Rente 9,3 %, Kranken 7,3 % + halber durchschnittlicher Zusatzbeitrag 1,45 %, Pflege 1,8 %, Arbeitslosen 1,3 %; durchschnittlicher Zusatzbeitrag 2027: 2,9 %, Bundesgesundheitsministerium) = ca. 3.066 €. Umlagen und Berufsgenossenschaft kommen noch dazu.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #bruttonetto #geld",
     "tags": [
       "brutto netto",
       "lohnnebenkosten",

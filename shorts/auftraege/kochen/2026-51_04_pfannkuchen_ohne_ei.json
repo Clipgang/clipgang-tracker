@@ -10,8 +10,8 @@
       "typ": "hook",
       "bild": "pancakes stack",
       "titel": "Pfannkuchen ohne Ei",
-      "sticker": "39 Cent pro Portion",
-      "sprechen": "Eier sind gerade so teuer wie lange nicht. Diese Pfannkuchen brauchen kein einziges Ei und gelingen trotzdem."
+      "sticker": "44 Cent pro Portion",
+      "sprechen": "Eier kosten gerade rund fünfzehn Prozent mehr als vor einem Jahr. Diese Pfannkuchen brauchen kein einziges Ei und gelingen trotzdem."
     },
     {
       "typ": "zutaten",
@@ -40,7 +40,7 @@
         },
         {
           "name": "Apfelmus, 1 Glas",
-          "preis": 0.79
+          "preis": 0.99
         }
       ],
       "sprechen": "Du brauchst Mehl, Milch, etwas Zucker, eine Prise Salz, Backpulver, Öl und ein Glas Apfelmus."
@@ -55,7 +55,7 @@
     {
       "typ": "schritt",
       "nr": 2,
-      "bild": "pancake frying pan",
+      "bild": "Scotch pancakes stack",
       "titel": "Ausbacken",
       "sprechen": "Etwas Öl in die Pfanne, eine Kelle Teig rein und von beiden Seiten goldbraun backen. Das Backpulver macht sie schön fluffig."
     },
@@ -69,10 +69,10 @@
     {
       "typ": "summe",
       "bild": "pancakes stack",
-      "gesamt": 1.54,
-      "pro_portion": 0.39,
-      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026; Eier +15,6 % zum Vorjahr (Destatis, Nov. 2026)",
-      "sprechen": "Alles zusammen kostet ein Euro vierundfünfzig. Das sind neununddreißig Cent pro Portion."
+      "gesamt": 1.74,
+      "pro_portion": 0.44,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026; Eier +15,5 % zum Vorjahr (Destatis, Nov. 2026)",
+      "sprechen": "Alles zusammen kostet ein Euro vierundsiebzig. Das sind vierundvierzig Cent pro Portion."
     },
     {
       "typ": "ende",
@@ -83,7 +83,7 @@
   ],
   "slot": "2026-12-15T17:00",
   "youtube": {
-    "titel": "Eier so teuer? Pfannkuchen ganz ohne Ei für 39 Cent 🥞 #kochen #sparen",
+    "titel": "Eier so teuer? Pfannkuchen ganz ohne Ei für 44 Cent 🥞 #kochen #sparen",
     "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #pfannkuchenohneei",
     "tags": [
       "pfannkuchen ohne ei",

@@ -1,0 +1,8 @@
+auftraege/gymfakten/2026-51_01_krafttraining_boom.json
+auftraege/gymfakten/2026-51_06_genz_kraftsport.json
+auftraege/gymfakten/2026-51_07_abnehmspritze_muskeln.json
+auftraege/gymfakten/2026-51_08_leichte_gewichte.json
+auftraege/gymfakten/2026-51_09_schritte_7000.json
+auftraege/gymfakten/2026-51_10_kreatin_erklaert.json
+auftraege/gymfakten/2026-51_12_wochenrechnung_kraft.json
+auftraege/gymfakten/2026-51_14_neujahrsvorsatz_55.json

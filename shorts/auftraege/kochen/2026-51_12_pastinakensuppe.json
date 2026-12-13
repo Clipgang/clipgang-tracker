@@ -10,8 +10,8 @@
       "typ": "hook",
       "bild": "parsnip soup",
       "titel": "Pastinakensuppe",
-      "sticker": "71 Cent pro Portion",
-      "sprechen": "Dieses Wintergemüse kennen viele gar nicht. Dabei wird daraus die cremigste Suppe für einundsiebzig Cent."
+      "sticker": "82 Cent pro Portion",
+      "sprechen": "Dieses Wintergemüse kennen viele gar nicht. Dabei wird daraus die cremigste Suppe für zweiundachtzig Cent."
     },
     {
       "typ": "zutaten",
@@ -20,7 +20,7 @@
       "liste": [
         {
           "name": "750 g Pastinaken",
-          "preis": 1.79
+          "preis": 2.24
         },
         {
           "name": "2 Kartoffeln",
@@ -69,10 +69,10 @@
     {
       "typ": "summe",
       "bild": "parsnip soup",
-      "gesamt": 2.84,
-      "pro_portion": 0.71,
+      "gesamt": 3.29,
+      "pro_portion": 0.82,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026; Saison: Dezember (BZfE-Saisonkalender)",
-      "sprechen": "Alles zusammen kostet zwei Euro vierundachtzig. Das sind einundsiebzig Cent pro Portion."
+      "sprechen": "Alles zusammen kostet drei Euro neunundzwanzig. Das sind zweiundachtzig Cent pro Portion."
     },
     {
       "typ": "ende",
@@ -83,7 +83,7 @@
   ],
   "slot": "2026-12-19T17:00",
   "youtube": {
-    "titel": "Kennst du dieses Wintergemüse? Suppe für 71 Cent 🥣 #kochen #saison",
+    "titel": "Kennst du dieses Wintergemüse? Suppe für 82 Cent 🥣 #kochen #saison",
     "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #pastinaken",
     "tags": [
       "pastinaken",

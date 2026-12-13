@@ -1,7 +1,7 @@
 {
   "kanal": "gehaltscheck",
   "format": "vergleich",
-  "quelle": "Quelle: finanz.de Branchenmindestlöhne 2027 (04.12.2026), × 173,3 h",
+  "quelle": "Quelle: 7. PflegeArbbV § 2, TV Mindestlohn Dachdecker § 2, MiLoV 5; × 173,33 h",
   "szenen": [
     {
       "typ": "hook",
@@ -14,7 +14,7 @@
       "dauer": 3.8,
       "label": "PFLEGEFACHKRAFT AB 07/2027",
       "frage": "21,58 € pro Stunde = im Monat:",
-      "wert": 3740,
+      "wert": 3741,
       "unter": "brutto, Vollzeit"
     },
     {
@@ -29,13 +29,13 @@
           "farbe": "#64748b"
         },
         {
-          "name": "Dachdecker (17,10 €)",
+          "name": "Dachdecker-Geselle (17,10 €)",
           "wert": 2964,
           "farbe": "#3b82f6"
         },
         {
           "name": "Pflegefachkraft (21,58 €)",
-          "wert": 3740,
+          "wert": 3741,
           "farbe": "#22c55e"
         }
       ],
@@ -44,7 +44,7 @@
     {
       "typ": "text",
       "dauer": 3.6,
-      "text": "+1.209 €",
+      "text": "+1.210 €",
       "groesse": 170,
       "unter": "Pflegefachkraft vs. allgemeiner Mindestlohn",
       "hervor": "jeden Monat"
@@ -59,7 +59,7 @@
   "slot": "2026-12-17T11:30",
   "youtube": {
     "titel": "Pflege vs. Dachdecker: Wer hat mehr Mindestlohn? 🏗️ #gehalt #pflege",
-    "beschreibung": "Branchenmindestlöhne 2027: Pflegefachkraft 21,58 €/h (ab 07/2027), Dachdecker 17,10 €/h, allgemeiner Mindestlohn 14,60 €/h. Monat = × 173,3 Stunden. Quelle: finanz.de „Tariferhöhung“, Stand 04.12.2026.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn #geld",
+    "beschreibung": "Branchenmindestlöhne 2027: Pflegefachkraft (Altenpflege) 21,58 €/h ab 01.07.2027 (7. Pflegearbeitsbedingungenverordnung, § 2), Dachdecker-Geselle 17,10 €/h ab 01.01.2027 (Mindestlohn-Tarifvertrag Dachdeckerhandwerk, allgemeinverbindlich), allgemeiner Mindestlohn 14,60 €/h (Fünfte Mindestlohnanpassungsverordnung). Monat = × 173,33 Stunden (40 h × 52 ÷ 12).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn #geld",
     "tags": [
       "mindestlohn",
       "pflege gehalt",

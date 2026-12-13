@@ -3,24 +3,24 @@
   "format": "erklaert",
   "frage": "Kreatin: Was kann es wirklich?",
   "punkte": [
-    "Am besten erforschtes Supplement für mehr Kraft im Training",
+    "Eines der am besten erforschten Supplements für mehr Kraft",
     "Mehr Leistung bei kurzen, harten Sätzen = mehr Muskelaufbau",
     "Haarausfall oder Nierenschäden bei Gesunden: nicht belegt"
   ],
   "studie": {
     "quelle": "Antonio et al., 2021 (JISSN)",
-    "aussage": "Kreatin ist bei Gesunden sicher, viele Mythen sind nicht belegt."
+    "aussage": "In empfohlener Dosis gut verträglich, viele Mythen nicht belegt."
   },
   "ende": "Nimmst du Kreatin?",
   "stimme": true,
   "sprechen": {
     "hook": "Kreatin ist das beliebteste Supplement im Gym. Aber was kann es wirklich?",
     "punkte": [
-      "Kreatin ist das am besten erforschte Nahrungsergänzungsmittel für mehr Kraft im Training.",
+      "Kreatin gehört zu den am besten erforschten Nahrungsergänzungsmitteln für mehr Kraft im Training.",
       "Es hilft bei kurzen, harten Sätzen. Mehr Leistung im Training bedeutet mit der Zeit mehr Muskeln.",
       "Dass es bei Gesunden Haarausfall oder Nierenschäden macht, ist nicht belegt."
     ],
-    "studie": "Das fasst eine Übersichtsarbeit von Antonio und Kollegen aus dem Jahr zweitausendeinundzwanzig zusammen: Kreatin ist für gesunde Menschen sicher, und viele Mythen dazu sind nicht belegt.",
+    "studie": "Das fasst eine Übersichtsarbeit von Antonio und Kollegen aus dem Jahr zweitausendeinundzwanzig zusammen: In der empfohlenen Dosis ist Kreatin für gesunde Menschen gut verträglich, und viele Mythen dazu sind nicht belegt.",
     "ende": "Nimmst du Kreatin? Schreib es in die Kommentare."
   },
   "slot": "2026-12-18T19:30",

@@ -1,0 +1,1042 @@
+{
+ "woche": "2026-51",
+ "erstellt": "2026-12-13 Agent 4 (Qualität)",
+ "hinweis": "Nur Videos in 'videos' werden hochgeladen. Entfernen per 'raus <kanal> <nr>'.",
+ "videos": [
+  {
+   "kanal": "gymfakten",
+   "nr": "01",
+   "auftrag": "auftraege/gymfakten/2026-51_01_krafttraining_boom.json",
+   "slot": "2026-12-14T07:30",
+   "titel": "Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness",
+   "beschreibung": "Quelle: Strava, Year in Sport Trend Report 2026 (Pressemitteilung 01.12.2026): Krafttraining +50 %, über 500 Mio. Kraft-Workouts, drittbeliebteste Aktivität, Montag beliebtester Krafttag (Runna-Daten, ca. 20 % der Krafteinheiten). Datenzeitraum 01.09.2025–31.08.2026, Vergleich mit den 12 Monaten davor.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #krafttraining",
+   "tags": [
+    "krafttraining",
+    "gym",
+    "fitness trend",
+    "strava",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "01",
+   "auftrag": "auftraege/kochen/2026-51_01_gruenkohl_pfanne.json",
+   "slot": "2026-12-14T11:00",
+   "titel": "Grünkohl-Pfanne für rund 1,10 € pro Portion 🥬 #kochen #günstig",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #grünkohl",
+   "tags": [
+    "grünkohl",
+    "günstig kochen",
+    "winterrezept",
+    "rezept",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "01",
+   "auftrag": "auftraege/gehaltscheck/2026-51_01_mindestlohn_netto.json",
+   "slot": "2026-12-14T11:30",
+   "titel": "Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn",
+   "beschreibung": "Mindestlohn ab 01.01.2027: 14,60 € pro Stunde. Vollzeit ca. 2.530,67 € brutto, netto ca. 1.787 € (StKl 1), 1.980 € (StKl 3), 1.504 € (StKl 5). Quelle: gehalts-tipp.de (Ratgeber Mindestlohn-Erhöhung), Mindestlohnkommission.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn2027 #geld",
+   "tags": [
+    "mindestlohn 2027",
+    "gehalt",
+    "netto",
+    "brutto netto",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "01",
+   "auftrag": "auftraege/quizgang/2026-51_01_google_2026.json",
+   "slot": "2026-12-14T12:30",
+   "titel": "Was hat Deutschland 2026 am meisten gegoogelt? 🔎 #quiz #2026",
+   "beschreibung": "Was hat Deutschland 2026 gegoogelt? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Netzwelt, 09.12.2026: Google-Jahresrückblick 2026 (Plätze laut analyse.md); StatCounter Global Stats, Suchmaschinen-Marktanteil Deutschland (rund 90 %); EHF: Handball-EM 2026 in Dänemark, Schweden, Norwegen\n\n#quiz #quiz #allgemeinwissen #lernen",
+   "tags": [
+    "quiz",
+    "google jahresrückblick",
+    "2026",
+    "jahresrückblick",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "02",
+   "auftrag": "auftraege/kochen/2026-51_02_gans_vs_schweinebraten.json",
+   "slot": "2026-12-14T17:00",
+   "titel": "Gans oder Schweinebraten: Was ist günstiger? 🦆 #weihnachten #kochen",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Angebot Gans: Lidl Chef Select Junge Hafermastgans 4,2 kg für 37,99 € (laut kaufda.de/inside-digital.de; Gültigkeit je nach Quelle ab 14.12. bzw. 21.–24.12.2026, nur solange Vorrat). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #weihnachtsessen",
+   "tags": [
+    "weihnachtsessen",
+    "gans",
+    "schweinebraten",
+    "preisvergleich",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "02",
+   "auftrag": "auftraege/gehaltscheck/2026-51_02_mindestlohn_seit_2015.json",
+   "slot": "2026-12-14T17:30",
+   "titel": "Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn",
+   "beschreibung": "Gesetzlicher Mindestlohn: 8,50 € (2015), 12,00 € (Oktober 2022), 14,60 € (ab 2027). Monatswert bei 40 h/Woche (173,3 h). Quelle: Mindestlohnkommission, Mindestlohngesetz, Fünfte Mindestlohnanpassungsverordnung.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn #geld",
+   "tags": [
+    "mindestlohn",
+    "gehalt",
+    "lohnentwicklung",
+    "geld",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "02",
+   "auftrag": "auftraege/quizgang/2026-51_02_darts_wm.json",
+   "slot": "2026-12-14T18:30",
+   "titel": "Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz",
+   "beschreibung": "Darts-WM läuft: Triffst du alle fünf? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: PDC-Regeln (Scheibe, 180, Bull 50/25, 9-Darter); dartstermine.de: WM 11.12.–03.01. im Alexandra Palace\n\n#quiz #darts #allgemeinwissen #lernen",
+   "tags": [
+    "darts",
+    "darts wm",
+    "quiz",
+    "ally pally",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "02",
+   "auftrag": "auftraege/jura/2026-51_02_weihnachtsfeier_pflicht.json",
+   "slot": "2026-12-14T19:00",
+   "titel": "Weihnachtsfeier: Muss ich da wirklich hin? 🎄 #arbeitsrecht #recht",
+   "beschreibung": "§ 106 GewO (Weisungsrecht, nur für die Arbeitsleistung); § 8 SGB VII (Unfallversicherung bei betrieblichen Gemeinschaftsveranstaltungen, BSG-Rechtsprechung).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsfeier #duhastrecht",
+   "tags": [
+    "arbeitsrecht",
+    "weihnachtsfeier",
+    "recht",
+    "job",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "02",
+   "auftrag": "auftraege/gymfakten/2026-51_02_weihnachtspause_gains.json",
+   "slot": "2026-12-14T19:30",
+   "titel": "2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau",
+   "beschreibung": "Quelle: Ogasawara R. et al. (2013), European Journal of Applied Physiology: periodisches Training (3 Wochen Pause im Wechsel) vs. durchgehendes Training über 24 Wochen, ähnliche Zuwächse.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #muskelaufbau",
+   "tags": [
+    "gym",
+    "trainingspause",
+    "muskelaufbau",
+    "weihnachten",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "03",
+   "auftrag": "auftraege/gymfakten/2026-51_03_hyrox_erklaert.json",
+   "slot": "2026-12-15T07:30",
+   "titel": "HYROX erklärt: Der Trend, der sich verdoppelt hat 🔥 #hyrox #fitness",
+   "beschreibung": "HYROX: 8 × 1 km Lauf + 8 Workout-Stationen (SkiErg, Sled Push, Sled Pull, Burpee Broad Jumps, Rudern, Farmers Carry, Sandbag Lunges, Wall Balls), gegründet 2017 in Hamburg (hyrox.com). Wachstum: Strava Year in Sport 2026.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #hyrox",
+   "tags": [
+    "hyrox",
+    "fitness",
+    "trendsport",
+    "gym",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "03",
+   "auftrag": "auftraege/kochen/2026-51_03_aglio_olio_10min.json",
+   "slot": "2026-12-15T11:00",
+   "titel": "Spaghetti Aglio e Olio in 10 Minuten für 61 Cent 🍝 #kochen #schnell",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #aglioeolio",
+   "tags": [
+    "aglio e olio",
+    "schnelle rezepte",
+    "pasta",
+    "günstig kochen",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "03",
+   "auftrag": "auftraege/gehaltscheck/2026-51_03_minijob_stunden.json",
+   "slot": "2026-12-15T11:30",
+   "titel": "Minijob 2027: So viele Stunden darfst du arbeiten ⏱️ #minijob #gehalt",
+   "beschreibung": "Minijob-Grenze steigt mit dem Mindestlohn: 556 € (2025), 603 € (2026), 633 € (2027). 633 € ÷ 14,60 € = 43,4 Stunden im Monat. Quelle: § 8 Abs. 1a SGB IV, Minijob-Zentrale, Verbraucherzentrale „Neue Gesetze 2027“.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #minijob #geld",
+   "tags": [
+    "minijob",
+    "minijob 2027",
+    "gehalt",
+    "nebenjob",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "03",
+   "auftrag": "auftraege/quizgang/2026-51_03_jugendwort_2026.json",
+   "slot": "2026-12-15T12:30",
+   "titel": "Jugendwort 2026: Weißt du, was Ragebait heißt? 😤 #jugendwort #quiz",
+   "beschreibung": "Ragebait ist Jugendwort 2026 – verstehst du die Jugend? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Langenscheidt/Jugendwort 2026 = Ragebait (u. a. infranken.de, volksstimme.de, Dezember 2026); Crashout unter den Favoriten (Stuttgarter Zeitung); Jugendwörter: 2008 Gammelfleischparty, 2021 cringe, 2023 goofy (Langenscheidt)\n\n#quiz #jugendwort2026 #allgemeinwissen #lernen",
+   "tags": [
+    "jugendwort 2026",
+    "ragebait",
+    "jugendsprache",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "03",
+   "auftrag": "auftraege/jura/2026-51_03_neu_ab_januar.json",
+   "slot": "2026-12-15T13:00",
+   "titel": "Ab 1. Januar: Diese 3 Regeln betreffen dich 📅 #recht #2027",
+   "beschreibung": "Fünfte Mindestlohnanpassungsverordnung (14,60 € ab 01.01.2027); § 8 Abs. 1a SGB IV (Minijob-Grenze dynamisch: 633 €, Deutsche Rentenversicherung 09.12.2026); Deutschlandticket 66,80 € ab 01.01.2027 laut Preisindex der Verkehrsministerkonferenz (Bayerisches Verkehrsministerium, Pressemitteilung 2026).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #mindestlohn #duhastrecht",
+   "tags": [
+    "neue gesetze 2027",
+    "mindestlohn",
+    "minijob",
+    "deutschlandticket",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "04",
+   "auftrag": "auftraege/kochen/2026-51_04_pfannkuchen_ohne_ei.json",
+   "slot": "2026-12-15T17:00",
+   "titel": "Eier so teuer? Pfannkuchen ganz ohne Ei für 44 Cent 🥞 #kochen #sparen",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #pfannkuchenohneei",
+   "tags": [
+    "pfannkuchen ohne ei",
+    "eier teuer",
+    "günstig kochen",
+    "rezept",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "04",
+   "auftrag": "auftraege/gehaltscheck/2026-51_04_azubi_mindestlohn.json",
+   "slot": "2026-12-15T17:30",
+   "titel": "Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt",
+   "beschreibung": "Mindestausbildungsvergütung für Ausbildungen mit Beginn 2027: 764 € im 1. Jahr, +18 % im 2., +35 % im 3. Jahr (§ 17 BBiG). Quelle: BIBB-Pressemitteilung „Mindestausbildungsvergütung steigt 2027 auf 764 Euro“.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #azubigehalt #geld",
+   "tags": [
+    "azubi gehalt",
+    "ausbildung",
+    "mindestausbildungsvergütung",
+    "gehalt",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "04",
+   "auftrag": "auftraege/quizgang/2026-51_04_weihnachtsfilme.json",
+   "slot": "2026-12-15T18:30",
+   "titel": "Weihnachtsfilme: Schaffst du alle 5 ohne Hilfe? 🎄 #weihnachten #quiz",
+   "beschreibung": "Aschenbrödel ist zurück: Kennst du die Weihnachtsklassiker? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: KinoCheck 01.12.2026: Drei Haselnüsse für Aschenbrödel ab 16.12. bei Prime; Filmdaten: Aschenbrödel 1973 (Drehort Schloss Moritzburg), Kevin allein zu Haus 1990, Tatsächlich Liebe 2003; Rudolph 1939 für Montgomery Ward, Chicago; Grinch von Dr. Seuss\n\n#quiz #weihnachtsfilme #allgemeinwissen #lernen",
+   "tags": [
+    "weihnachtsfilme",
+    "aschenbrödel",
+    "quiz",
+    "weihnachten",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "04",
+   "auftrag": "auftraege/jura/2026-51_04_schnee_sturz.json",
+   "slot": "2026-12-15T19:00",
+   "titel": "Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter",
+   "beschreibung": "§ 823 Abs. 1 BGB (Verkehrssicherungspflicht); Räum- und Streuzeiten nach Ortssatzung (häufig werktags 7–20 Uhr).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #winterdienst #duhastrecht",
+   "tags": [
+    "recht",
+    "winterdienst",
+    "schnee",
+    "haftung",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "04",
+   "auftrag": "auftraege/gymfakten/2026-51_04_gaensebraten_rechnung.json",
+   "slot": "2026-12-15T19:30",
+   "titel": "Gänsebraten: So lange müsstest du dafür joggen 🍗 #fitness #weihnachten",
+   "beschreibung": "Rechnung: Gans, Fleisch mit Haut, gebraten 305 kcal/100 g (USDA FoodData Central) → 250 g ≈ 763 kcal. Joggen 8 km/h = 8,3 MET (Ainsworth et al. 2011, Compendium of Physical Activities) → 75 kg ≈ 622 kcal/h → ca. 74 Minuten, gerundet rund 75. Kein Diät-Tipp: Ein Festessen ist kein Problem.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #kalorien",
+   "tags": [
+    "kalorien",
+    "weihnachten",
+    "joggen",
+    "fitness",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "05",
+   "auftrag": "auftraege/gymfakten/2026-51_05_bauchfett_crunches.json",
+   "slot": "2026-12-16T07:30",
+   "titel": "Crunches gegen Bauchfett: Mythos oder Fakt? 🔥 #gym #fitness",
+   "beschreibung": "Quelle: Vispute S. S. et al. (2011), Journal of Strength and Conditioning Research: 6 Wochen Bauchmuskeltraining ohne Reduktion des Bauchfetts.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #bauchfett",
+   "tags": [
+    "bauchfett",
+    "crunches",
+    "gym mythen",
+    "fitness",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "05",
+   "auftrag": "auftraege/kochen/2026-51_05_chili_mealprep.json",
+   "slot": "2026-12-16T11:00",
+   "titel": "5 Mittagessen für 5,19 €: Chili Meal Prep 🌶️ #mealprep #günstig",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #mealprep",
+   "tags": [
+    "meal prep",
+    "chili sin carne",
+    "günstig kochen",
+    "vorkochen",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "05",
+   "auftrag": "auftraege/gehaltscheck/2026-51_05_tarifrunde_ranking.json",
+   "slot": "2026-12-16T11:30",
+   "titel": "Tarifrunde 2027: Diese Branche bekommt am meisten 📊 #gehalt #tarif",
+   "beschreibung": "Tariferhöhungen 2027: Zeitarbeit +3,5 % (ab 04/2027, DGB/GVP), Bahn GDL +2,5 % (ab 08/2027, DB/GDL 27.02.2026), Chemie +2,1 % (ab 01/2027, IG BCE/BAVC 26.03.2026), Metall & Elektro +2,0 % ab 05/2027 plus Einmalzahlung 150–450 € (DGB 26.11.2026), öffentlicher Dienst der Länder (TV-L) +2,0 % ab 03/2027, Einzelhandel +2,0 % ab 05/2027 (z. B. NRW, DGB).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #tarifrunde2027 #geld",
+   "tags": [
+    "tarifrunde 2027",
+    "gehaltserhöhung",
+    "gehalt",
+    "tarif",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "05",
+   "auftrag": "auftraege/quizgang/2026-51_05_wuesten_dune.json",
+   "slot": "2026-12-16T12:30",
+   "titel": "Die größte Wüste der Welt ist NICHT die Sahara 🏜️ #wüste #quiz",
+   "beschreibung": "Dune 3 startet: Wie viel weißt du über echte Wüsten? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Filmstarts: Dune: Part Three Kinostart 17.12.2026; Sahara ca. 9 Mio. km² (USA 9,8 Mio. km²), Atacama, Antarktis als Kältewüste, Trockengebiete ca. ein Drittel der Landfläche: Britannica/UNCCD; Drehorte Wadi Rum (Dune, Der Marsianer): Jordan Tourism Board\n\n#quiz #wüste #allgemeinwissen #lernen",
+   "tags": [
+    "wüste",
+    "dune",
+    "erdkunde",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "05",
+   "auftrag": "auftraege/jura/2026-51_05_essen_am_steuer.json",
+   "slot": "2026-12-16T13:00",
+   "titel": "Burger beim Autofahren: Erlaubt oder Bußgeld? 🍔 #recht #auto",
+   "beschreibung": "§ 1 Abs. 1 StVO (ständige Vorsicht), § 23 Abs. 1a StVO (Verbot gilt nur für elektronische Geräte); bussgeldkatalog.org „Essen beim Autofahren“. Google-Jahresrückblick 2026: Darf-Frage Platz 4 (Netzwelt, 09.12.2026).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #stvo #duhastrecht",
+   "tags": [
+    "recht",
+    "stvo",
+    "autofahren",
+    "istdaslegal",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "06",
+   "auftrag": "auftraege/kochen/2026-51_06_plaetzchen_5_zutaten.json",
+   "slot": "2026-12-16T17:00",
+   "titel": "Butterplätzchen mit nur 5 Zutaten für 1,47 € 🍪 #plätzchen #advent",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #plätzchen",
+   "tags": [
+    "plätzchen",
+    "weihnachtsbäckerei",
+    "backen",
+    "advent",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "06",
+   "auftrag": "auftraege/gehaltscheck/2026-51_06_weihnachten_zuschlag.json",
+   "slot": "2026-12-16T17:30",
+   "titel": "An Weihnachten arbeiten: So viel Zuschlag ist steuerfrei 🎄 #gehalt",
+   "beschreibung": "§ 3b EStG: Zuschläge steuerfrei bis 50 % (Sonntag), 125 % (Feiertag, Silvester ab 14 Uhr), 150 % (24.12. ab 14 Uhr, 25./26.12., 1.5.). Beispiel 16 €/h × 150 % × 8 h = 192 €. Einen gesetzlichen Anspruch auf Zuschläge gibt es nicht, er kommt aus Vertrag oder Tarif.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #weihnachtenarbeiten #geld",
+   "tags": [
+    "weihnachten arbeiten",
+    "zuschläge",
+    "steuerfrei",
+    "gehalt",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "06",
+   "auftrag": "auftraege/quizgang/2026-51_06_beast_games_rechnen.json",
+   "slot": "2026-12-16T18:30",
+   "titel": "5 Millionen Euro: Wie lange müsstest du dafür arbeiten? 💰 #quiz #geld",
+   "beschreibung": "5 Millionen Preisgeld: Wie gut kannst du schätzen? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: KinoCheck 01.12.2026: Beast Games Staffel 3 ab 16.12. bei Prime; Staffel 1: 1.000 Kandidaten, angekündigt 5 Mio. $, im Finale auf 10 Mio. $ verdoppelt (TV Insider); 1-€-Münze 2,33 mm dick (EZB); 5 Mio. × 2,33 mm = 11,65 km; Mount Everest 8.849 m; 100-€-Schein ca. 1 g (10.000 Scheine ≈ 10,2 kg, dasFinanzen.de); Mindestlohn ab 01.01.2027: 14,60 € (Mindestlohnkommission); 5.000.000 / 14,60 = 342.466 h; / 2.080 h pro Jahr = 164,6 Jahre\n\n#quiz #beastgames #allgemeinwissen #lernen",
+   "tags": [
+    "beast games",
+    "schätzfragen",
+    "quiz",
+    "geld",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "06",
+   "auftrag": "auftraege/jura/2026-51_06_gutschein_verfall.json",
+   "slot": "2026-12-16T19:00",
+   "titel": "Gutschein nach 1 Jahr abgelaufen? Meistens nicht! 🎁 #recht #gutschein",
+   "beschreibung": "§§ 195, 199 BGB (3 Jahre ab Jahresende); zu kurze Befristungen in AGB oft unwirksam (§ 307 BGB, u. a. OLG München, Az. 29 U 3193/07).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #gutschein #duhastrecht",
+   "tags": [
+    "recht",
+    "gutschein",
+    "weihnachten",
+    "verbraucherrecht",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "06",
+   "auftrag": "auftraege/gymfakten/2026-51_06_genz_kraftsport.json",
+   "slot": "2026-12-16T19:30",
+   "titel": "Gen Z im Gym: Doppelt so viele heben jetzt Gewichte 💪 #gym #genz",
+   "beschreibung": "Quellen: Strava, Year in Sport 2026 (01.12.2026): Gen-Z-Kraftsportler mehr als verdoppelt, Hauptmotiv: im Alter fit bleiben. NASM-Umfrage (GlobeNewswire, 10.12.2026): 2027 „Jahr der Muskeln“ (Herausgeber ist Zertifizierungsanbieter).\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #genz",
+   "tags": [
+    "gen z",
+    "krafttraining",
+    "gym",
+    "fitness trend",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "07",
+   "auftrag": "auftraege/gymfakten/2026-51_07_abnehmspritze_muskeln.json",
+   "slot": "2026-12-17T07:30",
+   "titel": "Abnehmspritze: Das passiert mit deinen Muskeln 💉 #fitness #gesundheit",
+   "beschreibung": "Quelle: Wilding J. P. H. et al. (2021), New England Journal of Medicine, STEP 1 (Semaglutid), DXA-Teilstudie (140 Personen): fettfreie Masse machte knapp 40 % des Gewichtsverlusts aus. NASM-Umfrage 10.12.2026: 69 % der Profis mit Klienten unter Abnehmmedikamenten legen mehr Gewicht auf Muskelaufbau/-erhalt. Keine medizinische Beratung.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #abnehmspritze",
+   "tags": [
+    "abnehmspritze",
+    "muskelerhalt",
+    "krafttraining",
+    "gesundheit",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "07",
+   "auftrag": "auftraege/kochen/2026-51_07_kartoffelsuppe.json",
+   "slot": "2026-12-17T11:00",
+   "titel": "Omas Kartoffelsuppe mit Würstchen für 98 Cent 🥔 #kochen #winter",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #kartoffelsuppe",
+   "tags": [
+    "kartoffelsuppe",
+    "winterrezept",
+    "günstig kochen",
+    "suppe",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "07",
+   "auftrag": "auftraege/gehaltscheck/2026-51_07_pflege_vs_dachdecker.json",
+   "slot": "2026-12-17T11:30",
+   "titel": "Pflege vs. Dachdecker: Wer hat mehr Mindestlohn? 🏗️ #gehalt #pflege",
+   "beschreibung": "Branchenmindestlöhne 2027: Pflegefachkraft (Altenpflege) 21,58 €/h ab 01.07.2027 (7. Pflegearbeitsbedingungenverordnung, § 2), Dachdecker-Geselle 17,10 €/h ab 01.01.2027 (Mindestlohn-Tarifvertrag Dachdeckerhandwerk, allgemeinverbindlich), allgemeiner Mindestlohn 14,60 €/h (Fünfte Mindestlohnanpassungsverordnung). Monat = × 173,33 Stunden (40 h × 52 ÷ 12).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn #geld",
+   "tags": [
+    "mindestlohn",
+    "pflege gehalt",
+    "dachdecker",
+    "gehalt",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "07",
+   "auftrag": "auftraege/quizgang/2026-51_07_harry_potter.json",
+   "slot": "2026-12-17T12:30",
+   "titel": "Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz",
+   "beschreibung": "Harry-Potter-Serie ab 25.12.: Bist du ein echter Potterhead? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: KinoCheck 01.12.2026: Harry-Potter-Serie Staffel 1 ab 25.12. bei HBO Max; Fakten aus den Büchern von J. K. Rowling (Häuser, Hedwig, Gleis 9¾, Schnatz 150, Patronus Hirsch, James als Animagus)\n\n#quiz #harrypotter #allgemeinwissen #lernen",
+   "tags": [
+    "harry potter",
+    "hogwarts",
+    "quiz",
+    "potterhead",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "07",
+   "auftrag": "auftraege/jura/2026-51_07_paket_nachbar.json",
+   "slot": "2026-12-17T13:00",
+   "titel": "Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket",
+   "beschreibung": "§ 690 BGB (unentgeltliche Verwahrung: Haftung nur für eigenübliche Sorgfalt), § 277 BGB (grobe Fahrlässigkeit bleibt).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #paket #duhastrecht",
+   "tags": [
+    "recht",
+    "paket",
+    "nachbarn",
+    "haftung",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "08",
+   "auftrag": "auftraege/kochen/2026-51_08_rotkohl_selbst_vs_glas.json",
+   "slot": "2026-12-17T17:00",
+   "titel": "Rotkohl selbst oder aus dem Glas: Was ist billiger? 🥬 #kochen #sparen",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #rotkohl",
+   "tags": [
+    "rotkohl",
+    "weihnachtsessen",
+    "preisvergleich",
+    "selbst gemacht",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "08",
+   "auftrag": "auftraege/gehaltscheck/2026-51_08_grundfreibetrag.json",
+   "slot": "2026-12-17T17:30",
+   "titel": "Bis zu diesem Gehalt zahlst du 0 € Steuern 🤯 #steuern #gehalt",
+   "beschreibung": "Grundfreibetrag: 12.096 € (2025), 12.348 € (2026, § 32a EStG). Für 2027 sind 12.564 € geplant = 1.047 € im Monat (Gesetzentwurf Einkommensteuerreformgesetz 2027, BT-Drs. 21/8235, Kabinett 02.09.2026; Stand 13.12.2026 noch nicht von Bundestag und Bundesrat beschlossen). Gemeint ist das zu versteuernde Einkommen. Quelle: Bundesregierung, Deutscher Bundestag (hib 757/2026).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #grundfreibetrag #geld",
+   "tags": [
+    "grundfreibetrag",
+    "steuern",
+    "gehalt",
+    "steuerfrei",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "08",
+   "auftrag": "auftraege/quizgang/2026-51_08_warum_fragen.json",
+   "slot": "2026-12-17T18:30",
+   "titel": "Warum ist der Himmel blau? Kannst du's erklären? 🤔 #wissen #quiz",
+   "beschreibung": "Warum-Fragen boomen bei Google: Kannst du diese 5 erklären? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: OutdoorMonster 09.12.2026: Warum-Fragen bei Google 2026 (u. a. Sonnenfinsternis); Rayleigh-Streuung; Gänsehaut (Piloerektion); Augenschäden durch Sonnenblick (Deutsche Ophthalmologische Gesellschaft); Meerwasser ca. 3,5 % Salz (NOAA); Stellreflex der Katze\n\n#quiz #warumfragen #allgemeinwissen #lernen",
+   "tags": [
+    "warum fragen",
+    "wissen",
+    "allgemeinwissen",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "08",
+   "auftrag": "auftraege/jura/2026-51_08_eu_regeln_2027.json",
+   "slot": "2026-12-17T19:00",
+   "titel": "Bargeld-Limit und Wechsel-Akku: Das kommt 2027 💶 #recht #eu",
+   "beschreibung": "Batterieverordnung (EU) 2023/1542, Art. 11 (ab 18.02.2027, mit Ausnahmen; Smartphones/Tablets fallen unter die Ökodesign-Regeln, borncity 09.12.2026); Geldwäsche-Verordnung (EU) 2024/1624, Art. 80 (Barzahlungsgrenze 10.000 € für Güterhändler und Dienstleister ab 10.07.2027, nicht privat, DIHK).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #bargeld #duhastrecht",
+   "tags": [
+    "neue gesetze 2027",
+    "bargeld",
+    "akku",
+    "eu",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "08",
+   "auftrag": "auftraege/gymfakten/2026-51_08_leichte_gewichte.json",
+   "slot": "2026-12-17T19:30",
+   "titel": "Bauen leichte Gewichte auch Muskeln auf? 🏋️ Mythos oder Fakt #gym",
+   "beschreibung": "Quelle: Schoenfeld B. J., Grgic J., Ogborn D., Krieger J. W. (2017), Journal of Strength and Conditioning Research: Meta-Analyse, Sätze bis zum Muskelversagen: ähnliche Hypertrophie bei niedrigen und hohen Lasten, Maximalkraft besser mit hohen Lasten.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #muskelaufbau",
+   "tags": [
+    "muskelaufbau",
+    "gewichte",
+    "gym mythen",
+    "training",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "09",
+   "auftrag": "auftraege/gymfakten/2026-51_09_schritte_7000.json",
+   "slot": "2026-12-18T07:30",
+   "titel": "10.000 Schritte? 7.000 reichen schon fast 👟 #fitness #gesundheit",
+   "beschreibung": "Quelle: Ding D. et al. (2025), The Lancet Public Health, Meta-Analyse aus 57 Beobachtungsstudien: 7.000 vs. 2.000 Schritte/Tag ca. 47 % geringeres Sterberisiko. Ursprung „10.000 Schritte“: Marketing für den japanischen Schrittzähler Manpo-kei (1965).\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #schritte",
+   "tags": [
+    "schritte",
+    "gesundheit",
+    "fitness",
+    "abnehmen",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "09",
+   "auftrag": "auftraege/kochen/2026-51_09_kotelett_blech.json",
+   "slot": "2026-12-18T11:00",
+   "titel": "Kotelett vom Blech für 1,81 € pro Portion 🥩 #kochen #angebot",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Angebote: Lidl-Prospekt KW 51, 14.–19.12.2026 (laut prospektwelten.com, 10.12.2026). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #kotelett",
+   "tags": [
+    "kotelett",
+    "ofengericht",
+    "blechgericht",
+    "angebot",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "09",
+   "auftrag": "auftraege/gehaltscheck/2026-51_09_spitzensteuersatz.json",
+   "slot": "2026-12-18T11:30",
+   "titel": "Spitzensteuersatz: Ab wann zahlst du 42 %? 😳 #steuern #gehalt",
+   "beschreibung": "Spitzensteuersatz 42 % ab 70.601 € zu versteuerndem Einkommen (Single) – geplant für 2027 laut Gesetzentwurf Einkommensteuerreformgesetz 2027 (BT-Drs. 21/8235), Stand 13.12.2026 noch nicht beschlossen; 2026 gilt er ab 69.879 € (§ 32a EStG). Vergleich: Mindestlohn 14,60 € × 173,33 h × 12 = 30.368 € brutto; Median Vollzeit 4.217 €/Monat × 12 = 50.604 € brutto (Bundesagentur für Arbeit, Stand 31.12.2025). Der Satz gilt nur für den Teil über der Grenze.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #spitzensteuersatz #geld",
+   "tags": [
+    "spitzensteuersatz",
+    "steuern",
+    "gehalt",
+    "einkommensteuer",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "09",
+   "auftrag": "auftraege/quizgang/2026-51_09_serien_emoji.json",
+   "slot": "2026-12-18T12:30",
+   "titel": "🚲🔦👾 Erkennst du alle Serien an den Emojis? #serien #quiz",
+   "beschreibung": "🚲🔦👾 Welche Serie ist das? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Netzwelt 09.12.2026: Serien-Suchen 2026 (Stranger Things, GZSZ, Babylon Berlin); Starts: GZSZ 1992 (RTL), Stranger Things 2016, Babylon Berlin 2017; Wednesday: Thing = eiskaltes Händchen; Squid Game: Netflix Top-10-Liste\n\n#quiz #serien #allgemeinwissen #lernen",
+   "tags": [
+    "serien",
+    "emoji quiz",
+    "stranger things",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "09",
+   "auftrag": "auftraege/jura/2026-51_09_boeller_vorher.json",
+   "slot": "2026-12-18T13:00",
+   "titel": "Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester",
+   "beschreibung": "§ 22 Abs. 1 und § 23 Abs. 2 der 1. SprengV (Abgabe an den letzten drei Werktagen, Abbrennen nur 31.12./1.1.); Sprengstoffgesetz und 1. SprengV: Ordnungswidrigkeit, Bußgeld bis 50.000 € (Verbraucherzentrale, Polizei-Hinweise).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #silvester #duhastrecht",
+   "tags": [
+    "recht",
+    "silvester",
+    "böller",
+    "istdaslegal",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "10",
+   "auftrag": "auftraege/kochen/2026-51_10_ofenkartoffel_quark.json",
+   "slot": "2026-12-18T17:00",
+   "titel": "Ofenkartoffel mit Quark: 5 Minuten Arbeit, 92 Cent 🥔 #kochen #schnell",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #ofenkartoffel",
+   "tags": [
+    "ofenkartoffel",
+    "kräuterquark",
+    "schnelle rezepte",
+    "vegetarisch",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "10",
+   "auftrag": "auftraege/gehaltscheck/2026-51_10_pendlerpauschale.json",
+   "slot": "2026-12-18T17:30",
+   "titel": "Pendlerpauschale: So viel bringt dein Arbeitsweg 🚗 #steuern #gehalt",
+   "beschreibung": "Entfernungspauschale seit 2026: 0,38 € pro Entfernungskilometer ab dem ersten Kilometer (§ 9 Abs. 1 Satz 3 Nr. 4 EStG). Beispiel: 20 km × 0,38 € × 220 Tage = 1.672 €. Wirkt erst über dem Arbeitnehmer-Pauschbetrag.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #pendlerpauschale #geld",
+   "tags": [
+    "pendlerpauschale",
+    "steuererklärung",
+    "steuern",
+    "gehalt",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "10",
+   "auftrag": "auftraege/quizgang/2026-51_10_winter_wahr_falsch.json",
+   "slot": "2026-12-18T18:30",
+   "titel": "Winter-Mythen: Wahr oder falsch? Frage 5 überrascht ❄️ #winter #quiz",
+   "beschreibung": "Am Montag ist Winteranfang: Wahr oder falsch? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Winteranfang 21.12.2026 (astronomisch); Kälterekord Funtensee −45,9 °C am 24.12.2001 (private Station, inoffiziell), offizieller DWD-Rekord −37,8 °C Wolnzach-Hüll 12.02.1929 (Abendzeitung München); Wärmeverlust Kopf: Vreeman & Carroll, BMJ 2008; Eisbär-Haut/Fell: Polar Bears International; Schneefarbe: NOAA/National Snow and Ice Data Center\n\n#quiz #winter #allgemeinwissen #lernen",
+   "tags": [
+    "winter",
+    "wahr oder falsch",
+    "wissen",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "10",
+   "auftrag": "auftraege/jura/2026-51_10_krank_im_urlaub.json",
+   "slot": "2026-12-18T19:00",
+   "titel": "Im Urlaub krank: Bekommst du die Tage zurück? 🤒 #arbeitsrecht #recht",
+   "beschreibung": "§ 9 Bundesurlaubsgesetz (durch ärztliches Zeugnis nachgewiesene Krankheitstage werden nicht angerechnet); § 5 EFZG (Anzeigepflicht).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #urlaub #duhastrecht",
+   "tags": [
+    "arbeitsrecht",
+    "urlaub",
+    "krank",
+    "recht",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "10",
+   "auftrag": "auftraege/gymfakten/2026-51_10_kreatin_erklaert.json",
+   "slot": "2026-12-18T19:30",
+   "titel": "Kreatin: Was es wirklich kann und was nicht 💊 #gym #supplements",
+   "beschreibung": "Quellen: Antonio J. et al. (2021), Journal of the International Society of Sports Nutrition, „Common questions and misconceptions about creatine supplementation“; Kreider R. B. et al. (2017), ISSN Position Stand. Keine medizinische Beratung.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #kreatin",
+   "tags": [
+    "kreatin",
+    "supplements",
+    "muskelaufbau",
+    "gym",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "11",
+   "auftrag": "auftraege/gymfakten/2026-51_11_protein_30g.json",
+   "slot": "2026-12-19T07:30",
+   "titel": "Mehr als 30 g Protein pro Mahlzeit sinnlos? 🥩 Mythos oder Fakt #gym",
+   "beschreibung": "Quelle: Trommelen J. et al. (2023), Cell Reports Medicine: 100 g vs. 25 g Protein nach dem Training, größere und länger anhaltende anabole Reaktion.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #protein",
+   "tags": [
+    "protein",
+    "eiweiß",
+    "muskelaufbau",
+    "gym mythen",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "11",
+   "auftrag": "auftraege/kochen/2026-51_11_linsen_bolognese.json",
+   "slot": "2026-12-19T11:00",
+   "titel": "Linsen-Bolognese: 5 Portionen für 3,60 € 🍝 #mealprep #günstig",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #linsenbolognese",
+   "tags": [
+    "linsen bolognese",
+    "meal prep",
+    "vegetarisch",
+    "günstig kochen",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "11",
+   "auftrag": "auftraege/gehaltscheck/2026-51_11_arbeitgeberkosten.json",
+   "slot": "2026-12-19T11:30",
+   "titel": "Brutto, Netto, Chef-Kosten: Wo bleibt dein Geld? 🧾 #gehalt #netto",
+   "beschreibung": "Mindestlohn 2027 Vollzeit: 2.531 € brutto, ca. 1.787 € netto (StKl 1, kinderlos, gehalts-tipp.de). Arbeitgeberanteile zur Sozialversicherung ca. 21 % (Rente 9,3 %, Kranken 7,3 % + halber durchschnittlicher Zusatzbeitrag 1,45 %, Pflege 1,8 %, Arbeitslosen 1,3 %; durchschnittlicher Zusatzbeitrag 2027: 2,9 %, Bundesgesundheitsministerium) = ca. 3.066 €. Umlagen und Berufsgenossenschaft kommen noch dazu.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #bruttonetto #geld",
+   "tags": [
+    "brutto netto",
+    "lohnnebenkosten",
+    "gehalt",
+    "arbeitgeber",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "11",
+   "auftrag": "auftraege/quizgang/2026-51_11_gta6_florida.json",
+   "slot": "2026-12-19T12:30",
+   "titel": "Die Hauptstadt von Florida ist NICHT Miami 🌴 #gta6 #quiz",
+   "beschreibung": "GTA 6 oder echtes Florida? Nur Profis kennen Frage 5. Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Netzwelt 09.12.2026: GTA 6 unter den Top-5-Suchen 2026; US Census Bureau: Florida 01.07.2025 ca. 23,5 Mio. Einwohner; Statistische Ämter des Bundes und der Länder (statistikportal.de), Stand 2025: NRW 18,0 Mio., Bayern 13,2 Mio.; Florida Fish and Wildlife Conservation Commission: ca. 1,3 Mio. Alligatoren; WLRN 06.01.2026: Florida einer der blitzreichsten US-Staaten (2025 knapp hinter Oklahoma)\n\n#quiz #gta6 #allgemeinwissen #lernen",
+   "tags": [
+    "gta 6",
+    "florida",
+    "vice city",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "11",
+   "auftrag": "auftraege/jura/2026-51_11_lichterkette_balkon.json",
+   "slot": "2026-12-19T13:00",
+   "titel": "Vermieter verbietet die Lichterkette: Darf er das? ✨ #mietrecht #recht",
+   "beschreibung": "§ 535 BGB (vertragsgemäßer Gebrauch der Mietsache); Rücksichtnahme nach Hausordnung; Deutscher Mieterbund „Weihnachtsdekoration in der Mietwohnung“ (Lichterketten auf dem Balkon grundsätzlich erlaubt, Bohren in die Fassade nur mit Zustimmung).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsdeko #duhastrecht",
+   "tags": [
+    "mietrecht",
+    "weihnachtsdeko",
+    "balkon",
+    "recht",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "12",
+   "auftrag": "auftraege/kochen/2026-51_12_pastinakensuppe.json",
+   "slot": "2026-12-19T17:00",
+   "titel": "Kennst du dieses Wintergemüse? Suppe für 82 Cent 🥣 #kochen #saison",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #pastinaken",
+   "tags": [
+    "pastinaken",
+    "saisonal kochen",
+    "suppe",
+    "günstig kochen",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "12",
+   "auftrag": "auftraege/gehaltscheck/2026-51_12_rente_bbg.json",
+   "slot": "2026-12-19T17:30",
+   "titel": "Ab diesem Gehalt steigt dein Rentenbeitrag nicht mehr 🤔 #rente #gehalt",
+   "beschreibung": "Beitragsbemessungsgrenzen 2027: Renten- und Arbeitslosenversicherung 8.850 €/Monat, Kranken- und Pflegeversicherung 6.375 €/Monat (Sozialversicherungs-Rechengrößenverordnung 2027, BMAS; Bundesrat-Zustimmung 20.11.2026). Arbeitnehmeranteil Rente 9,3 % (Beitragssatz 18,6 %) × 8.850 € = 823 €.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #beitragsbemessungsgrenze #geld",
+   "tags": [
+    "beitragsbemessungsgrenze",
+    "rente",
+    "sozialabgaben",
+    "gehalt",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "12",
+   "auftrag": "auftraege/quizgang/2026-51_12_wm_2026_rueckblick.json",
+   "slot": "2026-12-19T18:30",
+   "titel": "WM 2026: Weißt du noch, wer im Finale traf? ⚽ #wm2026 #quiz",
+   "beschreibung": "Spanien ist Weltmeister: Was weißt du noch von der WM? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: FIFA (inside.fifa.com): Spanien gewinnt die WM 2026 in New York/New Jersey; zdfheute: Ferran Torres schießt Spanien nach Verlängerung gegen Argentinien zum Titel; Turnierformat 48 Teams, drei Gastgeber (FIFA); Spanien Weltmeister 2010 in Südafrika\n\n#quiz #wm2026 #allgemeinwissen #lernen",
+   "tags": [
+    "wm 2026",
+    "spanien weltmeister",
+    "fußball",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "12",
+   "auftrag": "auftraege/jura/2026-51_12_ausbildung_pflege_2027.json",
+   "slot": "2026-12-19T19:00",
+   "titel": "Azubis und Pflege: So viel mehr gibt's 2027 per Gesetz 💶 #recht #2027",
+   "beschreibung": "BIBB-Pressemitteilung vom 07.10.2026 und BBiMindVergFBek 2027: Mindestausbildungsvergütung 764 € für Ausbildungen mit Beginn 2027 (§ 17 BBiG, Aufschläge 18/35/40 %; Tarifverträge können abweichen); 7. Pflegearbeitsbedingungenverordnung, § 2: Pflegefachkräfte 21,58 € ab 01.07.2027 (gilt für Pflegebetriebe).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #azubigehalt #duhastrecht",
+   "tags": [
+    "ausbildung",
+    "azubi gehalt",
+    "pflege",
+    "neue gesetze 2027",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "12",
+   "auftrag": "auftraege/gymfakten/2026-51_12_wochenrechnung_kraft.json",
+   "slot": "2026-12-19T19:30",
+   "titel": "Krafttraining kostet dich unter 1 % deiner Woche ⏱️ #gym #neujahr",
+   "beschreibung": "Rechnung: 7 × 24 × 60 = 10.080 Minuten; 90 / 10.080 = 0,9 %. Empfehlung: WHO Guidelines on Physical Activity and Sedentary Behaviour (2020), Kräftigung an mindestens 2 Tagen pro Woche.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #krafttraining",
+   "tags": [
+    "krafttraining",
+    "neujahrsvorsatz",
+    "gym",
+    "motivation",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "13",
+   "auftrag": "auftraege/gymfakten/2026-51_13_verletzungen_vorbeugen.json",
+   "slot": "2026-12-20T07:30",
+   "titel": "Dehnen schützt kaum vor Verletzungen – das hier schon 🦵 #fitness #gym",
+   "beschreibung": "Quelle: Lauersen J. B., Bertelsen D. M., Andersen L. B. (2014), British Journal of Sports Medicine: Meta-Analyse, Krafttraining senkte Sportverletzungen auf weniger als 1/3, Dehnen ohne signifikanten Effekt.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #dehnen",
+   "tags": [
+    "dehnen",
+    "verletzungen",
+    "krafttraining",
+    "fitness",
+    "fitwise"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "13",
+   "auftrag": "auftraege/kochen/2026-51_13_weihnachtsmenue_10_euro.json",
+   "slot": "2026-12-20T11:00",
+   "titel": "Weihnachtsmenü für 4 Personen unter 10 € 🎄 #weihnachtsessen #günstig",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #weihnachtsessen",
+   "tags": [
+    "weihnachtsessen",
+    "günstig",
+    "weihnachtsmenü",
+    "rezept",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "13",
+   "auftrag": "auftraege/gehaltscheck/2026-51_13_stundenlohn_rechnen.json",
+   "slot": "2026-12-20T11:30",
+   "titel": "3.000 € brutto: So hoch ist dein Stundenlohn wirklich ⏰ #gehalt #geld",
+   "beschreibung": "Stundenlohn = Monatsbrutto ÷ 173,3 Stunden (40 h × 52 Wochen ÷ 12). 3.000 € ÷ 173,3 = 17,31 €. Vergleich: Mindestlohn 2027 14,60 €; Median Vollzeit 4.217 € brutto (Bundesagentur für Arbeit, Stand 31.12.2025).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #stundenlohn #geld",
+   "tags": [
+    "stundenlohn",
+    "gehalt",
+    "brutto",
+    "rechner",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "13",
+   "auftrag": "auftraege/quizgang/2026-51_13_was_ist_aelter.json",
+   "slot": "2026-12-20T12:30",
+   "titel": "Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz",
+   "beschreibung": "4. Advent: Was ist älter – Adventskranz oder Coca-Cola? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Adventskranz 1839 J. H. Wichern, Rauhes Haus Hamburg; Coca-Cola 1886 (Unternehmensgeschichte); University of Oxford: Lehre seit 1096; Tenochtitlan gegründet 1325; Telefon Bell 1876; elektrische Christbaumbeleuchtung Edward H. Johnson, New York 1882; Haie ca. 450 Mio. Jahre, erste Bäume ca. 385 Mio. Jahre (Live Science: hai-typische Hautzähnchen ca. 450 Mio. Jahre, Archaeopteris ca. 385 Mio. Jahre); Mammuts auf der Wrangelinsel bis ca. 4.000 Jahre vor heute, Cheops-Pyramide ca. 2560 v. Chr.\n\n#quiz #wasistälter #allgemeinwissen #lernen",
+   "tags": [
+    "was ist älter",
+    "geschichte",
+    "advent",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "13",
+   "auftrag": "auftraege/jura/2026-51_13_weihnachtsbaum_wald.json",
+   "slot": "2026-12-20T13:00",
+   "titel": "Weihnachtsbaum im Wald absägen: Ist das legal? 🌲 #recht #weihnachten",
+   "beschreibung": "§ 242 StGB (Diebstahl); Bußgelder nach Landes- und Naturschutzrecht (bussgeldkatalog.org „Weihnachtsbaum selber schlagen“); Hinweis: Angebote zum Selberschlagen bei Forstämtern und Weihnachtsbaumhöfen.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsbaum #duhastrecht",
+   "tags": [
+    "recht",
+    "weihnachtsbaum",
+    "weihnachten",
+    "istdaslegal",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "kochen",
+   "nr": "14",
+   "auftrag": "auftraege/kochen/2026-51_14_rosenkohl_pasta.json",
+   "slot": "2026-12-20T17:00",
+   "titel": "Rosenkohl, den sogar Kinder essen: 15-Minuten-Pasta 🥦 #kochen #schnell",
+   "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #rosenkohl",
+   "tags": [
+    "rosenkohl",
+    "pasta",
+    "schnelle rezepte",
+    "familienessen",
+    "kochen für lau"
+   ]
+  },
+  {
+   "kanal": "gehaltscheck",
+   "nr": "14",
+   "auftrag": "auftraege/gehaltscheck/2026-51_14_zwei_prozent_euro.json",
+   "slot": "2026-12-20T17:30",
+   "titel": "2 % Gehaltserhöhung: So wenig ist das in Euro 🙃 #gehalt #tarif",
+   "beschreibung": "Rechenbeispiele zum Tarifplus 2027 (Metall & Elektro, TV-L, Einzelhandel +2,0 %, Zeitarbeit +3,5 %; Quellen: DGB-Tarifmeldungen, ver.di). Median Vollzeit 4.217 € brutto (Bundesagentur für Arbeit, Stand 31.12.2025): +2 % = 84 €/Monat = 1.012 €/Jahr.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #gehaltserhöhung #geld",
+   "tags": [
+    "gehaltserhöhung",
+    "tarif",
+    "gehalt",
+    "prozent",
+    "lohn logik"
+   ]
+  },
+  {
+   "kanal": "quizgang",
+   "nr": "14",
+   "auftrag": "auftraege/quizgang/2026-51_14_wale_timmy.json",
+   "slot": "2026-12-20T18:30",
+   "titel": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen 🐋 #wale #quiz",
+   "beschreibung": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen. Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: IFAW/zdfheute/Spektrum (März/April 2026): gestrandeter Buckelwal in der Ostsee bei Wismar/Poel, Spitzname Timmy (Tagesspiegel); Blauwal über 30 m, Buckelwal bis ca. 16 m, Narwal-Stoßzahn, Pottwal-Tauchgänge über 1 h und über 1.000 m: NOAA Fisheries / WWF\n\n#quiz #wale #allgemeinwissen #lernen",
+   "tags": [
+    "wale",
+    "buckelwal",
+    "tiere",
+    "quiz",
+    "professor clever"
+   ]
+  },
+  {
+   "kanal": "jura",
+   "nr": "14",
+   "auftrag": "auftraege/jura/2026-51_14_weihnachtsgeld_anspruch.json",
+   "slot": "2026-12-20T19:00",
+   "titel": "Weihnachtsgeld: Hast du wirklich Anspruch? 💰 #arbeitsrecht #recht",
+   "beschreibung": "Kein gesetzlicher Anspruch; Anspruch aus Arbeitsvertrag, Tarifvertrag, Betriebsvereinbarung oder betrieblicher Übung (BAG-Rechtsprechung, dreimalige vorbehaltlose Zahlung).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsgeld #duhastrecht",
+   "tags": [
+    "arbeitsrecht",
+    "weihnachtsgeld",
+    "gehalt",
+    "recht",
+    "jura"
+   ]
+  },
+  {
+   "kanal": "gymfakten",
+   "nr": "14",
+   "auftrag": "auftraege/gymfakten/2026-51_14_neujahrsvorsatz_55.json",
+   "slot": "2026-12-20T19:30",
+   "titel": "Neujahrsvorsätze: 55 % schaffen es – so klappt's 🎯 #neujahr #gym",
+   "beschreibung": "Quelle: Oscarsson M. et al. (2020), PLOS ONE: 1.066 Teilnehmende, 55 % der Antwortenden sahen sich nach einem Jahr als erfolgreich (Selbsteinschätzung); annäherungsorientierte Ziele 58,9 % vs. vermeidungsorientierte 47,1 %.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #neujahrsvorsätze",
+   "tags": [
+    "neujahrsvorsätze",
+    "motivation",
+    "gym",
+    "fitness",
+    "fitwise"
+   ]
+  }
+ ]
+}

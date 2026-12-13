@@ -10,7 +10,7 @@
       "typ": "hook",
       "bild": "lentil bolognese spaghetti",
       "titel": "Linsen-Bolognese",
-      "sticker": "73 Cent pro Portion",
+      "sticker": "72 Cent pro Portion",
       "sprechen": "Bolognese ohne Hackfleisch, aber genauso sättigend. Fünf Portionen für unter vier Euro."
     },
     {
@@ -24,11 +24,11 @@
         },
         {
           "name": "250 g Berglinsen",
-          "preis": 0.99
+          "preis": 0.73
         },
         {
           "name": "2 Dosen gehackte Tomaten",
-          "preis": 0.98
+          "preis": 1.18
         },
         {
           "name": "2 Möhren, 1 Zwiebel",
@@ -65,10 +65,10 @@
     {
       "typ": "summe",
       "bild": "lentil bolognese spaghetti",
-      "gesamt": 3.66,
-      "pro_portion": 0.73,
+      "gesamt": 3.6,
+      "pro_portion": 0.72,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
-      "sprechen": "Alles zusammen kostet drei Euro sechsundsechzig. Das sind dreiundsiebzig Cent pro Portion."
+      "sprechen": "Alles zusammen kostet drei Euro sechzig. Das sind zweiundsiebzig Cent pro Portion."
     },
     {
       "typ": "ende",
@@ -79,7 +79,7 @@
   ],
   "slot": "2026-12-19T11:00",
   "youtube": {
-    "titel": "Linsen-Bolognese: 5 Portionen für 3,66 € 🍝 #mealprep #günstig",
+    "titel": "Linsen-Bolognese: 5 Portionen für 3,60 € 🍝 #mealprep #günstig",
     "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #linsenbolognese",
     "tags": [
       "linsen bolognese",

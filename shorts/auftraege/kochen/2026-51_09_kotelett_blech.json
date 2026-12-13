@@ -10,7 +10,7 @@
       "typ": "hook",
       "bild": "pork chops sheet pan",
       "titel": "Kotelett vom Blech",
-      "sticker": "1,80 € pro Portion",
+      "sticker": "1,81 € pro Portion",
       "sprechen": "Koteletts sind diese Woche im Angebot. Ich mach daraus ein Blechgericht, bei dem der Ofen die ganze Arbeit macht."
     },
     {
@@ -66,9 +66,9 @@
       "typ": "summe",
       "bild": "pork chops sheet pan",
       "gesamt": 7.22,
-      "pro_portion": 1.8,
+      "pro_portion": 1.81,
       "hinweis": "Koteletts 5,49 €/kg Lidl-Angebot KW 51 (ab 17.12.), Rest: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
-      "sprechen": "Alles zusammen kostet sieben Euro zweiundzwanzig. Das sind ein Euro achtzig pro Portion."
+      "sprechen": "Alles zusammen kostet sieben Euro zweiundzwanzig. Das sind ein Euro einundachtzig pro Portion."
     },
     {
       "typ": "ende",
@@ -79,7 +79,7 @@
   ],
   "slot": "2026-12-18T11:00",
   "youtube": {
-    "titel": "Kotelett vom Blech für 1,80 € pro Portion 🥩 #kochen #angebot",
+    "titel": "Kotelett vom Blech für 1,81 € pro Portion 🥩 #kochen #angebot",
     "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Angebote: Lidl-Prospekt KW 51, 14.–19.12.2026 (laut prospektwelten.com, 10.12.2026). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #kotelett",
     "tags": [
       "kotelett",

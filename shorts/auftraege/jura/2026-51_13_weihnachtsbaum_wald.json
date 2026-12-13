@@ -8,18 +8,18 @@
   "norm": "§ 242 StGB",
   "punkte": [
     "Der Baum gehört dem Waldbesitzer. Absägen = Diebstahl.",
-    "Dazu kommt ein Verstoß gegen das Waldgesetz des Landes.",
+    "Dazu kann je nach Bundesland ein Bußgeld kommen.",
     "Legal: beim Förster oder auf dem Hof selbst schlagen."
   ],
   "ende": "Echter Baum oder Plastik?",
   "sprechen": {
-    "hook": "Warum zwanzig Euro für einen Baum zahlen? Darfst du dir deinen Weihnachtsbaum einfach im Wald absägen?",
+    "hook": "Warum Geld für einen Baum ausgeben? Darfst du dir deinen Weihnachtsbaum einfach im Wald absägen?",
     "szene": "Du denkst dir: Der Wald hat doch genug davon.",
     "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
     "urteil": "Die Antwort: Das ist illegal!",
     "punkte": [
       "Jeder Baum im Wald hat einen Besitzer. Wer ihn einfach absägt, begeht Diebstahl.",
-      "Dazu kommt ein Verstoß gegen das Waldgesetz deines Bundeslandes.",
+      "Dazu kann je nach Bundesland noch ein Bußgeld kommen.",
       "Legal geht es so: Viele Förster und Weihnachtsbaumhöfe lassen dich deinen Baum selbst schlagen."
     ],
     "ende": "Echter Baum oder Plastikbaum? Schreib es in die Kommentare."
@@ -28,7 +28,7 @@
   "slot": "2026-12-20T13:00",
   "youtube": {
     "titel": "Weihnachtsbaum im Wald absägen: Ist das legal? 🌲 #recht #weihnachten",
-    "beschreibung": "§ 242 StGB (Diebstahl); Waldgesetze der Länder; Hinweis: Angebote zum Selberschlagen bei Forstämtern und Weihnachtsbaumhöfen.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsbaum #duhastrecht",
+    "beschreibung": "§ 242 StGB (Diebstahl); Bußgelder nach Landes- und Naturschutzrecht (bussgeldkatalog.org „Weihnachtsbaum selber schlagen“); Hinweis: Angebote zum Selberschlagen bei Forstämtern und Weihnachtsbaumhöfen.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsbaum #duhastrecht",
     "tags": [
       "recht",
       "weihnachtsbaum",

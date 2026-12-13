@@ -1,7 +1,7 @@
 {
   "kanal": "gehaltscheck",
   "format": "schaetz_mal",
-  "quelle": "Quelle: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026)",
+  "quelle": "Quelle: § 32a EStG (2025/2026), Entwurf Einkommensteuerreformgesetz 2027 (BT-Drs. 21/8235)",
   "szenen": [
     {
       "typ": "hook",
@@ -12,10 +12,10 @@
     {
       "typ": "zahl",
       "dauer": 3.8,
-      "label": "GRUNDFREIBETRAG 2027",
+      "label": "GRUNDFREIBETRAG 2027 (GEPLANT)",
       "frage": "Schätz mal: So viel bleibt steuerfrei:",
       "wert": 12564,
-      "unter": "pro Jahr (Single)"
+      "unter": "pro Jahr, zu versteuerndes Einkommen (Single)"
     },
     {
       "typ": "balken",
@@ -34,7 +34,7 @@
           "farbe": "#3b82f6"
         },
         {
-          "name": "2027",
+          "name": "2027 (geplant)",
           "wert": 12564,
           "farbe": "#22c55e"
         }
@@ -46,7 +46,7 @@
       "dauer": 3.6,
       "text": "1.047 €",
       "groesse": 170,
-      "unter": "im Monat ohne Einkommensteuer",
+      "unter": "im Monat ohne Einkommensteuer (Plan 2027)",
       "hervor": "Sozialabgaben zahlst du trotzdem"
     },
     {
@@ -59,7 +59,7 @@
   "slot": "2026-12-17T17:30",
   "youtube": {
     "titel": "Bis zu diesem Gehalt zahlst du 0 € Steuern 🤯 #steuern #gehalt",
-    "beschreibung": "Grundfreibetrag: 12.096 € (2025), 12.348 € (2026), 12.564 € (2027) = 1.047 € im Monat. Quelle: Verbraucherzentrale „Neue Gesetze 2027“, Stand 04.12.2026; § 32a EStG.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #grundfreibetrag #geld",
+    "beschreibung": "Grundfreibetrag: 12.096 € (2025), 12.348 € (2026, § 32a EStG). Für 2027 sind 12.564 € geplant = 1.047 € im Monat (Gesetzentwurf Einkommensteuerreformgesetz 2027, BT-Drs. 21/8235, Kabinett 02.09.2026; Stand 13.12.2026 noch nicht von Bundestag und Bundesrat beschlossen). Gemeint ist das zu versteuernde Einkommen. Quelle: Bundesregierung, Deutscher Bundestag (hib 757/2026).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #grundfreibetrag #geld",
     "tags": [
       "grundfreibetrag",
       "steuern",

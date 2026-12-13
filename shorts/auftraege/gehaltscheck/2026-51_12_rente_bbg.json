@@ -1,7 +1,7 @@
 {
   "kanal": "gehaltscheck",
   "format": "rechnung",
-  "quelle": "Quelle: gehaltdeutschland.de, Beitragsbemessungsgrenzen 2027",
+  "quelle": "Quelle: SV-Rechengrößenverordnung 2027 (BMAS, Bundesrat 20.11.2026)",
   "szenen": [
     {
       "typ": "hook",
@@ -59,7 +59,7 @@
   "slot": "2026-12-19T17:30",
   "youtube": {
     "titel": "Ab diesem Gehalt steigt dein Rentenbeitrag nicht mehr 🤔 #rente #gehalt",
-    "beschreibung": "Beitragsbemessungsgrenzen 2027: Rentenversicherung 8.850 €/Monat, Kranken- und Pflegeversicherung 6.375 €/Monat (gehaltdeutschland.de, „Was ändert sich 2027“). Arbeitnehmeranteil Rente 9,3 % × 8.850 € = 823 €.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #beitragsbemessungsgrenze #geld",
+    "beschreibung": "Beitragsbemessungsgrenzen 2027: Renten- und Arbeitslosenversicherung 8.850 €/Monat, Kranken- und Pflegeversicherung 6.375 €/Monat (Sozialversicherungs-Rechengrößenverordnung 2027, BMAS; Bundesrat-Zustimmung 20.11.2026). Arbeitnehmeranteil Rente 9,3 % (Beitragssatz 18,6 %) × 8.850 € = 823 €.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #beitragsbemessungsgrenze #geld",
     "tags": [
       "beitragsbemessungsgrenze",
       "rente",

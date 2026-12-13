@@ -7,7 +7,7 @@
     {
       "datum": "18.02.2027",
       "titel": "Akkus austauschbar",
-      "text": "in neuen Handys und Geräten selbst wechselbar"
+      "text": "in vielen neuen Geräten selbst wechselbar (Handys: Sonderregeln)"
     },
     {
       "datum": "10.07.2027",
@@ -18,18 +18,18 @@
   "urteil": "Neu ab 2027",
   "norm": "EU-VO 2023/1542, EU-VO 2024/1624",
   "punkte": [
-    "Ab 18.02.2027: Gerätebatterien müssen selbst austauschbar sein.",
+    "Ab 18.02.2027: Akkus in vielen neuen Geräten selbst austauschbar.",
     "Ab 10.07.2027: Bar zahlen bei Händlern nur noch bis 10.000 €.",
-    "Für dich: Akku wechseln statt neues Gerät, Auto bar kaufen geht nicht mehr."
+    "Für dich: Akku wechseln statt neues Gerät. Teures Auto beim Händler nicht mehr komplett bar."
   ],
   "ende": "Zahlst du noch gern bar?",
   "sprechen": {
     "hook": "Zweitausendsiebenundzwanzig kommen zwei Regeln aus Brüssel, die du im Alltag merkst.",
     "szene": "Neue Regeln aus der EU.",
     "punkte": [
-      "Ab dem achtzehnten Februar müssen Akkus in vielen neuen Geräten so eingebaut sein, dass du sie selbst austauschen kannst.",
-      "Ab dem zehnten Juli darfst du bei Händlern nur noch bis zehntausend Euro bar bezahlen.",
-      "Heißt für dich: Akku wechseln statt neues Gerät kaufen. Und ein Auto mit einem Koffer voller Bargeld geht nicht mehr."
+      "Ab dem achtzehnten Februar müssen Akkus in vielen neuen Geräten so eingebaut sein, dass du sie selbst austauschen kannst. Für Smartphones gelten allerdings Sonderregeln.",
+      "Ab dem zehnten Juli dürfen Händler und Dienstleister nur noch bis zehntausend Euro in bar annehmen. Privat unter Privatleuten gilt das nicht.",
+      "Heißt für dich: Akku wechseln statt neues Gerät kaufen. Und ein teures Auto beim Händler mit einem Koffer voller Bargeld geht nicht mehr."
     ],
     "ende": "Zahlst du noch gern bar? Schreib es in die Kommentare."
   },
@@ -37,7 +37,7 @@
   "slot": "2026-12-17T19:00",
   "youtube": {
     "titel": "Bargeld-Limit und Wechsel-Akku: Das kommt 2027 💶 #recht #eu",
-    "beschreibung": "Batterieverordnung (EU) 2023/1542, Art. 11 (ab 18.02.2027); Geldwäsche-Verordnung (EU) 2024/1624, Art. 80 (Barzahlungsgrenze 10.000 € ab 10.07.2027); Verbraucherzentrale „Neue Gesetze 2027“, Stand 04.12.2026.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #bargeld #duhastrecht",
+    "beschreibung": "Batterieverordnung (EU) 2023/1542, Art. 11 (ab 18.02.2027, mit Ausnahmen; Smartphones/Tablets fallen unter die Ökodesign-Regeln, borncity 09.12.2026); Geldwäsche-Verordnung (EU) 2024/1624, Art. 80 (Barzahlungsgrenze 10.000 € für Güterhändler und Dienstleister ab 10.07.2027, nicht privat, DIHK).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #bargeld #duhastrecht",
     "tags": [
       "neue gesetze 2027",
       "bargeld",

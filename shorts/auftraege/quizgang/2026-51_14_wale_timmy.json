@@ -32,14 +32,14 @@
       "fakt": "Wale atmen Luft und säugen ihre Jungen mit Milch."
     },
     {
-      "frage": "Welches Tier ist das größte, das je gelebt hat?",
+      "frage": "Wie lang wird ein Buckelwal ungefähr?",
       "visual": {
         "typ": "text",
-        "text": "Größtes Tier?"
+        "text": "Wie lang?"
       },
-      "antwort": "Der Blauwal",
-      "zusatz": "bis über 30 m",
-      "fakt": "Ein Blauwal kann über dreißig Meter lang werden.",
+      "antwort": "Bis 16 Meter",
+      "zusatz": "länger als ein Linienbus",
+      "fakt": "Der Blauwal wird sogar über dreißig Meter lang.",
       "fakt_visual": {
         "typ": "balken",
         "werte": [
@@ -85,7 +85,7 @@
   "ende": "Wie viele hattest du?",
   "youtube": {
     "titel": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen 🐋 #wale #quiz",
-    "beschreibung": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: IFAW/zdfheute/Spektrum (März/April 2026): gestrandeter Buckelwal in der Ostsee bei Wismar/Poel, Spitzname Timmy (Tagesspiegel); Blauwal über 30 m, Buckelwal bis ca. 16 m, Narwal-Stoßzahn, Pottwal-Tauchgänge über 1 h und über 1.000 m: NOAA Fisheries / WWF\n\n#quiz #wale #allgemeinwissen #lernen",
+    "beschreibung": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen. Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: IFAW/zdfheute/Spektrum (März/April 2026): gestrandeter Buckelwal in der Ostsee bei Wismar/Poel, Spitzname Timmy (Tagesspiegel); Blauwal über 30 m, Buckelwal bis ca. 16 m, Narwal-Stoßzahn, Pottwal-Tauchgänge über 1 h und über 1.000 m: NOAA Fisheries / WWF\n\n#quiz #wale #allgemeinwissen #lernen",
     "tags": [
       "wale",
       "buckelwal",
