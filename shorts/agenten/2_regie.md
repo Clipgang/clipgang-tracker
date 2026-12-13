@@ -70,3 +70,13 @@ welche Figuren, welche Bewegung).
   titel (max. 70 Zeichen, Hook + 1 Emoji + 2 Hashtags), beschreibung (inkl. Quellen) und tags.
 - `shorts/woche/<JJJJ-KW>/regie.md`: Wochenplan als Liste pro Kanal und "Für den Bau".
 - Erst `regie.md` und Aufträge committen, dann pushen ("Regie KW <x>"). Der Push startet das Rendern.
+
+## FITWISE: Alleinstellung (Bre, 13.12.2026)
+- Wissenschaft statt Bro-Science: Jede Aussage mit Studie oder offizieller Empfehlung, Kurzquelle im Bild
+  (z. B. "Studie: Schoenfeld 2013") und vollständig in der Beschreibung.
+- Feste Serie "Gym-Mythos Nr. X" mit fortlaufender Nummer und immer demselben Urteil-Stempel MYTHOS (rot) / FAKT (grün).
+- Der leuchtende Low-Poly-Athlet ist das Maskottchen und kommt in jedem Video vor.
+- Ruhige, sachliche Trainerstimme, kein Geschrei, keine Versprechen ("in 7 Tagen zum Sixpack").
+- Community: Am Ende fragen "Welchen Mythos soll ich als Nächstes checken?"; Zuschauer-Vorschläge als eigene
+  Folgen ("Euer Mythos") umsetzen und im Video erwähnen, dass er aus den Kommentaren kommt.
+
