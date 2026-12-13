@@ -56,3 +56,5 @@ oder ein Agent), handelt so:
    NICHT selbst Einspruch einlegen und keine neuen Kanäle als Ersatz anlegen (verstößt gegen YouTube-Regeln),
    sondern Bre sofort mit Grund, betroffenem Video und Empfehlung informieren. Einspruch legt Bre in YouTube Studio ein.
 4. Kaputter Zugang (Anmeldung fehlgeschlagen): Bre sagen, welchen Kanal sie neu verbinden muss.
+5. Hat Bre ein Video selbst gelöscht, im Protokoll `shorts/hochgeladen/<kanal>.json` beim Eintrag
+   `"geloescht": "<Grund, Datum>"` setzen und die Pause aufheben (kein Notfall).

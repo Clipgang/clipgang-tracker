@@ -61,7 +61,7 @@ def main():
             continue
         protokoll = f"shorts/hochgeladen/{kanal}.json"
         hoch = json.load(open(protokoll)) if os.path.exists(protokoll) else {}
-        ids = {v["video"]: (k, v) for k, v in hoch.items() if v.get("video")}
+        ids = {v["video"]: (k, v) for k, v in hoch.items() if v.get("video") and not v.get("geloescht")}
         videos = []
         gefunden = set()
         pausieren = []
