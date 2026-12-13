@@ -86,3 +86,9 @@ Vier Reihen, im Wechsel (pro Woche jede Reihe mindestens zweimal, nie dieselbe R
 Schluss jedes Videos: Frage an die Zuschauer ("Was tut dir am meisten weh? Dazu mache ich die nächste Übung") und
 Vorschläge aus Kommentaren als eigene Folgen umsetzen. Gesundheits-Hinweis in jede Beschreibung
 ("keine medizinische Beratung, bei Beschwerden ärztlich abklären").
+
+## Langes Video pro Woche (jura, gymfakten, gehaltscheck, kochen; nicht quizgang)
+Pro Kanal 1 Auftrag `format: "lang"` (16:9, 6–10 Min.) mit Slot Samstag 17:00, Kapiteln (je Kapitel Titel,
+Sprechtext, Szenen/Bilder), Thumbnail-Text (max. 4 Wörter) und youtube-Block mit Kapitel-Zeitmarken und Quellen.
+Am Samstag dann nur 1 Short für diesen Kanal (Upload-Kontingent). Thema aus den Top-Shorts laut Statistik.
+

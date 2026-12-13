@@ -28,3 +28,10 @@ Seitenansicht. Dazu: großer Countdown-Timer (z. B. 30 s), Wiederholungszähler,
 (grün)" nebeneinander, Tag-Anzeige "Tag X von 30" für die Challenge. Neue Szenentypen in die Auftrags-Doku
 (shorts/agenten/2_regie.md) eintragen, damit die Regie sie nutzen kann.
 
+## Lange Videos (format "lang")
+Baue einen Renderer für 16:9 (1920×1080) je Kanal, der die vorhandenen Bausteine wiederverwendet (Pixel-Szenen
+jura, Low-Poly-Coach gymfakten, Balken/Zahlen gehaltscheck, Bilder/Preise kochen), Kapitel-Einblendungen,
+ruhigere Schnitte, Musik leise, feste Stimme des Kanals. Dazu ein Thumbnail 1280×720 (großer Text, Figur, hoher
+Kontrast). Upload in shorts/hochladen.py: lange Videos ohne #shorts, mit Thumbnail (thumbnails.set) und Kapiteln
+in der Beschreibung. Rendering auf GitHub dauert länger: rechtzeitig (spätestens Donnerstag) rendern.
+

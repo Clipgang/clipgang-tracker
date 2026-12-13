@@ -39,3 +39,7 @@ Außerdem prüfen: Intro "Ich bin Professor Clever, …" ist drin (setzt der Ren
 - Für die nächsten 48 Stunden muss jeder Slot ein gerendertes Video haben (`shorts/gerendert/<kanal>.json`).
 - Ist ein YouTube-Zugang abgelaufen (Fehler invalid_grant), Bre sagen, welchen Kanal sie neu verbinden muss.
 
+## Lange Videos
+Prüfen: echter Mehrwert (nicht nur zusammengeschnittene Shorts), Fakten und Quellen, Kapitel-Zeitmarken stimmen,
+Thumbnail lesbar auf dem Handy, Lautheit und Stimme gleichmäßig über die ganze Länge.
+

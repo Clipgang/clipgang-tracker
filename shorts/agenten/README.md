@@ -58,3 +58,17 @@ oder ein Agent), handelt so:
 4. Kaputter Zugang (Anmeldung fehlgeschlagen): Bre sagen, welchen Kanal sie neu verbinden muss.
 5. Hat Bre ein Video selbst gelöscht, im Protokoll `shorts/hochgeladen/<kanal>.json` beim Eintrag
    `"geloescht": "<Grund, Datum>"` setzen und die Pause aufheben (kein Notfall).
+
+## Lange Videos (Bre, 13.12.2026)
+Für alle Kanäle außer Professor Clever: **1 langes Video pro Woche** (16:9, 6 bis 10 Minuten), sobald der Kanal
+verbunden ist (jura, gymfakten, später gehaltscheck, kochen). Zweck: Wiedergabezeit (4.000 Stunden für das
+Partnerprogramm), höhere Werbeeinnahmen und Bindung der Abonnenten.
+- Thema: aus den besten Shorts der Vorwochen (laut `shorts/statistik/`), vertieft und zusammengefasst, z. B.
+  "10 Dinge, die du nicht wusstest, die illegal sind", "Die komplette 10-Minuten-Routine fürs Büro",
+  "Was verdient man wirklich als …", "Ganze Woche kochen für 20 Euro". Echter Mehrwert, keine aneinandergeklebten
+  Shorts (YouTube monetarisiert wiederholte Massenware nicht).
+- Gleicher Look, gleiche feste Stimme wie die Shorts des Kanals, mit Kapiteln (Zeitmarken in der Beschreibung),
+  Quellen in der Beschreibung, eigenem Vorschaubild (Thumbnail).
+- Slot: Samstag 17:00. An diesem Tag hat der Kanal nur 1 Short (sonst wird das Upload-Kontingent des
+  Google-Projekts überschritten: höchstens 6 Uploads pro Tag und Projekt, lange Videos zählen mit).
+- Die Shorts der Woche verweisen am Ende auf das lange Video ("Die ganze Folge auf dem Kanal").

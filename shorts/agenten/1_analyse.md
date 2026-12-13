@@ -45,6 +45,10 @@ Pro Kanal jede Woche: Abos aktuell, Zuwachs pro Woche, Hochrechnung bis 10.000. 
 für die Regie ab, die Abos bringen (z. B. Serien mit Wiedererkennung, Fragen an die Zuschauer für Kommentare,
 Abo-Aufforderung mit Grund im Abspann, Themen der Top-Videos ausbauen, Flop-Formate streichen).
 
+## Lange Videos
+Pro Kanal Themenvorschlag für das lange Video der Woche (aus den Top-Shorts) und, sobald Daten da sind,
+Wiedergabezeit und Abo-Zuwachs der langen Videos im Vergleich zu den Shorts.
+
 ## Zuschauer-Zahlen (Pflicht, seit 13.12.2026)
 Täglich aktualisiert: `shorts/statistik/uebersicht.md` und `shorts/statistik/<kanal>.json` (Verlauf mit Aufrufen,
 Likes, Kommentaren je Video und Abos je Kanal). Werte damit in Code aus:
