@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const W = 1080, H = 1920;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+
+const scene = new THREE.Scene();
+// Himmel als Farbverlauf
+const sky = document.createElement('canvas'); sky.width = 2; sky.height = 512;
+const g = sky.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+gr.addColorStop(0, '#2b2160'); gr.addColorStop(.45, '#8d4a8c'); gr.addColorStop(.75, '#f08a62'); gr.addColorStop(1, '#ffc88a');
+g.fillStyle = gr; g.fillRect(0, 0, 2, 512);
+const skyTex = new THREE.CanvasTexture(sky); skyTex.colorSpace = THREE.SRGBColorSpace;
+scene.background = skyTex;
+scene.fog = new THREE.Fog(0xb06a8a, 18, 45);
+
+const cam = new THREE.PerspectiveCamera(40, W / H, .1, 120);
+cam.position.set(1.4, 7.2, 21); cam.lookAt(0.9, 5.6, 0);
+
+scene.add(new THREE.HemisphereLight(0xffd9b0, 0x4a3a6a, 1.1));
+const sun = new THREE.DirectionalLight(0xffb27a, 2.6);
+sun.position.set(-8, 10, 6); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10 });
+sun.shadow.radius = 6; scene.add(sun);
+const rim = new THREE.DirectionalLight(0x9fb8ff, 1.2); rim.position.set(6, 4, -6); scene.add(rim);
+
+const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: .75, ...o });
+const box = (w, h, d, mat, x, y, z, rad = .08) => {
+  const m = new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 3, rad), mat);
+  m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; scene.add(m); return m;
+};
+const sph = (rad, mat, x, y, z) => {
+  const m = new THREE.Mesh(new THREE.SphereGeometry(rad, 48, 32), mat);
+  m.position.set(x, y, z); m.castShadow = true; scene.add(m); return m;
+};
+
+// Boden + Gebäude
+box(40, .2, 40, M(0x3b2f52), 0, -.1, 0, .02);
+box(5.5, 9, 4, M(0xc98d7a), -1.6, 4.5, -1.2, .15);          // Haus links
+box(4, 11, 4, M(0x7f8fc0), 5.2, 5.5, -2.2, .15);            // Haus rechts
+for (let i = 0; i < 8; i++) box(2 + Math.random() * 2, 6 + Math.random() * 10, 2, M(0x5a3f7a), -12 + i * 3.6, 5, -12, .1); // Skyline
+
+// Balkon links
+box(5.8, .25, 2.2, M(0xe8e0d8), -1.6, 3, 1.4);
+for (let i = 0; i < 12; i++) box(.08, 1.1, .08, M(0x2a2a36, { metalness: .6, roughness: .4 }), -4.3 + i * .48, 3.65, 2.45, .02);
+box(5.8, .1, .1, M(0x2a2a36, { metalness: .6, roughness: .4 }), -1.6, 4.2, 2.45, .03);
+// Balkontür mit warmem Licht
+box(1.4, 2.2, .05, M(0xffd39a, { emissive: 0xffb060, emissiveIntensity: .9 }), -2.6, 4.25, .81, .02);
+
+// Figur-Baukasten: runder Kopf, Kapsel-Körper (Spielzeug-Look)
+function figur(x, y, z, shirt, haar, ry = 0, wuetend = false) {
+  const grp = new THREE.Group(); grp.position.set(x, y, z); grp.rotation.y = ry; scene.add(grp);
+  const add = (m, px, py, pz) => { m.position.set(px, py, pz); m.castShadow = true; grp.add(m); return m; };
+  const haut = M(0xf3c39c, { roughness: .6 });
+  add(new THREE.Mesh(new THREE.CapsuleGeometry(.36, .55, 8, 24), M(shirt)), 0, .65, 0);
+  add(new THREE.Mesh(new THREE.SphereGeometry(.42, 48, 32), haut), 0, 1.5, 0);
+  const h = add(new THREE.Mesh(new THREE.SphereGeometry(.44, 48, 32, 0, Math.PI * 2, 0, Math.PI / 2.3), M(haar)), 0, 1.55, -.02);
+  const eye = M(0x1a1420, { roughness: .2 });
+  add(new THREE.Mesh(new THREE.SphereGeometry(.055, 16, 12), eye), -.14, 1.55, .38);
+  add(new THREE.Mesh(new THREE.SphereGeometry(.055, 16, 12), eye), .14, 1.55, .38);
+  if (wuetend) {
+    const b1 = add(new THREE.Mesh(new THREE.BoxGeometry(.18, .04, .04), eye), -.14, 1.66, .39); b1.rotation.z = -.5;
+    const b2 = add(new THREE.Mesh(new THREE.BoxGeometry(.18, .04, .04), eye), .14, 1.66, .39); b2.rotation.z = .5;
+    add(new THREE.Mesh(new THREE.SphereGeometry(.09, 16, 12), M(0x7a1f2a)), 0, 1.36, .38).scale.set(1.3, .8, .5);
+  } else {
+    const mund = add(new THREE.Mesh(new THREE.TorusGeometry(.1, .025, 8, 24, Math.PI), M(0x7a1f2a)), 0, 1.4, .39);
+    mund.rotation.z = Math.PI;
+  }
+  return grp;
+}
+// Griller mit Schürze
+const gr1 = figur(-1.9, 3.15, 1.3, 0xf2f2f6, 0x3a241c, .5);
+const sch = new THREE.Mesh(new THREE.CapsuleGeometry(.3, .45, 8, 24), M(0xd04545)); sch.scale.set(1, 1, .5); sch.position.set(0, .62, .2); gr1.add(sch);
+const arm = new THREE.Mesh(new THREE.CapsuleGeometry(.09, .55, 6, 12), M(0xf3c39c)); arm.rotation.z = -1.2; arm.position.set(.55, .85, .15); gr1.add(arm);
+
+// Grill mit Glut
+box(1.1, .35, .7, M(0x26262c, { metalness: .7, roughness: .35 }), -.6, 4.15, 1.4, .1);
+box(1, .05, .6, M(0xff6a20, { emissive: 0xff5a10, emissiveIntensity: 2.2 }), -.6, 4.34, 1.4, .02);
+for (const dx of [-.3, 0, .3]) {
+  const w = new THREE.Mesh(new THREE.CapsuleGeometry(.05, .4, 6, 12), M(0x9a4a2a, { roughness: .5 }));
+  w.rotation.z = Math.PI / 2; w.position.set(-.6 + dx * .9, 4.4, 1.4 + dx * .2); scene.add(w);
+}
+for (const lx of [-1, -.2]) box(.06, 1.1, .06, M(0x26262c), lx, 3.65, 1.4, .02);
+const glut = new THREE.PointLight(0xff7a30, 6, 6, 1.6); glut.position.set(-.6, 4.8, 1.6); glut.castShadow = true; scene.add(glut);
+
+// Rauchwolke zum Nachbarn (lockere Puffs)
+const rauchM = M(0xe2d8ea, { transparent: true, opacity: .55, roughness: 1 });
+let seed = 3; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+for (let i = 0; i < 34; i++) {
+  const t = rnd();
+  const s = sph(.12 + t * .45 * rnd() + .1, rauchM, -.2 + t * 4.1 + (rnd() - .5) * .6, 5.0 + t * 1.3 + (rnd() - .5) * .6, 1.3 - t * .9 + (rnd() - .5) * .4);
+  s.castShadow = false;
+}
+// Nachbar im Fenster rechts
+box(2, 2, .1, M(0xffd28a, { emissive: 0xffb050, emissiveIntensity: .8 }), 4.6, 6.2, -.15, .05);
+box(2.3, .2, .5, M(0xe8e0d8), 4.6, 5.1, .05);
+const nb = figur(4.4, 4.9, .25, 0x4677c0, 0x6e4a2c, -.35, true);
+const faust = new THREE.Mesh(new THREE.SphereGeometry(.17, 24, 16), M(0xf3c39c)); faust.position.set(-.75, 1.3, .35); nb.add(faust);
+const nArm = new THREE.Mesh(new THREE.CapsuleGeometry(.09, .5, 6, 12), M(0x4677c0)); nArm.rotation.z = 1.1; nArm.position.set(-.45, 1.05, .2); nb.add(nArm);
+
+r.render(scene, cam);
+window.FERTIG = true;
+</script></body></html>
