@@ -47,6 +47,19 @@ Kanal-Beispiele:
 - Kochen für LAU: "Rate, was das kostet" → Preis-Summe erst am Ende eingeblendet.
 - Lange Videos: in jedem Kapitel einen Loop für das nächste Kapitel öffnen, die stärkste Auflösung im letzten Drittel.
 
+## DOPAMIN-LOOPS (Bre, 14.12.2026, Pflicht für alle Kanäle, ergänzt die Open Loops)
+Open Loops halten die Spannung über das ganze Video, Dopamin-Loops liefern zwischendurch kleine Belohnungen, damit niemand wegwischt:
+1. **Alle 2–3 Sekunden passiert etwas Neues im Bild** (Schnitt, Zoom/Punch-in, neues Element, Kamerafahrt, Farbwechsel). Kein Standbild länger als 3 s.
+2. **Mini-Belohnung alle 5–8 Sekunden:** eine kleine Auflösung, eine Überraschungszahl, ein Aha-Fakt, ein Treffer ("Richtig!"),
+   bevor die nächste Spannung startet (Frage → kurze Spannung → Auflösung → sofort neue Frage).
+3. **Fortschritt sichtbar machen:** Zähler oder Balken ("Frage 3/5", "Fehler 2 von 3", "Tag 4/30", Ranking-Platz), damit man bis zum Ende will.
+4. **Mitmachen = eigenes Erfolgserlebnis:** Zuschauer raten lassen und kurz Zeit geben (Countdown 2–3 s), dann auflösen; "Wie viele hattest du?".
+5. **Sound-Belohnung:** jedes Reveal bekommt einen kurzen Effekt (Ding, Swoosh, Klick), Spannung davor mit kurzem Riser oder Stille.
+6. **Steigerung:** jede Belohnung etwas größer als die vorige, die größte am Ende (passt zum Closed Loop).
+7. **Reihen und Sammeln:** Folgennummern, Challenges und wiederkehrende Elemente (Professor Clevers Punktestand, FITWISE-Tag-Zähler), die Wiederkehrer belohnen.
+Grenzen: keine falschen Versprechen, keine Fake-Zahlen, keine Reizüberflutung, die den Inhalt unverständlich macht. Der Inhalt muss stimmen und Nutzen haben.
+Im Auftrag optional `"dopamin": {"wechsel_s": 2.5, "belohnungen": ["…", "…"], "fortschritt": "Frage x/5"}`; was der Renderer noch nicht kann, unter "Für den Bau" beschreiben.
+
 ## Auftragsformate (genau so, wie die Renderer sie lesen)
 Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
 - quizgang = Kanal "Professor Clever" (`5stufen`, Vorlage: shorts/auftraege/quizgang/014_deutschland.json):

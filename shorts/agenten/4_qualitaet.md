@@ -16,6 +16,8 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
    kein Template-Gefühl (gleiche Formate nicht am selben Tag), Titel max. 70 Zeichen.
 6. **Loops** (2_regie.md, Open/Closed Loops): Loop in Sek. 0–2 offen, Re-Hook in der Mitte, jedes Versprechen
    wird eingelöst, Ende öffnet einen neuen Loop, Feld `loops` vorhanden. Versprechen ohne Auflösung = korrigieren.
+7. **Dopamin-Loops** (2_regie.md): kein Stillstand über 3 s (Standbilder alle 2 s), Mini-Belohnung alle 5–8 s,
+   Fortschritt sichtbar, Reveal-Sounds. Fehlt etwas, Auftrag anpassen oder unter "Für den Bau" melden.
 
 ## Ausgabe
 - Korrekturen an Aufträgen committen (Push rendert neu).

@@ -35,3 +35,11 @@ ruhigere Schnitte, Musik leise, feste Stimme des Kanals. Dazu ein Thumbnail 1280
 Kontrast). Upload in shorts/hochladen.py: lange Videos ohne #shorts, mit Thumbnail (thumbnails.set) und Kapiteln
 in der Beschreibung. Rendering auf GitHub dauert länger: rechtzeitig (spätestens Donnerstag) rendern.
 
+## Dopamin-Loops in den Renderern (Bre, 14.12.2026)
+Bei allen Kanal-Renderern nach und nach einbauen (siehe 2_regie.md, DOPAMIN-LOOPS):
+- spätestens alle 3 s ein Bildwechsel: sanfter Zoom/Punch-in (z. B. 100 → 108 % in 0,2 s) auf Schlüsselwörter, neue Elemente fliegen ein
+- Fortschrittsanzeige oben (Frage x/5, Tag x/30, Platz x), optisch zum Kanal passend
+- Reveal-Sound (kurzer Ding/Swoosh) auf jede Auflösung, kurzer Riser oder 0,3 s Stille davor; Sounds selbst erzeugt (engine/audio.py), keine fremden Samples
+- Wort-für-Wort-Untertitel mit hervorgehobenem Schlüsselwort, wo Stimme läuft
+Testweise rendern, Standbilder alle 2 s ziehen und prüfen, dass nirgends 3 s Stillstand ist.
+
