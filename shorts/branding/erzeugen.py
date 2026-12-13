@@ -65,8 +65,12 @@ def gym(w, h, profil):
         bg = netz.bild(1.3)
         f, l = lp.athlet(500, 1330, 0.3, lp.CYAN, 1.1)
         img = lp.glow(ImageChops.lighter(bg, f), l)
-        img = img.crop((90, 560, 990, 1460)).resize((800, 800))
+        img = img.crop((0, 640, 1080, 1720)).resize((800, 800))
+        lay = Image.new('RGB', (800, 800)); dl = ImageDraw.Draw(lay)
+        ctext(dl, 400, 590, 'FITWISE', font('black', 104), fill=lp.CYAN)
+        img = lp_glow(img, lay, 800, 800)
         d = ImageDraw.Draw(img, 'RGBA')
+        ctext(d, 400, 590, 'FITWISE', font('black', 104), fill=(235, 252, 255))
         return img
     bg = Image.new('RGB', (w, h))
     tile = netz.bild(1.3)
