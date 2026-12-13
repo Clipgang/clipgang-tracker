@@ -1,7 +1,0 @@
-auftraege/gehaltscheck/2026-51_05_tarifrunde_ranking.json
-auftraege/gehaltscheck/2026-51_07_pflege_vs_dachdecker.json
-auftraege/gehaltscheck/2026-51_08_grundfreibetrag.json
-auftraege/gehaltscheck/2026-51_09_spitzensteuersatz.json
-auftraege/gehaltscheck/2026-51_11_arbeitgeberkosten.json
-auftraege/gehaltscheck/2026-51_12_rente_bbg.json
-auftraege/gehaltscheck/2026-51_14_zwei_prozent_euro.json
