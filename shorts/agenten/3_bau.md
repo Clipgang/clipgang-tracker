@@ -43,3 +43,26 @@ Bei allen Kanal-Renderern nach und nach einbauen (siehe 2_regie.md, DOPAMIN-LOOP
 - Wort-für-Wort-Untertitel mit hervorgehobenem Schlüsselwort, wo Stimme läuft
 Testweise rendern, Standbilder alle 2 s ziehen und prüfen, dass nirgends 3 s Stillstand ist.
 
+
+## Werkzeug-Ausbau (Bre, 14.12.2026): neue kostenlose Tools, Reihenfolge = Priorität
+Alles nur mit freien Lizenzen (MIT/Apache/ISC/GPL-Werkzeuge), läuft in GitHub Actions ohne GPU, keine fremden Medien.
+Jede Stufe erst testweise rendern, Standbilder alle 2 s ansehen, dann in den Kanal-Renderer übernehmen; ein Fehler in
+einer Stufe darf die anderen Kanäle nie blockieren (Fallback auf den bisherigen Renderer).
+1. **librosa Beat-Sync (alle Kanäle):** Beats/Onsets der Hintergrundmusik bestimmen (engine/audio.py erzeugt die Musik
+   selbst, daher kann das Tempo auch direkt aus den Musik-Parametern kommen). Schnitte, Punch-in-Zooms, Einblendungen und
+   Reveal-Sounds auf den nächsten Beat (±80 ms) legen. Neue Hilfsfunktion engine/takt.py, von allen Renderern genutzt.
+2. **pixelfx für Du hast RECHT (jura):** https://github.com/patch-gg/pixelfx (MIT, JS, keine Abhängigkeiten). Effekte per
+   Node headless als Bildfolgen rendern und in die Pixel-Art-Szenen setzen: Hammerschlag/Impact beim Urteil, Münzen bei
+   Bußgeldern, Blitz/Ausrufezeichen beim Twist, Konfetti bei "Legal". Lizenzhinweis in shorts/LIZENZEN.md.
+3. **Manim (Community Edition, MIT) für Lohn LOGIK und Professor Clever:** animierte Balken, Rankings von unten nach oben,
+   hochzählende Zahlen, Kreisdiagramme, die sich aufbauen. Als Clips (transparenter Hintergrund oder Kanal-Hintergrund)
+   in die Renderer einsetzen; Vorlage für gehaltscheck-Szenen [zahl, balken] und für quizgang visual kreis/balken.
+4. **3D-Pipeline für FITWISE (und später Story-Shorts):** Remotion (Lizenz für Einzelpersonen/≤3 Mitarbeiter kostenlos –
+   beim Einbau prüfen und in LIZENZEN.md festhalten) mit @remotion/three, React Three Fiber und @react-three/rapier (Apache)
+   für Physik. Physik pro Frame deterministisch schrittweise rechnen (kein Echtzeit-Takt), Render headless mit
+   Chrome/SwiftShader. Den low-poly FITWISE-Coach als Figur bauen (Kniebeuge, Liegestütz, Dehnen als Bewegungs-Presets).
+   Stilvorlagen und Regie-Leitfäden aus lemo-opuscar (https://github.com/lemomo-ai/lemo-opuscar, MIT) als Referenz lesen
+   und passende Stile als Regie-Option in 2_regie.md eintragen ("stil": "<name>"); Code nur mit Lizenzhinweis übernehmen.
+Blender MCP ist nur für interaktive Arbeit auf Bres Rechner gedacht und gehört nicht in die Automatik; für Blender in der
+Automatik nur `blender -b` (headless). ShotCraft nicht verwenden (kostenpflichtig, Produktfotos).
+Ergebnis je Stufe in shorts/woche/<KW>/bau.md dokumentieren (was eingebaut, Renderzeit pro Video, Vorher/Nachher-Standbild).
