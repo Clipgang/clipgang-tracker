@@ -63,6 +63,10 @@ einer Stufe darf die anderen Kanäle nie blockieren (Fallback auf den bisherigen
    Chrome/SwiftShader. Den low-poly FITWISE-Coach als Figur bauen (Kniebeuge, Liegestütz, Dehnen als Bewegungs-Presets).
    Stilvorlagen und Regie-Leitfäden aus lemo-opuscar (https://github.com/lemomo-ai/lemo-opuscar, MIT) als Referenz lesen
    und passende Stile als Regie-Option in 2_regie.md eintragen ("stil": "<name>"); Code nur mit Lizenzhinweis übernehmen.
-Blender MCP ist nur für interaktive Arbeit auf Bres Rechner gedacht und gehört nicht in die Automatik; für Blender in der
-Automatik nur `blender -b` (headless). ShotCraft nicht verwenden (kostenpflichtig, Produktfotos).
+**Blender (GPL, kostenlos) ist Teil der Pipeline:** Figuren, Requisiten und Kulissen (FITWISE-Coach, Story-Figuren) per
+`blender -b --python` aus Code modellieren, riggen und Animationen (Kniebeuge, Liegestütz …) als glTF/GLB exportieren
+(shorts/assets/3d/), die three.js/Remotion dann pro Video lädt und filmt. Grund: Blender-Rendering (Cycles) ist auf
+GitHub ohne Grafikkarte zu langsam für täglich mehrere Videos, three.js rendert dieselben Modelle in Sekunden pro Szene.
+Für einzelne Highlight-Szenen oder Thumbnails darf Blender auch direkt rendern (Cycles, wenige Samples + Denoiser).
+Blender MCP nur für interaktive Arbeit auf Bres Rechner, nicht in der Automatik. ShotCraft nicht verwenden (kostenpflichtig, Produktfotos).
 Ergebnis je Stufe in shorts/woche/<KW>/bau.md dokumentieren (was eingebaut, Renderzeit pro Video, Vorher/Nachher-Standbild).
