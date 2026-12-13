@@ -76,6 +76,7 @@ def main():
             try:
                 modul = importlib.import_module(f"shorts.kanaele.{auftrag['kanal']}")
                 modul.render(auftrag, os.path.join(ZIEL, name), variante)
+                vorschaubild(os.path.join(ZIEL, name), auftrag)
                 erledigt[key] = name
                 print("fertig:", name, "| Stimme:", variante, flush=True)
             except Exception:
@@ -84,6 +85,14 @@ def main():
                 traceback.print_exc()
             json.dump(erledigt, open(liste, "w"), indent=1, ensure_ascii=False)
         print(f"{kanal}: {len(erledigt)} gerendert insgesamt, {fehler} Fehler in diesem Lauf")
+
+
+def vorschaubild(video, auftrag):
+    """Thumbnail aus dem Video: Standbild beim Hook (Zeitpunkt per auftrag["thumbnail_sekunde"] änderbar)."""
+    import subprocess
+    sek = str(auftrag.get("thumbnail_sekunde", 1.6))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", sek, "-i", video, "-frames:v", "1",
+                    "-q:v", "3", video + ".thumb.jpg"], check=False)
 
 
 if __name__ == "__main__":

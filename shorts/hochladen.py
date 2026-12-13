@@ -145,6 +145,15 @@ def main():
         if os.path.exists(nachweis) and open(nachweis, encoding="utf-8").read().strip():
             yt["beschreibung"] = yt.get("beschreibung", "") + "\n\nBilder:\n" + open(nachweis, encoding="utf-8").read().strip()
         vid = _upload(tok, pfad_video, yt, publish_at, ki)
+        thumb = pfad_video + ".thumb.jpg"
+        if os.path.exists(thumb):   # eigenes Vorschaubild (für Kanalseite und Suche)
+            try:
+                with open(thumb, "rb") as f:
+                    _call("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                          tok, f.read(), {"Content-Type": "image/jpeg"})
+                print(f"{kanal}: Vorschaubild gesetzt")
+            except Exception as e:  # noqa: BLE001
+                print(f"{kanal}: Vorschaubild nicht gesetzt ({e})")
         protokoll[key] = {"video": vid, "slot": slot.isoformat(), "titel": auftrag["youtube"]["titel"],
                           "hochgeladen": jetzt.isoformat()}
         hochgeladen += 1

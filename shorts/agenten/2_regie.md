@@ -92,3 +92,10 @@ Pro Kanal 1 Auftrag `format: "lang"` (16:9, 6–10 Min.) mit Slot Samstag 17:00,
 Sprechtext, Szenen/Bilder), Thumbnail-Text (max. 4 Wörter) und youtube-Block mit Kapitel-Zeitmarken und Quellen.
 Am Samstag dann nur 1 Short für diesen Kanal (Upload-Kontingent). Thema aus den Top-Shorts laut Statistik.
 
+## Titel, Beschreibung, Vorschaubild (jedes Video)
+- Titel: max. 60 Zeichen, Neugier + Nutzen, 1 Emoji, 1–2 Hashtags; Muster abwechseln (nicht immer "X-Quiz: …").
+- Beschreibung: 1. Zeile = Frage oder Hook, dann 1–2 Sätze Inhalt, Aufforderung zum Kommentieren und Abonnieren,
+  Quellen, Hinweis (Recht/Gesundheit), 3–6 Hashtags. Bildnachweise hängt der Upload automatisch an.
+- Vorschaubild: wird automatisch aus dem Video erzeugt (Standbild bei Sekunde 1,6). Mit `"thumbnail_sekunde"`
+  im Auftrag den Moment wählen, in dem Frage/Hook groß im Bild steht.
+
