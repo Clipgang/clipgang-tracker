@@ -55,4 +55,18 @@ Stand der Läufe: siehe Abschnitt „Läufe“ unten.
 
 ## Läufe
 
-(wird unten ergänzt)
+| Lauf | Ergebnis |
+|---|---|
+| 11:07 (Regie-Push), fertig ca. 13:25 | quizgang 14/14 (09/13 noch mit Rückfall), kochen 12/14 (02/08 `KeyError: 'vergleich'`), jura 0/14, gymfakten 4/14, gehaltscheck 14/14 |
+| 12:35 (per Hand, nach Bau), fertig 14:29 | **0 Fehler.** jura 14/14, gymfakten 10/10, kochen 02 + 08, quizgang 09 + 13 (neu), gehaltscheck 05 (neu). Der neue Pull-Schritt hat den frischen Stand geholt (quizgang hat nur die 2 vorgesehenen Videos neu gerendert) |
+
+**Damit sind alle 70 Aufträge der KW 51 gerendert und liegen im Lager.** Stichproben aus den Lager-Branches angesehen
+(Stimme drin): quizgang 09, kochen 02, jura 01, gymfakten 01. Alles ok.
+
+## Offene Punkte
+
+- kochen: Auf GitHub fehlte bei einigen Szenen das Foto (z. B. kochen 02 Hook und Szene „Gans-Tipp“: nur dunkler
+  Hintergrund). Die Bildsuche (`engine/quellen.py`) findet für manche Suchbegriffe nichts. Das gab es schon vor dieser Woche, lokal konnte ich es nicht prüfen (Pexels/Wikimedia gesperrt).
+- Ein Statistik-Workflow für die Shorts-Kanäle fehlt weiterhin (regie.md Punkt 7), nicht Teil dieses Baus.
+- Ein Lauf mit Stimme dauert lange (quizgang ca. 3 h für 14 Videos). Wenn Agent 4 Aufträge ändert: Pfad in
+  `shorts/gerendert/<kanal>.neu.txt` eintragen und „Shorts rendern“ starten.
