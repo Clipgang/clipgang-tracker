@@ -43,3 +43,4 @@
 | 12.12. 08:00 | 12.12. 19:30 | Bonjwa landet in GTA 6 wie ein Macher 😭 #gta6 #shorts | https://youtube.com/shorts/pOfvJ_rM5Lo | private, uploaded |
 | 13.12. 07:57 | 13.12. 12:30 | Ranzratte streichelt in GTA 6 Katzen 🐱 #gta6 #shorts | https://youtube.com/shorts/I-M6Vj9Cxfw | private, uploaded |
 | 13.12. 07:58 | 13.12. 16:30 | Sebo trifft in GTA 6 eine Wahrsager-Oma 😳 #gta6 #shorts | https://youtube.com/shorts/wrh2AU0gHqk | private, uploaded |
+| 13.12. 08:00 | 13.12. 19:30 | ProErsiin dreht in GTA 6 beim Minigolf durch 😭 #gta6 #shorts | https://youtube.com/shorts/6SM7Ij80WzE | private, uploaded |
