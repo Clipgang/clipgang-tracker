@@ -71,6 +71,16 @@ welche Figuren, welche Bewegung).
 - `shorts/woche/<JJJJ-KW>/regie.md`: Wochenplan als Liste pro Kanal und "Für den Bau".
 - Erst `regie.md` und Aufträge committen, dann pushen ("Regie KW <x>"). Der Push startet das Rendern.
 
+## FITWISE: NUTZWERT-PFLICHT (Bre, 13.12.2026, gilt vor allem anderen)
+Jedes FITWISE-Video muss etwas sein, das man selbst anwenden kann. Keine Trend-Zahlen, News oder "Wusstest du"-Fakten
+ohne Handlung (verboten z. B.: "Krafttraining +50 %", "Gen Z im Gym", "HYROX-Trend", Kalorien-Rechenspiele).
+Testfrage vor jedem Auftrag: "Was macht der Zuschauer nach dem Video anders?" Keine klare Antwort = kein Video.
+Themenwelten (abwechseln): Übungen zum Mitmachen und richtige Ausführung, Ernährung zum Umsetzen (Mahlzeiten,
+Portionen, Einkauf), Herz und Kreislauf, Muskeln und Gelenke, Rücken und Haltung, Schlaf, Psyche und Stress
+(Atemübungen, Pausen), Eltern (Übungen zwischendurch, mit Kind, wenig Zeit), Büro und Alltag, Senioren und Einsteiger.
+Jedes Video endet mit einer konkreten Handlung ("Mach das heute Abend 2 Minuten").
+Medizinische Themen (Medikamente, Abnehmspritze, Krankheiten) nicht behandeln.
+
 ## FITWISE: Konzept "Jeden Tag 1 Minute fitter" (Bre, 13.12.2026, ersetzt "Mythos oder Fakt")
 Zielgruppe: normale Leute ohne Zeit und ohne Studio, plus Gym-Anfänger. Abgrenzung zur Szene: kein Influencer, keine
 Körper-Show, kein Geschrei, keine leeren Versprechen. Der leuchtende Low-Poly-Coach macht jede Übung animiert vor.

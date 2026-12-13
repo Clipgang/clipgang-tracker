@@ -4,21 +4,6 @@
  "hinweis": "Nur Videos in 'videos' werden hochgeladen. Entfernen per 'raus <kanal> <nr>'.",
  "videos": [
   {
-   "kanal": "gymfakten",
-   "nr": "01",
-   "auftrag": "auftraege/gymfakten/2026-51_01_krafttraining_boom.json",
-   "slot": "2026-12-14T07:30",
-   "titel": "Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness",
-   "beschreibung": "Quelle: Strava, Year in Sport Trend Report 2026 (Pressemitteilung 01.12.2026): Krafttraining +50 %, über 500 Mio. Kraft-Workouts, drittbeliebteste Aktivität, Montag beliebtester Krafttag (Runna-Daten, ca. 20 % der Krafteinheiten). Datenzeitraum 01.09.2025–31.08.2026, Vergleich mit den 12 Monaten davor.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #krafttraining",
-   "tags": [
-    "krafttraining",
-    "gym",
-    "fitness trend",
-    "strava",
-    "fitwise"
-   ]
-  },
-  {
    "kanal": "kochen",
    "nr": "01",
    "auftrag": "auftraege/kochen/2026-51_01_gruenkohl_pfanne.json",
@@ -135,21 +120,6 @@
     "trainingspause",
     "muskelaufbau",
     "weihnachten",
-    "fitwise"
-   ]
-  },
-  {
-   "kanal": "gymfakten",
-   "nr": "03",
-   "auftrag": "auftraege/gymfakten/2026-51_03_hyrox_erklaert.json",
-   "slot": "2026-12-15T07:30",
-   "titel": "HYROX erklärt: Der Trend, der sich verdoppelt hat 🔥 #hyrox #fitness",
-   "beschreibung": "HYROX: 8 × 1 km Lauf + 8 Workout-Stationen (SkiErg, Sled Push, Sled Pull, Burpee Broad Jumps, Rudern, Farmers Carry, Sandbag Lunges, Wall Balls), gegründet 2017 in Hamburg (hyrox.com). Wachstum: Strava Year in Sport 2026.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #hyrox",
-   "tags": [
-    "hyrox",
-    "fitness",
-    "trendsport",
-    "gym",
     "fitwise"
    ]
   },
@@ -271,21 +241,6 @@
     "schnee",
     "haftung",
     "jura"
-   ]
-  },
-  {
-   "kanal": "gymfakten",
-   "nr": "04",
-   "auftrag": "auftraege/gymfakten/2026-51_04_gaensebraten_rechnung.json",
-   "slot": "2026-12-15T19:30",
-   "titel": "Gänsebraten: So lange müsstest du dafür joggen 🍗 #fitness #weihnachten",
-   "beschreibung": "Rechnung: Gans, Fleisch mit Haut, gebraten 305 kcal/100 g (USDA FoodData Central) → 250 g ≈ 763 kcal. Joggen 8 km/h = 8,3 MET (Ainsworth et al. 2011, Compendium of Physical Activities) → 75 kg ≈ 622 kcal/h → ca. 74 Minuten, gerundet rund 75. Kein Diät-Tipp: Ein Festessen ist kein Problem.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #kalorien",
-   "tags": [
-    "kalorien",
-    "weihnachten",
-    "joggen",
-    "fitness",
-    "fitwise"
    ]
   },
   {
@@ -421,36 +376,6 @@
     "weihnachten",
     "verbraucherrecht",
     "jura"
-   ]
-  },
-  {
-   "kanal": "gymfakten",
-   "nr": "06",
-   "auftrag": "auftraege/gymfakten/2026-51_06_genz_kraftsport.json",
-   "slot": "2026-12-16T19:30",
-   "titel": "Gen Z im Gym: Doppelt so viele heben jetzt Gewichte 💪 #gym #genz",
-   "beschreibung": "Quellen: Strava, Year in Sport 2026 (01.12.2026): Gen-Z-Kraftsportler mehr als verdoppelt, Hauptmotiv: im Alter fit bleiben. NASM-Umfrage (GlobeNewswire, 10.12.2026): 2027 „Jahr der Muskeln“ (Herausgeber ist Zertifizierungsanbieter).\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #genz",
-   "tags": [
-    "gen z",
-    "krafttraining",
-    "gym",
-    "fitness trend",
-    "fitwise"
-   ]
-  },
-  {
-   "kanal": "gymfakten",
-   "nr": "07",
-   "auftrag": "auftraege/gymfakten/2026-51_07_abnehmspritze_muskeln.json",
-   "slot": "2026-12-17T07:30",
-   "titel": "Abnehmspritze: Das passiert mit deinen Muskeln 💉 #fitness #gesundheit",
-   "beschreibung": "Quelle: Wilding J. P. H. et al. (2021), New England Journal of Medicine, STEP 1 (Semaglutid), DXA-Teilstudie (140 Personen): fettfreie Masse machte knapp 40 % des Gewichtsverlusts aus. NASM-Umfrage 10.12.2026: 69 % der Profis mit Klienten unter Abnehmmedikamenten legen mehr Gewicht auf Muskelaufbau/-erhalt. Keine medizinische Beratung.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #abnehmspritze",
-   "tags": [
-    "abnehmspritze",
-    "muskelerhalt",
-    "krafttraining",
-    "gesundheit",
-    "fitwise"
    ]
   },
   {
@@ -875,21 +800,6 @@
   },
   {
    "kanal": "gymfakten",
-   "nr": "12",
-   "auftrag": "auftraege/gymfakten/2026-51_12_wochenrechnung_kraft.json",
-   "slot": "2026-12-19T19:30",
-   "titel": "Krafttraining kostet dich unter 1 % deiner Woche ⏱️ #gym #neujahr",
-   "beschreibung": "Rechnung: 7 × 24 × 60 = 10.080 Minuten; 90 / 10.080 = 0,9 %. Empfehlung: WHO Guidelines on Physical Activity and Sedentary Behaviour (2020), Kräftigung an mindestens 2 Tagen pro Woche.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #krafttraining",
-   "tags": [
-    "krafttraining",
-    "neujahrsvorsatz",
-    "gym",
-    "motivation",
-    "fitwise"
-   ]
-  },
-  {
-   "kanal": "gymfakten",
    "nr": "13",
    "auftrag": "auftraege/gymfakten/2026-51_13_verletzungen_vorbeugen.json",
    "slot": "2026-12-20T07:30",
@@ -1036,6 +946,20 @@
     "gym",
     "fitness",
     "fitwise"
+   ]
+  }
+ ],
+ "entfernt": [
+  {
+   "datum": "2026-12-13",
+   "grund": "Bre: kein Nutzwert, wird ersetzt",
+   "videos": [
+    "2026-51_01_krafttraining_boom",
+    "2026-51_03_hyrox_erklaert",
+    "2026-51_04_gaensebraten_rechnung",
+    "2026-51_06_genz_kraftsport",
+    "2026-51_07_abnehmspritze_muskeln",
+    "2026-51_12_wochenrechnung_kraft"
    ]
   }
  ]
