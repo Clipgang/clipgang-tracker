@@ -42,3 +42,17 @@ Hook-Muster, Slots, Hashtags). Umgekehrt liest der Clipgang-Check eure `shorts/s
   ansteht (privat mit Uhrzeit, geht dann von selbst online). Protokoll: `shorts/hochgeladen/<kanal>.json`.
 - Zugang: `mcp__claude-code-remote__add_repo` mit owner `Clipgang`, repo `clipgang-tracker`, access `push`,
   dann klonen. Commits mit klarer Nachricht, vor dem Push `git pull --rebase`.
+
+## Notfallplan (Verwarnung, Sperre, abgelehntes Video, kaputter Zugang)
+Der Workflow "Shorts Statistik" prüft alle 6 Stunden jeden Kanal und schreibt Probleme nach
+`shorts/statistik/warnungen.md`. Bei abgelehnten oder entfernten Videos legt er `shorts/pause/<kanal>.txt` an:
+Dann lädt "Shorts hochladen" für diesen Kanal nichts mehr hoch. Wer eine Warnung findet (täglicher Notfall-Check
+oder ein Agent), handelt so:
+1. Ursache finden: Welches Video, welcher Grund (Urheberrecht, Richtlinien, Fakten, Bild, Musik, Titel)?
+   Auftrag, Bildnachweise und Sprechtext prüfen.
+2. Alle anderen geplanten Videos des Kanals auf dasselbe Problem prüfen und betroffene Aufträge korrigieren oder
+   aus freigabe.json nehmen. Die Regel, die den Fehler verhindert hätte, in die passende Agenten-Datei schreiben.
+3. Pause erst aufheben (Datei löschen), wenn die Ursache behoben ist. Bei Verwarnungen (Strike) oder Kanal-Sperre
+   NICHT selbst Einspruch einlegen und keine neuen Kanäle als Ersatz anlegen (verstößt gegen YouTube-Regeln),
+   sondern Bre sofort mit Grund, betroffenem Video und Empfehlung informieren. Einspruch legt Bre in YouTube Studio ein.
+4. Kaputter Zugang (Anmeldung fehlgeschlagen): Bre sagen, welchen Kanal sie neu verbinden muss.

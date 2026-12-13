@@ -103,6 +103,10 @@ def _freigegeben(auftrag_key):
 
 def main():
     kanal, lager = os.environ["KANAL"], os.environ.get("LAGER", "lager")
+    pause = os.path.join(HIER, "pause", f"{kanal}.txt")
+    if os.path.exists(pause) and "--pruefen" not in sys.argv:   # Notfall-Stopp (siehe shorts/statistik.py)
+        print(f"{kanal}: Uploads pausiert: {open(pause, encoding='utf-8').read().strip()}")
+        return
     einst = json.load(open(os.path.join(HIER, "einstellungen.json")))["upload"][kanal]
     tok = _token(kanal, einst["projekt"])
     name = _kanalname(tok)
