@@ -7,4 +7,5 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
   30-Tage-Challenge), animierter Low-Poly-Coach (Bres Entscheidung).
 
 ## Hypothesen (testen)
+- 14.12.2026 (Bre): Open Loops & Closed Loops sind Pflicht (2_regie.md). Welche Loop-Art am besten hält, per A/B-Test und Auswertung "Loop-Art" klären.
 - Mach-mit mit Timer hält Zuschauer länger als reine Erklärvideos.

@@ -80,7 +80,7 @@ Partnerprogramm), höhere Werbeeinnahmen und Bindung der Abonnenten.
 - **Regelbuch je Kanal:** `shorts/agenten/regelbuch/<kanal>.md` = bewiesene Regeln (max. 15) und Hypothesen.
   Vor jeder Planung lesen, nach jeder Auswertung aktualisieren (neue Belege rein, widerlegte Regeln raus).
 - **Pflichtfelder in jedem Auftrag:** `reihe` (Name der Serie/Reihe), `titel_muster` (kurzes Kürzel, z. B.
-  "situation_legal", "nur_x_prozent", "frage"), `hook_art` (z. B. "frage", "schock_zahl", "situation", "challenge").
+  "situation_legal", "nur_x_prozent", "frage"), `hook_art` (z. B. "frage", "schock_zahl", "situation", "challenge"), `loops` (Open/Closed Loops, siehe 2_regie.md).
   Ohne diese Felder kann die Auswertung nichts zuordnen.
 - **A/B-Tests:** Pro Kanal und Woche 1 Test, z. B. `"test": {"name": "hook_frage_vs_aussage", "variante": "A"}`
   bei der Hälfte der Videos und `"variante": "B"` bei der anderen. Hypothese und Ergebnis ins Regelbuch.

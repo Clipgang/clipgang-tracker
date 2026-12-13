@@ -19,6 +19,34 @@ Text, Timing, Stimme, Musikstil, Bildsuche. Lies `shorts/agenten/README.md` und
   "§ 12 StVO" wird "Paragraf zwölf der Straßenverkehrsordnung". Ganze, natürliche Sätze wie gesprochen.
 - Musik: `"musik_stil"` nur setzen, wenn ein Video eine bestimmte Stimmung braucht, sonst rotiert sie automatisch.
 
+## OPEN LOOPS & CLOSED LOOPS (Bre, 14.12.2026, Pflicht für alle Kanäle und Clipgang)
+Ziel: Videos schwer überspringbar machen. Ein Open Loop ist eine Frage oder ein Versprechen, das der Zuschauer
+beantwortet haben will. Wer nicht wegwischt, bekommt die Auflösung (Closed Loop). Regeln:
+1. **Loop 1 in Sekunde 0–2 öffnen:** Hook verspricht eine Auflösung, die erst am Ende kommt
+   (z. B. "Die Strafe dafür hättest du nie erwartet", "Frage fünf schaffen fast niemand", "Fehler Nummer drei macht jeder").
+2. **Verschachteln:** Bevor Loop 1 geschlossen wird, Loop 2 öffnen (z. B. nach Frage 3: "Jetzt wird es richtig schwer",
+   vor dem Urteil: "Und es gibt eine Ausnahme"). Nie eine Lücke ohne offenen Loop.
+3. **Re-Hook bei etwa 40–50 % der Länge:** ein Satz, der neue Spannung baut ("Aber das Wichtigste kommt noch").
+4. **Jeden Loop sicher schließen:** Was im Hook versprochen wird, wird im Video eingelöst. Kein Clickbait ohne Auflösung
+   (schadet Vertrauen und Wiederkehrern). Die Haupt-Auflösung so spät wie möglich, aber spätestens 2–3 s vor Schluss.
+5. **Ende = neuer Loop:** Der letzte Satz öffnet einen Loop, der auf das nächste Video der Reihe oder den Anfang zeigt
+   (Teaser "Morgen: …" mit Folgen-/Teilnummer, oder ein letzter Satz, der nahtlos in den ersten übergeht).
+   Der erste Kommentar (`erster_kommentar`) darf denselben Loop weiterführen ("Was hättest du getippt?").
+6. Im Auftrag Pflichtfeld `"loops"`: `{"art": "<kurzes Kürzel, z. B. strafe_raten|frage5_schwer|fehler_nr3|preis_raten|platz1>",
+   "offen": "<Satz in Sek. 0–2>", "rehook": "<Satz in der Mitte>", "zu": "<Auflösung>", "ende": "<neuer Loop am Schluss>"}`.
+   Alle Sätze stehen auch wirklich im `sprechen`/Bildtext. Die Auswertung gruppiert nach `loops.art`.
+7. Pro Kanal und Woche einen Loop-Test als A/B-Test fahren (z. B. Teaser am Ende vs. nahtloser Loop) und das Ergebnis ins Regelbuch.
+
+Kanal-Beispiele:
+- Professor Clever: Hook "Frage fünf schafft fast niemand!" → nach Frage drei "Jetzt wird's schwer" → Frage fünf löst auf →
+  Ende "Morgen: noch schwerer. Schaffst du alle fünf?"
+- Du hast RECHT: Situation + "Und die Strafe ist höher, als du denkst" → Urteil erst nach den Punkten → Ausnahme als Loop 2 →
+  Ende "Teil zwei: Was, wenn der Vermieter …?"
+- FITWISE: "Die letzte Übung ist die wichtigste" / "Fehler drei macht fast jeder" → Auflösung am Ende → "Tag 2 der Challenge morgen".
+- Lohn LOGIK: "Platz eins hättest du nie erraten" → Ranking von unten nach oben, Zahl für Platz eins ganz zum Schluss.
+- Kochen für LAU: "Rate, was das kostet" → Preis-Summe erst am Ende eingeblendet.
+- Lange Videos: in jedem Kapitel einen Loop für das nächste Kapitel öffnen, die stärkste Auflösung im letzten Drittel.
+
 ## Auftragsformate (genau so, wie die Renderer sie lesen)
 Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
 - quizgang = Kanal "Professor Clever" (`5stufen`, Vorlage: shorts/auftraege/quizgang/014_deutschland.json):

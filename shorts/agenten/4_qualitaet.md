@@ -14,6 +14,8 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
 4. **Sprechtext**: im Feld `"sprechen"` keine Ziffern, kein §, keine Abkürzungen. Sonst korrigieren und neu rendern.
 5. **Regeln**: kein fremdes Material, Bildnachweise in der Beschreibung (`*.nachweise.txt`),
    kein Template-Gefühl (gleiche Formate nicht am selben Tag), Titel max. 70 Zeichen.
+6. **Loops** (2_regie.md, Open/Closed Loops): Loop in Sek. 0–2 offen, Re-Hook in der Mitte, jedes Versprechen
+   wird eingelöst, Ende öffnet einen neuen Loop, Feld `loops` vorhanden. Versprechen ohne Auflösung = korrigieren.
 
 ## Ausgabe
 - Korrekturen an Aufträgen committen (Push rendert neu).

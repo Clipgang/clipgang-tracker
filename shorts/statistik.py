@@ -57,6 +57,7 @@ def auswerten(kanal, name, videos):
     out += gruppe("Format", lambda v: v["format"])
     out += gruppe("Titelmuster", lambda v: v["titel_muster"] or ("Frage im Titel" if "?" in v["titel"] else "Aussage"))
     out += gruppe("Hook-Art", lambda v: v["hook_art"])
+    out += gruppe("Loop-Art", lambda v: v.get("loop_art", ""))
     out += gruppe("Uhrzeit (UTC+1)", lambda v: f"{v['stunde']}:00")
     out += gruppe("Länge", laenge)
     out += gruppe("A/B-Tests (name:variante)", lambda v: v["test"])
@@ -143,6 +144,7 @@ def main():
                 videos.append({"video": it["id"], "auftrag": auftrag, "format": fmt, "titel": v.get("titel", ""),
                                "reihe": adat.get("reihe", ""), "titel_muster": adat.get("titel_muster", ""),
                                "hook_art": adat.get("hook_art", ""),
+                               "loop_art": (adat.get("loops") or {}).get("art", ""),
                                "test": f"{test.get('name', '')}:{test.get('variante', '')}" if test else "",
                                "stunde": slot.hour, "dauer_s": qa.get(auftrag.replace("auftraege/", "auftraege/"), {}).get("dauer_s"),
                                "kommentar_gesetzt": bool(v.get("kommentar")),
