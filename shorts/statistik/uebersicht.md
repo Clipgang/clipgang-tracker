@@ -1,4 +1,4 @@
-# Statistik Shorts-Kanäle (Stand 13.12.2026 20:27 UTC)
+# Statistik Shorts-Kanäle (Stand 13.12.2026 20:39 UTC)
 
 Aufrufe = YouTube-Aufrufe laut Data API. Median nur über Videos, die älter als 72 Stunden sind.
 
@@ -32,7 +32,7 @@ Aufrufe = YouTube-Aufrufe laut Data API. Median nur über Videos, die älter als
 | 905 | 3 | 1 | 27 | Krankgeschrieben auf den Weihnachtsmarkt: Legal? 🤒 #recht #arbeit |
 | 710 | 8 | 0 | 9 | Nachbars Äpfel über deinem Zaun pflücken: Legal? 🍎 #recht #nachbarn |
 | 526 | 3 | 0 | 57 | Motor beim Eiskratzen laufen lassen: Ist das legal? ❄️ #recht #auto |
-| 448 | 1 | 0 | 3 | Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket |
+| 488 | 2 | 0 | 3 | Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket |
 | 364 | 1 | 0 | 51 | Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten |
 | 10 | 0 | 0 | 75 | Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht |
 
