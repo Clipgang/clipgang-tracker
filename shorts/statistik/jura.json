@@ -1,0 +1,108 @@
+[
+ {
+  "datum": "2026-12-13",
+  "abos": 1,
+  "aufrufe": 2753,
+  "videos": [
+   {
+    "video": "rJTG88YUkTQ",
+    "auftrag": "auftraege/jura/001_gehweg_baecker.json",
+    "titel": "Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht",
+    "slot": "2026-12-10T18:30:00+01:00",
+    "status": "public",
+    "alter_h": 75.0,
+    "aufrufe": 10,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "hTjwRL8z9ZA",
+    "auftrag": "auftraege/jura/002_motor_warmlaufen.json",
+    "titel": "Motor beim Eiskratzen laufen lassen: Ist das legal? ❄️ #recht #auto",
+    "slot": "2026-12-11T12:30:00+01:00",
+    "status": "public",
+    "alter_h": 57.0,
+    "aufrufe": 526,
+    "likes": 3,
+    "kommentare": 0
+   },
+   {
+    "video": "Qr5b2Dvrec4",
+    "auftrag": "auftraege/jura/003_umtausch_geschenk.json",
+    "titel": "Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten",
+    "slot": "2026-12-11T18:30:00+01:00",
+    "status": "public",
+    "alter_h": 51.0,
+    "aufrufe": 364,
+    "likes": 1,
+    "kommentare": 0
+   },
+   {
+    "video": "rUO2U0yWTkA",
+    "auftrag": "auftraege/jura/004_zweitschluessel.json",
+    "titel": "Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete",
+    "slot": "2026-12-12T12:30:00+01:00",
+    "status": "public",
+    "alter_h": 33.0,
+    "aufrufe": 949,
+    "likes": 12,
+    "kommentare": 0
+   },
+   {
+    "video": "YFKV8YwnDsM",
+    "auftrag": "auftraege/jura/005_krank_weihnachtsmarkt.json",
+    "titel": "Krankgeschrieben auf den Weihnachtsmarkt: Legal? 🤒 #recht #arbeit",
+    "slot": "2026-12-12T18:30:00+01:00",
+    "status": "public",
+    "alter_h": 27.0,
+    "aufrufe": 905,
+    "likes": 3,
+    "kommentare": 1
+   },
+   {
+    "video": "4i8YvInffhM",
+    "auftrag": "auftraege/jura/006_apfel_nachbar.json",
+    "titel": "Nachbars Äpfel über deinem Zaun pflücken: Legal? 🍎 #recht #nachbarn",
+    "slot": "2026-12-13T12:30:00+01:00",
+    "status": "public",
+    "alter_h": 9.0,
+    "aufrufe": 710,
+    "likes": 8,
+    "kommentare": 0
+   },
+   {
+    "video": "Wy4lruTOlh0",
+    "auftrag": "auftraege/jura/007_paket_unbestellt.json",
+    "titel": "Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket",
+    "slot": "2026-12-13T18:30:00+01:00",
+    "status": "public",
+    "alter_h": 3.0,
+    "aufrufe": 448,
+    "likes": 1,
+    "kommentare": 0
+   },
+   {
+    "video": "M4TbtV5gtK4",
+    "auftrag": "auftraege/jura/2026-51_01_salz_streuen.json",
+    "titel": "Streusalz vor dem Haus: Ist das überhaupt legal? 🧂 #recht #winter",
+    "slot": "2026-12-14T13:00:00+01:00",
+    "status": "private",
+    "alter_h": -15.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "8K9tPiadWOM",
+    "auftrag": "auftraege/jura/2026-51_02_weihnachtsfeier_pflicht.json",
+    "titel": "Weihnachtsfeier: Muss ich da wirklich hin? 🎄 #arbeitsrecht #recht",
+    "slot": "2026-12-14T19:00:00+01:00",
+    "status": "private",
+    "alter_h": -21.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   }
+  ]
+ }
+]
