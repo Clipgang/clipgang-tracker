@@ -90,7 +90,7 @@ def main():
     os.makedirs(ORDNER, exist_ok=True)
     zeilen = [f"# Statistik Shorts-Kanäle (Stand {jetzt:%d.%m.%Y %H:%M} UTC)", "",
               "Aufrufe = YouTube-Aufrufe laut Data API. Median nur über Videos, die älter als 72 Stunden sind.", ""]
-    warnungen = []
+    warnungen, hinweise = [], []
     auswertung = [f"# Auswertung für die Agenten (Stand {jetzt:%d.%m.%Y %H:%M} UTC)", "",
                   "Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.",
                   "Gruppen mit n < 3 sind nur Hinweise, keine Belege.", ""]
@@ -191,11 +191,11 @@ def main():
                 v["kommentar_gesetzt"] = True
             except Exception as e:  # noqa: BLE001
                 fehler = e.read().decode(errors="replace")[:160] if hasattr(e, "read") else str(e)
-                eintrag["kommentar_fehler"] = fehler
                 if "insufficient" in fehler.lower() or "scope" in fehler.lower():
-                    warnungen.append(f"- {kanal}: erster Kommentar nicht möglich (Berechtigung fehlt). Kanal bei "
-                                     f"Gelegenheit neu verbinden (tools/yt_token_shorts.py), dann klappt es.")
+                    hinweise.append(f"- {kanal}: erster Kommentar noch nicht möglich (Berechtigung fehlt). "
+                                    f"Wird automatisch nachgeholt, sobald der Kanal neu verbunden ist.")
                     break
+                eintrag["kommentar_fehler"] = fehler
         json.dump(hoch, open(protokoll, "w"), ensure_ascii=False, indent=1)
         auswertung += auswerten(kanal, ch["snippet"]["title"], videos)
 
@@ -219,6 +219,8 @@ def main():
     open(f"{ORDNER}/uebersicht.md", "w").write("\n".join(zeilen) + "\n")
     open(f"{ORDNER}/auswertung.md", "w").write("\n".join(auswertung) + "\n")
     w = [f"# Warnungen (Stand {jetzt:%d.%m.%Y %H:%M} UTC)", ""] + (warnungen or ["Keine."])
+    if hinweise:
+        w += ["", "## Hinweise (kein Notfall)"] + hinweise
     if os.path.isdir("shorts/pause"):
         w += ["", "## Pausierte Kanäle"] + [f"- {f[:-4]}: {open('shorts/pause/' + f).read().strip()}"
                                            for f in sorted(os.listdir("shorts/pause")) if f.endswith(".txt")]
