@@ -82,7 +82,12 @@ def main():
                 elif st.get("privacyStatus") == "private" and (jetzt - slot).total_seconds() > 3 * 3600:
                     warnungen.append(f"- {kanal}: Video ist 3 h nach dem Slot noch privat (nicht veröffentlicht?): "
                                      f"{v.get('titel')} (https://youtube.com/shorts/{it['id']})")
-                videos.append({"video": it["id"], "auftrag": auftrag, "titel": v.get("titel", ""), "slot": v["slot"],
+                try:
+                    fmt = json.load(open(os.path.join("shorts", auftrag))).get("format", "")
+                except Exception:  # noqa: BLE001
+                    fmt = ""
+                videos.append({"video": it["id"], "auftrag": auftrag, "format": fmt, "titel": v.get("titel", ""),
+                               "slot": v["slot"],
                                "status": it.get("status", {}).get("privacyStatus"),
                                "alter_h": round((jetzt - slot).total_seconds() / 3600, 1),
                                "aufrufe": int(s.get("viewCount", 0)), "likes": int(s.get("likeCount", 0)),
@@ -114,8 +119,13 @@ def main():
                    f"- Aufrufe gesamt: {stand['aufrufe']} | Videos live: {len(live)} | "
                    f"Median-Aufrufe (älter 72 h): {med if med is not None else 'noch keine'}", "",
                    "| Aufrufe | Likes | Kommentare | Alter (h) | Titel |", "|---|---|---|---|---|"]
-        for v in sorted(live, key=lambda v: -v["aufrufe"]):
+        for v in sorted([v for v in live if v["format"] != "lang"], key=lambda v: -v["aufrufe"]):
             zeilen.append(f"| {v['aufrufe']} | {v['likes']} | {v['kommentare']} | {v['alter_h']:.0f} | {v['titel']} |")
+        lang = [v for v in live if v["format"] == "lang"]
+        if lang:
+            zeilen += ["", "**Lange Videos**", "", "| Aufrufe | Likes | Kommentare | Alter (h) | Titel |", "|---|---|---|---|---|"]
+            for v in sorted(lang, key=lambda v: -v["aufrufe"]):
+                zeilen.append(f"| {v['aufrufe']} | {v['likes']} | {v['kommentare']} | {v['alter_h']:.0f} | {v['titel']} |")
         zeilen.append("")
     open(f"{ORDNER}/uebersicht.md", "w").write("\n".join(zeilen) + "\n")
     w = [f"# Warnungen (Stand {jetzt:%d.%m.%Y %H:%M} UTC)", ""] + (warnungen or ["Keine."])

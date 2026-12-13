@@ -91,6 +91,7 @@ Vorschläge aus Kommentaren als eigene Folgen umsetzen. Gesundheits-Hinweis in j
 Pro Kanal 1 Auftrag `format: "lang"` (16:9, 6–10 Min.) mit Slot Samstag 17:00, Kapiteln (je Kapitel Titel,
 Sprechtext, Szenen/Bilder), Thumbnail-Text (max. 4 Wörter) und youtube-Block mit Kapitel-Zeitmarken und Quellen.
 Am Samstag dann nur 1 Short für diesen Kanal (Upload-Kontingent). Thema aus den Top-Shorts laut Statistik.
+Vor der Planung `shorts/agenten/lernen_lang.md` lesen und den Test der Woche aus analyse.md umsetzen.
 
 ## Titel, Beschreibung, Vorschaubild (jedes Video)
 - Titel: max. 60 Zeichen, Neugier + Nutzen, 1 Emoji, 1–2 Hashtags; Muster abwechseln (nicht immer "X-Quiz: …").

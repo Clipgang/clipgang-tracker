@@ -45,9 +45,14 @@ Pro Kanal jede Woche: Abos aktuell, Zuwachs pro Woche, Hochrechnung bis 10.000. 
 für die Regie ab, die Abos bringen (z. B. Serien mit Wiedererkennung, Fragen an die Zuschauer für Kommentare,
 Abo-Aufforderung mit Grund im Abspann, Themen der Top-Videos ausbauen, Flop-Formate streichen).
 
-## Lange Videos
-Pro Kanal Themenvorschlag für das lange Video der Woche (aus den Top-Shorts) und, sobald Daten da sind,
-Wiedergabezeit und Abo-Zuwachs der langen Videos im Vergleich zu den Shorts.
+## Lange Videos (laufend optimieren, genau wie die Shorts)
+Pro Kanal Themenvorschlag für das lange Video der Woche (aus den Top-Shorts). Sobald Daten da sind (Abschnitt
+"Lange Videos" in `shorts/statistik/uebersicht.md`): Aufrufe, Likes und Kommentare pro 1.000 Aufrufe je langem
+Video vergleichen, Woche für Woche. Jede Woche genau 1–2 Stellschrauben gezielt verändern und das Ergebnis messen:
+Länge (6/8/10 Min.), Thema/Format (Liste, Erklärstück, Challenge), Titelmuster, Vorschaubild-Stil, Einstieg der
+ersten 30 Sekunden, Anzahl Kapitel, Wochentag/Uhrzeit. Was wirkt, wird Standard; was nicht wirkt, fliegt raus.
+Ergebnisse fortlaufend in `shorts/agenten/lernen_lang.md` festhalten (Datum, Änderung, Wirkung), damit die
+Erkenntnisse über die Wochen erhalten bleiben.
 
 ## Zuschauer-Zahlen (Pflicht, seit 13.12.2026)
 Täglich aktualisiert: `shorts/statistik/uebersicht.md` und `shorts/statistik/<kanal>.json` (Verlauf mit Aufrufen,
