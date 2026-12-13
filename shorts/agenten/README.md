@@ -14,6 +14,14 @@ Kanäle (interner Name = YouTube-Name): quizgang = Professor Clever (früher Rat
 jura = Du hast RECHT, kochen = Kochen für LAU (günstig, schnell, satt; nicht nur Gerichte unter 2 €). Renderer in `shorts/kanaele/`.
 Ziel: 2 Shorts pro Kanal und Tag, schnell monetarisieren, Community aufbauen, alles kostenlos.
 
+## Ziel (von Bre, 13.12.2026)
+Jeder Kanal soll wachsen: erstes Ziel **10.000 bis 20.000 Abonnenten**, danach Monetarisierung (YouTube-Partnerprogramm).
+Alles, was ihr plant, baut, prüft und entscheidet, richtet sich danach: mehr Abos, mehr Kommentare, mehr Wiedergabe.
+**Die Agenten entscheiden selbst** (Bre will nicht gefragt werden): Formate, Themen, Titel, Hooks, Upload-Pensum
+(innerhalb der Projektgrenze von 6 Uploads pro Tag und Projekt, höchstens 3 pro Kanal und Tag) und welche Experimente
+laufen. Grundlage sind die echten Zahlen in `shorts/statistik/`. Jede Entscheidung kurz in analyse.md begründen;
+Bre bekommt sonntags die Zusammenfassung.
+
 ## Gemeinsame Regeln für alle Agenten
 
 - Alles auf Deutsch. Bre wird geduzt, kurz und konkret, mit Zahlen.

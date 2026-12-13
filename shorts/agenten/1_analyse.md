@@ -27,7 +27,10 @@ Lies zuerst `shorts/agenten/README.md`.
 - Stand je Kanal gegen die YPP-Schwellen (Abos, Shorts-Views 90 Tage) und Hochrechnung.
 - Welche Themen bringen Affiliate-Chancen (passende Produkte), welche Nischen den höchsten Werbe-CPM.
 
-## 4. Upload-Pensum anpassen (Regel aus shorts/einstellungen.json -> pensum_regel)
+## 4. Upload-Pensum anpassen (du entscheidest selbst, Leitlinie: shorts/einstellungen.json -> pensum_regel)
+Bre will, dass die Agenten das Pensum eigenständig steuern. Die Regel unten ist eine Leitlinie: Sprechen die Zahlen
+klar dafür (z. B. ein Kanal hat deutlich höhere Aufrufe pro Video), darfst du auch früher als nach 72 Stunden erhöhen.
+Harte Grenzen: höchstens 3 Videos pro Kanal und Tag, höchstens 6 Uploads pro Tag und Google-Cloud-Projekt.
 - Nur Kanäle, die seit mindestens 3 Tagen veröffentlichen, zählen. Vergleich: Median-Views pro Video (Videos älter als 72 h).
 - Der beste Kanal bekommt `max_pro_tag: 3`, wenn sein Projekt (S1/S2) dann höchstens 6 Uploads pro Tag hat.
   S1 (quizgang, jura) hat 2 freie Plätze; S2 (gehaltscheck, kochen, gymfakten) ist voll.
@@ -36,6 +39,11 @@ Lies zuerst `shorts/agenten/README.md`.
 - Fällt ein erhöhter Kanal danach 2 Wochen unter den Median der anderen, zurück auf 2.
 - Ausnahme: quizgang (Professor Clever) bleibt bei `max_pro_tag: 2` (Bres Wunsch, 08.12.2026).
 - Höchstens eine Änderung pro Woche. Änderung in shorts/einstellungen.json committen und in analyse.md begründen.
+
+## Wachstum (Ziel 10.000 bis 20.000 Abos je Kanal)
+Pro Kanal jede Woche: Abos aktuell, Zuwachs pro Woche, Hochrechnung bis 10.000. Leite daraus 3 konkrete Maßnahmen
+für die Regie ab, die Abos bringen (z. B. Serien mit Wiedererkennung, Fragen an die Zuschauer für Kommentare,
+Abo-Aufforderung mit Grund im Abspann, Themen der Top-Videos ausbauen, Flop-Formate streichen).
 
 ## Zuschauer-Zahlen (Pflicht, seit 13.12.2026)
 Täglich aktualisiert: `shorts/statistik/uebersicht.md` und `shorts/statistik/<kanal>.json` (Verlauf mit Aufrufen,
