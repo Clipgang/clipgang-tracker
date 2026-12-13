@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "brutto_netto",
+  "quelle": "Quelle: gehalts-tipp.de, Mindestlohn 2027, Vollzeit 40 h/Woche, Stand 12/2026",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Mindestlohn 2027: Was bleibt dir netto?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "AB 1. JANUAR 2027",
+      "frage": "14,60 € pro Stunde = so viel brutto:",
+      "wert": 2531,
+      "unter": "brutto im Monat (Vollzeit)"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Netto nach Steuerklasse",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Steuerklasse 5",
+          "wert": 1504,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Steuerklasse 1",
+          "wert": 1787,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Steuerklasse 3",
+          "wert": 1980,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "netto im Monat, ca."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "+70 €",
+      "groesse": 170,
+      "unter": "netto mehr als 2026 (Steuerklasse 1)",
+      "hervor": "= 840 € mehr im Jahr"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Reicht dir das zum Leben?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-14T11:30",
+  "youtube": {
+    "titel": "Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn",
+    "beschreibung": "Mindestlohn ab 01.01.2027: 14,60 € pro Stunde. Vollzeit ca. 2.530,67 € brutto, netto ca. 1.787 € (StKl 1), 1.980 € (StKl 3), 1.504 € (StKl 5). Quelle: gehalts-tipp.de (Ratgeber Mindestlohn-Erhöhung), Mindestlohnkommission.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn2027 #geld",
+    "tags": [
+      "mindestlohn 2027",
+      "gehalt",
+      "netto",
+      "brutto netto",
+      "lohn logik"
+    ]
+  }
+}

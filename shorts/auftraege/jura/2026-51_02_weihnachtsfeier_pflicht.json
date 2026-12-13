@@ -1,0 +1,41 @@
+{
+  "kanal": "jura",
+  "format": "mythos_wahrheit",
+  "szene_typ": "weihnachtsfeier",
+  "frage": "Weihnachtsfeier vom Job: Musst du hin?",
+  "behauptung": "Zur Weihnachtsfeier musst du hin.",
+  "szene_text": "\"Anwesenheit erwünscht!\"",
+  "urteil": "Mythos",
+  "norm": "§ 106 GewO",
+  "punkte": [
+    "Außerhalb der Arbeitszeit ist die Feier freiwillig.",
+    "Während der Arbeitszeit darfst du stattdessen normal arbeiten.",
+    "Auf der offiziellen Feier bist du meist gesetzlich unfallversichert."
+  ],
+  "ende": "Gehst du dieses Jahr hin?",
+  "sprechen": {
+    "hook": "Dein Chef lädt zur Weihnachtsfeier ein. Musst du da wirklich hin?",
+    "szene": "In der Mail steht: Anwesenheit erwünscht.",
+    "abstimmung": "Was meinst du: Mythos oder Wahrheit? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist ein Mythos!",
+    "punkte": [
+      "Liegt die Feier außerhalb deiner Arbeitszeit, ist sie freiwillig. Dazu darf dich niemand zwingen.",
+      "Findet sie während der Arbeitszeit statt, darfst du stattdessen ganz normal weiterarbeiten.",
+      "Und wenn du hingehst: Auf einer offiziellen Firmenfeier bist du meist gesetzlich unfallversichert."
+    ],
+    "ende": "Gehst du dieses Jahr zur Weihnachtsfeier? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-14T19:00",
+  "youtube": {
+    "titel": "Weihnachtsfeier: Muss ich da wirklich hin? 🎄 #arbeitsrecht #recht",
+    "beschreibung": "§ 106 GewO (Weisungsrecht, nur für die Arbeitsleistung); § 8 SGB VII (Unfallversicherung bei betrieblichen Gemeinschaftsveranstaltungen, BSG-Rechtsprechung).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsfeier #duhastrecht",
+    "tags": [
+      "arbeitsrecht",
+      "weihnachtsfeier",
+      "recht",
+      "job",
+      "jura"
+    ]
+  }
+}

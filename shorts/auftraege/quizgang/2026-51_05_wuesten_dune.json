@@ -1,0 +1,91 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "schaetzen",
+  "themenwelt": "Erdkunde",
+  "stimme": true,
+  "hook": "Dune 3 startet: Wie viel weißt du über echte Wüsten?",
+  "frage": "Wüsten",
+  "sprechen": {
+    "hook": "Heute: Wüsten der Welt!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt die größte heiße Wüste der Welt?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Sahara desert dunes",
+        "ersatz": "Wüste"
+      },
+      "antwort": "Sahara",
+      "zusatz": "Nordafrika",
+      "fakt": "Die Sahara ist ungefähr so groß wie die USA."
+    },
+    {
+      "frage": "Welche Wüste gilt als die trockenste der Welt?",
+      "visual": {
+        "typ": "text",
+        "text": "trockenste Wüste?"
+      },
+      "antwort": "Atacama",
+      "zusatz": "Chile",
+      "fakt": "An manchen Stationen dort fiel jahrelang kein messbarer Regen."
+    },
+    {
+      "frage": "Wie viel Prozent der Landfläche der Erde sind Wüste oder Halbwüste?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Rund 33 %",
+      "zusatz": "etwa ein Drittel",
+      "fakt": "Rund ein Drittel aller Landflächen ist sehr trocken.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Wüste",
+            33
+          ],
+          [
+            "Rest",
+            67
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "In welchem Land liegt das Wüstental Wadi Rum, ein Drehort der Dune-Filme?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Wadi Rum desert",
+        "ersatz": "Wadi Rum"
+      },
+      "antwort": "Jordanien",
+      "zusatz": "auch Der Marsianer",
+      "fakt": "Auch der Film Der Marsianer wurde im Wadi Rum gedreht."
+    },
+    {
+      "frage": "Was ist die größte Wüste überhaupt?",
+      "visual": {
+        "typ": "text",
+        "text": "größte Wüste?"
+      },
+      "antwort": "Antarktis",
+      "zusatz": "Kältewüste",
+      "fakt": "Wüste heißt kaum Niederschlag, Hitze ist dafür gar nicht nötig."
+    }
+  ],
+  "slot": "2026-12-16T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Die größte Wüste der Welt ist NICHT die Sahara 🏜️ #wüste #quiz",
+    "beschreibung": "Dune 3 startet: Wie viel weißt du über echte Wüsten? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Filmstarts: Dune: Part Three Kinostart 17.12.2026; Sahara ca. 9 Mio. km² (USA 9,8 Mio. km²), Atacama, Antarktis als Kältewüste, Trockengebiete ca. ein Drittel der Landfläche: Britannica/UNCCD; Drehorte Wadi Rum (Dune, Der Marsianer): Jordan Tourism Board\n\n#quiz #wüste #allgemeinwissen #lernen",
+    "tags": [
+      "wüste",
+      "dune",
+      "erdkunde",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

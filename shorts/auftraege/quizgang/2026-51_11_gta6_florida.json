@@ -1,0 +1,97 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Erdkunde / Games",
+  "stimme": true,
+  "hook": "GTA 6 oder echtes Florida? Nur Profis kennen Frage 5",
+  "frage": "Florida",
+  "sprechen": {
+    "hook": "Heute: Echtes Vice City!"
+  },
+  "fragen": [
+    {
+      "frage": "Welche echte Stadt steckt hinter Vice City?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Miami beach skyline",
+        "ersatz": "Vice City"
+      },
+      "antwort": "Miami",
+      "zusatz": "Florida",
+      "fakt": "Miami Beach ist berühmt für seine bunten Art-déco-Häuser."
+    },
+    {
+      "frage": "Welchen Spitznamen hat Florida?",
+      "visual": {
+        "typ": "text",
+        "text": "Spitzname?"
+      },
+      "antwort": "Sunshine State",
+      "zusatz": "Sonnenstaat",
+      "fakt": "Trotzdem blitzt es dort öfter als fast überall sonst in den USA."
+    },
+    {
+      "frage": "Welches Reptil lebt in Floridas Sümpfen in riesiger Zahl?",
+      "visual": {
+        "typ": "bild",
+        "suche": "alligator everglades",
+        "ersatz": "Everglades"
+      },
+      "antwort": "Alligator",
+      "zusatz": "über 1 Mio.",
+      "fakt": "In Florida leben über eine Million Alligatoren."
+    },
+    {
+      "frage": "Wie viele Menschen leben ungefähr in Florida?",
+      "visual": {
+        "typ": "text",
+        "text": "Einwohner?"
+      },
+      "antwort": "Rund 23 Millionen",
+      "zusatz": "mehr als NRW",
+      "fakt": "Florida hat damit mehr Einwohner als Nordrhein-Westfalen.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Florida",
+            23.4
+          ],
+          [
+            "NRW",
+            18.1
+          ],
+          [
+            "Bayern",
+            13.4
+          ]
+        ],
+        "einheit": "Mio."
+      }
+    },
+    {
+      "frage": "Wie heißt die Hauptstadt von Florida?",
+      "visual": {
+        "typ": "text",
+        "text": "Hauptstadt?"
+      },
+      "antwort": "Tallahassee",
+      "zusatz": "nicht Miami!",
+      "fakt": "Nicht Miami: Die Hauptstadt ist die viel kleinere Stadt Tallahassee."
+    }
+  ],
+  "slot": "2026-12-19T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Die Hauptstadt von Florida ist NICHT Miami 🌴 #gta6 #quiz",
+    "beschreibung": "GTA 6 oder echtes Florida? Nur Profis kennen Frage 5 Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Netzwelt 09.12.2026: GTA 6 unter den Top-5-Suchen 2026; US Census Bureau: Florida 2024 ca. 23,4 Mio. Einwohner; IT.NRW / Statistisches Bundesamt: NRW 18,1 Mio., Bayern 13,4 Mio.; Florida Fish and Wildlife Conservation Commission: ca. 1,3 Mio. Alligatoren; NOAA/Vaisala: Florida Blitz-Spitzenreiter der USA\n\n#quiz #gta6 #allgemeinwissen #lernen",
+    "tags": [
+      "gta 6",
+      "florida",
+      "vice city",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

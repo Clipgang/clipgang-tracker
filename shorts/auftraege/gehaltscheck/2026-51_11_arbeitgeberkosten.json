@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "brutto_netto",
+  "quelle": "Quelle: gehalts-tipp.de (Netto), AG-Anteil ca. 21 % (SV-Beiträge 2026)",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Was kostest du deinen Chef wirklich?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "MINDESTLOHN 2027, VOLLZEIT",
+      "frage": "Das zahlt dein Chef ungefähr:",
+      "wert": 3062,
+      "unter": "pro Monat inkl. Arbeitgeberanteil"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Ein Gehalt, drei Zahlen",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Dein Netto (StKl 1)",
+          "wert": 1787,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Dein Brutto",
+          "wert": 2531,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Kosten für den Chef",
+          "wert": 3062,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "pro Monat, ca."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "+1.275 €",
+      "groesse": 170,
+      "unter": "zwischen deinem Netto und dem, was der Chef zahlt",
+      "hervor": "Steuern + Sozialabgaben"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Hättest du das gedacht?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-19T11:30",
+  "youtube": {
+    "titel": "Brutto, Netto, Chef-Kosten: Wo bleibt dein Geld? 🧾 #gehalt #netto",
+    "beschreibung": "Mindestlohn 2027 Vollzeit: 2.531 € brutto, ca. 1.787 € netto (StKl 1, gehalts-tipp.de). Arbeitgeberanteile zur Sozialversicherung ca. 21 % (Rente 9,3 %, Kranken ca. 8,7 % inkl. halbem Zusatzbeitrag, Pflege 1,8 %, Arbeitslosen 1,3 %; Beitragssätze 2026) = ca. 3.062 €. Umlagen und Berufsgenossenschaft kommen noch dazu.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #bruttonetto #geld",
+    "tags": [
+      "brutto netto",
+      "lohnnebenkosten",
+      "gehalt",
+      "arbeitgeber",
+      "lohn logik"
+    ]
+  }
+}

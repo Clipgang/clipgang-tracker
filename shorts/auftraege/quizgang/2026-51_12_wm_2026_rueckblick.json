@@ -1,0 +1,92 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "rueckblick",
+  "themenwelt": "Sport",
+  "stimme": true,
+  "hook": "Spanien ist Weltmeister: Was weißt du noch von der WM?",
+  "frage": "WM 2026",
+  "sprechen": {
+    "hook": "Heute: Der WM-Sommer!"
+  },
+  "fragen": [
+    {
+      "frage": "Wer wurde zweitausendsechsundzwanzig Fußball-Weltmeister?",
+      "visual": {
+        "typ": "bild",
+        "suche": "gold soccer trophy",
+        "ersatz": "Weltmeister?"
+      },
+      "antwort": "Spanien",
+      "zusatz": "Finale gegen Argentinien",
+      "fakt": "Spanien gewann das Finale gegen Argentinien nach Verlängerung."
+    },
+    {
+      "frage": "In wie vielen Ländern fand die WM statt?",
+      "visual": {
+        "typ": "text",
+        "text": "Gastgeber?"
+      },
+      "antwort": "3",
+      "zusatz": "USA, Kanada, Mexiko",
+      "fakt": "So viele Gastgeberländer gab es bei einer WM noch nie."
+    },
+    {
+      "frage": "Wie viele Mannschaften spielten mit?",
+      "visual": {
+        "typ": "text",
+        "text": "Teams?"
+      },
+      "antwort": "48",
+      "zusatz": "vorher 32",
+      "fakt": "Vorher waren es nur zweiunddreißig Mannschaften.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "WM 2022",
+            32
+          ],
+          [
+            "WM 2026",
+            48
+          ]
+        ],
+        "einheit": "Teams"
+      }
+    },
+    {
+      "frage": "Wer schoss Spanien im Finale zum Titel?",
+      "visual": {
+        "typ": "text",
+        "text": "Torschütze?"
+      },
+      "antwort": "Ferran Torres",
+      "zusatz": "in der Verlängerung",
+      "fakt": "Das Finale fand im Stadion bei New York statt."
+    },
+    {
+      "frage": "Der wievielte WM-Titel war das für Spanien?",
+      "visual": {
+        "typ": "text",
+        "text": "Titel Nr. ?"
+      },
+      "antwort": "Der zweite",
+      "zusatz": "nach 2010",
+      "fakt": "Den ersten Titel holte Spanien zweitausendzehn in Südafrika."
+    }
+  ],
+  "slot": "2026-12-19T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "WM 2026: Weißt du noch, wer im Finale traf? ⚽ #wm2026 #quiz",
+    "beschreibung": "Spanien ist Weltmeister: Was weißt du noch von der WM? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: FIFA (inside.fifa.com): Spanien gewinnt die WM 2026 in New York/New Jersey; zdfheute: Ferran Torres schießt Spanien nach Verlängerung gegen Argentinien zum Titel; Turnierformat 48 Teams, drei Gastgeber (FIFA); Spanien Weltmeister 2010 in Südafrika\n\n#quiz #wm2026 #allgemeinwissen #lernen",
+    "tags": [
+      "wm 2026",
+      "spanien weltmeister",
+      "fußball",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

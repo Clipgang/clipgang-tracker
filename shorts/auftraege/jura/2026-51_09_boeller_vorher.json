@@ -1,0 +1,40 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "boeller",
+  "frage": "Schon vor Silvester Böller zünden: Ist das erlaubt?",
+  "szene_text": "\"Nur zum Testen!\"",
+  "urteil": "Illegal",
+  "norm": "§ 23 1. SprengV",
+  "punkte": [
+    "Böller (Kategorie F2) nur am 31.12. und 1.1.",
+    "Verkauf nur an den letzten 3 Werktagen des Jahres.",
+    "Verstoß: Bußgeld, im Extremfall bis 50.000 €."
+  ],
+  "ende": "Böllerst du an Silvester?",
+  "sprechen": {
+    "hook": "Die Böller liegen schon im Schrank. Darfst du einen davon schon vor Silvester testen?",
+    "szene": "Du denkst dir: Nur ein einziger, zum Testen.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist illegal!",
+    "punkte": [
+      "Normale Böller und Raketen darfst du nur am einunddreißigsten Dezember und am ersten Januar zünden.",
+      "Verkauft werden sie nur an den letzten drei Werktagen des Jahres.",
+      "Wer früher knallt, riskiert ein Bußgeld. Im Extremfall sind bis zu fünfzigtausend Euro möglich."
+    ],
+    "ende": "Böllerst du an Silvester, oder bist du dagegen? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-18T13:00",
+  "youtube": {
+    "titel": "Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester",
+    "beschreibung": "§ 22 Abs. 1 und § 23 Abs. 2 der 1. SprengV (Abgabe an den letzten drei Werktagen, Abbrennen nur 31.12./1.1.); Sprengstoffgesetz und 1. SprengV: Ordnungswidrigkeit, Bußgeld bis 50.000 € (Verbraucherzentrale, Polizei-Hinweise).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #silvester #duhastrecht",
+    "tags": [
+      "recht",
+      "silvester",
+      "böller",
+      "istdaslegal",
+      "jura"
+    ]
+  }
+}

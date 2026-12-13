@@ -1,0 +1,100 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "emoji",
+  "themenwelt": "Film & Serien",
+  "stimme": true,
+  "hook": "🚲🔦👾 Welche Serie ist das?",
+  "frage": "Serien-Emojis",
+  "sprechen": {
+    "hook": "Heute: Serien-Emojis!"
+  },
+  "fragen": [
+    {
+      "frage": "Welche Serie steckt hinter diesen Emojis?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🚲🔦👾🧇",
+        "text": "Fahrrad, Taschenlampe, Monster"
+      },
+      "antwort": "Stranger Things",
+      "zusatz": "Hawkins",
+      "fakt": "Die Geschichte spielt in der erfundenen Kleinstadt Hawkins."
+    },
+    {
+      "frage": "Schwarzes Herz, Hand und Cello: Welche Serie?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🖤✋🎻",
+        "text": "Herz, Hand, Cello"
+      },
+      "antwort": "Wednesday",
+      "zusatz": "Familie Addams",
+      "fakt": "Die Hand heißt Thing, auf Deutsch das eiskalte Händchen."
+    },
+    {
+      "frage": "Tintenfisch und Würfel: Welche Serie ist gemeint?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🦑🎲🟢",
+        "text": "Tintenfisch, Spiel"
+      },
+      "antwort": "Squid Game",
+      "zusatz": "Südkorea",
+      "fakt": "Die Serie aus Südkorea ist eine der meistgesehenen Netflix-Serien."
+    },
+    {
+      "frage": "Cocktail, Saxofon, Kommissar: Welche deutsche Serie?",
+      "visual": {
+        "typ": "bild",
+        "suche": "vintage jazz saxophone",
+        "ersatz": "Jazz & Cocktails"
+      },
+      "antwort": "Babylon Berlin",
+      "zusatz": "Berlin, 1929",
+      "fakt": "Die Serie spielt im Berlin der späten zwanziger Jahre."
+    },
+    {
+      "frage": "Sonne und Regen: Welche Serie läuft am längsten?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "☀️🌧️📺",
+        "text": "Sonne, Regen, Fernseher"
+      },
+      "antwort": "Gute Zeiten, schlechte Zeiten",
+      "zusatz": "seit 1992",
+      "fakt": "Die Serie läuft seit neunzehnhundertzweiundneunzig im Fernsehen.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "GZSZ",
+            34
+          ],
+          [
+            "Stranger Things",
+            10
+          ],
+          [
+            "Babylon Berlin",
+            9
+          ]
+        ],
+        "einheit": "Jahre"
+      }
+    }
+  ],
+  "slot": "2026-12-18T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "🚲🔦👾 Erkennst du alle Serien an den Emojis? #serien #quiz",
+    "beschreibung": "🚲🔦👾 Welche Serie ist das? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Netzwelt 09.12.2026: Serien-Suchen 2026 (Stranger Things, GZSZ, Babylon Berlin); Starts: GZSZ 1992 (RTL), Stranger Things 2016, Babylon Berlin 2017; Wednesday: Thing = eiskaltes Händchen; Squid Game: Netflix Top-10-Liste\n\n#quiz #serien #allgemeinwissen #lernen",
+    "tags": [
+      "serien",
+      "emoji quiz",
+      "stranger things",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

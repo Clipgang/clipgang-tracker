@@ -1,0 +1,93 @@
+{
+  "kanal": "kochen",
+  "format": "blitzrezept",
+  "musik_stil": "minimal",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "brussels sprouts pasta",
+      "titel": "Rosenkohl-Pasta",
+      "sticker": "15 Minuten, 93 Cent",
+      "sprechen": "Du hasst Rosenkohl? Dann probier ihn mal so. Fünfzehn Minuten, dreiundneunzig Cent, und sogar Kinder essen ihn.",
+      "timer": "15 Min."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "brussels sprouts",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "500 g Penne",
+          "preis": 0.79
+        },
+        {
+          "name": "500 g Rosenkohl",
+          "preis": 1.49
+        },
+        {
+          "name": "100 g Speckwürfel",
+          "preis": 0.65
+        },
+        {
+          "name": "1 Knoblauchzehe",
+          "preis": 0.08
+        },
+        {
+          "name": "50 g Hartkäse, gerieben",
+          "preis": 0.69
+        }
+      ],
+      "sprechen": "Du brauchst Penne, Rosenkohl, Speckwürfel, eine Knoblauchzehe und geriebenen Hartkäse."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "halved brussels sprouts",
+      "titel": "Halbieren",
+      "sprechen": "Nudeln kochen. Den Rosenkohl halbieren, das ist der wichtigste Trick."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "roasted brussels sprouts pan",
+      "titel": "Scharf anbraten",
+      "sprechen": "Rosenkohl mit der Schnittfläche nach unten kräftig anbraten, bis er braun ist. So wird er nussig statt bitter. Speck und Knoblauch dazu."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "brussels sprouts pasta",
+      "titel": "Mischen",
+      "sprechen": "Nudeln mit einem Schluck Nudelwasser in die Pfanne, Käse drüber und gut durchschwenken."
+    },
+    {
+      "typ": "summe",
+      "bild": "brussels sprouts pasta",
+      "gesamt": 3.7,
+      "pro_portion": 0.93,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet drei Euro siebzig. Das sind dreiundneunzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "brussels sprouts pasta",
+      "text": "Rosenkohl: Ja oder nein?",
+      "sprechen": "Rosenkohl: Ja oder nein? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-20T17:00",
+  "youtube": {
+    "titel": "Rosenkohl, den sogar Kinder essen: 15-Minuten-Pasta 🥦 #kochen #schnell",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #rosenkohl",
+    "tags": [
+      "rosenkohl",
+      "pasta",
+      "schnelle rezepte",
+      "familienessen",
+      "kochen für lau"
+    ]
+  }
+}

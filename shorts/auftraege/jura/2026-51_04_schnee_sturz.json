@@ -1,0 +1,44 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "schnee_sturz",
+  "frage": "Du hast nicht geräumt, der Postbote rutscht aus. Wer zahlt?",
+  "optionen": [
+    "A: Pech für ihn",
+    "B: Du haftest"
+  ],
+  "szene_text": "*rutsch*",
+  "urteil": "B: Du haftest",
+  "norm": "§ 823 BGB",
+  "punkte": [
+    "Räumen muss der Eigentümer oder laut Mietvertrag der Mieter.",
+    "Meist werktags von 7 bis 20 Uhr, Details regelt die Gemeinde.",
+    "Wer nicht räumt, haftet für Schmerzensgeld und Kosten."
+  ],
+  "ende": "Wer räumt bei dir den Schnee?",
+  "sprechen": {
+    "hook": "Es hat geschneit, du hast nicht geräumt, und der Postbote rutscht vor deiner Tür aus. Wer zahlt?",
+    "szene": "Ein falscher Schritt, und er liegt auf dem Boden.",
+    "abstimmung": "Was glaubst du: A, Pech für ihn, oder B, du haftest? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort ist B: Du haftest!",
+    "punkte": [
+      "Räumen und streuen muss der Eigentümer. Steht es im Mietvertrag, ist der Mieter dran.",
+      "Meistens gilt das werktags von sieben bis zwanzig Uhr. Die genauen Zeiten legt deine Gemeinde fest.",
+      "Wer das versäumt, muss für Schmerzensgeld und Behandlungskosten geradestehen. Eine Haftpflichtversicherung hilft."
+    ],
+    "ende": "Wer räumt bei dir den Schnee? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-15T19:00",
+  "youtube": {
+    "titel": "Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter",
+    "beschreibung": "§ 823 Abs. 1 BGB (Verkehrssicherungspflicht); Räum- und Streuzeiten nach Ortssatzung (häufig werktags 7–20 Uhr).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #winterdienst #duhastrecht",
+    "tags": [
+      "recht",
+      "winterdienst",
+      "schnee",
+      "haftung",
+      "jura"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "kanal": "gymfakten",
+  "format": "zahl",
+  "hook": "Schaffen es Neujahrsvorsätze?",
+  "zahl": {
+    "wert": 55,
+    "einheit": "%",
+    "label": "hielten ihren Vorsatz ein Jahr lang",
+    "vorzeichen": ""
+  },
+  "punkte": [
+    "Mehr als die Hälfte schaffte ihren Vorsatz",
+    "Erfolgreicher: „Ich will mehr trainieren“ statt „Ich will nicht mehr faul sein“",
+    "Tipp: konkret planen, z. B. Montag und Donnerstag Gym"
+  ],
+  "studie": {
+    "quelle": "Oscarsson et al., 2020 (PLOS ONE)",
+    "aussage": "Positiv formulierte Ziele klappten häufiger (59 % vs. 47 %)."
+  },
+  "ende": "Was ist dein Vorsatz für 2027?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Neujahrsvorsätze scheitern doch sowieso. Oder etwa nicht?",
+    "zahl": "Fünfundfünfzig Prozent hielten ihren Vorsatz ein ganzes Jahr lang.",
+    "punkte": [
+      "In einer Studie schaffte mehr als die Hälfte der Teilnehmer ihren Vorsatz.",
+      "Besonders gut klappte es mit positiven Zielen. Also: Ich will mehr trainieren, statt: Ich will nicht mehr faul sein.",
+      "Mein Tipp: Plane ganz konkret, zum Beispiel montags und donnerstags ins Gym."
+    ],
+    "studie": "Das zeigt eine Studie von Oscarsson und Kollegen aus dem Jahr zweitausendzwanzig: Positiv formulierte Ziele klappten deutlich häufiger.",
+    "ende": "Was ist dein Vorsatz für das neue Jahr? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-20T19:30",
+  "youtube": {
+    "titel": "Neujahrsvorsätze: 55 % schaffen es – so klappt's 🎯 #neujahr #gym",
+    "beschreibung": "Quelle: Oscarsson M. et al. (2020), PLOS ONE: 1.066 Teilnehmende, 55 % nach einem Jahr erfolgreich; annäherungsorientierte Ziele 58,9 % vs. vermeidungsorientierte 47,1 %.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #neujahrsvorsätze",
+    "tags": [
+      "neujahrsvorsätze",
+      "motivation",
+      "gym",
+      "fitness",
+      "fitwise"
+    ]
+  }
+}

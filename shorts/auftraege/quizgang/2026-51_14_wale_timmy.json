@@ -1,0 +1,97 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Tiere",
+  "stimme": true,
+  "hook": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen",
+  "frage": "Wale",
+  "sprechen": {
+    "hook": "Heute: Riesen der Meere!"
+  },
+  "fragen": [
+    {
+      "frage": "Welches Tier strandete im Frühjahr in der Ostsee bei Wismar?",
+      "visual": {
+        "typ": "bild",
+        "suche": "humpback whale",
+        "ersatz": "Ostsee"
+      },
+      "antwort": "Ein Buckelwal",
+      "zusatz": "Spitzname Timmy",
+      "fakt": "Viele Menschen gaben ihm den Spitznamen Timmy."
+    },
+    {
+      "frage": "Sind Wale Fische oder Säugetiere?",
+      "visual": {
+        "typ": "text",
+        "text": "Fisch oder Säugetier?"
+      },
+      "antwort": "Säugetiere",
+      "zusatz": "atmen Luft",
+      "fakt": "Wale atmen Luft und säugen ihre Jungen mit Milch."
+    },
+    {
+      "frage": "Welches Tier ist das größte, das je gelebt hat?",
+      "visual": {
+        "typ": "text",
+        "text": "Größtes Tier?"
+      },
+      "antwort": "Der Blauwal",
+      "zusatz": "bis über 30 m",
+      "fakt": "Ein Blauwal kann über dreißig Meter lang werden.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Blauwal",
+            30
+          ],
+          [
+            "Buckelwal",
+            16
+          ],
+          [
+            "Linienbus",
+            12
+          ]
+        ],
+        "einheit": "m"
+      }
+    },
+    {
+      "frage": "Wie heißt der Wal mit dem langen Stoßzahn?",
+      "visual": {
+        "typ": "bild",
+        "suche": "narwhal",
+        "ersatz": "Stoßzahn"
+      },
+      "antwort": "Narwal",
+      "zusatz": "Arktis",
+      "fakt": "Der Stoßzahn ist ein Zahn, der durch die Oberlippe wächst."
+    },
+    {
+      "frage": "Wie lange kann ein Pottwal die Luft anhalten?",
+      "visual": {
+        "typ": "text",
+        "text": "Luft anhalten?"
+      },
+      "antwort": "Über eine Stunde",
+      "zusatz": "Tauchgang",
+      "fakt": "Pottwale tauchen dabei über tausend Meter tief."
+    }
+  ],
+  "slot": "2026-12-20T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen 🐋 #wale #quiz",
+    "beschreibung": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: IFAW/zdfheute/Spektrum (März/April 2026): gestrandeter Buckelwal in der Ostsee bei Wismar/Poel, Spitzname Timmy (Tagesspiegel); Blauwal über 30 m, Buckelwal bis ca. 16 m, Narwal-Stoßzahn, Pottwal-Tauchgänge über 1 h und über 1.000 m: NOAA Fisheries / WWF\n\n#quiz #wale #allgemeinwissen #lernen",
+    "tags": [
+      "wale",
+      "buckelwal",
+      "tiere",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "kanal": "kochen",
+  "format": "festessen",
+  "musik_stil": "lofi",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "christmas butter cookies",
+      "titel": "Plätzchen mit 5 Zutaten",
+      "sticker": "2 Bleche für 2,27 €",
+      "sprechen": "Plätzchen backen muss nicht teuer sein. Fünf Zutaten, zwei Bleche, unter zweieinhalb Euro."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "baking ingredients flour butter",
+      "titel": "Für 2 Bleche",
+      "liste": [
+        {
+          "name": "300 g Mehl",
+          "preis": 0.18
+        },
+        {
+          "name": "200 g Butter",
+          "preis": 1.59
+        },
+        {
+          "name": "100 g Zucker",
+          "preis": 0.1
+        },
+        {
+          "name": "1 Ei",
+          "preis": 0.3
+        },
+        {
+          "name": "1 Päckchen Vanillezucker",
+          "preis": 0.1
+        }
+      ],
+      "sprechen": "Du brauchst Mehl, Butter, Zucker, ein Ei und ein Päckchen Vanillezucker."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "cookie dough kneading",
+      "titel": "Teig kneten",
+      "sprechen": "Alles zu einem glatten Teig verkneten und eine halbe Stunde kalt stellen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "cookie cutters dough",
+      "titel": "Ausstechen",
+      "sprechen": "Teig dünn ausrollen und Sterne, Herzen oder Tannenbäume ausstechen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "christmas butter cookies",
+      "titel": "Backen",
+      "sprechen": "Bei hundertachtzig Grad etwa zehn Minuten backen, bis die Ränder leicht goldig sind."
+    },
+    {
+      "typ": "summe",
+      "bild": "christmas butter cookies",
+      "gesamt": 2.27,
+      "pro_portion": 1.14,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026; Portion = 1 Blech",
+      "sprechen": "Alles zusammen kostet zwei Euro siebenundzwanzig für zwei ganze Bleche."
+    },
+    {
+      "typ": "ende",
+      "bild": "christmas butter cookies",
+      "text": "Welche Plätzchen backst du?",
+      "sprechen": "Welche Plätzchen dürfen bei dir nicht fehlen? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-16T17:00",
+  "youtube": {
+    "titel": "Butterplätzchen mit nur 5 Zutaten für 2,27 € 🍪 #plätzchen #advent",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #plätzchen",
+    "tags": [
+      "plätzchen",
+      "weihnachtsbäckerei",
+      "backen",
+      "advent",
+      "kochen für lau"
+    ]
+  }
+}

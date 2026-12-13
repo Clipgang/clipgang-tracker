@@ -1,0 +1,96 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "musik_stil": "minimal",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "parsnip soup",
+      "titel": "Pastinakensuppe",
+      "sticker": "71 Cent pro Portion",
+      "sprechen": "Dieses Wintergemüse kennen viele gar nicht. Dabei wird daraus die cremigste Suppe für einundsiebzig Cent."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "parsnips",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "750 g Pastinaken",
+          "preis": 1.79
+        },
+        {
+          "name": "2 Kartoffeln",
+          "preis": 0.25
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.15
+        },
+        {
+          "name": "1 l Gemüsebrühe",
+          "preis": 0.2
+        },
+        {
+          "name": "100 ml Sahne",
+          "preis": 0.35
+        },
+        {
+          "name": "Muskat, Salz",
+          "preis": 0.1
+        }
+      ],
+      "sprechen": "Du brauchst Pastinaken, zwei Kartoffeln, eine Zwiebel, Gemüsebrühe, einen Schuss Sahne und Muskat."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "chopped parsnips",
+      "titel": "Schneiden",
+      "sprechen": "Pastinaken und Kartoffeln schälen und würfeln. Die Zwiebel im Topf glasig anschwitzen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "soup pot simmering",
+      "titel": "Kochen",
+      "sprechen": "Gemüse dazu, mit Brühe auffüllen und zwanzig Minuten weich kochen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "parsnip soup",
+      "titel": "Pürieren",
+      "sprechen": "Fein pürieren, Sahne einrühren und mit Muskat und Salz abschmecken. Pastinaken schmecken leicht süßlich und nussig."
+    },
+    {
+      "typ": "summe",
+      "bild": "parsnip soup",
+      "gesamt": 2.84,
+      "pro_portion": 0.71,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026; Saison: Dezember (BZfE-Saisonkalender)",
+      "sprechen": "Alles zusammen kostet zwei Euro vierundachtzig. Das sind einundsiebzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "parsnip soup",
+      "text": "Welches Wintergemüse soll ich kochen?",
+      "sprechen": "Welches Wintergemüse soll ich als Nächstes kochen? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-19T17:00",
+  "youtube": {
+    "titel": "Kennst du dieses Wintergemüse? Suppe für 71 Cent 🥣 #kochen #saison",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #pastinaken",
+    "tags": [
+      "pastinaken",
+      "saisonal kochen",
+      "suppe",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  }
+}

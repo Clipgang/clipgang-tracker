@@ -1,0 +1,96 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "musik_stil": "minimal",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "potato soup sausage",
+      "titel": "Kartoffelsuppe",
+      "sticker": "98 Cent pro Portion",
+      "sprechen": "Draußen ist es kalt, und diese Kartoffelsuppe wärmt dich für achtundneunzig Cent pro Teller. Mit Würstchen."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "potatoes carrots leek",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg Kartoffeln",
+          "preis": 1.0
+        },
+        {
+          "name": "2 Möhren, 1 Stange Lauch",
+          "preis": 0.99
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.15
+        },
+        {
+          "name": "1 l Gemüsebrühe",
+          "preis": 0.2
+        },
+        {
+          "name": "4 Wiener Würstchen",
+          "preis": 1.49
+        },
+        {
+          "name": "Majoran, Salz, Pfeffer",
+          "preis": 0.1
+        }
+      ],
+      "sprechen": "Du brauchst Kartoffeln, Möhren, Lauch, eine Zwiebel, Gemüsebrühe, Wiener Würstchen und Majoran."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "chopped vegetables pot",
+      "titel": "Gemüse schneiden",
+      "sprechen": "Kartoffeln, Möhren, Lauch und Zwiebel klein schneiden und im Topf kurz anschwitzen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "potato soup pot",
+      "titel": "Kochen",
+      "sprechen": "Mit Brühe auffüllen und zwanzig Minuten kochen. Dann die Hälfte grob zerstampfen, so wird die Suppe sämig."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "potato soup sausage",
+      "titel": "Würstchen rein",
+      "sprechen": "Würstchen in Scheiben dazu, mit Majoran, Salz und Pfeffer abschmecken. Fertig."
+    },
+    {
+      "typ": "summe",
+      "bild": "potato soup sausage",
+      "gesamt": 3.93,
+      "pro_portion": 0.98,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet drei Euro dreiundneunzig. Das sind achtundneunzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "potato soup sausage",
+      "text": "Welche Suppe soll als Nächstes kommen?",
+      "sprechen": "Welche Suppe soll ich als Nächstes kochen? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-17T11:00",
+  "youtube": {
+    "titel": "Omas Kartoffelsuppe mit Würstchen für 98 Cent 🥔 #kochen #winter",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #kartoffelsuppe",
+    "tags": [
+      "kartoffelsuppe",
+      "winterrezept",
+      "günstig kochen",
+      "suppe",
+      "kochen für lau"
+    ]
+  }
+}

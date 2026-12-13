@@ -1,0 +1,41 @@
+{
+  "kanal": "gymfakten",
+  "format": "mythos_fakt",
+  "behauptung": "Bauchübungen verbrennen Bauchfett?",
+  "urteil": "Mythos",
+  "punkte": [
+    "Fett lässt sich nicht gezielt an einer Stelle abbauen",
+    "Crunches stärken die Muskeln, das Fett darüber bleibt",
+    "Was hilft: Kalorienbilanz, Ganzkörpertraining, Geduld"
+  ],
+  "studie": {
+    "quelle": "Vispute et al., 2011",
+    "aussage": "6 Wochen Bauchtraining verringerten das Bauchfett nicht."
+  },
+  "ende": "Welchen Mythos soll ich als Nächstes checken?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Hundert Crunches am Tag, und das Bauchfett schmilzt weg. Stimmt das?",
+    "abstimmung": "Was denkst du: Mythos oder Fakt?",
+    "stempel": "Das ist ein Mythos!",
+    "punkte": [
+      "Dein Körper baut Fett nicht gezielt an der Stelle ab, die du gerade trainierst.",
+      "Crunches machen deine Bauchmuskeln stärker, aber das Fett darüber bleibt.",
+      "Was wirklich hilft: eine passende Kalorienbilanz, Training für den ganzen Körper und Geduld."
+    ],
+    "studie": "Das zeigt eine Studie von Vispute und Kollegen aus dem Jahr zweitausendelf: Sechs Wochen Bauchtraining haben das Bauchfett nicht verringert.",
+    "ende": "Welchen Gym-Mythos soll ich als Nächstes checken? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-16T07:30",
+  "youtube": {
+    "titel": "Crunches gegen Bauchfett: Mythos oder Fakt? 🔥 #gym #fitness",
+    "beschreibung": "Quelle: Vispute S. S. et al. (2011), Journal of Strength and Conditioning Research: 6 Wochen Bauchmuskeltraining ohne Reduktion des Bauchfetts.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #bauchfett",
+    "tags": [
+      "bauchfett",
+      "crunches",
+      "gym mythen",
+      "fitness",
+      "fitwise"
+    ]
+  }
+}

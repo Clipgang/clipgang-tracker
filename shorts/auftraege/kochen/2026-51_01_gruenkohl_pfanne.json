@@ -1,0 +1,92 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "musik_stil": "lofi",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "kale potato pan",
+      "titel": "Grünkohl-Pfanne",
+      "sticker": "ca. 1 € pro Portion",
+      "sprechen": "Grünkohl muss nicht stundenlang kochen. Diese Pfanne ist in zwanzig Minuten fertig und kostet rund einen Euro pro Portion."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "fresh kale",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "500 g Grünkohl, geschnitten",
+          "preis": 1.49
+        },
+        {
+          "name": "1 kg Kartoffeln",
+          "preis": 1.0
+        },
+        {
+          "name": "200 g Speckwürfel",
+          "preis": 1.29
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.15
+        },
+        {
+          "name": "Senf, Salz, Pfeffer",
+          "preis": 0.15
+        }
+      ],
+      "sprechen": "Du brauchst Grünkohl aus der Tüte, Kartoffeln, Speckwürfel, eine Zwiebel und etwas Senf."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "diced potatoes pan",
+      "titel": "Kartoffeln braten",
+      "sprechen": "Kartoffeln in kleine Würfel schneiden und in der Pfanne goldbraun braten. Das dauert etwa zehn Minuten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "bacon onion pan",
+      "titel": "Speck dazu",
+      "sprechen": "Speck und Zwiebel dazugeben und kurz mitbraten, bis alles duftet."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "kale potato pan",
+      "titel": "Grünkohl rein",
+      "sprechen": "Jetzt den Grünkohl dazu, einen Schluck Wasser, Deckel drauf und fünf Minuten dünsten. Mit Senf, Salz und Pfeffer abschmecken."
+    },
+    {
+      "typ": "summe",
+      "bild": "kale potato pan",
+      "gesamt": 4.08,
+      "pro_portion": 1.02,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet vier Euro acht. Das ist rund ein Euro pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "kale potato pan",
+      "text": "Grünkohl: Liebe oder Hass?",
+      "sprechen": "Grünkohl: Liebst du ihn oder hasst du ihn? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-14T11:00",
+  "youtube": {
+    "titel": "Grünkohl-Pfanne für rund 1 € pro Portion 🥬 #kochen #günstig",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #grünkohl",
+    "tags": [
+      "grünkohl",
+      "günstig kochen",
+      "winterrezept",
+      "rezept",
+      "kochen für lau"
+    ]
+  }
+}

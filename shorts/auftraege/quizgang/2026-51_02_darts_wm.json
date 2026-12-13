@@ -1,0 +1,97 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "rechnen",
+  "themenwelt": "Sport",
+  "stimme": true,
+  "hook": "Darts-WM läuft: Triffst du alle fünf?",
+  "frage": "Darts-WM",
+  "sprechen": {
+    "hook": "Heute: Darts-WM!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie viele Punkte bringen drei Pfeile höchstens?",
+      "visual": {
+        "typ": "bild",
+        "suche": "dartboard darts",
+        "ersatz": "Dartscheibe"
+      },
+      "antwort": "180",
+      "zusatz": "3 × Triple 20",
+      "fakt": "Dreimal die Triple zwanzig ergibt die berühmte Höchstzahl."
+    },
+    {
+      "frage": "Wie viele Zahlenfelder hat eine Dartscheibe?",
+      "visual": {
+        "typ": "text",
+        "text": "1 bis ?"
+      },
+      "antwort": "20",
+      "zusatz": "plus Bull in der Mitte",
+      "fakt": "Ganz oben auf der Scheibe steht immer die Zwanzig."
+    },
+    {
+      "frage": "Wie viele Punkte bringt das Bullseye in der Mitte?",
+      "visual": {
+        "typ": "text",
+        "text": "Mitte = ?"
+      },
+      "antwort": "50",
+      "zusatz": "das Single Bull: 25",
+      "fakt": "Die Triple zwanzig bringt mit sechzig Punkten sogar mehr.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Triple 20",
+            60
+          ],
+          [
+            "Bullseye",
+            50
+          ],
+          [
+            "Single Bull",
+            25
+          ]
+        ],
+        "einheit": "Pkt."
+      }
+    },
+    {
+      "frage": "In welcher Stadt wird die Darts-WM gespielt?",
+      "visual": {
+        "typ": "bild",
+        "suche": "London skyline",
+        "ersatz": "Stadt?"
+      },
+      "antwort": "London",
+      "zusatz": "Alexandra Palace",
+      "fakt": "Die Fans nennen die Halle liebevoll Ally Pally."
+    },
+    {
+      "frage": "Wie viele Pfeile braucht man mindestens, um fünfhunderteins Punkte runterzuspielen?",
+      "visual": {
+        "typ": "text",
+        "text": "501"
+      },
+      "antwort": "9",
+      "zusatz": "der Neun-Darter",
+      "fakt": "Ein perfektes Leg mit neun Pfeilen ist der Traum jedes Profis."
+    }
+  ],
+  "slot": "2026-12-14T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz",
+    "beschreibung": "Darts-WM läuft: Triffst du alle fünf? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: PDC-Regeln (Scheibe, 180, Bull 50/25, 9-Darter); dartstermine.de: WM 11.12.–03.01. im Alexandra Palace\n\n#quiz #darts #allgemeinwissen #lernen",
+    "tags": [
+      "darts",
+      "darts wm",
+      "quiz",
+      "ally pally",
+      "professor clever"
+    ]
+  }
+}

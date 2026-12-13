@@ -1,0 +1,93 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Bücher & Fantasy",
+  "stimme": true,
+  "hook": "Harry-Potter-Serie ab 25.12.: Bist du ein echter Potterhead?",
+  "frage": "Harry Potter",
+  "sprechen": {
+    "hook": "Heute: Harry Potter!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie viele Häuser gibt es in Hogwarts?",
+      "visual": {
+        "typ": "bild",
+        "suche": "old castle scotland",
+        "ersatz": "Hogwarts"
+      },
+      "antwort": "4",
+      "zusatz": "Gryffindor & Co.",
+      "fakt": "Gryffindor, Hufflepuff, Ravenclaw und Slytherin heißen die vier Häuser."
+    },
+    {
+      "frage": "Wie heißt Harrys Eule?",
+      "visual": {
+        "typ": "bild",
+        "suche": "snowy owl",
+        "ersatz": "Eule"
+      },
+      "antwort": "Hedwig",
+      "zusatz": "Schneeeule",
+      "fakt": "Hedwig ist eine Schneeeule."
+    },
+    {
+      "frage": "Von welchem Gleis fährt der Hogwarts-Express ab?",
+      "visual": {
+        "typ": "text",
+        "text": "Gleis ?"
+      },
+      "antwort": "Neundreiviertel",
+      "zusatz": "9 ¾",
+      "fakt": "Der Zug fährt vom Londoner Bahnhof Kings Cross ab."
+    },
+    {
+      "frage": "Wie viele Punkte bringt der Goldene Schnatz beim Quidditch?",
+      "visual": {
+        "typ": "text",
+        "text": "Goldener Schnatz"
+      },
+      "antwort": "150",
+      "zusatz": "Spiel vorbei",
+      "fakt": "Ein normales Tor bringt dagegen nur zehn Punkte.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Schnatz",
+            150
+          ],
+          [
+            "Tor",
+            10
+          ]
+        ],
+        "einheit": "Pkt."
+      }
+    },
+    {
+      "frage": "Welches Tier ist Harrys Patronus?",
+      "visual": {
+        "typ": "text",
+        "text": "Patronus"
+      },
+      "antwort": "Ein Hirsch",
+      "zusatz": "wie sein Vater",
+      "fakt": "Sein Vater James konnte sich selbst in einen Hirsch verwandeln."
+    }
+  ],
+  "slot": "2026-12-17T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz",
+    "beschreibung": "Harry-Potter-Serie ab 25.12.: Bist du ein echter Potterhead? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: KinoCheck 01.12.2026: Harry-Potter-Serie Staffel 1 ab 25.12. bei HBO Max; Fakten aus den Büchern von J. K. Rowling (Häuser, Hedwig, Gleis 9¾, Schnatz 150, Patronus Hirsch, James als Animagus)\n\n#quiz #harrypotter #allgemeinwissen #lernen",
+    "tags": [
+      "harry potter",
+      "hogwarts",
+      "quiz",
+      "potterhead",
+      "professor clever"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "kanal": "kochen",
+  "format": "preisvergleich",
+  "musik_stil": "house",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "roast goose christmas",
+      "titel": "Gans vs. Braten",
+      "sticker": "Was ist günstiger?",
+      "sprechen": "Weihnachtsgans oder Schweinebraten: Was ist pro Portion wirklich günstiger? Die Antwort überrascht."
+    },
+    {
+      "typ": "vergleich",
+      "bild": "christmas roast dinner",
+      "links": {
+        "name": "Hafermastgans 4,2 kg",
+        "preis": 37.99,
+        "portionen": 8,
+        "pro_portion": 4.75,
+        "quelle": "Lidl-Angebot KW 51"
+      },
+      "rechts": {
+        "name": "Schweinenacken 1,5 kg",
+        "preis": 10.49,
+        "portionen": 6,
+        "pro_portion": 1.75,
+        "quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026"
+      },
+      "sprechen": "Die Gans kostet im Angebot knapp achtunddreißig Euro und reicht für etwa acht Portionen. Das sind vier Euro fünfundsiebzig pro Teller. Ein Schweinenacken kostet rund zehn Euro fünfzig für sechs Portionen, also ein Euro fünfundsiebzig."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "roast pork oven",
+      "titel": "Spar-Tipp",
+      "sprechen": "Der Braten ist fast dreimal so günstig. Mit Zwiebeln und etwas Brühe im Ofen wird er genauso festlich."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "roast goose christmas",
+      "titel": "Gans-Tipp",
+      "sprechen": "Wenn es doch Gans sein soll: Das Gänseschmalz auffangen. Damit brätst du noch wochenlang Kartoffeln."
+    },
+    {
+      "typ": "ende",
+      "bild": "christmas roast dinner",
+      "text": "Gans oder Braten: Was gibt's bei dir?",
+      "sprechen": "Gans oder Braten: Was gibt es bei dir an Weihnachten? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-14T17:00",
+  "youtube": {
+    "titel": "Gans oder Schweinebraten: Was ist günstiger? 🦆 #weihnachten #kochen",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Angebote: Lidl-Prospekt KW 51, 14.–19.12.2026 (laut prospektwelten.com, 10.12.2026). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #weihnachtsessen",
+    "tags": [
+      "weihnachtsessen",
+      "gans",
+      "schweinebraten",
+      "preisvergleich",
+      "kochen für lau"
+    ]
+  }
+}

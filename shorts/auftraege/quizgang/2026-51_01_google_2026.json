@@ -1,0 +1,91 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "rueckblick",
+  "themenwelt": "Aktuelles / Jahresrückblick",
+  "stimme": true,
+  "hook": "Was hat Deutschland 2026 gegoogelt?",
+  "frage": "Google-Jahresrückblick 2026",
+  "sprechen": {
+    "hook": "Heute: Googles Jahresrückblick!"
+  },
+  "fragen": [
+    {
+      "frage": "Welches Ereignis war in Deutschland der Suchbegriff Nummer eins?",
+      "visual": {
+        "typ": "bild",
+        "suche": "soccer stadium crowd",
+        "ersatz": "Platz 1"
+      },
+      "antwort": "Fußball-WM",
+      "zusatz": "USA, Kanada, Mexiko",
+      "fakt": "Die WM fand erstmals in drei Ländern gleichzeitig statt."
+    },
+    {
+      "frage": "Für welche Europameisterschaft im Januar interessierten sich viele?",
+      "visual": {
+        "typ": "bild",
+        "suche": "handball game",
+        "ersatz": "EM im Januar"
+      },
+      "antwort": "Handball-EM",
+      "zusatz": "Januar 2026",
+      "fakt": "Gastgeber waren Dänemark, Schweden und Norwegen."
+    },
+    {
+      "frage": "Welches Videospiel landete unter den Top fünf?",
+      "visual": {
+        "typ": "text",
+        "text": "Videospiel?"
+      },
+      "antwort": "GTA 6",
+      "zusatz": "Grand Theft Auto",
+      "fakt": "Es spielt in Vice City, das an Miami angelehnt ist."
+    },
+    {
+      "frage": "Welche Zahl wurde zum Suchtrend?",
+      "visual": {
+        "typ": "text",
+        "text": "?? = Trend"
+      },
+      "antwort": "67",
+      "zusatz": "sprich: six seven",
+      "fakt": "Der Spruch stammt aus einem Rap-Song und wurde zum Meme."
+    },
+    {
+      "frage": "Wie viel Prozent der Suchanfragen in Deutschland laufen über Google?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Rund 90 %",
+      "zusatz": "laut StatCounter",
+      "fakt": "Rund neun von zehn Suchen in Deutschland laufen über Google.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Google",
+            90
+          ],
+          [
+            "Rest",
+            10
+          ]
+        ]
+      }
+    }
+  ],
+  "slot": "2026-12-14T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Was hat Deutschland 2026 am meisten gegoogelt? 🔎 #quiz #2026",
+    "beschreibung": "Was hat Deutschland 2026 gegoogelt? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Netzwelt, 09.12.2026: Google-Jahresrückblick 2026 (Plätze laut analyse.md); StatCounter Global Stats, Suchmaschinen-Marktanteil Deutschland (rund 90 %); EHF: Handball-EM 2026 in Dänemark, Schweden, Norwegen\n\n#quiz #quiz #allgemeinwissen #lernen",
+    "tags": [
+      "quiz",
+      "google jahresrückblick",
+      "2026",
+      "jahresrückblick",
+      "professor clever"
+    ]
+  }
+}

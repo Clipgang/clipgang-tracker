@@ -1,0 +1,44 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "paket_nachbar",
+  "frage": "Paket für den Nachbarn angenommen, es fällt runter. Musst du zahlen?",
+  "optionen": [
+    "A: Ja, immer",
+    "B: Nur bei grober Schlamperei"
+  ],
+  "szene_text": "*klirr*",
+  "urteil": "B: Nur bei grober Schlamperei",
+  "norm": "§ 690 BGB",
+  "punkte": [
+    "Wer gratis ein Paket annimmt, haftet nur wie bei eigenen Sachen.",
+    "Kleines Missgeschick: meist kein Problem. Grobe Fahrlässigkeit: schon.",
+    "Annehmen musst du Pakete für Nachbarn übrigens nie."
+  ],
+  "ende": "Nimmst du Pakete für Nachbarn an?",
+  "sprechen": {
+    "hook": "Du nimmst ein Paket für deinen Nachbarn an, und es fällt dir runter. Musst du den Schaden zahlen?",
+    "szene": "Es klirrt. Da war wohl etwas Zerbrechliches drin.",
+    "abstimmung": "Was glaubst du: A, du zahlst immer, oder B, nur bei grober Schlamperei? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort ist B!",
+    "punkte": [
+      "Wer ein Paket gratis für jemand anderen aufbewahrt, haftet laut Gesetz nur so, wie er mit seinen eigenen Sachen umgeht.",
+      "Ein kleines Missgeschick ist deshalb meist kein Problem. Grob fahrlässig darfst du aber nicht sein.",
+      "Und übrigens: Annehmen musst du Pakete für deine Nachbarn nie."
+    ],
+    "ende": "Nimmst du Pakete für deine Nachbarn an? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-17T13:00",
+  "youtube": {
+    "titel": "Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket",
+    "beschreibung": "§ 690 BGB (unentgeltliche Verwahrung: Haftung nur für eigenübliche Sorgfalt), § 277 BGB (grobe Fahrlässigkeit bleibt).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #paket #duhastrecht",
+    "tags": [
+      "recht",
+      "paket",
+      "nachbarn",
+      "haftung",
+      "jura"
+    ]
+  }
+}

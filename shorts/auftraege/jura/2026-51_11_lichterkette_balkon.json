@@ -1,0 +1,44 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "lichterkette",
+  "frage": "Vermieter sagt: Lichterkette am Balkon ab! Was tust du?",
+  "optionen": [
+    "A: Sofort abhängen",
+    "B: Hängen lassen"
+  ],
+  "szene_text": "\"Das muss weg!\"",
+  "urteil": "B: Hängen lassen",
+  "norm": "§ 535 BGB",
+  "punkte": [
+    "Weihnachtsdeko am Balkon gehört meist zum normalen Wohnen.",
+    "Sie darf aber nicht stören: kein Dauerblinken ins Nachbarfenster.",
+    "Nicht in die Fassade bohren, nach der Saison wieder abnehmen."
+  ],
+  "ende": "Wie viel Deko hängt bei dir?",
+  "sprechen": {
+    "hook": "Dein Vermieter schreibt dir: Die Lichterkette am Balkon muss weg. Was machst du?",
+    "szene": "Der Zettel im Treppenhaus sagt: Das muss weg.",
+    "abstimmung": "Was glaubst du: A, sofort abhängen, oder B, hängen lassen? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort ist meistens B!",
+    "punkte": [
+      "Weihnachtliche Deko am Balkon gehört in der Regel zum normalen Gebrauch deiner Wohnung.",
+      "Sie darf aber niemanden stören. Also kein grelles Dauerblinken ins Fenster der Nachbarn, und nachts lieber aus.",
+      "Bohren in die Fassade ist tabu, und nach der Weihnachtszeit kommt die Deko wieder ab."
+    ],
+    "ende": "Wie viel Weihnachtsdeko hängt bei dir? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-19T13:00",
+  "youtube": {
+    "titel": "Vermieter verbietet die Lichterkette: Darf er das? ✨ #mietrecht #recht",
+    "beschreibung": "§ 535 BGB (vertragsgemäßer Gebrauch der Mietsache); Rücksichtnahme nach Hausordnung; Deutscher Mieterbund zur Weihnachtsdeko.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsdeko #duhastrecht",
+    "tags": [
+      "mietrecht",
+      "weihnachtsdeko",
+      "balkon",
+      "recht",
+      "jura"
+    ]
+  }
+}

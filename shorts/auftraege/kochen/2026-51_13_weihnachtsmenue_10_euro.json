@@ -1,0 +1,92 @@
+{
+  "kanal": "kochen",
+  "format": "festessen",
+  "musik_stil": "pop",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "christmas dinner table",
+      "titel": "Weihnachtsmenü für 4",
+      "sticker": "unter 10 €",
+      "sprechen": "Ein Weihnachtsessen für vier Personen mit Nachtisch, und das für unter zehn Euro. So geht es."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "chicken legs raw",
+      "titel": "Für 4 Personen",
+      "liste": [
+        {
+          "name": "1 kg Hähnchenschenkel",
+          "preis": 3.99
+        },
+        {
+          "name": "Rotkohl, Glas 720 ml",
+          "preis": 0.99
+        },
+        {
+          "name": "12 Kartoffelklöße (2 Pck.)",
+          "preis": 2.58
+        },
+        {
+          "name": "2 Zwiebeln, 200 ml Brühe",
+          "preis": 0.4
+        },
+        {
+          "name": "4 Äpfel + Zimt (Bratäpfel)",
+          "preis": 1.4
+        }
+      ],
+      "sprechen": "Du brauchst Hähnchenschenkel, Rotkohl aus dem Glas, Kartoffelklöße, Zwiebeln, etwas Brühe und vier Äpfel für den Nachtisch."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "roasted chicken legs",
+      "titel": "Hähnchen in den Ofen",
+      "sprechen": "Hähnchenschenkel würzen und mit Zwiebeln und Brühe bei zweihundert Grad etwa fünfundvierzig Minuten in den Ofen. Aus dem Sud wird die Soße."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "dumplings red cabbage",
+      "titel": "Beilagen",
+      "sprechen": "Klöße nach Packung ziehen lassen und den Rotkohl mit einem Stück Apfel erwärmen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "baked apples cinnamon",
+      "titel": "Bratäpfel",
+      "sprechen": "Die Äpfel aushöhlen, mit Zimt und etwas Zucker füllen und zwanzig Minuten mit in den Ofen. Fertig ist der Nachtisch."
+    },
+    {
+      "typ": "summe",
+      "bild": "christmas dinner table",
+      "gesamt": 9.36,
+      "pro_portion": 2.34,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet neun Euro sechsunddreißig. Das sind zwei Euro vierunddreißig pro Person, mit Nachtisch."
+    },
+    {
+      "typ": "ende",
+      "bild": "christmas dinner table",
+      "text": "Was gibt's bei dir an Heiligabend?",
+      "sprechen": "Was gibt es bei dir an Heiligabend? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-20T11:00",
+  "youtube": {
+    "titel": "Weihnachtsmenü für 4 Personen unter 10 € 🎄 #weihnachtsessen #günstig",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #weihnachtsessen",
+    "tags": [
+      "weihnachtsessen",
+      "günstig",
+      "weihnachtsmenü",
+      "rezept",
+      "kochen für lau"
+    ]
+  }
+}

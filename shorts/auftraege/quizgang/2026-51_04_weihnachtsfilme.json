@@ -1,0 +1,96 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Film & Serien",
+  "stimme": true,
+  "hook": "Aschenbrödel ist zurück: Kennst du die Weihnachtsklassiker?",
+  "frage": "Weihnachtsfilme",
+  "sprechen": {
+    "hook": "Heute: Weihnachtsfilme!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt das Rentier mit der roten Nase?",
+      "visual": {
+        "typ": "text",
+        "text": "Rote Nase"
+      },
+      "antwort": "Rudolph",
+      "zusatz": "das Rentier",
+      "fakt": "Rudolph wurde neunzehnhundertneununddreißig für ein Kaufhaus in Chicago erfunden."
+    },
+    {
+      "frage": "Wie heißt der Junge, den seine Familie zu Weihnachten allein zu Hause vergisst?",
+      "visual": {
+        "typ": "text",
+        "text": "Allein zu Haus"
+      },
+      "antwort": "Kevin",
+      "zusatz": "Kevin allein zu Haus",
+      "fakt": "Die Familie fliegt ohne ihn nach Paris."
+    },
+    {
+      "frage": "Welches grüne Wesen will Weihnachten stehlen?",
+      "visual": {
+        "typ": "text",
+        "text": "Grün & grimmig"
+      },
+      "antwort": "Der Grinch",
+      "zusatz": "aus Whoville",
+      "fakt": "Die Figur erfand der Kinderbuchautor Doktor Seuss."
+    },
+    {
+      "frage": "In welchem Film verliert eine junge Frau ihren Schuh auf einem Ball im Schnee?",
+      "visual": {
+        "typ": "bild",
+        "suche": "Moritzburg castle winter",
+        "ersatz": "Schloss im Schnee"
+      },
+      "antwort": "Drei Haselnüsse für Aschenbrödel",
+      "zusatz": "1973",
+      "fakt": "Gedreht wurde unter anderem am Schloss Moritzburg bei Dresden."
+    },
+    {
+      "frage": "Welcher Film kam zuerst ins Kino: Aschenbrödel, Kevin oder Tatsächlich Liebe?",
+      "visual": {
+        "typ": "text",
+        "text": "Welcher zuerst?"
+      },
+      "antwort": "Aschenbrödel",
+      "zusatz": "1973",
+      "fakt": "Aschenbrödel ist siebzehn Jahre älter als Kevin allein zu Haus.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Aschenbrödel",
+            1973
+          ],
+          [
+            "Kevin",
+            1990
+          ],
+          [
+            "Tatsächlich Liebe",
+            2003
+          ]
+        ],
+        "einheit": ""
+      }
+    }
+  ],
+  "slot": "2026-12-15T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Weihnachtsfilme: Schaffst du alle 5 ohne Hilfe? 🎄 #weihnachten #quiz",
+    "beschreibung": "Aschenbrödel ist zurück: Kennst du die Weihnachtsklassiker? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: KinoCheck 01.12.2026: Drei Haselnüsse für Aschenbrödel ab 16.12. bei Prime; Filmdaten: Aschenbrödel 1973 (Drehort Schloss Moritzburg), Kevin allein zu Haus 1990, Tatsächlich Liebe 2003; Rudolph 1939 für Montgomery Ward, Chicago; Grinch von Dr. Seuss\n\n#quiz #weihnachtsfilme #allgemeinwissen #lernen",
+    "tags": [
+      "weihnachtsfilme",
+      "aschenbrödel",
+      "quiz",
+      "weihnachten",
+      "professor clever"
+    ]
+  }
+}

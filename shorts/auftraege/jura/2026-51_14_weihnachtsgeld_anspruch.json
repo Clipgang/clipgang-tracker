@@ -1,0 +1,41 @@
+{
+  "kanal": "jura",
+  "format": "mythos_wahrheit",
+  "szene_typ": "weihnachtsgeld",
+  "frage": "Hat jeder Anspruch auf Weihnachtsgeld?",
+  "behauptung": "Weihnachtsgeld steht jedem zu.",
+  "szene_text": "\"Dieses Jahr leider nicht...\"",
+  "urteil": "Mythos",
+  "norm": "Arbeits-/Tarifvertrag",
+  "punkte": [
+    "Kein Gesetz schreibt Weihnachtsgeld vor.",
+    "Anspruch gibt es über Arbeitsvertrag, Tarifvertrag oder Betriebsvereinbarung.",
+    "Oder über betriebliche Übung: 3 Jahre ohne Vorbehalt gezahlt."
+  ],
+  "ende": "Bekommst du Weihnachtsgeld?",
+  "sprechen": {
+    "hook": "Dein Chef sagt: Dieses Jahr gibt es kein Weihnachtsgeld. Darf er das?",
+    "szene": "Dieses Jahr leider nicht, sagt der Chef.",
+    "abstimmung": "Was meinst du: Hat jeder Anspruch, Mythos oder Wahrheit? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist ein Mythos!",
+    "punkte": [
+      "Kein Gesetz in Deutschland schreibt Weihnachtsgeld vor.",
+      "Einen Anspruch hast du, wenn es im Arbeitsvertrag, im Tarifvertrag oder in einer Betriebsvereinbarung steht.",
+      "Oder durch betriebliche Übung: Hat dein Chef drei Jahre lang ohne Vorbehalt gezahlt, darf er nicht einfach aufhören."
+    ],
+    "ende": "Bekommst du Weihnachtsgeld? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-20T19:00",
+  "youtube": {
+    "titel": "Weihnachtsgeld: Hast du wirklich Anspruch? 💰 #arbeitsrecht #recht",
+    "beschreibung": "Kein gesetzlicher Anspruch; Anspruch aus Arbeitsvertrag, Tarifvertrag, Betriebsvereinbarung oder betrieblicher Übung (BAG-Rechtsprechung, dreimalige vorbehaltlose Zahlung).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #weihnachtsgeld #duhastrecht",
+    "tags": [
+      "arbeitsrecht",
+      "weihnachtsgeld",
+      "gehalt",
+      "recht",
+      "jura"
+    ]
+  }
+}

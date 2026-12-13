@@ -1,0 +1,45 @@
+{
+  "kanal": "gymfakten",
+  "format": "zahl",
+  "hook": "Reichen 7.000 Schritte?",
+  "zahl": {
+    "wert": 7000,
+    "einheit": "Schritte",
+    "label": "pro Tag bringen schon viel",
+    "vorzeichen": ""
+  },
+  "punkte": [
+    "10.000 Schritte war ursprünglich ein Werbeslogan",
+    "Schon ca. 7.000 Schritte senken das Sterberisiko deutlich",
+    "Jeder zusätzliche Schritt zählt, auch auf dem Weihnachtsmarkt"
+  ],
+  "studie": {
+    "quelle": "Ding et al., 2025 (Lancet Public Health)",
+    "aussage": "7.000 statt 2.000 Schritte: ca. 47 % geringeres Sterberisiko."
+  },
+  "ende": "Wie viele Schritte schaffst du am Tag?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Zehntausend Schritte am Tag, sonst bringt es nichts. Stimmt das wirklich?",
+    "zahl": "Schon siebentausend Schritte bringen richtig viel.",
+    "punkte": [
+      "Die Zahl zehntausend kommt ursprünglich aus der Werbung für einen japanischen Schrittzähler.",
+      "Schon etwa siebentausend Schritte am Tag senken das Sterberisiko deutlich.",
+      "Und jeder zusätzliche Schritt zählt. Auch der Bummel über den Weihnachtsmarkt."
+    ],
+    "studie": "Das zeigt eine große Auswertung von Ding und Kollegen aus dem Jahr zweitausendfünfundzwanzig: Wer siebentausend statt zweitausend Schritte geht, hat ein um fast die Hälfte geringeres Sterberisiko.",
+    "ende": "Wie viele Schritte schaffst du am Tag? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-18T07:30",
+  "youtube": {
+    "titel": "10.000 Schritte? 7.000 reichen schon fast 👟 #fitness #gesundheit",
+    "beschreibung": "Quelle: Ding D. et al. (2025), The Lancet Public Health, Meta-Analyse: 7.000 vs. 2.000 Schritte/Tag ca. 47 % geringeres Sterberisiko. Ursprung „10.000 Schritte“: Marketing für den japanischen Schrittzähler Manpo-kei (1965).\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #schritte",
+    "tags": [
+      "schritte",
+      "gesundheit",
+      "fitness",
+      "abnehmen",
+      "fitwise"
+    ]
+  }
+}

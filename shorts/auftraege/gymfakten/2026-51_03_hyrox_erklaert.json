@@ -1,0 +1,38 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "frage": "HYROX: Was ist das eigentlich?",
+  "punkte": [
+    "8 × 1 km Laufen, nach jedem Lauf eine Station",
+    "Stationen: z. B. Schlitten schieben, Rudern, Burpees, Wall Balls",
+    "Erfunden 2017 in Hamburg, jeder kann mitmachen"
+  ],
+  "studie": {
+    "quelle": "Strava, Year in Sport 2026",
+    "aussage": "HYROX-Aktivitäten haben sich mehr als verdoppelt."
+  },
+  "ende": "Würdest du HYROX probieren?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Alle reden plötzlich von HYROX. Aber was ist das eigentlich?",
+    "punkte": [
+      "Du läufst acht Mal einen Kilometer, und nach jedem Lauf wartet eine Kraftstation.",
+      "Zum Beispiel Schlitten schieben, Rudern, Burpees oder Medizinbälle an die Wand werfen.",
+      "Erfunden wurde das Ganze zweitausendsiebzehn in Hamburg, und mitmachen kann jeder."
+    ],
+    "studie": "Laut dem Jahresreport von Strava haben sich HYROX-Aktivitäten im letzten Jahr mehr als verdoppelt.",
+    "ende": "Würdest du HYROX ausprobieren? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-15T07:30",
+  "youtube": {
+    "titel": "HYROX erklärt: Der Trend, der sich verdoppelt hat 🔥 #hyrox #fitness",
+    "beschreibung": "HYROX: 8 × 1 km Lauf + 8 Workout-Stationen (SkiErg, Sled Push, Sled Pull, Burpee Broad Jumps, Rudern, Farmers Carry, Sandbag Lunges, Wall Balls), gegründet 2017 in Hamburg (hyrox.com). Wachstum: Strava Year in Sport 2026.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #hyrox",
+    "tags": [
+      "hyrox",
+      "fitness",
+      "trendsport",
+      "gym",
+      "fitwise"
+    ]
+  }
+}

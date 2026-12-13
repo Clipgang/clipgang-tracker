@@ -1,0 +1,45 @@
+{
+  "kanal": "gymfakten",
+  "format": "zahl",
+  "hook": "Gen Z im Gym: verdoppelt",
+  "zahl": {
+    "wert": 2,
+    "einheit": "×",
+    "label": "so viele Gen-Z-Kraftsportler wie 2025",
+    "vorzeichen": ""
+  },
+  "punkte": [
+    "Die Zahl der Gen-Z-Kraftsportler hat sich mehr als verdoppelt",
+    "Der Grund laut Strava: langfristige Gesundheit statt Sixpack",
+    "Fitness-Profis nennen 2027 schon das „Jahr der Muskeln“"
+  ],
+  "studie": {
+    "quelle": "Strava, Year in Sport 2026",
+    "aussage": "Gen Z setzt auf Krafttraining für langfristige Gesundheit."
+  },
+  "ende": "Seit wann trainierst du?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Die Generation Z erobert das Fitnessstudio. Die Zahl der jungen Kraftsportler hat sich mehr als verdoppelt.",
+    "zahl": "Mehr als doppelt so viele wie im Jahr davor.",
+    "punkte": [
+      "Laut Strava trainieren heute mehr als doppelt so viele junge Leute mit Gewichten wie im Vorjahr.",
+      "Der Grund ist überraschend: Es geht ihnen vor allem um langfristige Gesundheit, nicht ums Sixpack.",
+      "Fitness-Profis nennen zweitausendsiebenundzwanzig deshalb schon das Jahr der Muskeln."
+    ],
+    "studie": "Das zeigt der Jahresreport Year in Sport von Strava: Die Generation Z setzt auf Krafttraining für ihre langfristige Gesundheit.",
+    "ende": "Seit wann trainierst du? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-16T19:30",
+  "youtube": {
+    "titel": "Gen Z im Gym: Doppelt so viele heben jetzt Gewichte 💪 #gym #genz",
+    "beschreibung": "Quellen: Strava, Year in Sport 2026 (01.12.2026): Gen-Z-Kraftsportler mehr als verdoppelt, Fokus langfristige Gesundheit. NASM-Umfrage (GlobeNewswire, 10.12.2026): 2027 „Jahr der Muskeln“ (Herausgeber ist Zertifizierungsanbieter).\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #genz",
+    "tags": [
+      "gen z",
+      "krafttraining",
+      "gym",
+      "fitness trend",
+      "fitwise"
+    ]
+  }
+}

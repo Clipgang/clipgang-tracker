@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "quelle": "Quelle: gehaltdeutschland.de, Beitragsbemessungsgrenzen 2027",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Ab welchem Gehalt steigt dein Rentenbeitrag nicht mehr?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "BEITRAGSBEMESSUNGSGRENZE RENTE 2027",
+      "frage": "Ab diesem Monatsgehalt ist Schluss:",
+      "wert": 8850,
+      "unter": "brutto im Monat"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Grenzen 2027",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Mindestlohn Vollzeit",
+          "wert": 2531,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Kranken-/Pflegeversicherung",
+          "wert": 6375,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Rentenversicherung",
+          "wert": 8850,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "brutto im Monat"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "823 €",
+      "groesse": 170,
+      "unter": "höchster Rentenbeitrag pro Monat (9,3 % von 8.850 €)",
+      "hervor": "jeder Euro darüber: 0 € Rentenbeitrag"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Fair oder unfair?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-19T17:30",
+  "youtube": {
+    "titel": "Ab diesem Gehalt steigt dein Rentenbeitrag nicht mehr 🤔 #rente #gehalt",
+    "beschreibung": "Beitragsbemessungsgrenzen 2027: Rentenversicherung 8.850 €/Monat, Kranken- und Pflegeversicherung 6.375 €/Monat (gehaltdeutschland.de, „Was ändert sich 2027“). Arbeitnehmeranteil Rente 9,3 % × 8.850 € = 823 €.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #beitragsbemessungsgrenze #geld",
+    "tags": [
+      "beitragsbemessungsgrenze",
+      "rente",
+      "sozialabgaben",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

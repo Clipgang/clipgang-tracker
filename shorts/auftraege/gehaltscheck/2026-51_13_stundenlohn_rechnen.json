@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "quelle": "Quelle: eigene Rechnung, Median: Bundesagentur für Arbeit 2025",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "3.000 € brutto: Wie hoch ist dein Stundenlohn?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "BEISPIEL VOLLZEIT",
+      "frage": "Monatsgehalt:",
+      "wert": 3000,
+      "unter": "brutto bei 40 Stunden pro Woche"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Monatsgehalt im Vergleich",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Mindestlohn 2027",
+          "wert": 2531,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Beispiel",
+          "wert": 3000,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Median Vollzeit",
+          "wert": 4217,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "brutto im Monat"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "17,31 €",
+      "groesse": 170,
+      "unter": "pro Stunde (3.000 € ÷ 173,3 Stunden)",
+      "hervor": "2,71 € über dem Mindestlohn 2027"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Rechne nach: Was ist dein Stundenlohn?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-20T11:30",
+  "youtube": {
+    "titel": "3.000 € brutto: So hoch ist dein Stundenlohn wirklich ⏰ #gehalt #geld",
+    "beschreibung": "Stundenlohn = Monatsbrutto ÷ 173,3 Stunden (40 h × 52 Wochen ÷ 12). 3.000 € ÷ 173,3 = 17,31 €. Vergleich: Mindestlohn 2027 14,60 €; Median Vollzeit 4.217 € brutto (Bundesagentur für Arbeit, Stand 31.12.2025).\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #stundenlohn #geld",
+    "tags": [
+      "stundenlohn",
+      "gehalt",
+      "brutto",
+      "rechner",
+      "lohn logik"
+    ]
+  }
+}

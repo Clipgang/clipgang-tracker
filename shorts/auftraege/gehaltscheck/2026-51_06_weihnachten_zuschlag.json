@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "quelle": "Quelle: § 3b EStG, Beispiel 16 €/h, 8 Stunden am 25.12.",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Arbeiten an Weihnachten: So viel Zuschlag ist steuerfrei",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "25.12., 8 STUNDEN, 16 €/h",
+      "frage": "Bis zu so viel Zuschlag steuerfrei:",
+      "wert": 192,
+      "unter": "150 % Zuschlag, ohne Lohnsteuer"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Steuerfreier Zuschlag pro Stunde",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Sonntag (50 %)",
+          "wert": 8,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Feiertag (125 %)",
+          "wert": 20,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Weihnachten (150 %)",
+          "wert": 24,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "bei 16 € Stundenlohn"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "+192 €",
+      "groesse": 170,
+      "unter": "für eine Schicht am 1. Weihnachtstag",
+      "hervor": "Nur wenn dein Vertrag Zuschläge vorsieht"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Arbeitest du an Weihnachten?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-16T17:30",
+  "youtube": {
+    "titel": "An Weihnachten arbeiten: So viel Zuschlag ist steuerfrei 🎄 #gehalt",
+    "beschreibung": "§ 3b EStG: Zuschläge steuerfrei bis 50 % (Sonntag), 125 % (Feiertag, Silvester ab 14 Uhr), 150 % (24.12. ab 14 Uhr, 25./26.12., 1.5.). Beispiel 16 €/h × 150 % × 8 h = 192 €. Einen gesetzlichen Anspruch auf Zuschläge gibt es nicht, er kommt aus Vertrag oder Tarif.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #weihnachtenarbeiten #geld",
+    "tags": [
+      "weihnachten arbeiten",
+      "zuschläge",
+      "steuerfrei",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

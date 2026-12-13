@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "quelle": "Quelle: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026)",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Bis wann zahlst du 0 € Steuern?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "GRUNDFREIBETRAG 2027",
+      "frage": "Schätz mal: So viel bleibt steuerfrei:",
+      "wert": 12564,
+      "unter": "pro Jahr (Single)"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Grundfreibetrag",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "2025",
+          "wert": 12096,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "2026",
+          "wert": 12348,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "2027",
+          "wert": 12564,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "pro Jahr"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "1.047 €",
+      "groesse": 170,
+      "unter": "im Monat ohne Einkommensteuer",
+      "hervor": "Sozialabgaben zahlst du trotzdem"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Wusstest du das?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-17T17:30",
+  "youtube": {
+    "titel": "Bis zu diesem Gehalt zahlst du 0 € Steuern 🤯 #steuern #gehalt",
+    "beschreibung": "Grundfreibetrag: 12.096 € (2025), 12.348 € (2026), 12.564 € (2027) = 1.047 € im Monat. Quelle: Verbraucherzentrale „Neue Gesetze 2027“, Stand 04.12.2026; § 32a EStG.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #grundfreibetrag #geld",
+    "tags": [
+      "grundfreibetrag",
+      "steuern",
+      "gehalt",
+      "steuerfrei",
+      "lohn logik"
+    ]
+  }
+}

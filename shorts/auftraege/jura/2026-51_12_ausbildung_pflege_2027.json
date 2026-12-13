@@ -1,0 +1,49 @@
+{
+  "kanal": "jura",
+  "format": "neu_ab_2027",
+  "szene_typ": "kalender_2027",
+  "frage": "Mehr Geld 2027: Diese Gruppen bekommen es per Gesetz",
+  "regeln": [
+    {
+      "datum": "01.01.2027",
+      "titel": "Azubis: mind. 764 €",
+      "text": "im 1. Lehrjahr"
+    },
+    {
+      "datum": "01.07.2027",
+      "titel": "Pflegefachkraft: 21,58 €",
+      "text": "Mindestlohn pro Stunde"
+    }
+  ],
+  "urteil": "Neu ab 2027",
+  "norm": "§ 17 BBiG, PflegeArbbV",
+  "punkte": [
+    "Azubis: mindestens 764 € im 1. Lehrjahr.",
+    "Im 2. Jahr +18 %, im 3. Jahr +35 %.",
+    "Pflegefachkräfte: ab Juli mind. 21,58 € pro Stunde."
+  ],
+  "ende": "Was verdienst du in der Ausbildung?",
+  "sprechen": {
+    "hook": "Zwei Gruppen bekommen zweitausendsiebenundzwanzig per Gesetz mehr Geld. Gehörst du dazu?",
+    "szene": "Neue Mindestbeträge im Gesetz.",
+    "punkte": [
+      "Azubis bekommen ab Januar im ersten Lehrjahr mindestens siebenhundertvierundsechzig Euro im Monat.",
+      "Im zweiten Lehrjahr sind es achtzehn Prozent mehr, im dritten fünfunddreißig Prozent mehr.",
+      "Und Pflegefachkräfte bekommen ab Juli mindestens einundzwanzig Euro achtundfünfzig pro Stunde."
+    ],
+    "ende": "Was verdienst du in deiner Ausbildung? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-19T19:00",
+  "youtube": {
+    "titel": "Azubis und Pflege: So viel mehr gibt's 2027 per Gesetz 💶 #recht #2027",
+    "beschreibung": "BIBB-Pressemitteilung: Mindestausbildungsvergütung steigt 2027 auf 764 € (§ 17 BBiG, Aufschläge 18/35/40 %); Pflegearbeitsbedingungenverordnung: Pflegefachkräfte 21,58 € ab 01.07.2027 (finanz.de, 04.12.2026).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #azubigehalt #duhastrecht",
+    "tags": [
+      "ausbildung",
+      "azubi gehalt",
+      "pflege",
+      "neue gesetze 2027",
+      "jura"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "ranking",
+  "quelle": "Quelle: eigene Rechnung, Tarifwerte: finanz.de (04.12.2026)",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "2 % mehr Gehalt: Wie viel ist das in Euro?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "MEDIAN-GEHALT 4.217 €",
+      "frage": "+2 % bringen im Monat:",
+      "wert": 84,
+      "unter": "brutto mehr"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Plus im Monat, brutto",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "+2 % von 3.000 €",
+          "wert": 60,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "+2 % von 4.217 €",
+          "wert": 84,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "+3,5 % von 3.000 €",
+          "wert": 105,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "Tarifplus 2027 in Euro"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "+1.012 €",
+      "groesse": 170,
+      "unter": "im Jahr beim Median-Gehalt (+2 %)",
+      "hervor": "brutto, vor Steuern"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Wie viel Plus bekommst du?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-20T17:30",
+  "youtube": {
+    "titel": "2 % Gehaltserhöhung: So wenig ist das in Euro 🙃 #gehalt #tarif",
+    "beschreibung": "Rechenbeispiele zum Tarifplus 2027 (Metall, TV-L, Einzelhandel +2,0 %, Zeitarbeit +3,5 %, finanz.de 04.12.2026). Median Vollzeit 4.217 € brutto (Bundesagentur für Arbeit 2025): +2 % = 84 €/Monat = 1.012 €/Jahr.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #gehaltserhöhung #geld",
+    "tags": [
+      "gehaltserhöhung",
+      "tarif",
+      "gehalt",
+      "prozent",
+      "lohn logik"
+    ]
+  }
+}

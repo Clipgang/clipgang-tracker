@@ -1,0 +1,96 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "musik_stil": "lofi",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "pancakes stack",
+      "titel": "Pfannkuchen ohne Ei",
+      "sticker": "39 Cent pro Portion",
+      "sprechen": "Eier sind gerade so teuer wie lange nicht. Diese Pfannkuchen brauchen kein einziges Ei und gelingen trotzdem."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "flour milk",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "250 g Mehl",
+          "preis": 0.15
+        },
+        {
+          "name": "400 ml Milch",
+          "preis": 0.4
+        },
+        {
+          "name": "1 EL Zucker, 1 Prise Salz",
+          "preis": 0.05
+        },
+        {
+          "name": "1 TL Backpulver",
+          "preis": 0.05
+        },
+        {
+          "name": "Öl zum Braten",
+          "preis": 0.1
+        },
+        {
+          "name": "Apfelmus, 1 Glas",
+          "preis": 0.79
+        }
+      ],
+      "sprechen": "Du brauchst Mehl, Milch, etwas Zucker, eine Prise Salz, Backpulver, Öl und ein Glas Apfelmus."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "pancake batter whisk",
+      "titel": "Teig rühren",
+      "sprechen": "Mehl, Backpulver, Zucker und Salz mischen, dann die Milch einrühren, bis ein glatter Teig entsteht."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "pancake frying pan",
+      "titel": "Ausbacken",
+      "sprechen": "Etwas Öl in die Pfanne, eine Kelle Teig rein und von beiden Seiten goldbraun backen. Das Backpulver macht sie schön fluffig."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "pancakes applesauce",
+      "titel": "Servieren",
+      "sprechen": "Mit Apfelmus servieren. Wer mag, streut noch etwas Zimt drüber."
+    },
+    {
+      "typ": "summe",
+      "bild": "pancakes stack",
+      "gesamt": 1.54,
+      "pro_portion": 0.39,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026; Eier +15,6 % zum Vorjahr (Destatis, Nov. 2026)",
+      "sprechen": "Alles zusammen kostet ein Euro vierundfünfzig. Das sind neununddreißig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "pancakes stack",
+      "text": "Süß oder herzhaft?",
+      "sprechen": "Pfannkuchen: süß oder herzhaft? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-15T17:00",
+  "youtube": {
+    "titel": "Eier so teuer? Pfannkuchen ganz ohne Ei für 39 Cent 🥞 #kochen #sparen",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #pfannkuchenohneei",
+    "tags": [
+      "pfannkuchen ohne ei",
+      "eier teuer",
+      "günstig kochen",
+      "rezept",
+      "kochen für lau"
+    ]
+  }
+}

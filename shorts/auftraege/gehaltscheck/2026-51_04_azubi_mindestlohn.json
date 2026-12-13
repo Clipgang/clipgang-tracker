@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "quelle": "Quelle: BIBB, Mindestausbildungsvergütung 2027, § 17 BBiG",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Azubi 2027: Wie viel bekommst du mindestens?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "AZUBI-MINDESTLOHN 2027",
+      "frage": "Schätz mal: 1. Lehrjahr mindestens …",
+      "wert": 764,
+      "unter": "brutto im Monat"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Mindestvergütung 2027",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "1. Lehrjahr",
+          "wert": 764,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "2. Lehrjahr",
+          "wert": 902,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "3. Lehrjahr",
+          "wert": 1031,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "brutto im Monat (+18 % / +35 %)"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "9.168 €",
+      "groesse": 170,
+      "unter": "im 1. Lehrjahr pro Jahr, mindestens",
+      "hervor": "Tarif zahlt oft deutlich mehr"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Was verdienst du als Azubi?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-15T17:30",
+  "youtube": {
+    "titel": "Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt",
+    "beschreibung": "Mindestausbildungsvergütung für Ausbildungen mit Beginn 2027: 764 € im 1. Jahr, +18 % im 2., +35 % im 3. Jahr (§ 17 BBiG). Quelle: BIBB-Pressemitteilung „Mindestausbildungsvergütung steigt 2027 auf 764 Euro“.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #azubigehalt #geld",
+    "tags": [
+      "azubi gehalt",
+      "ausbildung",
+      "mindestausbildungsvergütung",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

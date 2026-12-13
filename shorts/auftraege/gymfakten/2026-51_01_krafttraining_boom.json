@@ -1,0 +1,45 @@
+{
+  "kanal": "gymfakten",
+  "format": "zahl",
+  "hook": "Krafttraining 2026: +50 %",
+  "zahl": {
+    "wert": 50,
+    "einheit": "%",
+    "label": "mehr Krafttraining als 2025",
+    "vorzeichen": "+"
+  },
+  "punkte": [
+    "Krafttraining ist jetzt die drittbeliebteste Aktivität bei Strava",
+    "Über 500 Millionen Kraft-Workouts wurden 2026 hochgeladen",
+    "Beliebtester Krafttag: Montag – also heute!"
+  ],
+  "studie": {
+    "quelle": "Strava, Year in Sport 2026",
+    "aussage": "Krafttraining +50 % – über 500 Mio. Kraft-Workouts in einem Jahr."
+  },
+  "ende": "Was trainierst du heute?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Plötzlich hebt halb Deutschland Gewichte. Krafttraining ist im Jahr zweitausendsechsundzwanzig um die Hälfte gewachsen.",
+    "zahl": "Plus fünfzig Prozent im Vergleich zum Vorjahr.",
+    "punkte": [
+      "Krafttraining ist bei Strava inzwischen die drittbeliebteste Aktivität überhaupt.",
+      "Über fünfhundert Millionen Kraft-Workouts wurden dieses Jahr hochgeladen.",
+      "Und der beliebteste Tag für Krafttraining ist der Montag. Also genau heute."
+    ],
+    "studie": "Das zeigt der Jahresreport Year in Sport von Strava: plus fünfzig Prozent Krafttraining und über fünfhundert Millionen Kraft-Workouts in einem Jahr.",
+    "ende": "Was trainierst du heute? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-14T07:30",
+  "youtube": {
+    "titel": "Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness",
+    "beschreibung": "Quelle: Strava, Year in Sport Trend Report 2026 (Pressemitteilung 01.12.2026): Krafttraining +50 %, über 500 Mio. Kraft-Workouts, drittbeliebteste Aktivität, Montag beliebtester Krafttag.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #krafttraining",
+    "tags": [
+      "krafttraining",
+      "gym",
+      "fitness trend",
+      "strava",
+      "fitwise"
+    ]
+  }
+}

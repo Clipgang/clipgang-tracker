@@ -1,0 +1,91 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "warum",
+  "themenwelt": "Allgemeinwissen",
+  "stimme": true,
+  "hook": "Warum-Fragen boomen bei Google: Kannst du diese 5 erklären?",
+  "frage": "Warum-Fragen",
+  "sprechen": {
+    "hook": "Heute: Warum-Fragen!"
+  },
+  "fragen": [
+    {
+      "frage": "Warum ist der Himmel blau?",
+      "visual": {
+        "typ": "bild",
+        "suche": "blue sky clouds",
+        "ersatz": "Himmel"
+      },
+      "antwort": "Lichtstreuung",
+      "zusatz": "blaues Licht streut stärker",
+      "fakt": "Blaues Licht wird in der Luft viel stärker gestreut als rotes."
+    },
+    {
+      "frage": "Warum bekommen wir Gänsehaut?",
+      "visual": {
+        "typ": "text",
+        "text": "Gänsehaut"
+      },
+      "antwort": "Härchen stellen sich auf",
+      "zusatz": "Reflex",
+      "fakt": "Bei behaarten Vorfahren hielt das aufgestellte Fell warm."
+    },
+    {
+      "frage": "Warum darf man nicht ungeschützt in die Sonne schauen, auch nicht bei einer Finsternis?",
+      "visual": {
+        "typ": "bild",
+        "suche": "solar eclipse",
+        "ersatz": "Sonnenfinsternis"
+      },
+      "antwort": "Netzhautschäden",
+      "zusatz": "bleibende Schäden möglich",
+      "fakt": "Die Netzhaut spürt keinen Schmerz, darum merkt man den Schaden nicht."
+    },
+    {
+      "frage": "Warum ist das Meer salzig?",
+      "visual": {
+        "typ": "kreis"
+      },
+      "antwort": "Salz aus Gestein",
+      "zusatz": "Flüsse bringen es",
+      "fakt": "Flüsse spülen Mineralien aus dem Gestein ins Meer.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Salz",
+            3.5
+          ],
+          [
+            "Wasser",
+            96.5
+          ]
+        ]
+      }
+    },
+    {
+      "frage": "Warum landen Katzen meist auf den Pfoten?",
+      "visual": {
+        "typ": "text",
+        "text": "Katze im Fall"
+      },
+      "antwort": "Stellreflex",
+      "zusatz": "drehen sich in der Luft",
+      "fakt": "Katzen drehen sich im Fall dank ihrer sehr beweglichen Wirbelsäule."
+    }
+  ],
+  "slot": "2026-12-17T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Warum ist der Himmel blau? Kannst du's erklären? 🤔 #wissen #quiz",
+    "beschreibung": "Warum-Fragen boomen bei Google: Kannst du diese 5 erklären? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: OutdoorMonster 09.12.2026: Warum-Fragen bei Google 2026 (u. a. Sonnenfinsternis); Rayleigh-Streuung; Gänsehaut (Piloerektion); Augenschäden durch Sonnenblick (Deutsche Ophthalmologische Gesellschaft); Meerwasser ca. 3,5 % Salz (NOAA); Stellreflex der Katze\n\n#quiz #warumfragen #allgemeinwissen #lernen",
+    "tags": [
+      "warum fragen",
+      "wissen",
+      "allgemeinwissen",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

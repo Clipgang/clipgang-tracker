@@ -1,0 +1,54 @@
+{
+  "kanal": "jura",
+  "format": "neu_ab_2027",
+  "szene_typ": "kalender_2027",
+  "frage": "Ab 1. Januar 2027: 3 Regeln, die dich betreffen",
+  "regeln": [
+    {
+      "datum": "01.01.2027",
+      "titel": "Mindestlohn 14,60 €",
+      "text": "statt 13,90 € pro Stunde"
+    },
+    {
+      "datum": "01.01.2027",
+      "titel": "Minijob bis 633 €",
+      "text": "statt 603 € im Monat"
+    },
+    {
+      "datum": "01.01.2027",
+      "titel": "Deutschlandticket 66,80 €",
+      "text": "teurer als 2026"
+    }
+  ],
+  "urteil": "Neu ab 2027",
+  "norm": "MiLoV, § 8 SGB IV",
+  "punkte": [
+    "Mindestlohn: 14,60 € pro Stunde.",
+    "Minijob-Grenze: 633 € im Monat.",
+    "Deutschlandticket: 66,80 € im Monat."
+  ],
+  "ende": "Welche Änderung trifft dich am meisten?",
+  "sprechen": {
+    "hook": "Ab ersten Januar ändern sich drei Dinge, die fast jeden betreffen. Kennst du sie?",
+    "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "punkte": [
+      "Erstens: Der Mindestlohn steigt auf vierzehn Euro sechzig pro Stunde.",
+      "Zweitens: Im Minijob darfst du dann bis zu sechshundertdreiunddreißig Euro im Monat verdienen.",
+      "Drittens: Das Deutschlandticket kostet dann sechsundsechzig Euro achtzig im Monat."
+    ],
+    "ende": "Welche Änderung trifft dich am meisten? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-15T13:00",
+  "youtube": {
+    "titel": "Ab 1. Januar: Diese 3 Regeln betreffen dich 📅 #recht #2027",
+    "beschreibung": "Fünfte Mindestlohnanpassungsverordnung (14,60 € ab 01.01.2027); § 8 Abs. 1a SGB IV (Minijob-Grenze dynamisch: 633 €); Verbraucherzentrale „Neue Gesetze 2027“, Stand 04.12.2026 (Deutschlandticket 66,80 €).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #mindestlohn #duhastrecht",
+    "tags": [
+      "neue gesetze 2027",
+      "mindestlohn",
+      "minijob",
+      "deutschlandticket",
+      "jura"
+    ]
+  }
+}

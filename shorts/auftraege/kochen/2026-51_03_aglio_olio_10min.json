@@ -1,0 +1,93 @@
+{
+  "kanal": "kochen",
+  "format": "blitzrezept",
+  "musik_stil": "minimal",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "spaghetti aglio olio",
+      "titel": "10-Minuten-Pasta",
+      "sticker": "61 Cent pro Portion",
+      "sprechen": "Zehn Minuten, fünf Zutaten und einundsechzig Cent pro Portion. Das ist mein Notfall-Rezept.",
+      "timer": "10 Min."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "garlic olive oil",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "500 g Spaghetti",
+          "preis": 0.79
+        },
+        {
+          "name": "4 Knoblauchzehen",
+          "preis": 0.3
+        },
+        {
+          "name": "4 EL Olivenöl",
+          "preis": 0.45
+        },
+        {
+          "name": "Chiliflocken",
+          "preis": 0.1
+        },
+        {
+          "name": "Petersilie",
+          "preis": 0.79
+        }
+      ],
+      "sprechen": "Du brauchst Spaghetti, Knoblauch, Olivenöl, ein paar Chiliflocken und Petersilie."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "spaghetti boiling pot",
+      "titel": "Nudeln kochen",
+      "sprechen": "Spaghetti in viel Salzwasser kochen. Nimm vor dem Abgießen eine Tasse Nudelwasser zur Seite."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "garlic slices olive oil pan",
+      "titel": "Knoblauch",
+      "sprechen": "In der Zwischenzeit Knoblauch in Scheiben schneiden und mit den Chiliflocken im Öl sanft anbraten. Nicht braun werden lassen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "spaghetti aglio olio",
+      "titel": "Schwenken",
+      "sprechen": "Nudeln in die Pfanne, einen Schuss Nudelwasser dazu und kräftig schwenken. Petersilie drüber, fertig."
+    },
+    {
+      "typ": "summe",
+      "bild": "spaghetti aglio olio",
+      "gesamt": 2.43,
+      "pro_portion": 0.61,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet zwei Euro dreiundvierzig. Das sind einundsechzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "spaghetti aglio olio",
+      "text": "Was ist dein 10-Minuten-Essen?",
+      "sprechen": "Was ist dein schnellstes Essen? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-15T11:00",
+  "youtube": {
+    "titel": "Spaghetti Aglio e Olio in 10 Minuten für 61 Cent 🍝 #kochen #schnell",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #aglioeolio",
+    "tags": [
+      "aglio e olio",
+      "schnelle rezepte",
+      "pasta",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  }
+}

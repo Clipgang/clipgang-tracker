@@ -1,0 +1,50 @@
+{
+  "kanal": "gymfakten",
+  "format": "rechnung",
+  "hook": "2× Krafttraining pro Woche: Wie viel Zeit ist das?",
+  "optionen": [
+    "1 %",
+    "5 %",
+    "10 %"
+  ],
+  "ergebnis": {
+    "wert": 0.9,
+    "einheit": "%",
+    "text": "deiner Woche (2 × 45 Minuten)"
+  },
+  "punkte": [
+    "Eine Woche hat 10.080 Minuten",
+    "2 × 45 Minuten Training = 90 Minuten = unter 1 %",
+    "Die WHO empfiehlt Krafttraining an mind. 2 Tagen pro Woche"
+  ],
+  "studie": {
+    "quelle": "WHO-Leitlinie, 2020",
+    "aussage": "Erwachsene: muskelkräftigende Übungen an mindestens 2 Tagen pro Woche."
+  },
+  "ende": "Wie oft trainierst du pro Woche?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Zweimal Krafttraining pro Woche. Wie viel Prozent deiner Zeit ist das eigentlich?",
+    "abstimmung": "Schätz mal: ein Prozent, fünf Prozent oder zehn Prozent?",
+    "ergebnis": "Es ist sogar weniger als ein Prozent.",
+    "punkte": [
+      "Eine Woche hat zehntausendachtzig Minuten.",
+      "Zweimal fünfundvierzig Minuten Training sind neunzig Minuten. Das ist weniger als ein Prozent deiner Woche.",
+      "Und genau so viel empfiehlt die Weltgesundheitsorganisation: Krafttraining an mindestens zwei Tagen pro Woche."
+    ],
+    "studie": "So steht es in der Leitlinie der Weltgesundheitsorganisation aus dem Jahr zweitausendzwanzig.",
+    "ende": "Wie oft trainierst du pro Woche? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-19T19:30",
+  "youtube": {
+    "titel": "Krafttraining kostet dich unter 1 % deiner Woche ⏱️ #gym #neujahr",
+    "beschreibung": "Rechnung: 7 × 24 × 60 = 10.080 Minuten; 90 / 10.080 = 0,9 %. Empfehlung: WHO Guidelines on Physical Activity and Sedentary Behaviour (2020), Kräftigung an mindestens 2 Tagen pro Woche.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #krafttraining",
+    "tags": [
+      "krafttraining",
+      "neujahrsvorsatz",
+      "gym",
+      "motivation",
+      "fitwise"
+    ]
+  }
+}

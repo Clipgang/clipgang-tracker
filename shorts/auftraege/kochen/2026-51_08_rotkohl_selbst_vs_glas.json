@@ -1,0 +1,85 @@
+{
+  "kanal": "kochen",
+  "format": "preisvergleich",
+  "musik_stil": "lofi",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "red cabbage",
+      "titel": "Rotkohl: selbst oder Glas?",
+      "sticker": "Der Preis überrascht",
+      "sprechen": "Rotkohl gehört zu Weihnachten. Aber lohnt sich selbst machen überhaupt, oder ist das Glas günstiger?"
+    },
+    {
+      "typ": "zutaten",
+      "bild": "red cabbage chopped",
+      "titel": "Selbst gemacht, 6 Portionen",
+      "liste": [
+        {
+          "name": "1 Rotkohl, ca. 1 kg",
+          "preis": 1.29
+        },
+        {
+          "name": "1 Apfel",
+          "preis": 0.3
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.15
+        },
+        {
+          "name": "Essig, Zucker, Nelken, Lorbeer",
+          "preis": 0.3
+        }
+      ],
+      "sprechen": "Für selbst gemachten Rotkohl brauchst du einen Kopf Rotkohl, einen Apfel, eine Zwiebel und etwas Essig, Zucker und Gewürze."
+    },
+    {
+      "typ": "vergleich",
+      "bild": "braised red cabbage",
+      "links": {
+        "name": "Selbst gemacht",
+        "preis": 2.04,
+        "portionen": 6,
+        "pro_portion": 0.34,
+        "quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026"
+      },
+      "rechts": {
+        "name": "Glas, 720 ml",
+        "preis": 0.99,
+        "portionen": 3,
+        "pro_portion": 0.33,
+        "quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026"
+      },
+      "sprechen": "Selbst gemacht kostest du rund vierunddreißig Cent pro Portion. Das Glas liegt bei dreiunddreißig Cent. Also praktisch gleich."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "braised red cabbage pot",
+      "titel": "Der Unterschied",
+      "sprechen": "Beim Preis gibt es also keinen Gewinner. Aber selbst gemacht schmeckt frischer, und du bestimmst, wie süß er wird. Fein schneiden, mit Apfel und Zwiebel eine Stunde schmoren."
+    },
+    {
+      "typ": "ende",
+      "bild": "braised red cabbage",
+      "text": "Glas oder selbst gemacht?",
+      "sprechen": "Bist du Team Glas oder Team selbst gemacht? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-17T17:00",
+  "youtube": {
+    "titel": "Rotkohl selbst oder aus dem Glas: Was ist billiger? 🥬 #kochen #sparen",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #rotkohl",
+    "tags": [
+      "rotkohl",
+      "weihnachtsessen",
+      "preisvergleich",
+      "selbst gemacht",
+      "kochen für lau"
+    ]
+  }
+}

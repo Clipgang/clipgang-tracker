@@ -1,0 +1,73 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "ranking",
+  "quelle": "Quelle: finanz.de, Tariferhöhungen 2027, Stand 04.12.2026",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Tarifplus 2027: Wer bekommt am meisten?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "METALL & ELEKTRO",
+      "frage": "Extra: Einmalzahlung bis zu",
+      "wert": 450,
+      "unter": "zusätzlich zu +2,0 % ab Mai 2027"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Tarifplus 2027 – Top 3",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Zeitarbeit",
+          "wert": 3.5,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Bahn (GDL)",
+          "wert": 2.5,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Chemie",
+          "wert": 2.1,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "Erhöhung in Prozent",
+      "einheit": "%",
+      "nachkomma": 1
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "+2,0 %",
+      "groesse": 170,
+      "unter": "Metall, öffentlicher Dienst der Länder, Einzelhandel",
+      "hervor": "Inflationsausgleich? Schreib's unten"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Wie viel Plus bekommst du 2027?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-16T11:30",
+  "youtube": {
+    "titel": "Tarifrunde 2027: Diese Branche bekommt am meisten 📊 #gehalt #tarif",
+    "beschreibung": "Tariferhöhungen 2027: Zeitarbeit +3,5 %, GDL +2,5 %, Chemie +2,1 %, Metall +2,0 % ab 05/2027 plus Einmalzahlung 150–450 €, TV-L +2,0 %, Einzelhandel +2,0 %. Quelle: finanz.de „Tariferhöhung“, Stand 04.12.2026.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #tarifrunde2027 #geld",
+    "tags": [
+      "tarifrunde 2027",
+      "gehaltserhöhung",
+      "gehalt",
+      "tarif",
+      "lohn logik"
+    ]
+  }
+}

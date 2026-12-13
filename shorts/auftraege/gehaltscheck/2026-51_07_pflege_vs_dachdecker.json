@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "vergleich",
+  "quelle": "Quelle: finanz.de Branchenmindestlöhne 2027 (04.12.2026), × 173,3 h",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Pflege vs. Dachdecker: Wer bekommt mehr Mindestlohn?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "PFLEGEFACHKRAFT AB 07/2027",
+      "frage": "21,58 € pro Stunde = im Monat:",
+      "wert": 3740,
+      "unter": "brutto, Vollzeit"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Mindestlohn im Monat 2027",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Allgemein (14,60 €)",
+          "wert": 2531,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Dachdecker (17,10 €)",
+          "wert": 2964,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Pflegefachkraft (21,58 €)",
+          "wert": 3740,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "brutto, Vollzeit 40 h"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "+1.209 €",
+      "groesse": 170,
+      "unter": "Pflegefachkraft vs. allgemeiner Mindestlohn",
+      "hervor": "jeden Monat"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Welchen Beruf soll ich als Nächstes checken?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-17T11:30",
+  "youtube": {
+    "titel": "Pflege vs. Dachdecker: Wer hat mehr Mindestlohn? 🏗️ #gehalt #pflege",
+    "beschreibung": "Branchenmindestlöhne 2027: Pflegefachkraft 21,58 €/h (ab 07/2027), Dachdecker 17,10 €/h, allgemeiner Mindestlohn 14,60 €/h. Monat = × 173,3 Stunden. Quelle: finanz.de „Tariferhöhung“, Stand 04.12.2026.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn #geld",
+    "tags": [
+      "mindestlohn",
+      "pflege gehalt",
+      "dachdecker",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

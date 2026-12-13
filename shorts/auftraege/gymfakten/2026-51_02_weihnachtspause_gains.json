@@ -1,0 +1,41 @@
+{
+  "kanal": "gymfakten",
+  "format": "mythos_fakt",
+  "behauptung": "2 Wochen Weihnachtspause = Muskeln weg?",
+  "urteil": "Mythos",
+  "punkte": [
+    "Zwei bis drei Wochen Pause kosten kaum Muskelmasse",
+    "Danach holst du verlorene Kraft schnell wieder auf",
+    "Pausen-Gruppe hatte nach 24 Wochen ähnlich viel Muskelzuwachs"
+  ],
+  "studie": {
+    "quelle": "Ogasawara et al., 2013",
+    "aussage": "3 Wochen Pause im Wechsel brachten fast gleiche Zuwächse wie Dauertraining."
+  },
+  "ende": "Trainierst du über Weihnachten?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Zwei Wochen Weihnachtspause, und alle Muskeln sind wieder weg. Stimmt das?",
+    "abstimmung": "Was denkst du: Mythos oder Fakt?",
+    "stempel": "Das ist ein Mythos!",
+    "punkte": [
+      "Zwei bis drei Wochen Pause kosten dich kaum Muskelmasse.",
+      "Und was du an Kraft verlierst, holst du danach erstaunlich schnell wieder auf.",
+      "In einer Studie hatte die Gruppe mit Pausen nach vierundzwanzig Wochen fast genauso viel Muskeln aufgebaut wie die ohne Pause."
+    ],
+    "studie": "Das zeigt eine Studie von Ogasawara und Kollegen aus dem Jahr zweitausenddreizehn: Drei Wochen Pause im Wechsel brachten fast die gleichen Zuwächse wie durchgehendes Training.",
+    "ende": "Trainierst du über Weihnachten, oder machst du Pause? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-14T19:30",
+  "youtube": {
+    "titel": "2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau",
+    "beschreibung": "Quelle: Ogasawara R. et al. (2013), European Journal of Applied Physiology: periodisches Training (3 Wochen Pause im Wechsel) vs. durchgehendes Training über 24 Wochen, ähnliche Zuwächse.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #gym",
+    "tags": [
+      "gym",
+      "trainingspause",
+      "muskelaufbau",
+      "weihnachten",
+      "fitwise"
+    ]
+  }
+}

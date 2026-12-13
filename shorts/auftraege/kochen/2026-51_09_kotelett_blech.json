@@ -1,0 +1,92 @@
+{
+  "kanal": "kochen",
+  "format": "festessen",
+  "musik_stil": "house",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "pork chops sheet pan",
+      "titel": "Kotelett vom Blech",
+      "sticker": "1,80 € pro Portion",
+      "sprechen": "Koteletts sind diese Woche im Angebot. Ich mach daraus ein Blechgericht, bei dem der Ofen die ganze Arbeit macht."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "raw pork chops",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "4 Schweinekoteletts, ca. 800 g",
+          "preis": 4.39
+        },
+        {
+          "name": "1 kg Kartoffeln",
+          "preis": 1.0
+        },
+        {
+          "name": "2 Paprika, 2 Zwiebeln",
+          "preis": 1.38
+        },
+        {
+          "name": "2 EL Öl, Paprikapulver",
+          "preis": 0.25
+        },
+        {
+          "name": "Rosmarin, Salz",
+          "preis": 0.2
+        }
+      ],
+      "sprechen": "Du brauchst vier Koteletts, Kartoffeln, Paprika, Zwiebeln, etwas Öl, Paprikapulver und Rosmarin."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "potato wedges sheet pan",
+      "titel": "Gemüse aufs Blech",
+      "sprechen": "Kartoffeln in Spalten, Paprika und Zwiebeln grob schneiden, mit Öl und Gewürzen mischen und aufs Blech legen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "seasoned pork chops",
+      "titel": "Koteletts dazu",
+      "sprechen": "Nach zwanzig Minuten bei zweihundert Grad die gewürzten Koteletts drauflegen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "pork chops sheet pan",
+      "titel": "Fertig backen",
+      "sprechen": "Noch etwa zwanzig Minuten backen, bis das Fleisch durch ist. Einmal wenden, fertig."
+    },
+    {
+      "typ": "summe",
+      "bild": "pork chops sheet pan",
+      "gesamt": 7.22,
+      "pro_portion": 1.8,
+      "hinweis": "Koteletts 5,49 €/kg Lidl-Angebot KW 51 (ab 17.12.), Rest: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet sieben Euro zweiundzwanzig. Das sind ein Euro achtzig pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "pork chops sheet pan",
+      "text": "Was ist dein liebstes Ofengericht?",
+      "sprechen": "Was ist dein liebstes Ofengericht? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-18T11:00",
+  "youtube": {
+    "titel": "Kotelett vom Blech für 1,80 € pro Portion 🥩 #kochen #angebot",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Angebote: Lidl-Prospekt KW 51, 14.–19.12.2026 (laut prospektwelten.com, 10.12.2026). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #kotelett",
+    "tags": [
+      "kotelett",
+      "ofengericht",
+      "blechgericht",
+      "angebot",
+      "kochen für lau"
+    ]
+  }
+}

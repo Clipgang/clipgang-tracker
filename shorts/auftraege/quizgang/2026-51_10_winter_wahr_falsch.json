@@ -1,0 +1,93 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "wahr_falsch",
+  "themenwelt": "Natur & Wetter",
+  "stimme": true,
+  "hook": "Am Montag ist Winteranfang: Wahr oder falsch?",
+  "frage": "Winter",
+  "sprechen": {
+    "hook": "Heute: Wahr oder falsch?"
+  },
+  "fragen": [
+    {
+      "frage": "Wahr oder falsch: Um den einundzwanzigsten Dezember ist der kürzeste Tag des Jahres.",
+      "visual": {
+        "typ": "bild",
+        "suche": "winter sunset snow",
+        "ersatz": "Wintersonne"
+      },
+      "antwort": "Wahr",
+      "zusatz": "Wintersonnenwende",
+      "fakt": "Danach werden die Tage wieder jeden Tag ein bisschen länger."
+    },
+    {
+      "frage": "Wahr oder falsch: Schnee ist weiß gefärbt.",
+      "visual": {
+        "typ": "text",
+        "text": "Schnee = weiß?"
+      },
+      "antwort": "Falsch",
+      "zusatz": "Eis ist durchsichtig",
+      "fakt": "Eiskristalle sind durchsichtig, sie streuen nur das Licht."
+    },
+    {
+      "frage": "Wahr oder falsch: Über den Kopf verlierst du die meiste Körperwärme.",
+      "visual": {
+        "typ": "text",
+        "text": "Mütze auf!"
+      },
+      "antwort": "Falsch",
+      "zusatz": "Mythos",
+      "fakt": "Der Kopf verliert nicht mehr Wärme als andere unbedeckte Stellen."
+    },
+    {
+      "frage": "Wahr oder falsch: In Deutschland wurden schon unter minus vierzig Grad gemessen.",
+      "visual": {
+        "typ": "text",
+        "text": "Kälterekord?"
+      },
+      "antwort": "Wahr",
+      "zusatz": "−45,9 °C, Funtensee",
+      "fakt": "Am Funtensee in Bayern waren es minus fünfundvierzig Komma neun Grad.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Funtensee 2001",
+            45.9
+          ],
+          [
+            "Hüll 1929",
+            37.8
+          ]
+        ],
+        "einheit": "Grad minus"
+      }
+    },
+    {
+      "frage": "Wahr oder falsch: Eisbären haben schwarze Haut.",
+      "visual": {
+        "typ": "bild",
+        "suche": "polar bear snow",
+        "ersatz": "Eisbär"
+      },
+      "antwort": "Wahr",
+      "zusatz": "Fell durchsichtig",
+      "fakt": "Ihr Fell ist durchsichtig und wirkt nur weiß."
+    }
+  ],
+  "slot": "2026-12-18T18:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Winter-Mythen: Wahr oder falsch? Frage 5 überrascht ❄️ #winter #quiz",
+    "beschreibung": "Am Montag ist Winteranfang: Wahr oder falsch? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Winteranfang 21.12.2026 (astronomisch); Kälterekord Funtensee −45,9 °C am 24.12.2001 (inoffiziell), offizieller DWD-Rekord −37,8 °C Hüll 1929 (DWD); Wärmeverlust Kopf: Vreeman & Carroll, BMJ 2008; Eisbär-Haut/Fell: Polar Bears International; Schneefarbe: NOAA/National Snow and Ice Data Center\n\n#quiz #winter #allgemeinwissen #lernen",
+    "tags": [
+      "winter",
+      "wahr oder falsch",
+      "wissen",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

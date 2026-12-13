@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "quelle": "Quelle: § 9 Abs. 1 Nr. 4 EStG, 0,38 € ab dem 1. km (seit 2026)",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Pendlerpauschale: So viel bringt dein Arbeitsweg",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "20 KM, 220 ARBEITSTAGE",
+      "frage": "So viel kannst du absetzen:",
+      "wert": 1672,
+      "unter": "Werbungskosten im Jahr"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Absetzbar pro Jahr",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "10 km",
+          "wert": 836,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "20 km",
+          "wert": 1672,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "40 km",
+          "wert": 3344,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "einfache Strecke, 220 Tage"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "38 Cent",
+      "groesse": 170,
+      "unter": "pro Kilometer einfache Strecke, ab dem 1. km",
+      "hervor": "Steuererklärung ab Januar nicht vergessen"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Wie weit pendelst du?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-18T17:30",
+  "youtube": {
+    "titel": "Pendlerpauschale: So viel bringt dein Arbeitsweg 🚗 #steuern #gehalt",
+    "beschreibung": "Entfernungspauschale seit 2026: 0,38 € pro Entfernungskilometer ab dem ersten Kilometer (§ 9 Abs. 1 Satz 3 Nr. 4 EStG). Beispiel: 20 km × 0,38 € × 220 Tage = 1.672 €. Wirkt erst über dem Arbeitnehmer-Pauschbetrag.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #pendlerpauschale #geld",
+    "tags": [
+      "pendlerpauschale",
+      "steuererklärung",
+      "steuern",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

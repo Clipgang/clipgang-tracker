@@ -1,0 +1,41 @@
+{
+  "kanal": "gymfakten",
+  "format": "mythos_fakt",
+  "behauptung": "Mehr als 30 g Eiweiß pro Mahlzeit verpufft?",
+  "urteil": "Mythos",
+  "punkte": [
+    "Dein Körper nutzt auch große Eiweiß-Portionen",
+    "Er verarbeitet sie nur langsamer, über viele Stunden",
+    "Wichtiger: genug Eiweiß über den ganzen Tag"
+  ],
+  "studie": {
+    "quelle": "Trommelen et al., 2023",
+    "aussage": "100 g Eiweiß auf einmal wirkten länger und stärker als 25 g."
+  },
+  "ende": "Wie viel Eiweiß isst du am Tag?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Mehr als dreißig Gramm Eiweiß pro Mahlzeit kann dein Körper nicht verwerten. Stimmt das?",
+    "abstimmung": "Was denkst du: Mythos oder Fakt?",
+    "stempel": "Das ist ein Mythos!",
+    "punkte": [
+      "Dein Körper nutzt auch große Eiweißportionen für den Muskelaufbau.",
+      "Er verarbeitet sie nur langsamer, verteilt über viele Stunden.",
+      "Viel wichtiger ist, dass du über den ganzen Tag genug Eiweiß isst."
+    ],
+    "studie": "Das zeigt eine Studie von Trommelen und Kollegen aus dem Jahr zweitausenddreiundzwanzig: Hundert Gramm Eiweiß auf einmal wirkten länger und stärker als fünfundzwanzig Gramm.",
+    "ende": "Wie viel Eiweiß isst du am Tag? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-19T07:30",
+  "youtube": {
+    "titel": "Mehr als 30 g Protein pro Mahlzeit sinnlos? 🥩 Mythos oder Fakt #gym",
+    "beschreibung": "Quelle: Trommelen J. et al. (2023), Cell Reports Medicine: 100 g vs. 25 g Protein nach dem Training, größere und länger anhaltende anabole Reaktion.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #protein",
+    "tags": [
+      "protein",
+      "eiweiß",
+      "muskelaufbau",
+      "gym mythen",
+      "fitwise"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "quelle": "Quelle: § 8 Abs. 1a SGB IV, Mindestlohn 14,60 € ab 01.01.2027",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Minijob 2027: Wie viele Stunden darfst du?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "MINIJOB-GRENZE 2027",
+      "frage": "So viel darfst du im Monat verdienen:",
+      "wert": 633,
+      "unter": "statt 603 € in 2026"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Minijob-Grenze",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "2025",
+          "wert": 556,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "2026",
+          "wert": 603,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "2027",
+          "wert": 633,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "pro Monat"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "43 Std.",
+      "groesse": 170,
+      "unter": "im Monat bei Mindestlohn (633 € ÷ 14,60 €)",
+      "hervor": "≈ 10 Stunden pro Woche"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Hast du einen Minijob?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-15T11:30",
+  "youtube": {
+    "titel": "Minijob 2027: So viele Stunden darfst du arbeiten ⏱️ #minijob #gehalt",
+    "beschreibung": "Minijob-Grenze steigt mit dem Mindestlohn: 556 € (2025), 603 € (2026), 633 € (2027). 633 € ÷ 14,60 € = 43,4 Stunden im Monat. Quelle: § 8 Abs. 1a SGB IV, Minijob-Zentrale, Verbraucherzentrale „Neue Gesetze 2027“.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #minijob #geld",
+    "tags": [
+      "minijob",
+      "minijob 2027",
+      "gehalt",
+      "nebenjob",
+      "lohn logik"
+    ]
+  }
+}

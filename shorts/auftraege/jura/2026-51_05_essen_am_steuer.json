@@ -1,0 +1,40 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "essen_am_steuer",
+  "frage": "Beim Autofahren einen Burger essen: Ist das erlaubt?",
+  "szene_text": "\"Nur ein Bissen...\"",
+  "urteil": "Legal",
+  "norm": "§ 1 StVO",
+  "punkte": [
+    "Kein Gesetz verbietet Essen oder Trinken am Steuer.",
+    "Aber: Du musst dein Auto jederzeit sicher beherrschen.",
+    "Baust du deshalb einen Unfall, droht dir Mitschuld."
+  ],
+  "ende": "Isst du beim Fahren?",
+  "sprechen": {
+    "hook": "Platz vier der Darf-Fragen bei Google: Darf man beim Autofahren essen?",
+    "szene": "Du denkst dir: Nur ein Bissen an der Ampel.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist legal!",
+    "punkte": [
+      "Kein Gesetz verbietet dir, beim Fahren zu essen oder zu trinken. Das Handyverbot gilt nur für Elektronik.",
+      "Aber Paragraf eins der Straßenverkehrsordnung verlangt ständige Vorsicht. Du musst dein Auto jederzeit sicher beherrschen.",
+      "Baust du wegen des Burgers einen Unfall, kann dir eine Mitschuld drohen."
+    ],
+    "ende": "Isst du beim Fahren? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-16T13:00",
+  "youtube": {
+    "titel": "Burger beim Autofahren: Erlaubt oder Bußgeld? 🍔 #recht #auto",
+    "beschreibung": "§ 1 Abs. 1 StVO (ständige Vorsicht), § 23 Abs. 1a StVO (Verbot gilt nur für elektronische Geräte); ADAC-Rechtsinfo. Google-Jahresrückblick 2026: Darf-Frage Platz 4 (Netzwelt, 09.12.2026).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #stvo #duhastrecht",
+    "tags": [
+      "recht",
+      "stvo",
+      "autofahren",
+      "istdaslegal",
+      "jura"
+    ]
+  }
+}

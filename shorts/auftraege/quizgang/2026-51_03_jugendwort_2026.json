@@ -1,0 +1,100 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "bedeutung",
+  "themenwelt": "Sprache & Jugendsprache",
+  "stimme": true,
+  "hook": "Ragebait ist Jugendwort 2026 – verstehst du die Jugend?",
+  "frage": "Jugendsprache",
+  "sprechen": {
+    "hook": "Heute: Jugendsprache!"
+  },
+  "fragen": [
+    {
+      "frage": "Welches Wort wurde Jugendwort des Jahres zweitausendsechsundzwanzig?",
+      "visual": {
+        "typ": "bild",
+        "suche": "teenagers smartphones",
+        "ersatz": "Jugendwort 2026"
+      },
+      "antwort": "Ragebait",
+      "zusatz": "laut Langenscheidt",
+      "fakt": "Ragebait sind Inhalte, die dich absichtlich wütend machen sollen."
+    },
+    {
+      "frage": "Was meint jemand, wenn er sagt: Das ist cringe?",
+      "visual": {
+        "typ": "text",
+        "text": "cringe"
+      },
+      "antwort": "Fremdschämen",
+      "zusatz": "peinlich",
+      "fakt": "Cringe war schon im Jahr zweitausendeinundzwanzig Jugendwort des Jahres."
+    },
+    {
+      "frage": "Welches Wort wurde zweitausenddreiundzwanzig Jugendwort?",
+      "visual": {
+        "typ": "text",
+        "text": "2023"
+      },
+      "antwort": "Goofy",
+      "zusatz": "tollpatschig, albern",
+      "fakt": "Goofy beschreibt jemanden, der tollpatschig oder albern ist."
+    },
+    {
+      "frage": "Was bedeutet es, wenn jemand einen Crashout hat?",
+      "visual": {
+        "typ": "text",
+        "text": "Crashout"
+      },
+      "antwort": "Komplett ausrasten",
+      "zusatz": "die Fassung verlieren",
+      "fakt": "Crashout war dieses Jahr ebenfalls unter den Favoriten."
+    },
+    {
+      "frage": "In welchem Jahr wurde das allererste Jugendwort gekürt?",
+      "visual": {
+        "typ": "text",
+        "text": "Jahr?"
+      },
+      "antwort": "2008",
+      "zusatz": "Gammelfleischparty",
+      "fakt": "Das erste Jugendwort war Gammelfleischparty, gemeint sind Ü-dreißig-Partys.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Gammelfleischparty",
+            2008
+          ],
+          [
+            "Cringe",
+            2021
+          ],
+          [
+            "Goofy",
+            2023
+          ],
+          [
+            "Ragebait",
+            2026
+          ]
+        ],
+        "einheit": ""
+      }
+    }
+  ],
+  "slot": "2026-12-15T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Jugendwort 2026: Weißt du, was Ragebait heißt? 😤 #jugendwort #quiz",
+    "beschreibung": "Ragebait ist Jugendwort 2026 – verstehst du die Jugend? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Langenscheidt/Jugendwort 2026 = Ragebait (u. a. infranken.de, volksstimme.de, Dezember 2026); Crashout unter den Favoriten (Stuttgarter Zeitung); Jugendwörter: 2008 Gammelfleischparty, 2021 cringe, 2023 goofy (Langenscheidt)\n\n#quiz #jugendwort2026 #allgemeinwissen #lernen",
+    "tags": [
+      "jugendwort 2026",
+      "ragebait",
+      "jugendsprache",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

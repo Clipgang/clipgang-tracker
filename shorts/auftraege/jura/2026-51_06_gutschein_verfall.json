@@ -1,0 +1,41 @@
+{
+  "kanal": "jura",
+  "format": "mythos_wahrheit",
+  "szene_typ": "gutschein",
+  "frage": "Verfällt ein Gutschein nach einem Jahr?",
+  "behauptung": "Gutscheine verfallen nach 1 Jahr.",
+  "szene_text": "\"Leider abgelaufen!\"",
+  "urteil": "Mythos",
+  "norm": "§ 195 BGB",
+  "punkte": [
+    "Ohne Datum gilt die normale Frist: 3 Jahre.",
+    "Sie startet erst am Ende des Kaufjahres.",
+    "Gutschein von Weihnachten 2026: gültig bis Ende 2029."
+  ],
+  "ende": "Wie viele alte Gutscheine hast du noch?",
+  "sprechen": {
+    "hook": "Du willst einen Gutschein einlösen, und die Verkäuferin sagt: abgelaufen. Stimmt das?",
+    "szene": "Leider abgelaufen, der ist älter als ein Jahr.",
+    "abstimmung": "Was meinst du: Mythos oder Wahrheit? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist ein Mythos!",
+    "punkte": [
+      "Steht kein Datum drauf, gilt die normale Verjährung von drei Jahren.",
+      "Und die läuft erst ab dem Ende des Jahres, in dem du den Gutschein bekommen hast.",
+      "Ein Gutschein von Weihnachten zweitausendsechsundzwanzig gilt also bis Ende zweitausendneunundzwanzig. Sehr kurze Fristen sind oft unwirksam."
+    ],
+    "ende": "Wie viele alte Gutscheine liegen noch bei dir rum? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-16T19:00",
+  "youtube": {
+    "titel": "Gutschein nach 1 Jahr abgelaufen? Meistens nicht! 🎁 #recht #gutschein",
+    "beschreibung": "§§ 195, 199 BGB (3 Jahre ab Jahresende); zu kurze Befristungen in AGB oft unwirksam (§ 307 BGB, u. a. OLG München, Az. 29 U 3193/07).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #gutschein #duhastrecht",
+    "tags": [
+      "recht",
+      "gutschein",
+      "weihnachten",
+      "verbraucherrecht",
+      "jura"
+    ]
+  }
+}

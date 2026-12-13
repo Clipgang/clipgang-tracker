@@ -1,0 +1,93 @@
+{
+  "kanal": "kochen",
+  "format": "blitzrezept",
+  "musik_stil": "minimal",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "baked potato sour cream",
+      "titel": "Ofenkartoffel",
+      "sticker": "92 Cent pro Portion",
+      "sprechen": "Fünf Minuten Arbeit, den Rest macht der Ofen. Ofenkartoffel mit Kräuterquark für zweiundneunzig Cent.",
+      "timer": "5 Min. Arbeit"
+    },
+    {
+      "typ": "zutaten",
+      "bild": "large potatoes",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1,5 kg große Kartoffeln",
+          "preis": 1.5
+        },
+        {
+          "name": "500 g Magerquark",
+          "preis": 1.09
+        },
+        {
+          "name": "100 ml Milch",
+          "preis": 0.1
+        },
+        {
+          "name": "TK-Kräuter",
+          "preis": 0.89
+        },
+        {
+          "name": "Salz, Pfeffer, Öl",
+          "preis": 0.1
+        }
+      ],
+      "sprechen": "Du brauchst große Kartoffeln, Magerquark, einen Schluck Milch, Kräuter aus der Tiefkühltruhe und etwas Öl."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "potatoes on baking tray",
+      "titel": "Ab in den Ofen",
+      "sprechen": "Kartoffeln waschen, mit Öl und Salz einreiben und bei zweihundert Grad etwa eine Stunde backen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "herb quark bowl",
+      "titel": "Quark anrühren",
+      "sprechen": "Quark mit Milch cremig rühren, Kräuter, Salz und Pfeffer dazu. Fertig ist der Dip."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "baked potato sour cream",
+      "titel": "Aufschneiden",
+      "sprechen": "Kartoffeln kreuzweise einschneiden, etwas aufdrücken und den Quark reingeben."
+    },
+    {
+      "typ": "summe",
+      "bild": "baked potato sour cream",
+      "gesamt": 3.68,
+      "pro_portion": 0.92,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet drei Euro achtundsechzig. Das sind zweiundneunzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "baked potato sour cream",
+      "text": "Was kommt bei dir auf die Kartoffel?",
+      "sprechen": "Was kommt bei dir auf die Ofenkartoffel? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-18T17:00",
+  "youtube": {
+    "titel": "Ofenkartoffel mit Quark: 5 Minuten Arbeit, 92 Cent 🥔 #kochen #schnell",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #ofenkartoffel",
+    "tags": [
+      "ofenkartoffel",
+      "kräuterquark",
+      "schnelle rezepte",
+      "vegetarisch",
+      "kochen für lau"
+    ]
+  }
+}

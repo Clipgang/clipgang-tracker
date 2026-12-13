@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "quelle": "Quelle: gehaltdeutschland.de, Was ändert sich 2027 / § 32a EStG",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Ab wann zahlst du den Spitzensteuersatz?",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "42 % SPITZENSTEUERSATZ 2027",
+      "frage": "Schätz mal: ab diesem Jahreseinkommen:",
+      "wert": 70601,
+      "unter": "zu versteuerndes Einkommen, Single"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Jahreseinkommen im Vergleich",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "Mindestlohn Vollzeit",
+          "wert": 30368,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Median Vollzeit",
+          "wert": 50604,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Spitzensteuer ab",
+          "wert": 70601,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "brutto bzw. zu versteuern, pro Jahr"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "42 %",
+      "groesse": 170,
+      "unter": "nur auf jeden Euro über der Grenze",
+      "hervor": "nicht auf dein ganzes Gehalt"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Hättest du das gedacht?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-18T11:30",
+  "youtube": {
+    "titel": "Spitzensteuersatz: Ab wann zahlst du 42 %? 😳 #steuern #gehalt",
+    "beschreibung": "Spitzensteuersatz 42 % ab ca. 70.601 € zu versteuerndem Einkommen (Single, 2027; gehaltdeutschland.de). Vergleich: Mindestlohn 14,60 € × 173,3 h × 12 = 30.368 €; Median Vollzeit 4.217 €/Monat × 12 = 50.604 € (Bundesagentur für Arbeit, 2025). Der Satz gilt nur für den Teil über der Grenze.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #spitzensteuersatz #geld",
+    "tags": [
+      "spitzensteuersatz",
+      "steuern",
+      "gehalt",
+      "einkommensteuer",
+      "lohn logik"
+    ]
+  }
+}

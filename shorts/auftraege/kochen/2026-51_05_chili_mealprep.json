@@ -1,0 +1,96 @@
+{
+  "kanal": "kochen",
+  "format": "mealprep",
+  "musik_stil": "house",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "chili sin carne bowl",
+      "titel": "5 Mittagessen",
+      "sticker": "unter 1 € pro Box",
+      "sprechen": "Fünf Mittagessen für die ganze Woche, und keins davon kostet mehr als einen Euro. Einmal kochen, fünfmal satt."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "kidney beans can",
+      "titel": "Für 5 Boxen",
+      "liste": [
+        {
+          "name": "2 Dosen Kidneybohnen",
+          "preis": 1.18
+        },
+        {
+          "name": "1 Dose Mais",
+          "preis": 0.69
+        },
+        {
+          "name": "2 Dosen gehackte Tomaten",
+          "preis": 0.98
+        },
+        {
+          "name": "250 g Reis",
+          "preis": 0.4
+        },
+        {
+          "name": "2 Zwiebeln, 1 Paprika",
+          "preis": 1.09
+        },
+        {
+          "name": "Chili, Kreuzkümmel, Salz",
+          "preis": 0.25
+        }
+      ],
+      "sprechen": "Du brauchst Kidneybohnen, Mais, gehackte Tomaten, Reis, zwei Zwiebeln, eine Paprika und Gewürze."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "onion pepper frying",
+      "titel": "Anbraten",
+      "sprechen": "Zwiebeln und Paprika würfeln und anbraten. Chili und Kreuzkümmel kurz mitrösten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "chili pot simmering",
+      "titel": "Köcheln",
+      "sprechen": "Tomaten, Bohnen und Mais dazu und zwanzig Minuten köcheln lassen. Nebenbei den Reis kochen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "meal prep containers",
+      "titel": "Abfüllen",
+      "sprechen": "Alles auf fünf Boxen verteilen. Im Kühlschrank hält das Chili bis zu vier Tage, den Rest frierst du ein."
+    },
+    {
+      "typ": "summe",
+      "bild": "meal prep containers",
+      "gesamt": 4.59,
+      "pro_portion": 0.92,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet vier Euro neunundfünfzig. Das sind zweiundneunzig Cent pro Box."
+    },
+    {
+      "typ": "ende",
+      "bild": "chili sin carne bowl",
+      "text": "Was soll ich als Nächstes vorkochen?",
+      "sprechen": "Was soll ich als Nächstes für die ganze Woche vorkochen? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-16T11:00",
+  "youtube": {
+    "titel": "5 Mittagessen für 4,59 €: Chili Meal Prep 🌶️ #mealprep #günstig",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #mealprep",
+    "tags": [
+      "meal prep",
+      "chili sin carne",
+      "günstig kochen",
+      "vorkochen",
+      "kochen für lau"
+    ]
+  }
+}

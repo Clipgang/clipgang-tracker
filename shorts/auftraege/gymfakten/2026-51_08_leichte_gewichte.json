@@ -1,0 +1,41 @@
+{
+  "kanal": "gymfakten",
+  "format": "mythos_fakt",
+  "behauptung": "Auch leichte Gewichte bauen Muskeln?",
+  "urteil": "Fakt",
+  "punkte": [
+    "Leicht oder schwer: Muskelwachstum ist ähnlich",
+    "Wichtig ist, nah ans Muskelversagen zu gehen",
+    "Für Maximalkraft brauchst du trotzdem schwere Gewichte"
+  ],
+  "studie": {
+    "quelle": "Schoenfeld et al., 2017",
+    "aussage": "Leichte und schwere Lasten bringen ähnliches Muskelwachstum."
+  },
+  "ende": "Trainierst du leicht oder schwer?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Muskeln wachsen nur mit richtig schweren Gewichten. Oder reichen auch leichte?",
+    "abstimmung": "Was denkst du: Mythos oder Fakt?",
+    "stempel": "Das ist ein Fakt!",
+    "punkte": [
+      "Ob leicht oder schwer: Deine Muskeln wachsen in beiden Fällen ähnlich stark.",
+      "Entscheidend ist, dass du jeden Satz bis kurz vor das Muskelversagen machst.",
+      "Willst du maximal stark werden, brauchst du aber trotzdem schwere Gewichte."
+    ],
+    "studie": "Das zeigt eine Übersichtsarbeit von Schoenfeld und Kollegen aus dem Jahr zweitausendsiebzehn: Leichte und schwere Lasten bringen ähnliches Muskelwachstum.",
+    "ende": "Trainierst du eher leicht oder schwer? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-17T19:30",
+  "youtube": {
+    "titel": "Bauen leichte Gewichte auch Muskeln auf? 🏋️ Mythos oder Fakt #gym",
+    "beschreibung": "Quelle: Schoenfeld B. J., Grgic J., Ogborn D., Krieger J. W. (2017), Journal of Strength and Conditioning Research: Meta-Analyse, ähnliche Hypertrophie bei niedrigen und hohen Lasten, Maximalkraft besser mit hohen Lasten.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #muskelaufbau",
+    "tags": [
+      "muskelaufbau",
+      "gewichte",
+      "gym mythen",
+      "training",
+      "fitwise"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "kanal": "kochen",
+  "format": "mealprep",
+  "musik_stil": "lofi",
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+  "preise_geprueft": false,
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "lentil bolognese spaghetti",
+      "titel": "Linsen-Bolognese",
+      "sticker": "73 Cent pro Portion",
+      "sprechen": "Bolognese ohne Hackfleisch, aber genauso sättigend. Fünf Portionen für unter vier Euro."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "brown lentils",
+      "titel": "Für 5 Portionen",
+      "liste": [
+        {
+          "name": "500 g Spaghetti",
+          "preis": 0.79
+        },
+        {
+          "name": "250 g Berglinsen",
+          "preis": 0.99
+        },
+        {
+          "name": "2 Dosen gehackte Tomaten",
+          "preis": 0.98
+        },
+        {
+          "name": "2 Möhren, 1 Zwiebel",
+          "preis": 0.45
+        },
+        {
+          "name": "Tomatenmark, Oregano",
+          "preis": 0.45
+        }
+      ],
+      "sprechen": "Du brauchst Spaghetti, Berglinsen, gehackte Tomaten, Möhren, eine Zwiebel, Tomatenmark und Oregano."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "diced carrots onion",
+      "titel": "Anbraten",
+      "sprechen": "Möhren und Zwiebel fein würfeln, anbraten und das Tomatenmark kurz mitrösten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "lentil sauce pot",
+      "titel": "Köcheln",
+      "sprechen": "Linsen, Tomaten und etwas Wasser dazu und fünfundzwanzig Minuten köcheln, bis die Linsen weich sind."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "meal prep containers pasta",
+      "titel": "Portionieren",
+      "sprechen": "Mit den Nudeln auf fünf Boxen verteilen. Die Soße kannst du auch super einfrieren."
+    },
+    {
+      "typ": "summe",
+      "bild": "lentil bolognese spaghetti",
+      "gesamt": 3.66,
+      "pro_portion": 0.73,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 13.12.2026",
+      "sprechen": "Alles zusammen kostet drei Euro sechsundsechzig. Das sind dreiundsiebzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "lentil bolognese spaghetti",
+      "text": "Hack oder Linsen?",
+      "sprechen": "Bolognese mit Hack oder mit Linsen? Schreib es mir in die Kommentare."
+    }
+  ],
+  "slot": "2026-12-19T11:00",
+  "youtube": {
+    "titel": "Linsen-Bolognese: 5 Portionen für 3,66 € 🍝 #mealprep #günstig",
+    "beschreibung": "Preise: Richtpreise Discounter-Eigenmarke, Stand 13.12.2026 (vor Freigabe prüfen). Bilder: Pexels/Wikimedia (Nachweise automatisch).\n\nWas soll ich als Nächstes günstig kochen?\n\n#kochen #günstigkochen #linsenbolognese",
+    "tags": [
+      "linsen bolognese",
+      "meal prep",
+      "vegetarisch",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  }
+}

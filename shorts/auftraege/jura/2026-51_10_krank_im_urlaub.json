@@ -1,0 +1,41 @@
+{
+  "kanal": "jura",
+  "format": "mythos_wahrheit",
+  "szene_typ": "krank_urlaub",
+  "frage": "Im Urlaub krank: Sind die Urlaubstage weg?",
+  "behauptung": "Krank im Urlaub? Pech gehabt.",
+  "szene_text": "\"Hatschi!\"",
+  "urteil": "Mythos",
+  "norm": "§ 9 BUrlG",
+  "punkte": [
+    "Mit Attest zählen Krankheitstage nicht als Urlaub.",
+    "Melde dich sofort krank, wie an jedem Arbeitstag.",
+    "Die Tage bekommst du zurück. Verlängern darfst du den Urlaub aber nicht einfach."
+  ],
+  "ende": "Warst du schon mal im Urlaub krank?",
+  "sprechen": {
+    "hook": "Endlich Urlaub zwischen den Jahren, und dann liegst du mit Fieber im Bett. Sind die Urlaubstage jetzt weg?",
+    "szene": "Hatschi. Ausgerechnet jetzt.",
+    "abstimmung": "Was meinst du: Mythos oder Wahrheit? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist ein Mythos!",
+    "punkte": [
+      "Wenn ein Arzt dich krankschreibt, zählen diese Tage nicht als Urlaub.",
+      "Wichtig: Melde dich sofort bei deinem Arbeitgeber krank, genau wie an einem normalen Arbeitstag.",
+      "Die Tage bekommst du gutgeschrieben. Den Urlaub einfach eigenmächtig verlängern darfst du aber nicht."
+    ],
+    "ende": "Warst du schon mal im Urlaub krank? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-18T19:00",
+  "youtube": {
+    "titel": "Im Urlaub krank: Bekommst du die Tage zurück? 🤒 #arbeitsrecht #recht",
+    "beschreibung": "§ 9 Bundesurlaubsgesetz (durch ärztliches Zeugnis nachgewiesene Krankheitstage werden nicht angerechnet); § 5 EFZG (Anzeigepflicht).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #urlaub #duhastrecht",
+    "tags": [
+      "arbeitsrecht",
+      "urlaub",
+      "krank",
+      "recht",
+      "jura"
+    ]
+  }
+}

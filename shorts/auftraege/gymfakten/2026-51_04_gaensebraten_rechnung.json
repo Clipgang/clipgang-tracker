@@ -1,0 +1,50 @@
+{
+  "kanal": "gymfakten",
+  "format": "rechnung",
+  "hook": "Gänsebraten: Wie lange joggen?",
+  "optionen": [
+    "20 Minuten",
+    "75 Minuten",
+    "3 Stunden"
+  ],
+  "ergebnis": {
+    "wert": 75,
+    "einheit": "Min.",
+    "text": "joggen für 250 g Gans mit Haut"
+  },
+  "punkte": [
+    "250 g Gänsefleisch mit Haut ≈ 760 kcal",
+    "Lockeres Joggen (8 km/h) verbrennt bei 75 kg ca. 620 kcal pro Stunde",
+    "Aber: Ein Festessen macht nicht dick, das ganze Jahr zählt"
+  ],
+  "studie": {
+    "quelle": "USDA FoodData Central; Ainsworth et al., 2011",
+    "aussage": "Gans gebraten: 305 kcal/100 g. Joggen 8 km/h: 8,3 MET."
+  },
+  "ende": "Was gibt's bei dir an Weihnachten?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Eine Portion Gänsebraten an Weihnachten. Wie lange müsstest du dafür joggen?",
+    "abstimmung": "Schätz mal: zwanzig Minuten, fünfundsiebzig Minuten oder drei Stunden?",
+    "ergebnis": "Es sind ungefähr fünfundsiebzig Minuten.",
+    "punkte": [
+      "Zweihundertfünfzig Gramm Gänsefleisch mit Haut haben rund siebenhundertsechzig Kilokalorien.",
+      "Lockeres Joggen verbrennt bei fünfundsiebzig Kilo Körpergewicht etwa sechshundertzwanzig Kilokalorien pro Stunde.",
+      "Aber keine Panik: Ein Festessen macht dich nicht dick. Entscheidend ist, was du das ganze Jahr machst."
+    ],
+    "studie": "Die Werte stammen aus der Nährwertdatenbank des amerikanischen Landwirtschaftsministeriums und dem Kompendium für körperliche Aktivitäten.",
+    "ende": "Was gibt es bei dir an Weihnachten zu essen? Schreib es in die Kommentare."
+  },
+  "slot": "2026-12-15T19:30",
+  "youtube": {
+    "titel": "Gänsebraten: So lange müsstest du dafür joggen 🍗 #fitness #weihnachten",
+    "beschreibung": "Rechnung: Gans, Fleisch mit Haut, gebraten 305 kcal/100 g (USDA FoodData Central) → 250 g ≈ 763 kcal. Joggen 8 km/h = 8,3 MET (Ainsworth et al. 2011, Compendium of Physical Activities) → 75 kg ≈ 622 kcal/h → ca. 74 Minuten. Kein Diät-Tipp: Ein Festessen ist kein Problem.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #kalorien",
+    "tags": [
+      "kalorien",
+      "weihnachten",
+      "joggen",
+      "fitness",
+      "fitwise"
+    ]
+  }
+}

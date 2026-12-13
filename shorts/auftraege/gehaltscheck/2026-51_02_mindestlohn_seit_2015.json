@@ -1,0 +1,71 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "vergleich",
+  "quelle": "Quelle: Mindestlohnkommission / MiLoG, Monat = Stundenlohn × 173,3 h",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.2,
+      "text": "Mindestlohn: So viel mehr als 2015",
+      "groesse": 96
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.8,
+      "label": "START 2015",
+      "frage": "So fing es an: 8,50 € pro Stunde =",
+      "wert": 1473,
+      "unter": "brutto im Monat (Vollzeit)"
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.6,
+      "titel": "Mindestlohn im Monat",
+      "abstand": 2.4,
+      "werte": [
+        {
+          "name": "2015: 8,50 €",
+          "wert": 1473,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Okt. 2022: 12,00 €",
+          "wert": 2080,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "2027: 14,60 €",
+          "wert": 2531,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "brutto im Monat, Vollzeit"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.6,
+      "text": "+72 %",
+      "groesse": 170,
+      "unter": "mehr Stundenlohn als beim Start 2015",
+      "hervor": "+1.058 € brutto im Monat"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Wie viel verdienst du pro Stunde?",
+      "unter": "Schreib's in die Kommentare"
+    }
+  ],
+  "slot": "2026-12-14T17:30",
+  "youtube": {
+    "titel": "Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn",
+    "beschreibung": "Gesetzlicher Mindestlohn: 8,50 € (2015), 12,00 € (Oktober 2022), 14,60 € (ab 2027). Monatswert bei 40 h/Woche (173,3 h). Quelle: Mindestlohnkommission, Mindestlohngesetz, Fünfte Mindestlohnanpassungsverordnung.\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken?\n\n#gehalt #mindestlohn #geld",
+    "tags": [
+      "mindestlohn",
+      "gehalt",
+      "lohnentwicklung",
+      "geld",
+      "lohn logik"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "was_ist_aelter",
+  "themenwelt": "Geschichte",
+  "stimme": true,
+  "hook": "4. Advent: Was ist älter – Adventskranz oder Coca-Cola?",
+  "frage": "Was ist älter?",
+  "sprechen": {
+    "hook": "Heute: Was ist älter?"
+  },
+  "fragen": [
+    {
+      "frage": "Was ist älter: der Adventskranz oder Coca-Cola?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Adventskranz",
+        "rechts": "Coca-Cola",
+        "text": "Adventskranz oder Coca-Cola?"
+      },
+      "antwort": "Adventskranz",
+      "zusatz": "1839 vs. 1886",
+      "fakt": "Den ersten Adventskranz baute Johann Hinrich Wichern in Hamburg."
+    },
+    {
+      "frage": "Was ist älter: die Universität Oxford oder das Reich der Azteken?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Uni Oxford",
+        "rechts": "Azteken",
+        "text": "Uni Oxford oder Azteken?"
+      },
+      "antwort": "Uni Oxford",
+      "zusatz": "ab 1096 vs. 1325",
+      "fakt": "In Oxford wurde schon um das Jahr tausendsechsundneunzig gelehrt."
+    },
+    {
+      "frage": "Was ist älter: das Telefon oder die elektrische Lichterkette?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Telefon",
+        "rechts": "Lichterkette",
+        "text": "Telefon oder Lichterkette?"
+      },
+      "antwort": "Das Telefon",
+      "zusatz": "1876 vs. 1882",
+      "fakt": "Die erste elektrische Christbaumbeleuchtung leuchtete achtzehnhundertzweiundachtzig in New York."
+    },
+    {
+      "frage": "Was gab es zuerst: Haie oder Bäume?",
+      "visual": {
+        "typ": "bild",
+        "suche": "shark underwater",
+        "ersatz": "Haie oder Bäume?"
+      },
+      "antwort": "Haie",
+      "zusatz": "über 400 Mio. Jahre",
+      "fakt": "Haie gibt es seit über vierhundert Millionen Jahren, länger als Bäume.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Haie",
+            450
+          ],
+          [
+            "Bäume",
+            385
+          ]
+        ],
+        "einheit": "Mio. J."
+      }
+    },
+    {
+      "frage": "Was war zuerst da: die Pyramiden von Gizeh oder das Aussterben der Mammuts?",
+      "visual": {
+        "typ": "bild",
+        "suche": "pyramids of giza",
+        "ersatz": "Pyramiden"
+      },
+      "antwort": "Die Pyramiden",
+      "zusatz": "Mammuts bis ca. 2000 v. Chr.",
+      "fakt": "Vor Sibirien lebten noch Mammuts, als die Pyramiden schon standen."
+    }
+  ],
+  "slot": "2026-12-20T12:30",
+  "ende": "Wie viele hattest du?",
+  "youtube": {
+    "titel": "Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz",
+    "beschreibung": "4. Advent: Was ist älter – Adventskranz oder Coca-Cola? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: Adventskranz 1839 J. H. Wichern, Rauhes Haus Hamburg; Coca-Cola 1886 (Unternehmensgeschichte); University of Oxford: Lehre seit 1096; Tenochtitlan gegründet 1325; Telefon Bell 1876; elektrische Christbaumbeleuchtung Edward H. Johnson, New York 1882; Haie ca. 450 Mio. Jahre, erste Bäume ca. 385 Mio. Jahre (Natural History Museum London); Mammuts auf der Wrangelinsel bis ca. 4.000 Jahre vor heute, Cheops-Pyramide ca. 2560 v. Chr.\n\n#quiz #wasistälter #allgemeinwissen #lernen",
+    "tags": [
+      "was ist älter",
+      "geschichte",
+      "advent",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "salz_streuen",
+  "frage": "Glatteis vor dem Haus: Darfst du einfach Streusalz streuen?",
+  "szene_text": "\"Salz drauf, fertig!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "Straßenreinigungssatzung",
+  "punkte": [
+    "Viele Städte verbieten Streusalz auf Gehwegen, z. B. Berlin und München.",
+    "Ausnahmen oft nur bei Blitzeis, auf Treppen oder an steilen Stellen.",
+    "Verstoß = Bußgeld möglich. Besser: Sand, Splitt oder Granulat."
+  ],
+  "ende": "Wie streust du im Winter?",
+  "sprechen": {
+    "hook": "Die Frage, die Deutschland dieses Jahr am häufigsten gegoogelt hat: Darf man vor dem Haus Salz streuen?",
+    "szene": "Du denkst dir: Ein bisschen Salz, und das Eis ist weg.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Es kommt drauf an!",
+    "punkte": [
+      "In vielen Städten ist Streusalz auf Gehwegen verboten, zum Beispiel in Berlin und in München.",
+      "Erlaubt ist es dort oft nur bei Blitzeis, auf Treppen oder an steilen Stellen.",
+      "Wer trotzdem salzt, riskiert ein Bußgeld. Besser sind Sand, Splitt oder Granulat."
+    ],
+    "ende": "Wie streust du im Winter? Schreib es in die Kommentare."
+  },
+  "stimme": true,
+  "slot": "2026-12-14T13:00",
+  "youtube": {
+    "titel": "Streusalz vor dem Haus: Ist das überhaupt legal? 🧂 #recht #winter",
+    "beschreibung": "Straßenreinigungssatzungen der Gemeinden (z. B. Berliner Straßenreinigungsgesetz, Münchner Reinigungs- und Sicherungsverordnung); Umweltbundesamt rät von Streusalz ab. Google-Jahresrückblick 2026: „Darf man Salz streuen?“ = Darf-Frage Platz 1 (Netzwelt, 09.12.2026).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken?\n\n#recht #streusalz #duhastrecht",
+    "tags": [
+      "recht",
+      "streusalz",
+      "winter",
+      "istdaslegal",
+      "jura"
+    ]
+  }
+}
