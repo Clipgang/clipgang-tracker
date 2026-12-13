@@ -1,2 +1,0 @@
-auftraege/gymfakten/2026-51_01_krafttraining_boom.json
-auftraege/gymfakten/2026-51_02_weihnachtspause_gains.json

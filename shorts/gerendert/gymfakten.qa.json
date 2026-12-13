@@ -1,0 +1,12 @@
+{
+ "auftraege/gymfakten/2026-51_01_krafttraining_boom.json": {
+  "dauer_s": 35.2,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_02_weihnachtspause_gains.json": {
+  "dauer_s": 37.2,
+  "lufs": -14.1,
+  "probleme": []
+ }
+}
