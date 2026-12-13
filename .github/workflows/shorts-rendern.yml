@@ -28,6 +28,8 @@ jobs:
         kanal: [quizgang, gehaltscheck, gymfakten, jura, kochen]
     steps:
       - uses: actions/checkout@v4
+      - name: Neuesten Stand holen (Liste der gerenderten Aufträge kann sich seit dem Start geändert haben)
+        run: git pull -q --ff-only origin "${GITHUB_REF_NAME}" || true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"

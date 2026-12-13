@@ -12,6 +12,7 @@ Aufruf: python -m shorts.kanaele.gymfakten auftrag.json ausgabe.mp4
 """
 import json
 import math
+import re
 import sys
 import tempfile
 import zlib
@@ -29,7 +30,8 @@ LIME = lp.CYAN
 ROT = lp.NEON_ROT
 GRUEN = lp.NEON_GRUEN
 NETZ = lp.Netz()
-T = {"hook": 2.2, "abstimmung": 2.5, "stempel": 2.0, "punkt": 3.2, "studie": 3.4, "ende": 3.0}
+T = {"hook": 2.2, "abstimmung": 2.5, "stempel": 2.0, "zahl": 3.0, "ergebnis": 2.8, "punkt": 3.2, "studie": 3.4,
+     "ende": 3.0}
 
 
 def _hintergrund(t, athlet=None):
@@ -54,8 +56,84 @@ def _kopf(d):
     d.text((x, 148), txt, font=f, fill=LIME)
 
 
+def _format(a):
+    return a.get("format", "mythos_fakt")
+
+
+def _zahl_text(wert):
+    """50 -> '50', 7000 -> '7.000', 0.9 -> '0,9' (deutsch)."""
+    if float(wert).is_integer():
+        return f"{int(wert):,}".replace(",", ".")
+    return f"{wert:,}".replace(",", "_").replace(".", ",").replace("_", ".")
+
+
+def _mit_einheit(wert, einheit, vorzeichen=""):
+    z = vorzeichen + _zahl_text(wert)
+    return f"{z} {einheit}".strip() if einheit else z
+
+
+def _richtig(a):
+    """Index der richtigen Option bei 'rechnung': explizit, sonst Zahl im Text, sonst die nächstgelegene Zahl."""
+    e = a["ergebnis"]
+    if isinstance(e.get("richtig"), int):
+        return e["richtig"]
+    ziel = _zahl_text(e["wert"])
+    zahlen = []
+    for i, o in enumerate(a["optionen"]):
+        m = re.search(r"\d[\d.]*(,\d+)?", o)
+        if m and m.group(0) == ziel:
+            return i
+        zahlen.append(float(m.group(0).replace(".", "").replace(",", ".")) if m else None)
+    kandidaten = [(abs(z - e["wert"]), i) for i, z in enumerate(zahlen) if z is not None]
+    return min(kandidaten)[1] if kandidaten else None
+
+
+def _titel(a):
+    """Großer Text im Hook je Format."""
+    f = _format(a)
+    if f == "erklaert":
+        return a["frage"]
+    if f in ("zahl", "rechnung"):
+        return a["hook"]
+    return a["behauptung"]
+
+
+def _pille(a):
+    """Etikett über den Punkten und Farbe."""
+    f = _format(a)
+    if f == "erklaert":
+        return "ERKLÄRT", LIME
+    if f == "zahl":
+        z = a["zahl"]
+        return _mit_einheit(z["wert"], z.get("einheit", ""), z.get("vorzeichen", "")), LIME
+    if f == "rechnung":
+        e = a["ergebnis"]
+        return _mit_einheit(e["wert"], e.get("einheit", "")), LIME
+    return a["urteil"].upper(), ROT if a["urteil"].upper() == "MYTHOS" else GRUEN
+
+
+def _knopf(img, cx, cy, text, farbe, skala=1.0, breite=380, hoehe=170, groesse=64, text_farbe="white"):
+    bt = Image.new("RGBA", (breite, hoehe), (0, 0, 0, 0))
+    db = ImageDraw.Draw(bt)
+    db.rounded_rectangle((0, 0, breite, hoehe), radius=40, fill=farbe)
+    f = font("black", groesse)
+    while db.textlength(text, font=f) > breite - 50 and groesse > 30:
+        groesse -= 4
+        f = font("black", groesse)
+    db.text((breite / 2 - db.textlength(text, font=f) / 2, hoehe / 2 - groesse * 0.62), text, font=f,
+            fill=text_farbe)
+    skaliert_einfuegen(img, bt, cx, cy, skala)
+
+
 def _zeitplan(a):
-    plan = [("hook", T["hook"], None), ("abstimmung", T["abstimmung"], None), ("stempel", T["stempel"], None)]
+    f = _format(a)
+    plan = [("hook", T["hook"], None)]
+    if f == "zahl":
+        plan.append(("zahl", T["zahl"], None))
+    elif f == "rechnung":
+        plan += [("abstimmung", T["abstimmung"], None), ("ergebnis", T["ergebnis"], None)]
+    elif f != "erklaert":
+        plan += [("abstimmung", T["abstimmung"], None), ("stempel", T["stempel"], None)]
     for i, p in enumerate(a["punkte"][:4]):
         plan.append(("punkt", T["punkt"], i))
     if a.get("studie"):
@@ -68,11 +146,18 @@ def _sprechtexte(a, plan):
     texte = []
     for typ, _, idx in plan:
         if typ == "hook":
-            texte.append(a["behauptung"])
+            texte.append(_titel(a))
         elif typ == "abstimmung":
-            texte.append("Was denkst du: Mythos oder Fakt?")
+            if _format(a) == "rechnung":
+                texte.append("Schätz mal: " + ", ".join(a["optionen"][:-1]) + " oder " + a["optionen"][-1] + "?")
+            else:
+                texte.append("Was denkst du: Mythos oder Fakt?")
         elif typ == "stempel":
             texte.append(a["urteil"] + "!")
+        elif typ == "zahl":
+            texte.append(_pille(a)[0] + " " + a["zahl"].get("label", ""))
+        elif typ == "ergebnis":
+            texte.append("Es sind " + _pille(a)[0] + ".")
         elif typ == "punkt":
             texte.append(a["punkte"][idx])
         elif typ == "studie":
@@ -98,8 +183,9 @@ def render(a, ausgabe, variante=None):
     plan = [(typ, max(dd, len(st) / audio.SR + 0.55) if st is not None else dd, idx)
             for (typ, dd, idx), st in zip(plan, stimmen)]
     dauer = sum(p[1] for p in plan)
-    mythos = a["urteil"].upper() == "MYTHOS"
-    farbe = ROT if mythos else GRUEN
+    etikett, farbe = _pille(a)
+    fmt = _format(a)
+    richtig = _richtig(a) if fmt == "rechnung" else None
 
     spur = audio.Spur(dauer)
     t0 = 0.0
@@ -115,7 +201,13 @@ def render(a, ausgabe, variante=None):
             spur.setze(t0 + 1.5, audio.tick(), 1.0)
         if typ == "stempel":
             spur.setze(t0 + 0.12, audio.wumms(), 1.0)
-        if t0 > 0 and typ != "stempel":
+        if typ == "zahl":
+            spur.setze(t0 + 0.3, audio.zaehlen(1.1), 0.8)
+            spur.setze(t0 + 1.4, audio.wumms(), 1.0)
+        if typ == "ergebnis":
+            spur.setze(t0 + 0.12, audio.wumms(), 1.0)
+            spur.setze(t0 + 0.2, audio.kaching(), 0.6)
+        if t0 > 0 and typ not in ("stempel", "ergebnis"):
             spur.setze(t0 - 0.28, audio.whoosh(), 0.6)
         t0 += dd
 
@@ -132,12 +224,79 @@ def render(a, ausgabe, variante=None):
         if typ == "hook":
             p = ease_out_back(lt / 0.45)
             eb = Image.new("RGBA", (B, 800), (0, 0, 0, 0))
-            text_mitte(ImageDraw.Draw(eb), 40, a["behauptung"], font("black", 112), stroke=8)
+            de = ImageDraw.Draw(eb)
+            g = 112
+            while g > 72 and max(de.textlength(w, font=font("black", g)) for w in _titel(a).split()) > 960:
+                g -= 6
+            text_mitte(de, 40, _titel(a), font("black", g), stroke=8, max_b=960)
             skaliert_einfuegen(img, eb, B / 2, 620, max(0.01, p))
+            hook_pille = {"erklaert": "ERKLÄRT", "zahl": "DIE ZAHL DES TAGES",
+                          "rechnung": "SCHÄTZ MAL!"}.get(fmt, "MYTHOS ODER FAKT?")
             if lt > 0.6:
                 al = int(255 * clamp((lt - 0.6) / 0.25))
-                pille(d, B / 2, 900, "MYTHOS ODER FAKT?", font("black", 52), LIME + (al,),
+                pille(d, B / 2, 900, hook_pille, font("black", 52), LIME + (al,),
                       text_fill=(8, 12, 30, al))
+
+        elif typ == "abstimmung" and fmt == "rechnung":
+            text_mitte(d, 330, _titel(a), font("black", 72), stroke=5)
+            text_mitte(d, 610, "Schätz mal!", font("bold", 56), fill=(220, 220, 220))
+            for j, opt in enumerate(a["optionen"][:3]):
+                puls = 1 + 0.05 * math.sin((lt * 2 + j * 0.7) * math.pi * 2)
+                c = (ROT, (255, 150, 30), (120, 90, 255))[j]
+                _knopf(img, B / 2, 820 + j * 200, opt, c, puls, breite=640, hoehe=160, groesse=64)
+            d = ImageDraw.Draw(img, "RGBA")
+            text_mitte(d, 1400, "Schreib's in die Kommentare", font("bold", 44), fill=(170, 170, 170))
+
+        elif typ == "ergebnis":
+            e = a["ergebnis"]
+            text_mitte(d, 330, _titel(a), font("black", 60), stroke=4)
+            p = clamp(lt / 0.18)
+            eb = Image.new("RGBA", (B, 260), (0, 0, 0, 0))
+            de = ImageDraw.Draw(eb)
+            g = 190
+            while de.textlength(etikett, font=font("black", g)) > 920 and g > 90:
+                g -= 10
+            de.text((B / 2 - de.textlength(etikett, font=font("black", g)) / 2, 20), etikett, font=font("black", g),
+                    fill=GRUEN, stroke_width=6, stroke_fill=(0, 0, 0))
+            skaliert_einfuegen(img, eb, B / 2, 660, 2.0 - ease_out_cubic(p), alpha=clamp(p * 2))
+            d = ImageDraw.Draw(img, "RGBA")
+            if lt > 0.3:
+                text_mitte(d, 810, e.get("text", ""), font("bold", 52),
+                           fill=(255, 255, 255, int(255 * clamp((lt - 0.3) / 0.3))))
+            for j, opt in enumerate(a["optionen"][:3]):
+                ok = j == richtig
+                leuchten = ok and lt < 1.6 and int(lt * 4) % 2 == 0
+                _knopf(img, B / 2, 1060 + j * 150, opt, GRUEN if ok else (60, 60, 80), 1.08 if leuchten else 1.0,
+                       breite=560, hoehe=120, groesse=52, text_farbe=(10, 12, 20) if ok else (160, 160, 175))
+            d = ImageDraw.Draw(img, "RGBA")
+
+        elif typ == "zahl":
+            z = a["zahl"]
+            text_mitte(d, 330, _titel(a), font("black", 64), stroke=4)
+            p = ease_out_cubic(clamp((lt - 0.3) / 1.1))
+            wert = z["wert"] * p
+            anzeige = _zahl_text(int(round(wert)) if float(z["wert"]).is_integer() else round(wert, 1))
+            einheit = z.get("einheit", "")
+            kurz = len(einheit) <= 2
+            anhang = (" " + einheit) if kurz and einheit else ""
+            haupt = z.get("vorzeichen", "") + anzeige + anhang
+            ziel = z.get("vorzeichen", "") + _zahl_text(z["wert"]) + anhang
+            puls = 1 + 0.12 * (1 - ease_out_cubic(clamp((lt - 1.4) / 0.35))) if lt > 1.4 else 1
+            eb = Image.new("RGBA", (B, 320), (0, 0, 0, 0))
+            de = ImageDraw.Draw(eb)
+            g = 240
+            while de.textlength(ziel, font=font("black", g)) > 900 and g > 100:
+                g -= 10
+            de.text((B / 2 - de.textlength(haupt, font=font("black", g)) / 2, 20), haupt, font=font("black", g),
+                    fill=LIME, stroke_width=6, stroke_fill=(0, 0, 0))
+            skaliert_einfuegen(img, eb, B / 2, 720, puls)
+            d = ImageDraw.Draw(img, "RGBA")
+            yb = 900
+            if einheit and not kurz:
+                yb = text_mitte(d, 880, einheit, font("black", 90), fill=LIME, stroke=4) + 10
+            if lt > 1.4:
+                al = int(255 * clamp((lt - 1.4) / 0.3))
+                text_mitte(d, yb + 20, z.get("label", ""), font("bold", 56), fill=(255, 255, 255, al))
 
         elif typ == "abstimmung":
             text_mitte(d, 420, a["behauptung"], font("black", 72), stroke=5)
@@ -169,7 +328,8 @@ def render(a, ausgabe, variante=None):
 
         elif typ == "punkt":
             # Urteil klein oben, Punkte darunter: die bisherigen bleiben stehen
-            pille(d, B / 2, 330, a["urteil"].upper(), font("black", 46), farbe + (255,))
+            pille(d, B / 2, 330, etikett, font("black", 46), farbe + (255,),
+                  text_fill=(8, 12, 30) if farbe == LIME else (255, 255, 255))
             y = 470
             for j in range(idx + 1):
                 txt = a["punkte"][j]
@@ -203,7 +363,10 @@ def render(a, ausgabe, variante=None):
             dk.rounded_rectangle((0, 0, 900, 560), radius=40, fill=(245, 245, 240))
             dk.rounded_rectangle((50, 50, 260, 110), radius=30, fill=(10, 10, 12))
             dk.text((80, 58), "STUDIE", font=font("black", 38), fill=LIME)
-            dk.text((50, 140), a["studie"]["quelle"], font=font("bold", 40), fill=(90, 90, 90))
+            gq = 40
+            while dk.textlength(a["studie"]["quelle"], font=font("bold", gq)) > 800 and gq > 24:
+                gq -= 2
+            dk.text((50, 140), a["studie"]["quelle"], font=font("bold", gq), fill=(90, 90, 90))
             zeilen, z, f = [], "", font("black", 58)
             for w in a["studie"]["aussage"].split():
                 probe = (z + " " + w).strip()

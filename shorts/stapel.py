@@ -6,6 +6,8 @@ shorts/gerendert/<kanal>.json, damit nichts doppelt läuft. Fehlerhafte Aufträg
 
 Stimme: "stimme": true im Auftrag = freigegebene Stimme aus shorts/einstellungen.json,
 "stimme": "<variante>" = genau diese, fehlt das Feld = ohne Stimme (Kochen und Rate MAL: immer mit Stimme).
+Neu rendern: Auftrags-Pfade (z. B. auftraege/quizgang/2026-51_09_serien_emoji.json) zeilenweise in
+shorts/gerendert/<kanal>.neu.txt eintragen; der nächste Lauf rendert sie einmal neu und leert die Datei.
 """
 import glob
 import importlib
@@ -47,6 +49,15 @@ def main():
     for kanal in kanaele:
         liste = os.path.join(HIER, "gerendert", f"{kanal}.json")
         erledigt = json.load(open(liste)) if os.path.exists(liste) else {}
+        # Einmal neu rendern (z. B. nach neuem Baustein): Zeilen in gerendert/<kanal>.neu.txt
+        neu_datei = os.path.join(HIER, "gerendert", f"{kanal}.neu.txt")
+        neu = [z.strip() for z in open(neu_datei, encoding="utf-8")] if os.path.exists(neu_datei) else []
+        neu = [z for z in neu if z and not z.startswith("#")]
+        for key in neu:
+            erledigt.pop(key, None)
+        if neu:
+            print(f"{kanal}: {len(neu)} Aufträge werden neu gerendert")
+            open(neu_datei, "w", encoding="utf-8").write("")
         fehler = 0
         for pfad in sorted(glob.glob(os.path.join(HIER, "auftraege", kanal, "*.json"))):
             key = os.path.relpath(pfad, HIER)

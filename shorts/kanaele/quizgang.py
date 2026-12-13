@@ -40,6 +40,7 @@ ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
 TAFEL = (52, 290, 1028, 990)          # Innenfläche der Tafel
 PROF_X, PROF_FUSS, PROF_S = 872, 1500, 1.2
 T_TIMER = 3.0
+EMOJI_START, EMOJI_TAKT = 0.35, 0.3
 
 
 # ---------- Sprechtexte ----------
@@ -246,15 +247,131 @@ def _balken(v):
     for k, (name, zahl) in enumerate(werte):
         y = 10 + k * zeile
         d.text((0, y + zeile / 2 - 26), name, font=f, fill=(245, 245, 240))
-        lang = (w - 400) * zahl / groesst
+        lang = (w - 440) * zahl / groesst
         d.rounded_rectangle((230, y + zeile * 0.2, 230 + lang, y + zeile * 0.8), radius=10, fill=farben[k % 5] + (215,))
         txt = f"{zahl:g} {v.get('einheit', '')}".replace(".", ",").strip()
         d.text((245 + lang, y + zeile / 2 - 28), txt, font=fz, fill=(245, 245, 240))
     return img
 
 
+_EMOJI_FONT = None
+
+
+def _emoji_liste(text):
+    """Emoji-String in einzelne Emojis zerlegen (Variantenselektor U+FE0F und Joiner bleiben dran)."""
+    teile = []
+    for ch in text:
+        if teile and (ch in "️‍" or teile[-1].endswith("‍") or 0x1F3FB <= ord(ch) <= 0x1F3FF):
+            teile[-1] += ch
+        elif ch.strip():
+            teile.append(ch)
+    return teile
+
+
+def _emoji_bild(e, groesse=150):
+    """Ein Emoji als Bild (Noto Color Emoji, SIL OFL; Bitmap-Font gibt es nur in Größe 109)."""
+    global _EMOJI_FONT
+    import os
+    from PIL import ImageFont
+    if _EMOJI_FONT is None:
+        _EMOJI_FONT = ImageFont.truetype(os.path.join(os.path.dirname(__file__), "..", "assets", "fonts",
+                                                      "NotoColorEmoji.ttf"), 109)
+    img = Image.new("RGBA", (180, 160), (0, 0, 0, 0))
+    ImageDraw.Draw(img).text((10, 10), e.replace("️", ""), font=_EMOJI_FONT, embedded_color=True)
+    bb = img.getbbox()
+    if not bb:
+        return None
+    img = img.crop(bb)
+    q = groesse / max(img.width, img.height)
+    return img.resize((int(img.width * q), int(img.height * q)), Image.LANCZOS)
+
+
+def _emoji_zettel(v):
+    """Zettel an der Tafel + einzelne Emoji-Bilder mit Position (für das Nacheinander-Aufploppen)."""
+    emojis = [b for b in (_emoji_bild(e) for e in _emoji_liste(v["emoji"])[:4]) if b is not None]
+    if not emojis:
+        return None
+    abstand = 175
+    w = abstand * len(emojis) + 80
+    zettel = Image.new("RGBA", (w, 230), (0, 0, 0, 0))
+    d = ImageDraw.Draw(zettel, "RGBA")
+    d.rectangle((6, 16, w - 6, 224), fill=(255, 251, 235))
+    for x in (30, w - 110):
+        d.rectangle((x, 0, x + 80, 34), fill=(250, 240, 200, 200))
+    pos = [(-w / 2 + 40 + abstand * (k + 0.5), 10) for k in range(len(emojis))]   # relativ zur Zettelmitte
+    return zettel, emojis, pos
+
+
+def _entweder_oder(v, antwort=None):
+    """Zwei Karteikarten mit "ODER?" dazwischen. Mit antwort: richtige Karte grün umkreist, andere durchgestrichen."""
+    w, h = 780, 235
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    kw, kh = 280, 170
+    richtig = None
+    if antwort is not None:
+        a = antwort.lower()
+        treffer = [i for i, s in enumerate((v["links"], v["rechts"])) if s.lower() in a]
+        richtig = treffer[0] if len(treffer) == 1 else None
+    for i, txt in enumerate((v["links"], v["rechts"])):
+        x0 = 20 if i == 0 else w - 20 - kw
+        y0 = (h - kh) // 2
+        karte = Image.new("RGBA", (kw, kh), (0, 0, 0, 0))
+        dk = ImageDraw.Draw(karte)
+        dk.rectangle((0, 0, kw - 1, kh - 1), fill=(255, 251, 235))
+        dk.line((0, 44, kw, 44), fill=(240, 120, 120), width=3)
+        for y in range(76, kh, 30):
+            dk.line((0, y, kw, y), fill=(170, 200, 230), width=2)
+        g = 60
+        while g > 28:
+            f = font("marker", g)
+            worte = txt.split()
+            zeilen = [txt] if dk.textlength(txt, font=f) <= kw - 30 else [" ".join(worte[:len(worte) // 2 or 1]),
+                                                                           " ".join(worte[len(worte) // 2 or 1:])]
+            if all(dk.textlength(z, font=f) <= kw - 30 for z in zeilen if z) and len(zeilen) * g * 1.1 < kh - 20:
+                break
+            g -= 4
+        zeilen = [z for z in zeilen if z]
+        zh = g * 1.1
+        for k, z in enumerate(zeilen):
+            dk.text(((kw - dk.textlength(z, font=f)) / 2, (kh - zh * len(zeilen)) / 2 + k * zh - g * 0.1), z,
+                    font=f, fill=(30, 30, 40))
+        karte = karte.rotate(2.5 if i == 0 else -2.5, expand=True, resample=Image.BICUBIC)
+        img.paste(karte, (x0 - 4, y0 - 6), karte)
+        if richtig is not None:
+            if i == richtig:
+                for k in range(3):
+                    d.ellipse((x0 - 14 + k, y0 - 22 + k, x0 + kw + 14 - k, y0 + kh + 22 - k),
+                              outline=(134, 239, 172, 245), width=5)
+            else:
+                d.line((x0 + 10, y0 + kh - 10, x0 + kw - 10, y0 + 10), fill=(252, 120, 120, 245), width=12)
+                d.line((x0 + 10, y0 + 10, x0 + kw - 10, y0 + kh - 10), fill=(252, 120, 120, 245), width=12)
+    f = font("marker", 40)
+    d.text((w / 2 - d.textlength("ODER?", font=f) / 2, h / 2 - 28), "ODER?", font=f, fill=(245, 245, 240))
+    return img
+
+
+def _antwort_kreide(text):
+    """Antwort in Kreide, möglichst einzeilig (lange Antworten kleiner statt über die Grafik umbrechen)."""
+    for g, mb in ((80, 640), (66, 700), (56, 760), (48, 800)):
+        k = kreide(text, g, (255, 255, 255), max_b=mb, art="marker")
+        if k.height < g * 1.9:
+            return k
+    return k
+
+
 def _visual(v, nachweise=None):
     nachweise = nachweise if nachweise is not None else []
+    if v["typ"] == "entweder_oder" and v.get("links") and v.get("rechts"):
+        return _entweder_oder(v)
+    if v["typ"] == "emoji" and v.get("emoji"):
+        ez = _emoji_zettel(v)
+        if ez:
+            zettel, emojis, pos = ez
+            voll = zettel.copy()
+            for e, (x, y) in zip(emojis, pos):
+                voll.paste(e, (int(zettel.width / 2 + x - e.width / 2), int(zettel.height / 2 + y - e.height / 2)), e)
+            return voll
     if v["typ"] == "kennzeichen":
         k = kennzeichen(v["text"])
         return k.resize((int(k.width * 0.86), int(k.height * 0.86)))
@@ -399,6 +516,12 @@ def render(auftrag, ausgabe, variante=None):
             _, i, start, ende, timer, aufl = sz
             spur.setze(start + 0.02, audio.pop(), 0.7)
             spur.setze(start + 0.05, audio.kreide(0.5, 10 + i), 0.7)
+            v = fr[i]["visual"]
+            if v["typ"] == "emoji" and v.get("emoji"):
+                for j in range(min(4, len(_emoji_liste(v["emoji"])))):
+                    spur.setze(start + EMOJI_START + j * EMOJI_TAKT, audio.marimba(523.25 * 2 ** ((j * 4) / 12), 0.4), 0.6)
+            if v["typ"] == "entweder_oder":
+                spur.setze(aufl + 0.3, audio.kreide(0.4, 40 + i), 0.8)
             for k in range(3):
                 spur.setze(timer + k, audio.klopf(), 0.9)
             spur.setze(aufl, audio.richtig(), 0.75)
@@ -422,6 +545,12 @@ def render(auftrag, ausgabe, variante=None):
     nachweise = []
     bilder = [_visual(q["visual"], nachweise) for q in fr]
     fakt_bilder = [_visual(q["fakt_visual"], nachweise) if q.get("fakt_visual") else None for q in fr]
+    # Neue Visual-Typen: Emojis ploppen einzeln rein; bei "entweder_oder" wird nach der Auflösung markiert
+    emoji_teile = [_emoji_zettel(q["visual"]) if q["visual"]["typ"] == "emoji" and q["visual"].get("emoji") else None
+                   for q in fr]
+    aufl_bilder = [_entweder_oder(q["visual"], q["antwort"])
+                   if q["visual"]["typ"] == "entweder_oder" and q["visual"].get("links") and q["visual"].get("rechts")
+                   else None for q in fr]
     fragen_k = [kreide(q.get("frage", auftrag["frage"]), 54, max_b=920) for q in fr]
     vis_y = [max(_VIS_Y, TAFEL[1] + 165 + fk.height + 6 + max(b.height, (fb.height if fb else 0)) / 2)
              for fk, b, fb in zip(fragen_k, bilder, fakt_bilder)]
@@ -431,7 +560,7 @@ def render(auftrag, ausgabe, variante=None):
     hook_k = kreide(auftrag["hook"], 96, max_b=860)
     unter_k = kreide("5 Stufen · 3 Sekunden", 58, (253, 224, 71))
     stufe_k = [kreide(f"Stufe {i + 1} · {STUFEN[i][0]}", 56, STUFEN[i][1], art="marker") for i in range(n5)]
-    antw_k = [kreide(q["antwort"], 80, (255, 255, 255), max_b=640, art="marker") for q in fr]
+    antw_k = [_antwort_kreide(q["antwort"]) for q in fr]
     zus_k = [kreide(q.get("zusatz", ""), 42, (200, 230, 210), max_b=640) if q.get("zusatz") else None for q in fr]
     ende_k = kreide(auftrag.get("ende", "Wie viele hattest du?"), 100, max_b=860)
     ende2_k = kreide("Schreib's in die Kommentare!", 60, (253, 224, 71))
@@ -473,6 +602,15 @@ def render(auftrag, ausgabe, variante=None):
             wechsel = aufl + 1.3
             if fakt_bilder[i] is not None and t >= wechsel:
                 skaliert_einfuegen(img, fakt_bilder[i], tmitte, vis_y[i], max(0.01, ease_out_back(clamp((t - wechsel) / 0.35))))
+            elif emoji_teile[i] is not None:
+                zettel, emojis, pos = emoji_teile[i]
+                skaliert_einfuegen(img, zettel, tmitte, vis_y[i], max(0.01, ease_out_back(clamp(lt / 0.35))))
+                for j, (e, (ex, ey)) in enumerate(zip(emojis, pos)):
+                    p = clamp((lt - EMOJI_START - j * EMOJI_TAKT) / 0.25)
+                    if p > 0:
+                        skaliert_einfuegen(img, e, tmitte + ex, vis_y[i] + ey, max(0.01, ease_out_back(p, 2.6)))
+            elif aufl_bilder[i] is not None and t >= aufl + 0.3:
+                skaliert_einfuegen(img, aufl_bilder[i], tmitte, vis_y[i], 1.0)
             else:
                 skaliert_einfuegen(img, bilder[i], tmitte, vis_y[i], max(0.01, ease_out_back(clamp(lt / 0.35))))
             d = ImageDraw.Draw(img, "RGBA")

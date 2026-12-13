@@ -1,0 +1,2 @@
+Noto Color Emoji (Google), SIL Open Font License 1.1 – https://github.com/googlefonts/noto-emoji
+Genutzt in shorts/kanaele/quizgang.py für den Visual-Typ "emoji".

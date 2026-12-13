@@ -25,8 +25,14 @@ GRUEN = (34, 197, 94)
 FARBEN = ["#64748b", "#3b82f6", "#22c55e", "#eab308", "#f97316"]
 
 
-def euro(x):
-    return f"{int(round(x)):,}".replace(",", ".") + " €"
+def euro(x, einheit="€", nachkomma=0):
+    """Zahl deutsch formatiert: 1.234 € oder 3,5 %."""
+    txt = f"{x:,.{nachkomma}f}".replace(",", "_").replace(".", ",").replace("_", ".")
+    return f"{txt} {einheit}" if einheit else txt
+
+
+def _fmt(s, x):
+    return euro(x, s.get("einheit", "€"), int(s.get("nachkomma", 0)))
 
 
 def _zaehl(p):
@@ -101,7 +107,7 @@ def render(auftrag, ausgabe, variante=None):
                 text_mitte(d, 560, s["frage"], font("black", 60), stroke=4)
             wert = s["wert"] * _zaehl((lt - 0.5) / 1.2) if lt > 0.5 else 0
             zf = font("black", 190)
-            txt = euro(wert)
+            txt = _fmt(s, wert)
             puls = 1 + 0.08 * (1 - ease_out_cubic(clamp((lt - 1.7) / 0.3))) if lt > 1.7 else 1
             ebene = Image.new("RGBA", (B, 300), (0, 0, 0, 0))
             de = ImageDraw.Draw(ebene)
@@ -133,7 +139,7 @@ def render(auftrag, ausgabe, variante=None):
                     breite = 840 * (v["wert"] / maxw) * p
                     farbe = hex2rgb(v.get("farbe", FARBEN[(i + 1) % len(FARBEN)]))
                     d.rounded_rectangle((120, y, 120 + max(40, breite), y + hoehe - 40), radius=20, fill=farbe)
-                    txt = euro(v["wert"] * p)
+                    txt = _fmt(s, v["wert"] * p)
                     fz = font("black", 58)
                     tw = d.textlength(txt, font=fz)
                     x = 120 + max(40, breite) - tw - 24

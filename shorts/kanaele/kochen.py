@@ -3,7 +3,7 @@
 Die Stimme gibt das Tempo vor: jede Szene dauert so lange wie ihr gesprochener Text.
 Bilder kommen automatisch über engine.quellen (Pexels, sonst Wikimedia Commons, nur freie Lizenzen).
 
-Szenen-Typen: hook, zutaten, schritt, summe, ende (jeweils mit "sprechen" und "bild").
+Szenen-Typen: hook, zutaten, schritt, summe, vergleich, ende (jeweils mit "sprechen" und "bild").
 Aufruf: python -m shorts.kanaele.kochen auftrag.json ausgabe.mp4 [stimmvariante]
 """
 import json
@@ -19,7 +19,8 @@ from shorts.engine.video import (B, FPS, H, Render, clamp, ease_out_back, ease_o
 
 GELB = (255, 210, 63)
 DUNKEL = (24, 18, 12)
-MIN_DAUER = {"hook": 2.4, "zutaten": 5.0, "schritt": 2.6, "summe": 3.2, "ende": 2.6}
+KARTE_X = (250, 690)          # Karten-Mitten: rechts bleiben 140 px frei für die YouTube-Knöpfe
+MIN_DAUER = {"hook": 2.4, "zutaten": 5.0, "schritt": 2.6, "summe": 3.2, "vergleich": 5.0, "ende": 2.6}
 
 
 def preis(x):
@@ -93,6 +94,118 @@ def _untertitel(d, text, lt, dauer_stimme):
     d.text((B / 2 - w / 2, 1330), txt, font=f, fill=GELB, stroke_width=7, stroke_fill=(0, 0, 0))
 
 
+def _umbruch(d, text, f, max_b):
+    zeilen, z = [], ""
+    for w in text.split():
+        t = (z + " " + w).strip()
+        if d.textlength(t, font=f) <= max_b or not z:
+            z = t
+        else:
+            zeilen.append(z)
+            z = w
+    return zeilen + [z]
+
+
+def _timer(text):
+    """Runder Timer-Sticker (z. B. "10 Min.") mit kleiner Uhr."""
+    g = 300
+    st = Image.new("RGBA", (g, g), (0, 0, 0, 0))
+    d = ImageDraw.Draw(st)
+    d.ellipse((6, 6, g - 6, g - 6), fill=DUNKEL)
+    d.ellipse((18, 18, g - 18, g - 18), fill=GELB)
+    d.ellipse((g / 2 - 34, 46, g / 2 + 34, 114), outline=DUNKEL, width=8)
+    d.line((g / 2, 80, g / 2, 58), fill=DUNKEL, width=7)
+    d.line((g / 2, 80, g / 2 + 18, 86), fill=DUNKEL, width=7)
+    d.rectangle((g / 2 - 10, 32, g / 2 + 10, 44), fill=DUNKEL)
+    gr = 74
+    while d.textlength(text, font=font("black", gr)) > g - 60 and gr > 36:
+        gr -= 4
+    f = font("black", gr)
+    d.text((g / 2 - d.textlength(text, font=f) / 2, 140), text, font=f, fill=DUNKEL)
+    return st.rotate(8, expand=True, resample=Image.BICUBIC)
+
+
+def _vergleich_karte(seite, guenstiger, breite=410, hoehe=620):
+    """Karte für die Szene "vergleich": Name, Gesamtpreis, Portionen, gelber Sticker pro Portion."""
+    k = Image.new("RGBA", (breite, hoehe), (0, 0, 0, 0))
+    d = ImageDraw.Draw(k)
+    d.rounded_rectangle((0, 0, breite, hoehe), radius=34, fill=(255, 255, 255, 242),
+                        outline=GELB if guenstiger else (255, 255, 255), width=10 if guenstiger else 2)
+    g = 50
+    while True:
+        f = font("black", g)
+        zeilen = _umbruch(d, seite["name"], f, breite - 50)
+        if g <= 30 or (len(zeilen) <= 2 and max(d.textlength(z, font=f) for z in zeilen) <= breite - 40):
+            break
+        g -= 4
+    y = 40
+    for z in zeilen:
+        d.text((breite / 2 - d.textlength(z, font=f) / 2, y), z, font=f, fill=DUNKEL)
+        y += f.size * 1.15
+    y = max(y + 20, 170)
+    fp = font("black", 96)
+    pt = preis(seite["preis"])
+    d.text((breite / 2 - d.textlength(pt, font=fp) / 2, y), pt, font=fp, fill=DUNKEL)
+    fpo = font("bold", 42)
+    por = f"für {seite['portionen']} Portionen"
+    d.text((breite / 2 - d.textlength(por, font=fpo) / 2, y + 120), por, font=fpo, fill=(90, 80, 70))
+    # gelber Sticker unten
+    sy = hoehe - 200
+    d.rounded_rectangle((24, sy, breite - 24, hoehe - 30), radius=26, fill=GELB)
+    fs = font("black", 74)
+    ps = "= " + preis(seite["pro_portion"])
+    d.text((breite / 2 - d.textlength(ps, font=fs) / 2, sy + 14), ps, font=fs, fill=DUNKEL)
+    fk = font("bold", 38)
+    d.text((breite / 2 - d.textlength("pro Portion", font=fk) / 2, sy + 104), "pro Portion", font=fk, fill=DUNKEL)
+    return k
+
+
+def _krone(breite=150):
+    h = int(breite * 0.75)
+    k = Image.new("RGBA", (breite, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(k)
+    b = breite
+    d.polygon([(8, h - 18), (8, h * 0.3), (b * 0.3, h * 0.6), (b / 2, 8), (b * 0.7, h * 0.6), (b - 8, h * 0.3),
+               (b - 8, h - 18)], fill=GELB, outline=DUNKEL)
+    d.rectangle((8, h - 26, b - 8, h - 4), fill=GELB, outline=DUNKEL, width=4)
+    for x in (b * 0.3, b / 2, b * 0.7):
+        d.ellipse((x - 9, h - 24, x + 9, h - 6), fill=(214, 48, 49))
+    return k
+
+
+def _szene_vergleich(img, s, lt):
+    """Zwei Karten nebeneinander, die günstigere bekommt die Krone; < 5 Cent Unterschied = UNENTSCHIEDEN."""
+    l, r_ = s["links"], s["rechts"]
+    diff = abs(l["pro_portion"] - r_["pro_portion"])
+    gleich = diff < 0.05
+    sieger = None if gleich else (0 if l["pro_portion"] < r_["pro_portion"] else 1)
+    d = ImageDraw.Draw(img, "RGBA")
+    text_mitte(d, 250, s.get("titel", "Der Preis-Check"), font("black", 70), stroke=5)
+    for i, seite in enumerate((l, r_)):
+        tk = lt - 0.3 - i * 0.6
+        if tk <= 0:
+            continue
+        karte = _vergleich_karte(seite, sieger == i and lt > 2.4)
+        cx = KARTE_X[i]
+        dy = 120 * (1 - ease_out_cubic(clamp(tk / 0.35)))
+        skaliert_einfuegen(img, karte, cx, 730 + dy, 1.0, alpha=clamp(tk / 0.25))
+        d = ImageDraw.Draw(img, "RGBA")
+        if seite.get("quelle") and tk > 0.3:
+            fq = font("bold", 26)
+            for zi, z in enumerate(_umbruch(d, seite["quelle"], fq, 400)[:3]):
+                d.text((cx - d.textlength(z, font=fq) / 2, 1058 + zi * 31), z, font=fq, fill=(235, 235, 235),
+                       stroke_width=2, stroke_fill=(0, 0, 0))
+    if lt > 2.4:
+        p = ease_out_back((lt - 2.4) / 0.4)
+        if gleich:
+            skaliert_einfuegen(img, _sticker("UNENTSCHIEDEN", 76, -5), (KARTE_X[0] + KARTE_X[1]) / 2, 1225,
+                               max(0.01, p))
+        else:
+            cx = KARTE_X[sieger]
+            skaliert_einfuegen(img, _krone(120), cx, 372, max(0.01, p))
+            skaliert_einfuegen(img, _sticker("GÜNSTIGER", 60, -5), cx, 1225, max(0.01, p))
+
+
 def render(a, ausgabe, variante=None):
     from shorts.engine import quellen
     variante = variante or a.get("stimme", "qwen")
@@ -133,6 +246,10 @@ def render(a, ausgabe, variante=None):
             n = len(s["liste"])
             for k in range(n):
                 spur.setze(t0 + 0.4 + k * (dauern[i] - 1.2) / n, audio.pop(), 0.6)
+        if s["typ"] == "vergleich":
+            spur.setze(t0 + 0.3, audio.pop(), 0.6)
+            spur.setze(t0 + 0.9, audio.pop(), 0.6)
+            spur.setze(t0 + 2.4, audio.kaching(), 0.8)
         if s["typ"] == "summe":
             spur.setze(t0 + 0.4, audio.zaehlen(1.1), 0.7)
             spur.setze(t0 + 1.5, audio.kaching(), 0.8)
@@ -145,7 +262,7 @@ def render(a, ausgabe, variante=None):
         i = max(j for j, st in enumerate(starts) if st <= t)
         s, lt, dd = szenen[i], t - starts[i], dauern[i]
         typ = s["typ"]
-        unscharf = typ in ("zutaten", "summe", "ende")
+        unscharf = typ in ("zutaten", "summe", "vergleich", "ende")
         img = _abdunkeln(_kenburns(bilder[i], lt / dd, unscharf), 170 if unscharf else 110)
         d = ImageDraw.Draw(img, "RGBA")
         # Kopf
@@ -157,11 +274,18 @@ def render(a, ausgabe, variante=None):
         if typ == "hook":
             p = ease_out_back(lt / 0.45)
             eb = Image.new("RGBA", (B, 600), (0, 0, 0, 0))
-            text_mitte(ImageDraw.Draw(eb), 20, s["titel"], font("black", 110), stroke=8)
+            de = ImageDraw.Draw(eb)
+            g = 110
+            while g > 70 and max(de.textlength(w, font=font("black", g)) for w in s["titel"].split()) > 900:
+                g -= 6
+            text_mitte(de, 20, s["titel"], font("black", g), stroke=8, max_b=900)
             skaliert_einfuegen(img, eb, B / 2, 560, max(0.01, p))
             if lt > 0.5:
                 skaliert_einfuegen(img, _sticker(s["sticker"], 64), B / 2 + 60, 900,
                                    ease_out_back((lt - 0.5) / 0.35))
+            if s.get("timer") and lt > 0.8:
+                skaliert_einfuegen(img, _timer(s["timer"]), 800, 1135,
+                                   max(0.01, 0.8 * ease_out_back((lt - 0.8) / 0.35)))
         elif typ == "zutaten":
             text_mitte(d, 300, s.get("titel", "Das brauchst du"), font("black", 74), stroke=5)
             n = len(s["liste"])
@@ -198,6 +322,8 @@ def render(a, ausgabe, variante=None):
                                    B / 2, 940, ease_out_back((lt - 1.5) / 0.4))
                 d = ImageDraw.Draw(img, "RGBA")
             text_mitte(d, 1090, s.get("hinweis", ""), font("bold", 38), fill=(230, 230, 230))
+        elif typ == "vergleich":
+            _szene_vergleich(img, s, lt)
         elif typ == "ende":
             p = ease_out_back(lt / 0.45)
             eb = Image.new("RGBA", (B, 700), (0, 0, 0, 0))
