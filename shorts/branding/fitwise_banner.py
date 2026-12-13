@@ -18,15 +18,15 @@ bg = Image.blend(bg, ver, 0.35)
 glow_lay = Image.new('RGB', (W, H)); dg = ImageDraw.Draw(glow_lay)
 fig_lay = Image.new('RGB', (W, H))
 # Bewegungsfolge: 4 Phasen einer Kniebeuge im sicheren Bereich rechts
-for i, (tiefe, farbe, x) in enumerate([(0.0, lp.CYAN, 1530), (0.35, lp.CYAN, 1660), (0.7, lp.NEON_GRUEN, 1790), (1.0, lp.NEON_GRUEN, 1920)]):
-    f, l = lp.athlet(540, 1700, tiefe, farbe, 0.5)
+for i, (tiefe, farbe, x) in enumerate([(0.0, lp.CYAN, 1560), (0.3, lp.CYAN, 1730), (0.55, lp.NEON_GRUEN, 1900)]):
+    f, l = lp.athlet(540, 1700, tiefe, farbe, 0.56)
     # Figur von 1080x1920 ausschneiden (Bereich um x=540)
-    box = (290, 1170, 790, 1720)
+    box = (290, 1100, 790, 1720)
     ff, ll = f.crop(box), l.crop(box)
-    a = 0.45 + 0.55 * (i / 3)
+    a = 0.5 + 0.5 * (i / 2)
     ff = Image.blend(Image.new('RGB', ff.size), ff, a)
-    fig_lay.paste(ImageChops.lighter(fig_lay.crop((x - 250, 905 - 550, x + 250, 905)), ff), (x - 250, 905 - 550))
-    glow_lay.paste(ImageChops.lighter(glow_lay.crop((x - 250, 905 - 550, x + 250, 905)), ll), (x - 250, 905 - 550))
+    fig_lay.paste(ImageChops.lighter(fig_lay.crop((x - 250, 905 - 620, x + 250, 905)), ff), (x - 250, 905 - 620))
+    glow_lay.paste(ImageChops.lighter(glow_lay.crop((x - 250, 905 - 620, x + 250, 905)), ll), (x - 250, 905 - 620))
 # Bodenlinie
 dg.line([(1420, 907), (2040, 907)], fill=lp.CYAN, width=8)
 # Timer-Ring "1:00"
