@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+const W = 1080, H = 1920;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.15;
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xf3d9c4);
+scene.fog = new THREE.Fog(0xf3d9c4, 52, 95);
+
+// Kamera: erhöhte Iso-Sicht (Miniatur-Diorama)
+const cam = new THREE.PerspectiveCamera(24, W / H, .1, 200);
+cam.position.set(30, 30, 30); cam.lookAt(2.6, 1.2, -0.4);
+
+scene.add(new THREE.HemisphereLight(0xfff0e0, 0xb48a8a, 1.25));
+const sun = new THREE.DirectionalLight(0xffd6a8, 2.7); sun.position.set(-14, 22, 10); sun.castShadow = true;
+sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, far: 80 });
+sun.shadow.radius = 4; sun.shadow.bias = -0.0004; scene.add(sun);
+
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: .8, ...o });
+const add = (geo, mat, x, y, z) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; scene.add(m); return m; };
+const rbox = (w, h, d, mat, x, y, z, rad = .12) => add(new RoundedBoxGeometry(w, h, d, 4, rad), mat, x, y + h / 2, z);
+
+const WAND = [0xf6e6d6, 0xf2c6b6, 0xbfe0d6, 0xf7d9a8, 0xe8c4d8, 0xcfe3f3];
+const DACH = [0xe98a7a, 0x7fbfae, 0xf0a35e, 0xd97a92];
+const fenster = M(0x5a6f8a, { roughness: .25 });
+const fensterLicht = M(0xffe2a0, { emissive: 0xffc46a, emissiveIntensity: 1.4 });
+
+function haus(x, z, w, d, h, opts = {}) {
+  const wand = M(opts.farbe ?? WAND[Math.floor(rnd() * WAND.length)]);
+  rbox(w, h, d, wand, x, 0, z, .14);
+  // Fensterreihen auf zwei sichtbaren Seiten
+  for (let fy = .7; fy < h - .4; fy += .85) {
+    for (let fx = -w / 2 + .45; fx <= w / 2 - .45; fx += .6) {
+      const lit = rnd() < .25;
+      add(new RoundedBoxGeometry(.32, .42, .06, 2, .04), lit ? fensterLicht : fenster, x + fx, fy, z + d / 2 + .02);
+    }
+    for (let fz = -d / 2 + .45; fz <= d / 2 - .45; fz += .6) {
+      const lit = rnd() < .25;
+      const f = add(new RoundedBoxGeometry(.06, .42, .32, 2, .04), lit ? fensterLicht : fenster, x + w / 2 + .02, fy, z + fz);
+    }
+  }
+  // Markisen unten
+  if (rnd() < .6) rbox(w * .8, .12, .5, M(DACH[Math.floor(rnd() * DACH.length)]), x, .9, z + d / 2 + .25, .05);
+  // Dach
+  const t = opts.dach ?? Math.floor(rnd() * 3);
+  const dm = M(DACH[Math.floor(rnd() * DACH.length)]);
+  if (t === 0) { const k = add(new THREE.SphereGeometry(Math.min(w, d) * .38, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), dm, x, h, z); }
+  else if (t === 1) { const p = add(new THREE.ConeGeometry(Math.max(w, d) * .72, 1.1, 4), dm, x, h + .55, z); p.rotation.y = Math.PI / 4; }
+  else { rbox(w + .15, .18, d + .15, dm, x, h, z, .06); rbox(.5, .5, .5, M(0xf6e6d6), x - w / 4, h + .18, z - d / 4, .08); }
+}
+function baum(x, z, s = 1) {
+  add(new THREE.CylinderGeometry(.08 * s, .1 * s, .5 * s, 8), M(0x9a6a4a), x, .25 * s, z);
+  add(new THREE.IcosahedronGeometry(.55 * s, 1), M(0x7cc4a0, { flatShading: false }), x, .85 * s, z);
+}
+
+// Boden-Platte (Diorama) + Straßen
+rbox(30, .6, 30, M(0xe9d2bc), 0, -.6, 0, .3);
+rbox(30, .02, 2.2, M(0x9aa0aa), 0, 0, 3.2, .01);
+rbox(2.2, .02, 30, M(0x9aa0aa), -3.2, 0, 0, .01);
+for (let i = -14; i < 15; i += 1.4) { rbox(.6, .02, .12, M(0xffffff), i, .01, 3.2, .02); rbox(.12, .02, .6, M(0xffffff), -3.2, .01, i, .02); }
+
+// Stadt drum herum
+for (let gx = -13; gx <= 13; gx += 3.1) for (let gz = -13; gz <= 13; gz += 3.1) {
+  if (Math.abs(gz - 3.2) < 2.2 || Math.abs(gx + 3.2) < 2.2) continue;
+  if (gx > -2 && gx < 10 && gz > -6.5 && gz < 2.8) continue;            // Platz für Flughafen
+  if (rnd() < .18) { baum(gx, gz, 1.3); baum(gx + .9, gz + .7, 1); continue; }
+  const vorne = gx + gz > 7;
+  haus(gx, gz, 1.8 + rnd() * .8, 1.8 + rnd() * .8, vorne ? 1.1 + rnd() * .8 : 1.6 + rnd() * 3.8);
+}
+// Mini-Flughafen: Rollfeld + Tower + Flugzeug
+rbox(10, .04, 2.4, M(0x8e95a3), 3.5, 0, -1.2, .02);
+for (let i = 0; i < 6; i++) rbox(.8, .02, .12, M(0xffffff), -0.5 + i * 1.6, .04, -1.2, .02);
+add(new THREE.CylinderGeometry(.45, .55, 4.2, 24), M(0xf6e6d6), -0.6, 2.1, -4.6);
+add(new THREE.CylinderGeometry(.9, .75, .8, 24), M(0x9fd3e8, { roughness: .2 }), -0.6, 4.6, -4.6);
+add(new THREE.SphereGeometry(.9, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), M(0xe98a7a), -0.6, 5.0, -4.6);
+const lampe = add(new THREE.SphereGeometry(.15, 16, 12), M(0xff6a5a, { emissive: 0xff3a2a, emissiveIntensity: 2 }), -0.6, 5.95, -4.6);
+// Flugzeug (rund, spielzeughaft)
+const fl = new THREE.Group(); fl.position.set(4.5, .55, -1.2); fl.rotation.y = .15; scene.add(fl);
+const weiss = M(0xffffff);
+const rumpf = new THREE.Mesh(new THREE.CapsuleGeometry(.42, 3, 8, 24), weiss); rumpf.rotation.z = Math.PI / 2; rumpf.castShadow = true; fl.add(rumpf);
+const f1 = new THREE.Mesh(new RoundedBoxGeometry(1, .12, 4.2, 3, .05), weiss); f1.castShadow = true; fl.add(f1);
+const lw = new THREE.Mesh(new RoundedBoxGeometry(.6, .9, .12, 3, .05), M(0x6fd39a)); lw.position.set(-1.8, .55, 0); fl.add(lw);
+const streifen = new THREE.Mesh(new THREE.CylinderGeometry(.43, .43, .25, 24), M(0x6fd39a)); streifen.rotation.z = Math.PI / 2; streifen.position.x = .9; fl.add(streifen);
+// Lohn-Leiter: drei Münztürme mitten auf dem Platz
+const gold = M(0xffcf5a, { roughness: .45, metalness: .15 }), gruen = M(0x5fd38a, { roughness: .5 });
+[[3.0, 5], [4.6, 9], [6.2, 15]].forEach(([x, n], i) => {
+  for (let k = 0; k < n; k++) { const c = add(new THREE.CylinderGeometry(.65, .65, .22, 40), i == 2 ? gruen : gold, x, .12 + k * .24, 1.2); c.rotation.y = k; }
+});
+// Pilotin als Block-Figur in Knet-Optik (abgerundete Quader, matte Knete, kleine Dellen)
+function knete(mesh, amp = .012) {
+  const g = mesh.geometry, p = g.attributes.position, n = g.attributes.normal;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+    const k = (Math.sin(x * 23 + y * 17) * Math.cos(z * 19 - y * 13)) * amp;
+    p.setXYZ(i, x + n.getX(i) * k, y + n.getY(i) * k, z + n.getZ(i) * k);
+  }
+  g.computeVertexNormals(); return mesh;
+}
+const KM = (c) => new THREE.MeshStandardMaterial({ color: c, roughness: .97, metalness: 0 });
+const pil = new THREE.Group(); pil.position.set(1.5, 0, 1.5); pil.rotation.y = .75; pil.scale.set(1.25, 1.25, 1.25); scene.add(pil);
+const kb = (w, h, d, c, x, y, z, rad = .07) => { const o = knete(new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 6, rad), KM(c))); o.position.set(x, y, z); o.castShadow = true; pil.add(o); return o; };
+const kk = (r, c, x, y, z) => { const o = knete(new THREE.Mesh(new THREE.SphereGeometry(r, 24, 16), KM(c)), .004); o.position.set(x, y, z); pil.add(o); return o; };
+// Beine + Schuhe
+kb(.22, .78, .24, 0x2c3f80, -.12, .45, 0); kb(.22, .78, .24, 0x2c3f80, .12, .45, 0);
+kb(.27, .1, .32, 0x3a3a44, -.13, .05, .03, .04); kb(.27, .1, .32, 0x3a3a44, .13, .05, .03, .04);
+// Jacke
+kb(.5, .78, .28, 0x34508f, 0, 1.22, 0, .06);
+kb(.13, .42, .02, 0xf4f4f4, 0, 1.36, .145, .02);                 // Hemd
+kb(.06, .32, .025, 0x1f2c5c, 0, 1.31, .16, .015);                 // Krawatte
+kk(.022, 0xd9b44a, -.16, 1.22, .145); kk(.022, 0xd9b44a, .16, 1.22, .145); kk(.022, 0xd9b44a, -.16, 1.08, .145); kk(.022, 0xd9b44a, .16, 1.08, .145);
+kb(.5, .04, .29, 0xd9b44a, 0, .87, 0, .015);                     // Gürtelstreifen
+// Arme
+kb(.17, .72, .2, 0x34508f, -.34, 1.2, 0, .05); kb(.16, .13, .19, 0xe8b893, -.34, .79, 0, .04);
+const aR = kb(.17, .72, .2, 0x34508f, .34, 1.25, .14, .05); aR.rotation.x = -.7;
+// Kopf
+kb(.4, .44, .4, 0xe8b893, 0, 1.86, 0, .06);
+kb(.06, .035, .02, 0x2a1e1e, -.09, 1.9, .2, .012); kb(.06, .035, .02, 0x2a1e1e, .09, 1.9, .2, .012);   // Augen schlicht
+kb(.09, .02, .015, 0x6a3b30, -.09, 1.95, .205, .008); kb(.09, .02, .015, 0x6a3b30, .09, 1.95, .205, .008); // Brauen
+kb(.1, .018, .015, 0x9a5a50, 0, 1.76, .205, .008);                                                      // neutraler Mund
+kb(.06, .08, .05, 0xdca986, 0, 1.84, .215, .02);                                                        // Nase
+// Mütze
+kb(.44, .16, .44, 0x1f2c5c, 0, 2.14, 0, .05);
+kb(.44, .035, .22, 0x15203f, 0, 2.06, .2, .015);                    // Schirm
+kb(.1, .05, .02, 0xd9b44a, 0, 2.15, .225, .01);                  // Abzeichen
+// Laternen mit Glühen
+for (const [x, z] of [[-1.8, 4.6], [1.5, 4.6], [5.5, 4.6], [-4.6, 0], [-4.6, -6]]) {
+  add(new THREE.CylinderGeometry(.04, .05, 1.2, 8), M(0x555a66), x, .6, z);
+  add(new THREE.SphereGeometry(.13, 16, 12), M(0xffe6a0, { emissive: 0xffc860, emissiveIntensity: 2.2 }), x, 1.25, z);
+  const pl = new THREE.PointLight(0xffc870, 1.2, 3, 2); pl.position.set(x, 1.2, z); scene.add(pl);
+}
+r.render(scene, cam);
+window.FERTIG = true;
+</script></body></html>
