@@ -5,7 +5,7 @@ Text:  360x640 Pixel, x3 (Pixel-Schrift Unifont, SIL OFL)
 """
 import os
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 SB, SH, SKAL = 180, 320, 6
 TB, TH, TSKAL = 360, 640, 3
@@ -32,30 +32,81 @@ AUTO = [
     "...DKD.............DKD....",
 ]
 MENSCH = [
-    "..HH..", ".HSSH.", "..SS..", ".BBBB.", "BBBBBB", "S.BB.S",
+    "..HH..", ".HSeH.", "..SS..", ".BBBB.", "BBBBBB", "S.BB.S",
     "..BB..", "..LL..", "..LL..", ".L..L.", ".L..L.", "KK..KK",
 ]
 MENSCH_GEHT = [
-    "..HH..", ".HSSH.", "..SS..", ".BBBB.", "BBBBBB", "S.BB.S",
+    "..HH..", ".HSeH.", "..SS..", ".BBBB.", "BBBBBB", "S.BB.S",
     "..BB..", "..LL..", ".L..L.", "L....L", "L....L", "K....K",
 ]
 POLIZEI = [
-    ".CCCC.", "CCCCCC", ".HSSH.", "..SS..", ".PPPP.", "PPPPPP",
+    ".CCCC.", "CCCCCC", ".HSeH.", "..SS..", ".PPPP.", "PPPPPP",
     "S.PP.S", "..PP..", "..LL..", ".L..L.", ".L..L.", "KK..KK",
 ]
 
 
+_SPRITES = {}
+
+
+def _hd(img, augen, skala):
+    """HD-Pixel-Veredelung: Licht von links (Kante hell), Schatten rechts, 1-px-Kontur, Augen mit Glanzpunkt."""
+    w, h = img.size
+    src = img.load()
+    out = img.copy()
+    px = out.load()
+    for y in range(h):
+        for x in range(w):
+            c = src[x, y]
+            if c[3] == 0:
+                continue
+            rechts_frei = x + 1 >= w or src[x + 1, y][3] == 0
+            links_frei = x == 0 or src[x - 1, y][3] == 0
+            if rechts_frei and not links_frei:
+                px[x, y] = tuple(int(v * 0.72) for v in c[:3]) + (255,)
+            elif links_frei and not rechts_frei:
+                px[x, y] = tuple(min(255, int(v * 1.12 + 8)) for v in c[:3]) + (255,)
+    if skala != 1:
+        out = out.resize((w * skala, h * skala), Image.NEAREST)
+    a = out.getchannel("A")
+    rand = a.filter(ImageFilter.MaxFilter(3))
+    kontur = Image.new("RGBA", (out.width + 2, out.height + 2), (0, 0, 0, 0))
+    rand_gross = Image.new("L", kontur.size, 0)
+    rand_gross.paste(rand, (1, 1))
+    rand_gross = rand_gross.filter(ImageFilter.MaxFilter(3))
+    kontur.paste((22, 18, 30, 255), (0, 0), rand_gross)
+    kontur.alpha_composite(out, (1, 1))
+    d = ImageDraw.Draw(kontur)
+    for ex, ey in augen:                                   # Auge: 1x2 dunkel + Glanzpunkt
+        cx, cy = 1 + ex * skala + skala // 2, 1 + ey * skala + max(0, skala // 2 - 1)
+        d.rectangle((cx, cy, cx, cy + 1), fill=(25, 20, 30, 255))
+        if skala >= 3:
+            d.point((cx, cy), fill=(255, 255, 255, 255))
+    return kontur
+
+
 def sprite(muster, spiegeln=False, palette=None, skala=2):
+    key = (tuple(muster), spiegeln, tuple(sorted((palette or {}).items())), skala)
+    if key in _SPRITES:
+        return _SPRITES[key]
     pal = dict(PALETTE, **(palette or {}))
+    pal.setdefault("e", pal["S"])                          # "e" = Haut mit Auge
     h, w = len(muster), len(muster[0])
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    augen = []
     for y, zeile in enumerate(muster):
         for x, c in enumerate(zeile):
             if c != ".":
                 img.putpixel((x, y), pal[c] + (255,))
-    if skala != 1:
-        img = img.resize((w * skala, h * skala), Image.NEAREST)
-    return img.transpose(Image.FLIP_LEFT_RIGHT) if spiegeln else img
+                if c == "e":
+                    augen.append((x, y))
+    try:
+        img = _hd(img, augen, skala)
+    except Exception:
+        if skala != 1:
+            img = img.resize((w * skala, h * skala), Image.NEAREST)
+    img = img.transpose(Image.FLIP_LEFT_RIGHT) if spiegeln else img
+    _SPRITES[key] = img
+    return img
 
 
 def schrift(groesse=16):
@@ -189,10 +240,31 @@ def blase(s, x, y, text, fill=(20, 20, 20), versatz=0):
     wort(d, x0 + 5, y - 24, text, fill)
 
 
+_BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
+_HIMMEL = {}
+
+
 def himmel(d, oben, unten, bis=180):
-    for y in range(0, bis):
-        q = y / bis
-        d.line((0, y, SB, y), fill=tuple(int(a + (b - a) * q) for a, b in zip(oben, unten)))
+    """Himmel als Verlauf in 7 Farbstufen mit Bayer-Rasterung (HD-Pixel-Look)."""
+    ziel = getattr(d, "_image", None)
+    if ziel is None:
+        for y in range(0, bis):
+            q = y / bis
+            d.line((0, y, SB, y), fill=tuple(int(a + (b - a) * q) for a, b in zip(oben, unten)))
+        return
+    key = (tuple(oben), tuple(unten), bis)
+    if key not in _HIMMEL:
+        stufen = 6
+        pal = [tuple(int(a + (b - a) * i / stufen) for a, b in zip(oben, unten)) for i in range(stufen + 1)]
+        img = Image.new("RGB", (SB, bis))
+        px = img.load()
+        for y in range(bis):
+            t = y / bis * stufen
+            for x in range(SB):
+                i = int(t + _BAYER[y % 4][x % 4] / 16)
+                px[x, y] = pal[max(0, min(stufen, i))]
+        _HIMMEL[key] = img
+    ziel.paste(_HIMMEL[key], (0, 0))
 
 
 def haus(d, x0, y0, x1, y1, wand, dach=(120, 60, 50), licht=(250, 230, 150)):

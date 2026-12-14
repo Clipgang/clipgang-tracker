@@ -10,7 +10,7 @@ Alles deterministisch (seed + Zeit), damit Neu-Renders gleich aussehen.
 import math
 import random
 
-from PIL import Image, ImageChops, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 _BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
 _VIG = {}
@@ -24,8 +24,8 @@ def _vignette(w, h):
         for y in range(h):
             for x in range(w):
                 dx, dy = (x - w / 2) / (w / 2), (y - h * 0.45) / (h * 0.62)
-                r = max(0.0, math.hypot(dx, dy) - 0.55) / 0.6
-                px[x, y] = 70 if r + (_BAYER[y % 4][x % 4] / 16 - 0.5) * 0.35 > 0.5 else 0
+                r = max(0.0, math.hypot(dx, dy) - 0.68) / 0.5
+                px[x, y] = 48 if r + (_BAYER[y % 4][x % 4] / 16 - 0.5) * 0.35 > 0.5 else 0
         _VIG[(w, h)] = m
     return _VIG[(w, h)]
 
@@ -110,14 +110,38 @@ def effekt(szene, art, lt, seed=0, dauer=2.2):
             for yy in range(0, 7 * sk):
                 _punkt(px, w, h, cx, 30 + yy, (255, 210, 63), sk)
             _punkt(px, w, h, cx, 30 + 9 * sk, (255, 210, 63), sk)
+    elif art == "hammer":
+        _hammer(s, lt)
     return s
+
+
+def _hammer(s, lt):
+    """Pixel-Gerichtshammer rechts oben: holt aus, schlägt bei 0,12 s auf den Block, Schlaglinien, nach 1,4 s weg."""
+    if lt > 1.4:
+        return
+    d = ImageDraw.Draw(s)
+    bx, by = 150, 96                                     # Schlagblock
+    d.rectangle((bx - 12, by, bx + 12, by + 5), fill=(92, 56, 30))
+    d.rectangle((bx - 12, by, bx + 12, by + 1), fill=(140, 92, 52))
+    oben = lt < 0.12
+    if oben:                                             # ausgeholt: schräg nach oben
+        d.line((bx + 14, by - 6, bx + 2, by - 26), fill=(120, 74, 40), width=2)
+        d.rectangle((bx - 6, by - 34, bx + 8, by - 24), fill=(150, 95, 50))
+        d.rectangle((bx - 6, by - 34, bx + 8, by - 32), fill=(196, 140, 80))
+    else:                                                # aufgeschlagen: Kopf liegt auf dem Block
+        d.line((bx + 4, by - 6, bx + 24, by - 9), fill=(120, 74, 40), width=2)
+        d.rectangle((bx - 9, by - 11, bx + 5, by - 1), fill=(150, 95, 50))
+        d.rectangle((bx - 9, by - 11, bx + 5, by - 9), fill=(196, 140, 80))
+        if lt < 0.5:                                     # Schlaglinien
+            for dx, dy in ((-16, -14), (-18, -4), (12, -16)):
+                d.line((bx + dx, by + dy, bx + dx * 1.4, by + dy * 1.4), fill=(255, 240, 180))
 
 
 def art_fuer(urteil, texte=""):
     """Welcher Effekt passt zum Urteil? Bußgeld/Euro im Text = Münzen."""
     u = (urteil or "").strip().upper()
     if u.startswith("ILLEGAL"):
-        return ["funken", "muenzen"] if ("€" in texte or "euro" in texte.lower() or "bußgeld" in texte.lower()) else ["funken"]
+        return ["hammer", "funken", "muenzen"] if ("€" in texte or "euro" in texte.lower() or "bußgeld" in texte.lower()) else ["hammer", "funken"]
     if u.startswith("LEGAL") or u.startswith("WAHR"):
-        return ["konfetti"]
-    return ["blitz"]
+        return ["hammer", "konfetti"]
+    return ["hammer", "blitz"]

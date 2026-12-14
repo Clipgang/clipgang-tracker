@@ -1,4 +1,4 @@
-# Neu-Render 14.12.2026: HD-Pixel-Effekte (engine/pixelfx.py)
+# Neu-Render 14.12.2026: HD-Pixel Teil 2 (Figuren, Himmel, Hammer)
 auftraege/jura/2026-51_03_neu_ab_januar.json
 auftraege/jura/2026-51_04_schnee_sturz.json
 auftraege/jura/2026-51_05_essen_am_steuer.json

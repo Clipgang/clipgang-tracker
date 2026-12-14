@@ -15,12 +15,15 @@ Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shor
   gerasterte Vignette), Impact-Shake beim Urteil (7 Frames), Partikel je Urteil (Illegal: Funken, bei Bußgeld Münzregen mit
   Münz-Sound; Legal: Konfetti; sonst Blitz + Ausrufezeichen). In jura.py eingebaut, Fehler schalten nur die Effekte ab.
   Testrender 20 s für 24,6 s Video. KW-51-Videos 03–14 zum Neu-Render eingetragen.
+- 14.12.2026 Du hast RECHT Teil 2: HD-Figuren in `engine/pixel.py` (Licht links, Schattenseite rechts, 1-px-Kontur, Augen mit
+  Glanzpunkt über Musterzeichen "e"; Sprites gecacht), Himmel in 7 Stufen mit Bayer-Rasterung, Gerichtshammer beim Urteil
+  (pixelfx "hammer"), Vignette weicher. Testrender Böller, Essen am Steuer, Paket Nachbar ok. KW 51 erneut zum Neu-Render.
 - 14.12.2026 Wissen: `wissen/viralitaet_2026-12.md`, Regeln in 2_regie/3_bau/4_qualitaet, Hypothesen in allen Regelbüchern.
 
 ## Offen (Reihenfolge = Priorität)
-1. Du hast RECHT Teil 2 (Bre: zuerst RECHT): HD-Figuren mit Schattierung und Mimik, Dithering-Himmel, Parallax-Ebenen nach
-   branding/stiltest/pixel_hd.py; Gerichtshammer-Effekt beim Urteil; danach 3D-Spielzeug als A/B-Test. ← als Nächstes
-2. FITWISE: 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30".
+1. Du hast RECHT Teil 3: Mimik (Mund/Augenbrauen je Stimmung), Parallax-Ebenen (Hintergrund langsamer), Szenen mit eigenem
+   Himmel (strasse()) auf pixel.himmel umstellen; danach 3D-Spielzeug als A/B-Test.
+2. FITWISE: ← als Nächstes laut Bre-Reihenfolge offen lassen, bis sie es sagt; 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30".
 3. Professor Clever Teil 2: größerer Professor mit Schatten, Timer-Ring, "Frage x/5" in Kreide, Punkte-Kreise.
 4. Kamera-Hilfsfunktion `engine/kamera.py` mit den Werten aus 3_bau.md (Smootherstep-Fahrten, Punch-in auf Pointe-Wörter, Shake).
 5. Untertitel-Position nach Recherche testen (y ≈ 1150–1300 statt 1385), Loop-Schnitt ohne Musik-Fade-out.
