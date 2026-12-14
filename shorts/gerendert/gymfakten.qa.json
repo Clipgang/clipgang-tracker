@@ -15,28 +15,63 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_r02_ruecken_nach_sitzen.json": {
-  "dauer_s": 44.1,
-  "lufs": -14.0,
-  "probleme": []
- },
- "auftraege/gymfakten/2026-51_r03_einschlafen_todo_liste.json": {
-  "dauer_s": 30.4,
-  "lufs": -14.0,
-  "probleme": []
- },
- "auftraege/gymfakten/2026-51_r04_atemuebung_stress.json": {
-  "dauer_s": 35.3,
+  "dauer_s": 43.5,
   "lufs": -14.1,
   "probleme": []
  },
+ "auftraege/gymfakten/2026-51_r03_einschlafen_todo_liste.json": {
+  "dauer_s": 30.3,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r04_atemuebung_stress.json": {
+  "dauer_s": 35.4,
+  "lufs": -14.2,
+  "probleme": []
+ },
  "auftraege/gymfakten/2026-51_r05_eltern_bewegungsminuten.json": {
-  "dauer_s": 35.3,
+  "dauer_s": 37.1,
   "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_r06_zuegig_gehen_herz.json": {
-  "dauer_s": 35.8,
+  "dauer_s": 34.8,
   "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_05_bauchfett_crunches.json": {
+  "dauer_s": 34.1,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_08_leichte_gewichte.json": {
+  "dauer_s": 33.3,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_09_schritte_7000.json": {
+  "dauer_s": 34.7,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_10_kreatin_erklaert.json": {
+  "dauer_s": 34.3,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_11_protein_30g.json": {
+  "dauer_s": 33.2,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_13_verletzungen_vorbeugen.json": {
+  "dauer_s": 29.0,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_14_neujahrsvorsatz_55.json": {
+  "dauer_s": 35.0,
+  "lufs": -14.2,
   "probleme": []
  }
 }
