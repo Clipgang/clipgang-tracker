@@ -64,7 +64,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 2.4,
+    "alter_h": 7.8,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -84,7 +84,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "private",
-    "alter_h": -9.6,
+    "alter_h": -4.2,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -104,9 +104,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 2.4,
-    "aufrufe": 92,
-    "likes": 2,
+    "alter_h": 7.8,
+    "aufrufe": 210,
+    "likes": 3,
     "kommentare": 0
    },
    {
@@ -124,7 +124,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "private",
-    "alter_h": -21.6,
+    "alter_h": -16.2,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
