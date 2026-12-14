@@ -1,6 +1,7 @@
 # Stand Werkzeuge & Optik (Merkliste)
 
 Bres Wunsch (14.12.2026): **Stück für Stück**, pro Lauf nur einen offenen Punkt angehen, um das Limit zu schonen.
+**Bre, 14.12.2026: erst ein Projekt komplett fertig machen, dann das nächste anfangen** (Du hast RECHT zuerst, FITWISE erst danach).
 Wer einen Punkt erledigt, verschiebt ihn nach "Fertig" (mit Datum und Commit) und nimmt den nächsten erst im nächsten Lauf.
 Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shorts/woche/2026-51/bau_werkzeuge.md`.
 
