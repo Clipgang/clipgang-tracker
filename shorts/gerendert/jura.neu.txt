@@ -1,0 +1,12 @@
+auftraege/jura/2026-51_03_neu_ab_januar.json
+auftraege/jura/2026-51_04_schnee_sturz.json
+auftraege/jura/2026-51_05_essen_am_steuer.json
+auftraege/jura/2026-51_06_gutschein_verfall.json
+auftraege/jura/2026-51_07_paket_nachbar.json
+auftraege/jura/2026-51_08_eu_regeln_2027.json
+auftraege/jura/2026-51_09_boeller_vorher.json
+auftraege/jura/2026-51_10_krank_im_urlaub.json
+auftraege/jura/2026-51_11_lichterkette_balkon.json
+auftraege/jura/2026-51_12_ausbildung_pflege_2027.json
+auftraege/jura/2026-51_13_weihnachtsbaum_wald.json
+auftraege/jura/2026-51_14_weihnachtsgeld_anspruch.json

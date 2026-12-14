@@ -17,9 +17,9 @@ B, H, FPS = 1080, 1920, 30
 # Kanal -> Stil der Fortschrittsanzeige
 STIL = {
     "quizgang": {"bahn": (255, 255, 255, 70), "fuell": (255, 236, 150, 235), "punkt": (255, 255, 255), "form": "kreide"},
-    "jura": {"bahn": (20, 16, 40, 170), "fuell": (255, 205, 60, 255), "punkt": (255, 240, 180), "form": "pixel"},
+    "jura": {"bahn": (20, 16, 40, 170), "fuell": (255, 205, 60, 255), "punkt": (255, 240, 180), "form": "pixel", "ut_y": 1040},   # Untertitel an der freien Wand zwischen Textbox und Figuren
     "gymfakten": {"bahn": (10, 30, 50, 150), "fuell": (40, 230, 255, 240), "punkt": (200, 250, 255), "form": "glow"},
-    "gehaltscheck": {"bahn": (70, 55, 40, 120), "fuell": (60, 190, 110, 245), "punkt": (255, 246, 225), "form": "rund"},
+    "gehaltscheck": {"bahn": (70, 55, 40, 120), "fuell": (60, 190, 110, 245), "punkt": (255, 246, 225), "form": "rund", "ut_y": 1395},
     "kochen": {"bahn": (0, 0, 0, 110), "fuell": (255, 140, 60, 245), "punkt": (255, 230, 200), "form": "rund"},
 }
 STANDARD = {"bahn": (0, 0, 0, 110), "fuell": (255, 255, 255, 230), "punkt": (255, 255, 255), "form": "rund"}
@@ -185,7 +185,7 @@ class Dopamin:
             f = f_(groesse)
             breiten = [d0.textlength(worte[k] + " ", font=f) for k in gruppe]
         gesamt = sum(breiten) - d0.textlength(" ", font=f)
-        x, y = B / 2 - gesamt / 2, 1385
+        x, y = B / 2 - gesamt / 2, self.stil.get("ut_y", 1385)
         img = img.convert("RGBA")
         ebene = Image.new("RGBA", img.size, (0, 0, 0, 0))
         d = ImageDraw.Draw(ebene)
