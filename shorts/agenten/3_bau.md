@@ -61,8 +61,9 @@ einer Stufe darf die anderen Kanäle nie blockieren (Fallback auf den bisherigen
    beim Einbau prüfen und in LIZENZEN.md festhalten) mit @remotion/three, React Three Fiber und @react-three/rapier (Apache)
    für Physik. Physik pro Frame deterministisch schrittweise rechnen (kein Echtzeit-Takt), Render headless mit
    Chrome/SwiftShader. Den low-poly FITWISE-Coach als Figur bauen (Kniebeuge, Liegestütz, Dehnen als Bewegungs-Presets).
-   Stilvorlagen und Regie-Leitfäden aus lemo-opuscar (https://github.com/lemomo-ai/lemo-opuscar, MIT) als Referenz lesen
-   und passende Stile als Regie-Option in 2_regie.md eintragen ("stil": "<name>"); Code nur mit Lizenzhinweis übernehmen.
+   lemo-opuscar (https://github.com/lemomo-ai/lemo-opuscar): ACHTUNG Lizenz – nur der Code ist MIT; Doku und Stil-Prompts
+   sind CC BY-NC 4.0 (nicht kommerziell) und dürfen für unsere monetarisierten Kanäle NICHT übernommen oder umformuliert
+   eingebaut werden. Nur MIT-Code (mit Lizenzhinweis) verwenden; eigene Stile selbst entwickeln.
 **Blender (GPL, kostenlos) ist Teil der Pipeline:** Figuren, Requisiten und Kulissen (FITWISE-Coach, Story-Figuren) per
 `blender -b --python` aus Code modellieren, riggen und Animationen (Kniebeuge, Liegestütz …) als glTF/GLB exportieren
 (shorts/assets/3d/), die three.js/Remotion dann pro Video lädt und filmt. Grund: Blender-Rendering (Cycles) ist auf
