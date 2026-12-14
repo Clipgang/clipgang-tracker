@@ -43,6 +43,11 @@ Hook-Muster, Slots, Hashtags). Umgekehrt liest der Clipgang-Check eure `shorts/s
 - Zugang: `mcp__claude-code-remote__add_repo` mit owner `Clipgang`, repo `clipgang-tracker`, access `push`,
   dann klonen. Commits mit klarer Nachricht, vor dem Push `git pull --rebase`.
 
+## Kontingent sparen (Bre, 14.12.2026)
+- Logs und Workflow-Ausgaben nie komplett lesen: nur `tail -n 60` oder `grep -iE "error|fehler|warn"`; große JSON-Dateien mit `jq`/Python filtern statt ganz einlesen.
+- Dateien gezielt lesen (nur die Abschnitte, die die Aufgabe braucht), nichts doppelt lesen, keine Wiederholungs-Zusammenfassungen schreiben.
+- Code knapp halten: kleinste Änderung, die das Ziel erreicht; keine Umbauten ohne Nutzen. Qualität der Videos geht aber immer vor Sparen.
+
 ## Notfallplan (Verwarnung, Sperre, abgelehntes Video, kaputter Zugang)
 Der Workflow "Shorts Statistik" prüft alle 6 Stunden jeden Kanal und schreibt Probleme nach
 `shorts/statistik/warnungen.md`. Bei abgelehnten oder entfernten Videos legt er `shorts/pause/<kanal>.txt` an:
