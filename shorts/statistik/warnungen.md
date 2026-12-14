@@ -1,7 +1,8 @@
-# Warnungen (Stand 14.12.2026 02:05 UTC)
+# Warnungen (Stand 14.12.2026 08:52 UTC)
 
 Keine.
 
 ## Hinweise (kein Notfall)
 - quizgang: erster Kommentar noch nicht möglich (Berechtigung fehlt). Wird automatisch nachgeholt, sobald der Kanal neu verbunden ist.
 - jura: erster Kommentar noch nicht möglich (Berechtigung fehlt). Wird automatisch nachgeholt, sobald der Kanal neu verbunden ist.
+- gymfakten: erster Kommentar noch nicht möglich (Berechtigung fehlt). Wird automatisch nachgeholt, sobald der Kanal neu verbunden ist.
