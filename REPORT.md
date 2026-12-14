@@ -1,63 +1,63 @@
-# Clipgang Report – 14.12.2026 20:33 Uhr
+# Clipgang Report – 14.12.2026 23:15 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Militärbasis ich komme 🤣🤣🤣🤣](https://www.twitch.tv/baupenner/clip/ScrumptiousSpookyShieldLitFam-gt-ZyrlhoBmi0X8_) | 475 | 30s |
-| 2 | BauPenner | [BMX in Militärbasis die 2te 🤣🤣](https://www.twitch.tv/baupenner/clip/VibrantZealousRavenPanicBasket-hrJPTTDG39gO_qE-) | 468 | 30s |
-| 3 | BauPenner | [Lange drauf gewartet 🤣](https://www.twitch.tv/baupenner/clip/PleasantPlayfulMinkFrankerZ-PNAKYs4CYlvBi7Eq) | 152 | 12s |
-| 4 | kingmorteezy | [Sturz](https://www.twitch.tv/kingmorteezy/clip/ExcitedInexpensivePangolinChocolateRain--ZkX2R02p9WLFTqQ) | 111 | 21s |
-| 5 | Sebo | [haufen scheiße :D](https://www.twitch.tv/sebo/clip/AnnoyingCrispyPieRedCoat-gqgvJBWI2XtRbFZr) | 96 | 30s |
-| 6 | Meloudya | [unter den Wolken oder so..](https://www.twitch.tv/meloudya/clip/HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo) | 92 | 31s |
-| 7 | lenimaria | [CTA Eneba](https://www.twitch.tv/lenimaria/clip/ManlyHonorableBeanTheRinger-HFhcHax3gxK7JXvy) | 88 | 30s |
-| 8 | Sebo | [Gta6 Stunt Sprünge sinds nicht..](https://www.twitch.tv/sebo/clip/DeliciousBlightedMangetoutOMGScoots-6vixUmygA6KLNZ5X) | 82 | 31s |
-| 9 | Meloudya | [Ufo](https://www.twitch.tv/meloudya/clip/TenuousFilthySmoothieFrankerZ-s9zFGDx7pAo2VMfa) | 77 | 29s |
-| 10 | kingmorteezy | [auaaaaa](https://www.twitch.tv/kingmorteezy/clip/PolishedHelplessPuppyPermaSmug-Hp6nWFzCwi8gNrZ9) | 71 | 30s |
-| 11 | maxiliecuy | [Einmal fährt Reilly - Inferno](https://www.twitch.tv/maxiliecuy/clip/MoralAntediluvianSeahorseKreygasm-4jkzCX-Y7o3fMxB_) | 66 | 60s |
-| 12 | alea_saltatio | [Die Schildkrötte](https://www.twitch.tv/alea_saltatio/clip/SourProductiveStinkbugWTRuck-wHeR1En4mnc0JIRQ) | 61 | 30s |
-| 13 | Sebo | [Zu einfach oder?!!](https://www.twitch.tv/sebo/clip/TrappedSpinelessDolphinBleedPurple-Vkw95C5X3x7xtbff) | 52 | 31s |
-| 14 | kingmorteezy | [Ruhe](https://www.twitch.tv/kingmorteezy/clip/BlushingTangentialWeaselSSSsss-1qCodJimLfQ7Y8l8) | 51 | 60s |
-| 15 | Meloudya | [Mülltrennung](https://www.twitch.tv/meloudya/clip/HeartlessSpeedyPassionfruitGOWSkull-JJ4PHSX0MoXDHITr) | 46 | 15s |
+| 1 | BauPenner | [Militärbasis ich komme 🤣🤣🤣🤣](https://www.twitch.tv/baupenner/clip/ScrumptiousSpookyShieldLitFam-gt-ZyrlhoBmi0X8_) | 719 | 30s |
+| 2 | BauPenner | [BMX in Militärbasis die 2te 🤣🤣](https://www.twitch.tv/baupenner/clip/VibrantZealousRavenPanicBasket-hrJPTTDG39gO_qE-) | 621 | 30s |
+| 3 | BauPenner | [Lange drauf gewartet 🤣](https://www.twitch.tv/baupenner/clip/PleasantPlayfulMinkFrankerZ-PNAKYs4CYlvBi7Eq) | 394 | 12s |
+| 4 | Sebo | [Gta6 Stunt Sprünge sinds nicht..](https://www.twitch.tv/sebo/clip/DeliciousBlightedMangetoutOMGScoots-6vixUmygA6KLNZ5X) | 112 | 31s |
+| 5 | Meloudya | [unter den Wolken oder so..](https://www.twitch.tv/meloudya/clip/HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo) | 106 | 31s |
+| 6 | lenimaria | [CTA Eneba](https://www.twitch.tv/lenimaria/clip/ManlyHonorableBeanTheRinger-HFhcHax3gxK7JXvy) | 106 | 30s |
+| 7 | Meloudya | [Ufo](https://www.twitch.tv/meloudya/clip/TenuousFilthySmoothieFrankerZ-s9zFGDx7pAo2VMfa) | 83 | 29s |
+| 8 | maxiliecuy | [Einmal fährt Reilly - Inferno](https://www.twitch.tv/maxiliecuy/clip/MoralAntediluvianSeahorseKreygasm-4jkzCX-Y7o3fMxB_) | 83 | 60s |
+| 9 | Sebo | [Zu einfach oder?!!](https://www.twitch.tv/sebo/clip/TrappedSpinelessDolphinBleedPurple-Vkw95C5X3x7xtbff) | 67 | 31s |
+| 10 | kingmorteezy | [Ruhe](https://www.twitch.tv/kingmorteezy/clip/BlushingTangentialWeaselSSSsss-1qCodJimLfQ7Y8l8) | 59 | 60s |
+| 11 | DerKC | [määääään](https://www.twitch.tv/derkc/clip/EvilDependableMangetoutGivePLZ-nZoxIvMQeg_WddzK) | 53 | 30s |
+| 12 | kingmorteezy | [Schaffen wir](https://www.twitch.tv/kingmorteezy/clip/BumblingDarkDiscFrankerZ-Teim2SEU1Oh16I0Y) | 47 | 25s |
+| 13 | Visky | [Ansage an Gilde](https://www.twitch.tv/visky/clip/DeliciousGlutenFreeCormorantCopyThis-MZh1fkwsUsXXcVjK) | 43 | 55s |
+| 14 | Meloudya | [Das wars schon?](https://www.twitch.tv/meloudya/clip/SarcasticAmazingGnatChefFrank-nq1u90VMkeVUw0XN) | 39 | 30s |
+| 15 | FloydSchov | [hab ich mich verjagt](https://www.twitch.tv/floydschov/clip/ScaryPiliableParrotVoteNay-u1R8r_olfWXlsCZd) | 37 | 7s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| RuethTV | 501 | 🔴LIVE - GTA VI // !socials // !247 // !vod // !insta // !tiktok // !dc |
-| Dekii | 393 | Euer Mechaniker des Vertrauens - Schrottautos in GTA 6 Restaurieren /  |
-| Myko | 386 | DER FRAUENHELD IST BACK IN GTA |
-| Axxin_live | 357 | 🔴LIVE:🍿GTA 6 MIT 120 FPS🍿FULLY LOADED 🍿JEDEN TAG 2 YOUTUBE VIDEOS🍿!ins |
-| RealMrMovement | 353 | 🎄 TÜRCHEN NR. 14🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
-| WhiteyDude | 308 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
-| TORRO | 301 | 🏝️🦩🏝️ DLSS5 - FETTE OPTIK - TEST NEUES SETTING 🏝️🦩🏝️ |
-| CSYON | 274 | GTA 6 AUF 100% / Nebenmissionen & Map erkunden |
-| Sebo | 266 | ✅ PLATIN RUN GTA6 - 94%! RACING!  #28 ✅   /  !GPORTAL / !holy / #Werbu |
-| ginaumbelina | 191 | (72%) 12h GTA 6 Stream🌴⭐️5 subs = glücksrad / !discord !pokeblindbox |
-| ipanema__ | 158 | Helloooo / GTA VI Kapitel 3 50% [Tag 18/ PS5Pro] |
-| Wandella | 134 | Endlich wieder Songbattle ❤️ GTA6 Story 73% / 100% 🥵 / female❗kissme ❗ |
-| guirlyyy | 129 | 🌴+ 360 Spielstunden / NO TWITCHWERBUNG / ROAD TO PLATIN / 42/55 Trophy |
-| Okisebi | 123 | 🔴 INS STAATS GEFÄNGNIS OHNE ERWISCHT ZU WERDEN?! |
-| die_prototypen | 119 | (DROPS)22.12. Weihnachtsstream!) Action und der Weg zum Finale ★ Grand |
+| Ernesto | 585 | GTA 6 mit COPYRIGHT MUSIK und OHNE FILTER !! 🔥🔥🔥 |
+| Dekii | 493 | Euer Mechaniker des Vertrauens - Schrottautos in GTA 6 Restaurieren /  |
+| Visky | 426 | / ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 10 / Raid Ready werden!!! !c |
+| gerBrowny | 364 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 25. Tag / 2807/9000 / !gro |
+| RealMrMovement | 344 | 🎄 TÜRCHEN NR. 14🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
+| Sebo | 277 | ✅ PLATIN RUN GTA6 - 94%! RACING!  #28 ✅   /  !GPORTAL / !holy / #Werbu |
+| WhiteyDude | 256 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
+| der_cyberpunk | 221 | ツ [Submarathon Vol.2 Tag 105] Hey Papi, wanna hang? !Goals / #ads !Pro |
+| CSYON | 205 | GTA 6 AUF 100% / Nebenmissionen & Map erkunden |
+| ErkanUndStefan | 202 | STEFAN cozy am GTA am Zocken !alarm !gamersupps |
+| ginaumbelina | 160 | (74%) 12h GTA 6 Stream🌴⭐️5 subs = glücksrad / !discord !pokeblindbox |
+| ipanema__ | 147 | Helloooo / GTA VI Kapitel 3 50% [Tag 18/ PS5Pro] |
+| Juliaaab | 131 | [Kapitel 2 - 30%] Schaun wir mal was wird...  / !kofi !dc !insta |
+| guirlyyy | 126 | 🌴+ 360 Spielstunden / NO TWITCHWERBUNG / ROAD TO PLATIN / 42/55 Trophy |
+| BadTeddyTV | 124 | FC 27 Rivals zocken auf dem Weg Elite DIV🥵 😎danach GTA 6🤩   Stream on  |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 1.095 | 3 | – | – |
-| kingmorteezy | 307 | 5 | – | – |
-| Meloudya | 248 | 4 | – | – |
-| Sebo | 231 | 4 | 266 | 0,87 |
-| lenimaria | 88 | 1 | – | – |
-| AladdinTV | 71 | 7 | – | – |
-| Visky | 67 | 3 | – | – |
-| maxiliecuy | 66 | 1 | – | – |
-| alea_saltatio | 61 | 1 | – | – |
-| DerKC | 44 | 4 | – | – |
-| guirlyyy | 38 | 8 | 129 | 0,29 |
-| FloydSchov | 34 | 2 | – | – |
-| Aimbrot | 33 | 3 | – | – |
-| Karagorni | 33 | 5 | – | – |
-| yxxmina | 32 | 1 | – | – |
+| BauPenner | 1.734 | 3 | – | – |
+| Meloudya | 228 | 3 | – | – |
+| Sebo | 181 | 3 | 277 | 0,65 |
+| kingmorteezy | 141 | 3 | – | – |
+| lenimaria | 106 | 1 | – | – |
+| maxiliecuy | 83 | 1 | – | – |
+| der_cyberpunk | 82 | 9 | 221 | 0,37 |
+| DerKC | 80 | 4 | – | – |
+| Visky | 44 | 2 | 426 | 0,1 |
+| taylor_tdf | 44 | 38 | 15 | 2,93 |
+| Aimbrot | 41 | 3 | – | – |
+| MIKUER | 41 | 4 | 11 | 3,73 |
+| Meloonie | 39 | 3 | – | – |
+| FloydSchov | 38 | 2 | – | – |
+| yxxmina | 33 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
