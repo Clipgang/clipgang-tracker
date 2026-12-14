@@ -1,61 +1,61 @@
 {
  "auftraege/gehaltscheck/2026-51_03_minijob_stunden.json": {
-  "dauer_s": 38.8,
-  "lufs": -14.3,
+  "dauer_s": 37.6,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_04_azubi_mindestlohn.json": {
-  "dauer_s": 43.5,
-  "lufs": -14.5,
+  "dauer_s": 43.0,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_05_tarifrunde_ranking.json": {
-  "dauer_s": 40.0,
+  "dauer_s": 39.6,
   "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_06_weihnachten_zuschlag.json": {
-  "dauer_s": 38.7,
-  "lufs": -14.6,
+  "dauer_s": 39.8,
+  "lufs": -14.5,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_07_pflege_vs_dachdecker.json": {
-  "dauer_s": 43.7,
-  "lufs": -14.2,
+  "dauer_s": 44.6,
+  "lufs": -14.4,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_08_grundfreibetrag.json": {
-  "dauer_s": 39.2,
+  "dauer_s": 39.5,
   "lufs": -14.4,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_09_spitzensteuersatz.json": {
-  "dauer_s": 39.1,
-  "lufs": -14.2,
-  "probleme": []
- },
- "auftraege/gehaltscheck/2026-51_10_pendlerpauschale.json": {
-  "dauer_s": 37.1,
+  "dauer_s": 38.7,
   "lufs": -14.4,
   "probleme": []
  },
+ "auftraege/gehaltscheck/2026-51_10_pendlerpauschale.json": {
+  "dauer_s": 37.0,
+  "lufs": -14.3,
+  "probleme": []
+ },
  "auftraege/gehaltscheck/2026-51_11_arbeitgeberkosten.json": {
-  "dauer_s": 36.7,
+  "dauer_s": 36.6,
   "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_12_rente_bbg.json": {
-  "dauer_s": 41.2,
+  "dauer_s": 42.1,
   "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_13_stundenlohn_rechnen.json": {
-  "dauer_s": 38.7,
-  "lufs": -14.3,
+  "dauer_s": 38.5,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-51_14_zwei_prozent_euro.json": {
-  "dauer_s": 37.9,
+  "dauer_s": 37.6,
   "lufs": -14.4,
   "probleme": []
  }
