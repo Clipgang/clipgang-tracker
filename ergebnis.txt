@@ -1,0 +1,12 @@
+== quizgang
+quizgang: verbunden mit YouTube-Kanal 'Prof. Clever'
+== gehaltscheck
+gehaltscheck: verbunden mit YouTube-Kanal 'Lohn LOGIK'
+== gymfakten
+gymfakten: verbunden mit YouTube-Kanal 'FITWISE'
+== jura
+jura: verbunden mit YouTube-Kanal 'DuhastRECHT'
+== kochen
+kochen: noch nicht verbunden (Secrets fehlen), nichts hochgeladen.
+== pexels
+kein PEXELS_KEY
