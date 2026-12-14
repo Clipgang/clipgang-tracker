@@ -137,7 +137,7 @@ def kennzeichen(text):
 class Render:
     """Frames werden direkt in ffmpeg gepiped, danach Audio dazu und Lautheit normalisiert."""
 
-    def __init__(self, pfad, dauer):
+    def __init__(self, pfad, dauer, dopamin=True):
         self.pfad, self.dauer = pfad, dauer
         self.roh = pfad + ".roh.mp4"
         self.p = subprocess.Popen(
@@ -145,13 +145,33 @@ class Render:
              "-s", f"{B}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264",
              "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", self.roh],
             stdin=subprocess.PIPE)
+        self.dopamin = None
+        if dopamin and os.environ.get("SHORTS_DOPAMIN", "1") != "0":
+            try:
+                from shorts.engine.dopamin import Dopamin
+                self.dopamin = Dopamin(pfad, dauer)
+            except Exception as e:      # Fallback: Frames unverändert
+                print("Dopamin-Ebene aus (Fehler):", e)
+
+    def untertitel(self, an=True):
+        """Wort-für-Wort-Untertitel (Texte aus spur.stimme(..., text=...)) einschalten."""
+        if self.dopamin is not None:
+            self.dopamin.untertitel_an = an
 
     def frame(self, img):
+        if self.dopamin is not None:
+            try:
+                img = self.dopamin.anwenden(img)
+            except Exception as e:
+                print("Dopamin-Ebene aus (Fehler):", e)
+                self.dopamin = None
         self.p.stdin.write(img.convert("RGB").tobytes())
 
     def fertig(self, wav):
         self.p.stdin.close()
         self.p.wait()
+        if self.dopamin is not None:
+            print("Dopamin:", self.dopamin.statistik, flush=True)
         # Zwei Durchgänge: erst messen, dann exakt auf -14 LUFS bringen
         mess = subprocess.run(
             ["ffmpeg", "-hide_banner", "-i", wav, "-af",

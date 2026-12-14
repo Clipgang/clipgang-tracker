@@ -1,0 +1,12 @@
+auftraege/gymfakten/2026-51_r02_ruecken_nach_sitzen.json
+auftraege/gymfakten/2026-51_r03_einschlafen_todo_liste.json
+auftraege/gymfakten/2026-51_05_bauchfett_crunches.json
+auftraege/gymfakten/2026-51_r04_atemuebung_stress.json
+auftraege/gymfakten/2026-51_r05_eltern_bewegungsminuten.json
+auftraege/gymfakten/2026-51_08_leichte_gewichte.json
+auftraege/gymfakten/2026-51_09_schritte_7000.json
+auftraege/gymfakten/2026-51_10_kreatin_erklaert.json
+auftraege/gymfakten/2026-51_11_protein_30g.json
+auftraege/gymfakten/2026-51_r06_zuegig_gehen_herz.json
+auftraege/gymfakten/2026-51_13_verletzungen_vorbeugen.json
+auftraege/gymfakten/2026-51_14_neujahrsvorsatz_55.json

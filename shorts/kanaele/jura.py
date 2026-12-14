@@ -1079,10 +1079,10 @@ def render(a, ausgabe, variante=None):
 
     spur = audio.Spur(dauer)
     starts, t0 = [], 0.0
-    for (typ, dd, _), st in zip(plan, stimmen):
+    for (typ, dd, _), st, txt in zip(plan, stimmen, texte):
         starts.append(t0)
         if st is not None:
-            spur.stimme(t0 + (0.3 if typ == "urteil" else 0.15), st)
+            spur.stimme(t0 + (0.3 if typ == "urteil" else 0.15), st, txt)
         if typ in ("hook", "punkt", "ende"):
             spur.setze(t0 + 0.03, audio.pop(), 0.8)
         if typ == "karte":
@@ -1098,6 +1098,7 @@ def render(a, ausgabe, variante=None):
     t_urteil = next((st for st, p in zip(starts, plan) if p[0] == "urteil"), None)
 
     r = Render(ausgabe, dauer)
+    r.untertitel(True)
     for fi in range(int(dauer * FPS)):
         t = fi / FPS
         k = max(j for j, st in enumerate(starts) if st <= t)

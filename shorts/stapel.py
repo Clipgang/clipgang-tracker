@@ -53,8 +53,10 @@ def main():
         neu_datei = os.path.join(HIER, "gerendert", f"{kanal}.neu.txt")
         neu = [z.strip() for z in open(neu_datei, encoding="utf-8")] if os.path.exists(neu_datei) else []
         neu = [z for z in neu if z and not z.startswith("#")]
+        alt = {}                          # Neu-Render: altes Video bleibt im Lager, bis das neue die QA besteht
         for key in neu:
-            erledigt.pop(key, None)
+            if key in erledigt:
+                alt[key] = erledigt.pop(key)
         if neu:
             print(f"{kanal}: {len(neu)} Aufträge werden neu gerendert")
             open(neu_datei, "w", encoding="utf-8").write("")
@@ -73,17 +75,26 @@ def main():
                     fehler += 1
                     print(f"NICHT GERENDERT {key}: Sprechtext unsauber -> {probleme}")
                     continue
+            import time
+            t_start = time.time()
             try:
                 modul = importlib.import_module(f"shorts.kanaele.{auftrag['kanal']}")
                 modul.render(auftrag, os.path.join(ZIEL, name), variante)
                 vorschaubild(os.path.join(ZIEL, name), auftrag)
-                qa_pruefen(os.path.join(ZIEL, name), auftrag, key)
+                probleme = qa_pruefen(os.path.join(ZIEL, name), auftrag, key)
+                if key in alt and probleme:
+                    raise RuntimeError(f"Neu-Render besteht QA nicht ({probleme}), altes Video bleibt")
                 erledigt[key] = name
-                print("fertig:", name, "| Stimme:", variante, flush=True)
+                print(f"fertig: {name} | Stimme: {variante} | Renderzeit {time.time() - t_start:.0f} s", flush=True)
             except Exception:
                 fehler += 1
                 print("FEHLER bei", key)
                 traceback.print_exc()
+                if key in alt:                # Sicherheitsregel: halbfertiges/fehlerhaftes neues Video verwerfen
+                    for f in glob.glob(os.path.join(ZIEL, os.path.splitext(name)[0] + ".mp4*")):
+                        os.remove(f)
+                    erledigt[key] = alt[key]
+                    print(f"{key}: altes Video bleibt im Lager")
             json.dump(erledigt, open(liste, "w"), indent=1, ensure_ascii=False)
         print(f"{kanal}: {len(erledigt)} gerendert insgesamt, {fehler} Fehler in diesem Lauf")
 
@@ -112,6 +123,7 @@ def qa_pruefen(video, auftrag, key):
     json.dump(qa, open(pfad, "w"), indent=1, ensure_ascii=False)
     for p in probleme:
         print(f"QA-WARNUNG {key}: {p}")
+    return probleme
 
 
 def vorschaubild(video, auftrag):

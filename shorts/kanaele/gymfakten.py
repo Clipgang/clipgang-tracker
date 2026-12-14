@@ -190,10 +190,10 @@ def render(a, ausgabe, variante=None):
     spur = audio.Spur(dauer)
     t0 = 0.0
     starts = []
-    for (typ, dd, i), st in zip(plan, stimmen):
+    for (typ, dd, i), st, txt in zip(plan, stimmen, texte):
         starts.append(t0)
         if st is not None:
-            spur.stimme(t0 + (0.3 if typ == "stempel" else 0.15), st)
+            spur.stimme(t0 + (0.3 if typ == "stempel" else 0.15), st, txt)
         if typ in ("hook", "punkt", "studie", "ende"):
             spur.setze(t0 + 0.03, audio.pop(), 0.9)
         if typ == "abstimmung":
@@ -212,6 +212,7 @@ def render(a, ausgabe, variante=None):
         t0 += dd
 
     r = Render(ausgabe, dauer)
+    r.untertitel(True)
     for fi in range(int(dauer * FPS)):
         t = fi / FPS
         k = max(j for j, st in enumerate(starts) if st <= t)

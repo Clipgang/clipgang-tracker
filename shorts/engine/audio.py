@@ -303,29 +303,237 @@ def musik(dauer, bpm=None, seed=0, stil=None):
     return out * 0.6
 
 
+# ---------------------------------------------------------------------------
+# Sound-Ausbau 14.12.2026: Effekte markieren, Sound-Bibliothek, Beat-Sync, Reveal-Dramaturgie
+# ---------------------------------------------------------------------------
+import json as _json
+import os as _os
+
+SFX_ORDNER = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "assets", "sfx")
+
+
+class Klang(np.ndarray):
+    """numpy-Array mit Art des Effekts (reveal, swoosh, …), damit Spur und Render wissen, was passiert."""
+    def __array_finalize__(self, obj):
+        self.art = getattr(obj, "art", None)
+
+
+def _markiere(fn, art):
+    def f(*a, **k):
+        v = np.asarray(fn(*a, **k)).view(Klang)
+        v.art = art
+        return v
+    f.__name__, f.__doc__ = fn.__name__, fn.__doc__
+    return f
+
+
+tick, ding, kaching, zaehlen = (_markiere(tick, "tick"), _markiere(ding, "reveal"),
+                                _markiere(kaching, "geld"), _markiere(zaehlen, "zaehlen"))
+whoosh, wumms, pop, kreide = (_markiere(whoosh, "swoosh"), _markiere(wumms, "impact"),
+                              _markiere(pop, "pop"), _markiere(kreide, "kreide"))
+klopf, richtig, glocke = _markiere(klopf, "tick"), _markiere(richtig, "richtig"), _markiere(glocke, "reveal")
+
+REVEAL_ARTEN = ("reveal", "geld", "impact", "richtig")
+# Art -> (Kategorie der Bibliothek, Modus, Lautstärke). "ersetzen": echter Sound statt Synth,
+# "schichten": echter Sound zusätzlich unter dem Synth-Klang (Charakter bleibt, klingt voller).
+_BIBLIOTHEK_REGELN = {
+    "tick": ("tick", "ersetzen", 0.9), "swoosh": ("swoosh", "ersetzen", 0.9), "pop": ("pop", "ersetzen", 0.9),
+    "kreide": ("kreide", "ersetzen", 0.8), "reveal": ("reveal", "schichten", 0.7),
+    "geld": ("muenzen", "schichten", 0.55), "impact": ("impact", "schichten", 0.7),
+    "richtig": ("richtig", "schichten", 0.6),
+}
+_CACHE = {}
+
+
+def _bibliothek():
+    if "meta" not in _CACHE:
+        try:
+            _CACHE["meta"] = _json.load(open(_os.path.join(SFX_ORDNER, "LIZENZEN.json"), encoding="utf-8"))["sounds"]
+        except Exception:
+            _CACHE["meta"] = {}
+    return _CACHE["meta"]
+
+
+def _lade(datei):
+    if datei not in _CACHE:
+        with wave.open(_os.path.join(SFX_ORDNER, datei)) as w:
+            a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float) / 32768
+        _CACHE[datei] = a / max(1e-6, np.max(np.abs(a))) * 0.5     # Spitze -6 dBFS wie die Synth-Klänge
+    return _CACHE[datei]
+
+
+def sfx_liste(kategorie):
+    return sorted(k for k in _bibliothek() if k.startswith(kategorie + "/"))
+
+
+def sfx(name, rng=None, variante=None):
+    """Sound aus der Bibliothek (shorts/assets/sfx/<kategorie>/). name = Kategorie (zufällige Variante) oder
+    'kategorie/datei.wav'. Gibt (samples, sync_s) zurück; sync_s = Zeitpunkt des Treffers im Sound.
+    Fehlt die Bibliothek, None (Aufrufer nutzt dann den Synth-Klang)."""
+    meta = _bibliothek()
+    if name in meta:
+        datei = name
+    else:
+        liste = sfx_liste(name)
+        if not liste:
+            return None
+        if variante is None:
+            variante = int((rng or np.random.default_rng()).integers(len(liste)))
+        datei = liste[variante % len(liste)]
+    try:
+        return _lade(datei), float(meta[datei].get("sync_s", 0))
+    except Exception:
+        return None
+
+
+def riser(dauer=0.8):
+    """Kurzer aufsteigender Rausch-Riser (Synth-Ersatz, falls die Bibliothek fehlt)."""
+    n = int(dauer * SR)
+    rng = np.random.default_rng(5)
+    noise = rng.standard_normal(n)
+    hell = noise - np.convolve(noise, np.ones(4) / 4, mode="same")
+    return 0.18 * hell * np.linspace(0, 1, n) ** 2
+
+
+LETZTE_SPUR = None   # Render liest hier die Ereignisse (Reveals) für Punch-in-Zooms und Fortschritt
+
+
 class Spur:
-    """Einfacher Mixer: Klänge an Zeitpunkten platzieren, Musik drunter, Ducking."""
+    """Mixer: Klänge an Zeitpunkten platzieren, Musik drunter, Ducking.
+
+    Neu (14.12.2026): Klänge werden erst in schreibe() gemischt. Dort werden synthetische Effekte durch
+    echte Sounds aus der Bibliothek ersetzt oder ergänzt (Variante je Video), die Musik so versetzt, dass
+    ihre Schläge auf den Reveals liegen (engine/takt.py), und vor großen Reveals kurz Riser + Musik-Dip gesetzt.
+    Jede neue Stufe hat einen Fallback: Fehler -> alter Mix ohne Bibliothek/Beat-Sync."""
 
     def __init__(self, dauer):
+        global LETZTE_SPUR
         self.n = int(dauer * SR)
         self.fx = np.zeros(self.n)
         self.voice = np.zeros(self.n)
         self.dauer = dauer
+        self.ereignisse = []          # (zeit, art, gain, klang)
+        self.sprache = []             # (zeit, dauer, text) für Wort-für-Wort-Untertitel
+        self.statistik = {}
+        LETZTE_SPUR = self
 
     def setze(self, zeit, klang, gain=1.0):
+        if int(zeit * SR) >= self.n:
+            return
+        self.ereignisse.append((max(0.0, zeit), getattr(klang, "art", None), gain, np.asarray(klang)))
+
+    def reveal_zeiten(self):
+        """Zeitpunkte der Auflösungen (Treffer der Reveal-Sounds), mind. 0,8 s auseinander."""
+        out = []
+        for z, art, g, k in sorted(self.ereignisse, key=lambda e: e[0]):
+            if art in REVEAL_ARTEN and g >= 0.5 and (not out or z - out[-1] >= 0.8):
+                out.append(z)
+        return out
+
+    def punch_zeiten(self):
+        """(zeit, stärke) für Punch-in-Zooms: große Auflösungen 1.0, neue Elemente (Pop/Swoosh) 0.5."""
+        gross = self.reveal_zeiten()
+        out = [(z, 1.0) for z in gross]
+        for z, art, g, k in sorted(self.ereignisse, key=lambda e: e[0]):
+            if art in ("pop", "swoosh") and g >= 0.6 and all(abs(z - o[0]) >= 0.8 for o in out):
+                out.append((z, 0.5))
+        return sorted(out)
+
+    def _leg_fx(self, zeit, klang, gain):
         s = int(zeit * SR)
-        if s >= self.n:
+        if s < 0:
+            klang, s = klang[-s:], 0
+        if s >= self.n or len(klang) == 0:
             return
         e = min(self.n, s + len(klang))
         self.fx[s:e] += klang[: e - s] * gain
 
-    def stimme(self, zeit, samples):
+    def stimme(self, zeit, samples, text=None):
+        if text:
+            self.sprache.append((zeit, len(samples) / SR, text))
         s = int(zeit * SR)
         e = min(self.n, s + len(samples))
         self.voice[s:e] += samples[: e - s]
 
+    def _mische_effekte(self, seed, mit_bibliothek=True):
+        rng = np.random.default_rng(seed + 101)
+        varianten = {}                  # pro Video eine feste Variante je Kategorie (klingt einheitlich)
+        for zeit, art, gain, klang in self.ereignisse:
+            regel = _BIBLIOTHEK_REGELN.get(art) if mit_bibliothek else None
+            echt = None
+            if regel:
+                kat = regel[0]
+                if kat not in varianten:
+                    varianten[kat] = int(rng.integers(1000))
+                echt = sfx(kat, variante=varianten[kat])
+            if echt is None:
+                self._leg_fx(zeit, klang, gain)
+                continue
+            samples, sync = echt
+            # Treffpunkt des Synth-Klangs: Spitze der Hüllkurve (Swoosh mittig, sonst nahe Anfang)
+            treff = int(np.argmax(np.abs(klang[: int(0.6 * SR)]))) / SR if len(klang) else 0.0
+            if art == "kreide":
+                samples = samples[: len(klang)] * np.linspace(1, 0.2, min(len(klang), len(samples)))
+                sync, treff = 0.0, 0.0
+            if regel[1] == "schichten":
+                self._leg_fx(zeit, klang, gain)
+            self._leg_fx(zeit + treff - sync, samples, gain * regel[2])
+
+    def _dramaturgie(self, m):
+        """Vor großen Reveals: Musik-Dip (0,3 s) und, wo davor Ruhe ist, ein kurzer Riser."""
+        letzter_riser = -9.0
+        alle = sorted(e[0] for e in self.ereignisse)
+        for t in self.reveal_zeiten():
+            if t < 1.0:
+                continue
+            a, b = int((t - 0.32) * SR), int(t * SR)
+            r = int(0.18 * SR)
+            if a > 0 and b + r < self.n:
+                m[a:b] *= np.linspace(1, 0.35, b - a)
+                m[b:b + r] *= np.linspace(0.35, 1, r)
+            ruhig = not any(t - 0.9 < z < t - 0.05 for z in alle)
+            if ruhig and t - letzter_riser > 4.0:
+                echt = sfx("riser", variante=int(t * 10))
+                if echt is not None:
+                    samples, sync = echt
+                    self._leg_fx(t - sync, samples, 0.35)
+                else:
+                    rs = riser(0.7)
+                    self._leg_fx(t - 0.7, rs, 0.5)
+                letzter_riser = t
+        return m
+
+    def _musik_im_takt(self, stil, seed, bpm, gain):
+        from shorts.engine import takt
+        tempo = takt.bpm_fuer(stil, seed, bpm)
+        beat = 60.0 / tempo
+        wichtig = [(e[0], 3.0 if e[1] in REVEAL_ARTEN else 1.0) for e in self.ereignisse
+                   if e[1] in REVEAL_ARTEN + ("swoosh", "pop")]
+        phi = takt.phase_finden([w[0] for w in wichtig], [w[1] for w in wichtig], beat)
+        lang = musik(self.dauer + beat, bpm=bpm, seed=seed, stil=stil)
+        start = int((beat - phi) * SR) % max(1, int(beat * SR))
+        m = lang[start: start + self.n]
+        if len(m) < self.n:
+            m = np.pad(m, (0, self.n - len(m)))
+        self.statistik = {"bpm": tempo, "phase_s": round(phi, 3),
+                          "reveals_auf_beat": round(takt.treffer(self.reveal_zeiten(), beat, phi), 2)}
+        print("Beat-Sync:", self.statistik, flush=True)
+        return m * gain
+
     def schreibe(self, pfad, musik_seed=0, musik_gain=0.35, bpm=None, stil=None):
-        m = musik(self.dauer, bpm=bpm, seed=musik_seed, stil=stil)[: self.n] * musik_gain
+        self.fx = np.zeros(self.n)
+        try:
+            m = self._musik_im_takt(stil, musik_seed, bpm, musik_gain)
+        except Exception as e:                      # Fallback: Musik wie bisher
+            print("Beat-Sync aus (Fehler):", e)
+            m = musik(self.dauer, bpm=bpm, seed=musik_seed, stil=stil)[: self.n] * musik_gain
+        try:
+            self._mische_effekte(musik_seed)
+            m = self._dramaturgie(m)
+        except Exception as e:                      # Fallback: nur Synth-Effekte
+            print("Sound-Bibliothek aus (Fehler):", e)
+            self.fx = np.zeros(self.n)
+            self._mische_effekte(musik_seed, mit_bibliothek=False)
         # Ducking: Musik etwa -6 dB, wo Stimme läuft (bleibt hörbar und macht die Stimme weniger "nackt")
         if np.any(self.voice):
             env = np.convolve(np.abs(self.voice), np.ones(4410) / 4410, mode="same")

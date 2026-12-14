@@ -1,0 +1,611 @@
+{
+ "quelle": "SFX Kit by Wyzowl",
+ "url": "https://github.com/wyzowl/sfx-kit",
+ "lizenz": "CC0-1.0",
+ "hinweis": "Gemeinfrei (CC0), kommerzielle Nutzung erlaubt, keine Namensnennung nötig. Konvertiert nach mono/44,1 kHz/16 bit, Spitze auf -6 dBFS.",
+ "sounds": {
+  "reveal/tone-ding-high.wav": {
+   "original": "sounds/tones/tone-ding-high.wav",
+   "name": "Ding, high",
+   "sync_s": 0,
+   "dauer_s": 0.812,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "4a77d6a7a7d10956997e9bf8353fc1aaa6bb5f191f5e1ffbb36c33471b162f92"
+  },
+  "reveal/tone-ding-mid.wav": {
+   "original": "sounds/tones/tone-ding-mid.wav",
+   "name": "Ding, middle",
+   "sync_s": 0,
+   "dauer_s": 1.064,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "ee072e95a2634c39a0b54efb06a41e0cc337d4a502719d9b45e85474f6b32837"
+  },
+  "reveal/notification-success-chime.wav": {
+   "original": "sounds/notifications/notification-success-chime.wav",
+   "name": "Success, chime",
+   "sync_s": 0,
+   "dauer_s": 0.963,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "6ef5c3d646a31b7382049f32011c44f2675cdd2524ab6ffa1c9b54533c49a44e"
+  },
+  "reveal/notification-success-sparkle.wav": {
+   "original": "sounds/notifications/notification-success-sparkle.wav",
+   "name": "Success, sparkle",
+   "sync_s": 0,
+   "dauer_s": 0.632,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "245345d810394ab269808dcc92eb0f0e3a9a7f03141432d90443dace73a10c67"
+  },
+  "reveal/notification-success-ding-ding.wav": {
+   "original": "sounds/notifications/notification-success-ding-ding.wav",
+   "name": "Success, ding-ding",
+   "sync_s": 0,
+   "dauer_s": 0.987,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "0be14f244abb4394f9815424de1e5128b84407f7fe3e830bff1aee26a72a178c"
+  },
+  "reveal/notification-success-bubble.wav": {
+   "original": "sounds/notifications/notification-success-bubble.wav",
+   "name": "Success, bubble",
+   "sync_s": 0.045,
+   "dauer_s": 0.636,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "4c65e51c1ae19fd224c88352b97ec2d72f0387a32b3146d6a30df0f6979ff21d"
+  },
+  "reveal/shimmer-short-bright.wav": {
+   "original": "sounds/shimmers/shimmer-short-bright.wav",
+   "name": "Shimmer, short, bright",
+   "sync_s": 0.013,
+   "dauer_s": 0.511,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "58e22873154c4c993387b15754ddfedb44c6c676b648633483a29a46ff9577a1"
+  },
+  "reveal/shimmer-short-sparkle.wav": {
+   "original": "sounds/shimmers/shimmer-short-sparkle.wav",
+   "name": "Shimmer, short, sparkle",
+   "sync_s": 0.012,
+   "dauer_s": 0.53,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "e0a5e97ece9d4787bb6bd50fd88546d673f96c4b46938de0fb82b43b24b28af5"
+  },
+  "richtig/notification-success-clear.wav": {
+   "original": "sounds/notifications/notification-success-clear.wav",
+   "name": "Success, clear",
+   "sync_s": 0,
+   "dauer_s": 0.606,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "c1d38e500643ab7303beb2cd31c608a87c1b95fadaab339b9358208a5b5f5f99"
+  },
+  "richtig/notification-success-warm.wav": {
+   "original": "sounds/notifications/notification-success-warm.wav",
+   "name": "Success, warm",
+   "sync_s": 0,
+   "dauer_s": 0.68,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "0700101e75de508ffc58d7f9e3ee007da63bd86535c3594e5d02ae1bc71550ca"
+  },
+  "richtig/notification-success-pluck.wav": {
+   "original": "sounds/notifications/notification-success-pluck.wav",
+   "name": "Success, pluck",
+   "sync_s": 0,
+   "dauer_s": 1.161,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "ba71419ec06796d22e96b4501651cebd3fd6e472524cb67cf7c6639ce6ff8c7a"
+  },
+  "richtig/notification-success-flourish.wav": {
+   "original": "sounds/notifications/notification-success-flourish.wav",
+   "name": "Success, flourish",
+   "sync_s": 0,
+   "dauer_s": 0.535,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "fdac4beb48e56713c6ad3e98c68da34165796b1a38cba584cb6bd23eda1695ae"
+  },
+  "falsch/notification-error-soft.wav": {
+   "original": "sounds/notifications/notification-error-soft.wav",
+   "name": "Error, soft",
+   "sync_s": 0,
+   "dauer_s": 0.567,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "a4fbba71503798c6c3f375b41e69d2f4dcf43866a1a29273eaa54a0280c8f339"
+  },
+  "falsch/notification-failure-minor.wav": {
+   "original": "sounds/notifications/notification-failure-minor.wav",
+   "name": "Failure, minor",
+   "sync_s": 0,
+   "dauer_s": 0.748,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "e832140ea9f6aeacd9789bb0d7095aca3a48db4bfd67196de5b4c1bff2932bf6"
+  },
+  "falsch/notification-failure-pluck.wav": {
+   "original": "sounds/notifications/notification-failure-pluck.wav",
+   "name": "Failure, pluck",
+   "sync_s": 0,
+   "dauer_s": 0.319,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "0623bcc2c809025a09b0a2c10df227ddc3acb2389359edaa80300445332685cb"
+  },
+  "falsch/notification-failure-wobble.wav": {
+   "original": "sounds/notifications/notification-failure-wobble.wav",
+   "name": "Failure, wobble",
+   "sync_s": 0,
+   "dauer_s": 0.535,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "52666894b1e437ae7d7d4cc9c7f399c5dfe38f75afa5feee5107811ec92859b5"
+  },
+  "swoosh/whoosh-fast-medium.wav": {
+   "original": "sounds/whooshes/whoosh-fast-medium.wav",
+   "name": "Whoosh, fast and medium",
+   "sync_s": 0.096,
+   "dauer_s": 0.252,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "b3cf3c589e738a62c1cc9bd3f620b69c831b64616427fdce57ba073d2a357a0d"
+  },
+  "swoosh/whoosh-fast-soft.wav": {
+   "original": "sounds/whooshes/whoosh-fast-soft.wav",
+   "name": "Whoosh, fast and soft",
+   "sync_s": 0.099,
+   "dauer_s": 0.25,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "ecc83a9cab2342eba9fa71dc321776156ffefbdcda2c672298fda385a4e0a103"
+  },
+  "swoosh/whoosh-medium-soft.wav": {
+   "original": "sounds/whooshes/whoosh-medium-soft.wav",
+   "name": "Whoosh, medium and soft",
+   "sync_s": 0.229,
+   "dauer_s": 0.543,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "a114611a09e02ab26cfbd8d796279eac358b6df4c3923db3f269ac34c340eeac"
+  },
+  "swoosh/whoosh-medium-medium.wav": {
+   "original": "sounds/whooshes/whoosh-medium-medium.wav",
+   "name": "Whoosh, medium and medium",
+   "sync_s": 0.209,
+   "dauer_s": 0.517,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "f044a68bb41007a7c926b4d09c8755700c4770ac737a62a88f87af896c69a534"
+  },
+  "swoosh/swish-medium.wav": {
+   "original": "sounds/swishes-and-zips/swish-medium.wav",
+   "name": "Swish, medium",
+   "sync_s": 0.076,
+   "dauer_s": 0.201,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "41a97a849f311cdb0da2de185386fc88e74db2df54d214bc8d9ff931b5e83c9c"
+  },
+  "swoosh/swish-soft.wav": {
+   "original": "sounds/swishes-and-zips/swish-soft.wav",
+   "name": "Swish, soft",
+   "sync_s": 0.085,
+   "dauer_s": 0.223,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "c18c581c43ac848b10c946e2a3c402b79370d99b057c2399b832d39f9d9236ab"
+  },
+  "swoosh/swipe-fast-soft.wav": {
+   "original": "sounds/swipes/swipe-fast-soft.wav",
+   "name": "Swipe, fast and soft",
+   "sync_s": 0,
+   "dauer_s": 0.206,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "aeafbf705dd62cd55d55b3a99e14bf508d09cbd244b004da0c40d3f9bf8377a8"
+  },
+  "swoosh/zip-in-soft.wav": {
+   "original": "sounds/swishes-and-zips/zip-in-soft.wav",
+   "name": "Zip in, soft",
+   "sync_s": 0.294,
+   "dauer_s": 0.414,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "6717856c6d9b034cdb741b606060c3ba73b7d029b532fc1b5319870e73507d57"
+  },
+  "pop/pop-small-in.wav": {
+   "original": "sounds/pops/pop-small-in.wav",
+   "name": "Pop in, small",
+   "sync_s": 0.01,
+   "dauer_s": 0.04,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "917759c812aff57bca97627a3c89c7aa5f1b4be7c9494a352cd6ba1dc0984769"
+  },
+  "pop/pop-medium-in.wav": {
+   "original": "sounds/pops/pop-medium-in.wav",
+   "name": "Pop in, medium",
+   "sync_s": 0.011,
+   "dauer_s": 0.06,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "0c92cb9be01b1b5a3b51d4a6bfe427947b228ea71bb95d5a0b6c8641b7eab511"
+  },
+  "pop/pop-small-bubble.wav": {
+   "original": "sounds/pops/pop-small-bubble.wav",
+   "name": "Bubble pop, small",
+   "sync_s": 0.01,
+   "dauer_s": 0.081,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "73691f1ecec5b2f8d1dc231244281558479a42e347f738c16aa6551be21e6124"
+  },
+  "pop/pop-medium-bubble.wav": {
+   "original": "sounds/pops/pop-medium-bubble.wav",
+   "name": "Bubble pop, medium",
+   "sync_s": 0.011,
+   "dauer_s": 0.126,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "1e9da202369ae1c9d54eb1156e0217b9c1cc4a20aceba2c698d877539b104033"
+  },
+  "klick/click-button-medium.wav": {
+   "original": "sounds/interface/click-button-medium.wav",
+   "name": "Button click, medium",
+   "sync_s": 0.009,
+   "dauer_s": 0.017,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "7ce9dde81146c6791f90e2dcc09c9be90be31e51fd604a2b580b967289605a7f"
+  },
+  "klick/click-mouse-medium.wav": {
+   "original": "sounds/interface/click-mouse-medium.wav",
+   "name": "Mouse click, medium",
+   "sync_s": 0.009,
+   "dauer_s": 0.092,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "e2f90638293c1f03d1c50620c9a8e364a6148a5d03531a667d7f8bee3f5fb13b"
+  },
+  "klick/click-tap-medium.wav": {
+   "original": "sounds/interface/click-tap-medium.wav",
+   "name": "Tap, medium",
+   "sync_s": 0.009,
+   "dauer_s": 0.022,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "d9354a3293aa0dca0fd9824a830f593a154535e829317b16ce5cd4256a61ec0a"
+  },
+  "klick/click-snap-medium.wav": {
+   "original": "sounds/interface/click-snap-medium.wav",
+   "name": "Finger snap, medium",
+   "sync_s": 0.015,
+   "dauer_s": 0.128,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "4460951bd40cd4f46bff2f4bcadca334fa0601351ef8184015a05315f4b5c326"
+  },
+  "klick/click-toggle-on-medium.wav": {
+   "original": "sounds/interface/click-toggle-on-medium.wav",
+   "name": "Toggle on, medium",
+   "sync_s": 0.025,
+   "dauer_s": 0.034,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "18e1a177e69d9a6884a5fee9658452f50627dce62adeb86c214ddf37bb0f6f55"
+  },
+  "tick/data-tick.wav": {
+   "original": "sounds/data/data-tick.wav",
+   "name": "Count tick",
+   "sync_s": 0.008,
+   "dauer_s": 0.018,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "a60916f54e990d5c67be412e5791e889f6b82d96dcf9a9b8d6e91f20b01517ab"
+  },
+  "tick/tone-step-1.wav": {
+   "original": "sounds/tones/tone-step-1.wav",
+   "name": "Step 1 of 5",
+   "sync_s": 0,
+   "dauer_s": 0.513,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "425c4981f965f7db88f9d1971b6c9747539dc5209c52935319a7451feb5ec571"
+  },
+  "tick/tone-step-3.wav": {
+   "original": "sounds/tones/tone-step-3.wav",
+   "name": "Step 3 of 5",
+   "sync_s": 0,
+   "dauer_s": 0.403,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "f994c56e0c78fd3d87780e1f2c1819678029042a785fa7db859483a97ca2f30c"
+  },
+  "tick/tone-step-5.wav": {
+   "original": "sounds/tones/tone-step-5.wav",
+   "name": "Step 5 of 5",
+   "sync_s": 0,
+   "dauer_s": 0.347,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "d9ae370878290e3e8710accdaa283a3fec6d9aabd641d75807befa12dd2b0a5e"
+  },
+  "riser/riser-1s-soft.wav": {
+   "original": "sounds/risers-and-fallers/riser-1s-soft.wav",
+   "name": "Riser, 1 s, soft",
+   "sync_s": 0.982,
+   "dauer_s": 1.19,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "fca1d503b69d4ac32cd7f307cf497fa36c2db8589b878b075c8d372ac3f4fe61"
+  },
+  "riser/riser-1s-strong.wav": {
+   "original": "sounds/risers-and-fallers/riser-1s-strong.wav",
+   "name": "Riser, 1 s, strong",
+   "sync_s": 0.984,
+   "dauer_s": 1.216,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "fc8bcec731b4f0bc0bfa7f7d82c96efdaf3d1f807dbd02bb2b87ef27a8adebc3"
+  },
+  "riser/reverse-whoosh-short-soft.wav": {
+   "original": "sounds/reverse-whooshes/reverse-whoosh-short-soft.wav",
+   "name": "Reverse whoosh, short and soft",
+   "sync_s": 0.336,
+   "dauer_s": 0.509,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "2fc7f9064b174d7d3be16797536f4bda51e4b3f497fe4558db190da2c555cb1d"
+  },
+  "riser/reverse-whoosh-medium-soft.wav": {
+   "original": "sounds/reverse-whooshes/reverse-whoosh-medium-soft.wav",
+   "name": "Reverse whoosh, medium and soft",
+   "sync_s": 0.679,
+   "dauer_s": 0.861,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "200b74d413d51459fa3274b82616f70dc8ba6dc93430912a18d611e03dd5ae6d"
+  },
+  "impact/impact-medium-hard.wav": {
+   "original": "sounds/impacts/impact-medium-hard.wav",
+   "name": "Impact, medium, on a hard surface",
+   "sync_s": 0.01,
+   "dauer_s": 0.162,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "2d4d40bae6b436f563b182d55f8bf1b15729e581731d841269b9436ab013a4a4"
+  },
+  "impact/impact-heavy-firm.wav": {
+   "original": "sounds/impacts/impact-heavy-firm.wav",
+   "name": "Impact, heavy, on a firm surface",
+   "sync_s": 0.011,
+   "dauer_s": 0.3,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "c819342771d35a29d67e525daaee4029f78c4fc39271f3fa6018db6b4547e563"
+  },
+  "impact/impact-deep-firm.wav": {
+   "original": "sounds/impacts/impact-deep-firm.wav",
+   "name": "Impact, deep, on a firm surface",
+   "sync_s": 0.01,
+   "dauer_s": 1.145,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "43ebc44857bab1899524e37eb3b5ed7cf2c564a4a1343c1114ca58185a64446e"
+  },
+  "impact/boom-hit-medium.wav": {
+   "original": "sounds/booms-and-bass/boom-hit-medium.wav",
+   "name": "Boom hit, medium",
+   "sync_s": 0.038,
+   "dauer_s": 1.301,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "8b5774f14c230aad4b7e826e60bfaca0af04d2ff285f3954418661a040781a4f"
+  },
+  "impact/cinematic-drum-big.wav": {
+   "original": "sounds/cinematic-hits/cinematic-drum-big.wav",
+   "name": "Cinematic drum hit, big",
+   "sync_s": 0.011,
+   "dauer_s": 2.178,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "1f6f457da20a1ec5362d8823926a4faa8f70b3e5a61d18894642022442fafbd1"
+  },
+  "impact/cinematic-slam-big.wav": {
+   "original": "sounds/cinematic-hits/cinematic-slam-big.wav",
+   "name": "Cinematic slam, big",
+   "sync_s": 0.011,
+   "dauer_s": 2.225,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "c408030e25e636a865678c25d0e6eceeee5d74e06f04e65f9353443cec46f8ca"
+  },
+  "muenzen/money-coin-drop.wav": {
+   "original": "sounds/money/money-coin-drop.wav",
+   "name": "Coin drop",
+   "sync_s": 0.01,
+   "dauer_s": 0.681,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "618325d7d3a72b17a5768c43bc7dc85087abcd10e0450106e19bc34ca601e579"
+  },
+  "muenzen/money-coin-stack.wav": {
+   "original": "sounds/money/money-coin-stack.wav",
+   "name": "Coins stacking",
+   "sync_s": 0,
+   "dauer_s": 0.865,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "e5fe9594525206ede6196edca6388ed97320bda461b259b7bd1eaab85017434e"
+  },
+  "muenzen/money-coins-pour.wav": {
+   "original": "sounds/money/money-coins-pour.wav",
+   "name": "Coins pouring",
+   "sync_s": 0,
+   "dauer_s": 1.125,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "269722e36b8f7b2ef34d1f4385b8a8ec15ee757b595586cd8492a71fd6155a99"
+  },
+  "muenzen/money-register.wav": {
+   "original": "sounds/money/money-register.wav",
+   "name": "Cash register",
+   "sync_s": 0.093,
+   "dauer_s": 0.912,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "14a028b35622d610413a46da7374a170c6bb9bad62346397012cc90b23fb10b6"
+  },
+  "muenzen/money-coin-spin.wav": {
+   "original": "sounds/money/money-coin-spin.wav",
+   "name": "Coin spinning",
+   "sync_s": 1.672,
+   "dauer_s": 2.065,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "8b55897e852e9ae33713e271fe3ad43b88067035aaf2b421d857c50c5e19ba74"
+  },
+  "zahl/data-number-land.wav": {
+   "original": "sounds/data/data-number-land.wav",
+   "name": "Number landing",
+   "sync_s": 0.011,
+   "dauer_s": 0.233,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "5a8af582b3bea2dba401afa55b223cafa8d6a3d1259e72e57dc701b6fc0d82fa"
+  },
+  "zahl/data-bar-grow.wav": {
+   "original": "sounds/data/data-bar-grow.wav",
+   "name": "Bar growing",
+   "sync_s": 0.328,
+   "dauer_s": 0.35,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "a5163dba7105203b02b3e4b3ce2227ff57b9b242c2621cec4757bbbf95470a9e"
+  },
+  "zahl/data-chart-reveal.wav": {
+   "original": "sounds/data/data-chart-reveal.wav",
+   "name": "Chart reveal",
+   "sync_s": 0.007,
+   "dauer_s": 0.833,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "50b79612d5003904b6e8286f2883c9eee08652faf0c6c0ca59493474ce194850"
+  },
+  "zahl/data-countup-short.wav": {
+   "original": "sounds/data/data-countup-short.wav",
+   "name": "Count-up, short",
+   "sync_s": 0,
+   "dauer_s": 0.621,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "0500ae02404de9c0d863b270dbad0368ffff30e8fe17032f79c5cace714e0f5f"
+  },
+  "kreide/writing-chalk-draw.wav": {
+   "original": "sounds/writing-and-drawing/writing-chalk-draw.wav",
+   "name": "Chalk drawing",
+   "sync_s": 0,
+   "dauer_s": 1.008,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "d63ca5af381f0ef3914d4221aa0610de566c6acc9e8ae0b4bbb2fcb4a17b2e3e"
+  },
+  "kreide/writing-chalk-tick.wav": {
+   "original": "sounds/writing-and-drawing/writing-chalk-tick.wav",
+   "name": "Chalk tick",
+   "sync_s": 0.165,
+   "dauer_s": 0.238,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "ecb377f29803b9dba428ffb8a4d05049d15adc5dd3f480b88cb8c51d5a724fd8"
+  },
+  "kreide/writing-chalk-write.wav": {
+   "original": "sounds/writing-and-drawing/writing-chalk-write.wav",
+   "name": "Chalk writing",
+   "sync_s": 0,
+   "dauer_s": 1.372,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "5448c42e882e4e9416c836ce685ad9f826cd7bc59f8b00233f1ea08e5bf04281"
+  },
+  "kreide/writing-eraser.wav": {
+   "original": "sounds/writing-and-drawing/writing-eraser.wav",
+   "name": "Eraser",
+   "sync_s": 0,
+   "dauer_s": 0.764,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "249926e882e4e51b7f51aa57e1526b434fe838f7b9e013bfd608f07377653628"
+  },
+  "konfetti/celebration-confetti.wav": {
+   "original": "sounds/celebration/celebration-confetti.wav",
+   "name": "Confetti burst",
+   "sync_s": 0.166,
+   "dauer_s": 2.05,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "7339030f9af6e7f14ca474c033dbbd3bb1d09623548694395f74b78b6eaa3b19"
+  },
+  "konfetti/celebration-popper.wav": {
+   "original": "sounds/celebration/celebration-popper.wav",
+   "name": "Party popper",
+   "sync_s": 0.01,
+   "dauer_s": 0.953,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "029c305b45aa3c74a63bacea2330053d609e8697844799c1afd45efb1b547df3"
+  },
+  "seite/props-page-turn.wav": {
+   "original": "sounds/everyday-props/props-page-turn.wav",
+   "name": "Page turn",
+   "sync_s": 0,
+   "dauer_s": 0.54,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "816a38d1987dbb1cb3ca5a712a74675c819fabeea058f81f18835443a16fa6ef"
+  },
+  "seite/props-book-close.wav": {
+   "original": "sounds/everyday-props/props-book-close.wav",
+   "name": "Book closing",
+   "sync_s": 0.052,
+   "dauer_s": 0.204,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "f2b2db6b66b58983ec3b279a6d6ba930e4eedcbe3360f18df3e708cdf00923a6"
+  },
+  "sting/sting-playful-short.wav": {
+   "original": "sounds/logo-stings/sting-playful-short.wav",
+   "name": "Logo sting, playful, short",
+   "sync_s": 0.131,
+   "dauer_s": 1.237,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "b698931eae670f9ed5221122a3ab9cfb0b22073aeb7c2552b085ba9cd9a429a6"
+  },
+  "sting/sting-bright-short.wav": {
+   "original": "sounds/logo-stings/sting-bright-short.wav",
+   "name": "Logo sting, bright, short",
+   "sync_s": 0.139,
+   "dauer_s": 1.53,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "2d25bf1d1c6a8e8b2952074b5e4df86a18c86bfbec3f0ca31e563559e9559fc2"
+  },
+  "sting/sting-warm-short.wav": {
+   "original": "sounds/logo-stings/sting-warm-short.wav",
+   "name": "Logo sting, warm, short",
+   "sync_s": 0.107,
+   "dauer_s": 1.672,
+   "urheber": "Wyzowl",
+   "lizenz": "CC0-1.0",
+   "sha256_original": "329c1a297186d212fd51fbe8730cd8075b9355e9f72011ea30f5b175962cb951"
+  }
+ }
+}
