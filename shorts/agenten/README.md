@@ -30,6 +30,8 @@ Hook-Muster, Slots, Hashtags). Umgekehrt liest der Clipgang-Check eure `shorts/s
 ## Gemeinsame Regeln für alle Agenten
 
 - Alles auf Deutsch. Bre wird geduzt, kurz und konkret, mit Zahlen.
+- Vor jeder Planung `shorts/agenten/wissen/` lesen (Inhaltsverzeichnis in `wissen/README.md`): recherchiertes Wissen zu
+  Algorithmus, Hooks, Animation, Keywords und Monetarisierung mit Quellen.
 - Nur Material mit freier Lizenz (eigener Code, Pexels, Pixabay, Wikimedia CC0/PD/CC BY, öffentliche Daten).
   Keine fremden Videos, keine Musik von Dritten, keine geklonten Stimmen echter Personen ohne Freigabe.
 - Fakten (Paragraphen, Bußgelder, Gehälter, Studien, Preise) nur mit Quelle, die im Auftrag steht.

@@ -20,6 +20,17 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
    Fortschritt sichtbar, Reveal-Sounds. Fehlt etwas, Auftrag anpassen oder unter "Für den Bau" melden.
 
 8. **Natürliche Sprache** (2_regie.md): Sprechtext, Titel, Beschreibung ohne typische KI-Muster; sonst umschreiben.
+9. **Template-Check pro Kanal und Woche** (YouTube "inauthentic content", wissen/viralitaet_2026-12.md Punkt 27): alle Videos
+   der Woche nebeneinander legen (je 1 Standbild bei 1 s, 50 %, Ende). Sehen mehr als 3 gleich aus oder enden mit demselben
+   Ablauf/Ausgang, Aufträge variieren lassen. Diashow oder Lauftext ohne Erzählung = nicht freigeben.
+10. **Hook ab Bild 1**: Standbild bei 0,1 s zeigt den Hook-Text lesbar; Hook-Text steht mindestens 2 s.
+11. **Loop-Übergang**: letzte 3 s und erste 3 s direkt hintereinander ansehen; Musik läuft durch, kein Untertitel überlappt,
+    der letzte Satz führt verständlich in den Anfang oder zur nächsten Folge.
+12. **Untertitel** (wo Stimme läuft): 1–3 Wörter, nicht im unteren Fünftel, Pointe-Wort hervorgehoben.
+13. **Hashtags/Titel**: höchstens 6 Hashtags, keiner am Titelanfang, Suchbegriff vorn.
+14. **KI-Kennzeichnung**: realistisch wirkende KI-Bilder echter Personen/Orte oder KI-Musik als Hauptsache = beim Upload als
+    KI-Inhalt kennzeichnen: im Auftrag `"ki_kennzeichnung": true` setzen; kann shorts/hochladen.py das noch nicht, unter
+    "Für den Bau" melden (in der YouTube Data API prüfen, ob es ein passendes Status-Feld gibt). Unsere Animationen brauchen kein Label.
 
 ## Ausgabe
 - Korrekturen an Aufträgen committen (Push rendert neu).

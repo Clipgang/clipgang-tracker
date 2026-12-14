@@ -60,6 +60,29 @@ Open Loops halten die Spannung über das ganze Video, Dopamin-Loops liefern zwis
 Grenzen: keine falschen Versprechen, keine Fake-Zahlen, keine Reizüberflutung, die den Inhalt unverständlich macht. Der Inhalt muss stimmen und Nutzen haben.
 Im Auftrag optional `"dopamin": {"wechsel_s": 2.5, "belohnungen": ["…", "…"], "fortschritt": "Frage x/5"}`; was der Renderer noch nicht kann, unter "Für den Bau" beschreiben.
 
+## NEU AUS RECHERCHE (14.12.2026, Belege in shorts/agenten/wissen/viralitaet_2026-12.md, Punktnummern in Klammern)
+Ergänzt die Regeln oben, ersetzt keine von Bres festen Regeln.
+1. **Kein Template-Kanal (YouTube-Richtlinie "inauthentic content", 27):** YouTube streicht die Monetarisierung bei "templated
+   storylines" und Figuren, die "immer wieder in dieselbe Situation mit demselben Ausgang" geraten. Pro Kanal und Woche daher:
+   mindestens 3 verschiedene Abläufe (nicht nur andere Texte in derselben Szenenfolge), wechselnde Orte/Kulissen und
+   Kameraeinstellungen, bei jura nicht mehr als 2 Urteile gleicher Art hintereinander. Feste Intros/Outros sind erlaubt
+   (Professor-Clever-Intro bleibt). In regie.md je Kanal eine Zeile "Abwechslung: …" mit den Abläufen der Woche.
+2. **Hook ab Bild 1 (9):** Der Hook-Text steht ab dem ersten Bild groß im Bild und bleibt mindestens 2 s, der gesprochene Hook
+   ist nach 2–2,5 s fertig. Bei Professor Clever läuft der Hook-Text schon während des kurzen Intros.
+3. **Wortbudget (12):** Sprechtext ungefähr Sekunden × 3,5 Wörter (30 s ≈ 105 Wörter). Mehr als × 4 = kürzen, weniger als × 2,5 = Leerlauf füllen.
+4. **Titel (24):** Suchbegriff in die ersten ca. 30 Zeichen ("Mindestlohn 2027: …", "Vermieter darf …?", "Kniebeuge richtig: …"),
+   Hashtag nie an den Titelanfang. Hashtags insgesamt 3–6, nie mehr (23).
+5. **Serien (7, 15):** Reihen (FITWISE "Tag X von 30", "Was verdient eigentlich …?", Professor-Clever-Folgen) mit Folgennummer im
+   Titel planen; jede Folge muss allein verständlich sein, der Cliffhanger zeigt nur auf die nächste Folge.
+6. **Kommentare beantworten (8):** Pro Kanal und Woche mindestens 1 Video, das eine Zuschauerfrage aus den Kommentaren beantwortet
+   (im Video sagen: "Aus euren Kommentaren").
+7. **Länge als A/B-Test (4):** Zwei Datenstudien (Okt./Nov. 2026) sehen 15–30 s vor 30–60 s. Das widerspricht teils unseren Werten
+   (Quiz ca. 60 s, Regelbuch Quiz 35–45 s). Daher pro Kanal einmal `"test": {"name": "laenge_kurz_vs_normal"}`: Variante A wie bisher,
+   Variante B ca. 30–40 % kürzer (gleiche Loops, weniger Szenen). Erst nach Auswertung ins Regelbuch als Regel.
+8. **Slot-Test (6):** Uhrzeiten sind nur schwach belegt (Tendenz werktags 14–18 Uhr). Bei Kanälen ohne klaren Gewinner-Slot einmal
+   einen 16:00-Slot gegen den bisherigen testen (`"test": {"name": "slot_16_vs_alt"}`).
+Eine Woche hat pro Kanal weiter nur 1 A/B-Test: Loop-Test, Längen-Test und Slot-Test nacheinander, nicht gleichzeitig.
+
 ## NATÜRLICHE SPRACHE (Bre, 14.12.2026)
 Sprechtexte, Titel, Beschreibungen und erste Kommentare dürfen nicht nach KI klingen. Vor dem Abschluss jeden Text
 gegen die Muster aus dem Humanizer-Skill prüfen (https://github.com/blader/humanizer, MIT, basiert auf Wikipedias

@@ -11,3 +11,8 @@ höchstens 15 Regeln. Agent 2 hält sich daran. Unbewiesenes gehört nach "Hypot
 - 14.12.2026 (Bre): Open Loops & Closed Loops sind Pflicht (2_regie.md). Welche Loop-Art am besten hält, per A/B-Test und Auswertung "Loop-Art" klären.
 - Zeitbezogene Themen (Google-Jahresrückblick, Weihnachten, Darts-WM) schlagen zeitlose (Sport 8, Essen 2 Aufrufe).
 - Titel nicht immer "X-Quiz: …?" – andere Muster testen ("Nur 1 % schaffen …", "Weißt du …?").
+- 14.12.2026 (Recherche, wissen/viralitaet_2026-12.md Punkt 4): Zwei Datenstudien sehen 15–30 s vor 30–60 s. A/B-Test
+  "laenge_kurz_vs_normal": 5 Fragen in ca. 30–35 s (kürzere Fragen, kürzere Fakten) gegen die bisherige Länge. Intro bleibt.
+- 14.12.2026 (Recherche, Punkt 25): Google-Jahresrückblick 2026 (WM, Buckelwal Timmy, Handball-EM, GTA 6, Stranger Things,
+  "Warum ist Diesel teurer als Benzin?") als Jahresrückblick-Quiz bis Silvester – passt zur Regel "Zeitbezug schlägt zeitlos".
+- 14.12.2026 (Recherche, Punkt 7): Professor-Clever-Folgen als YouTube-Serie ("Staffel 1") bündeln, Folgennummer im Titel.

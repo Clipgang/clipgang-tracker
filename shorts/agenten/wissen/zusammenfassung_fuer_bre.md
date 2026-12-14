@@ -1,0 +1,13 @@
+# Nacht-Recherche 14.12.2026: das Wichtigste für Bre
+Grundlage: 30 Suchen, rund 45 Seiten, darunter 4 offizielle YouTube-Hilfeseiten. Alle Details mit Quellen stehen in viralitaet_2026-12.md.
+
+1. **Größtes Risiko für die Monetarisierung ist das Schablonen-Gefühl.** Laut YouTube-Richtlinie verliert ein Kanal das Geld, wenn er „templated storylines“ bringt oder dieselbe Situation immer wieder mit demselben Ausgang. Ab jetzt plant die Regie mindestens 3 verschiedene Abläufe pro Kanal und Woche. Die Qualität prüft das mit einem Template-Check. Das Professor-Clever-Intro ist ausdrücklich erlaubt.
+2. **Seit 1.10.2026 bevorzugt der Shorts-Feed Originalinhalte.** Unsere selbst gebauten Videos sind dadurch im Vorteil. Für Clipgang heißt das: nur eigenes Gameplay mit eigener Erzählung.
+3. **Kürzer könnte besser sein.** Zwei Studien mit 16.500 und 10.800 Shorts sehen 15–30 s vor 30–60 s. Das läuft jetzt als A/B-Test pro Kanal. Die alten Regeln werden nicht einfach überschrieben.
+4. **Hook ab dem ersten Bild.** Der Hook-Text steht ab Bild 1 groß da, gesprochen ist er nach 2–2,5 s fertig. Dazu kommt ein Wortbudget: Sekunden × 3,5 Wörter.
+5. **Bau bekommt konkrete Werte.** Die Untertitel laufen Wort für Wort mit 1–3 Wörtern, sitzen bei y ≈ 1150–1300 und heben das Pointe-Wort farbig hervor. Für die Kamera gibt es feste Werte für weiche Fahrten, Punch-ins auf Schlüsselwörtern und einen kurzen Shake bei Urteil oder Reveal. Dazu Lichtstimmungen je Szene und sparsamen Motion Blur. Unsere Stile (Pixel, Low-Poly, Knete, Kreide) liegen voll im Trend, deshalb gibt es keinen Stilwechsel.
+6. **„Shorts Series“ ist seit 19.11.2026 live.** Staffeln und Folgen werden nacheinander abgespielt. FITWISE „Tag X von 30“, „Was verdient eigentlich …?“ und Professor Clever werden als Serien geplant. Ob das automatisch geht, wird geprüft. Sonst bitten wir dich, die Serien einmal in Studio anzulegen.
+7. **Für Clipgang und GTA 6 gilt:** Rockstar erlaubt Clips laut drei Fachquellen nur nicht-kommerziell. Story-Spoiler und Cutscenes werden entfernt, und Radiomusik löst Content-ID-Ansprüche aus. Deshalb gilt ab jetzt: „Mute Licensed Music“ an, nur eigene Gameplay-Momente, Titel beginnt mit „GTA 6“, 3–5 Hashtags.
+
+**Was du wissen solltest:** Ab 1.2.2027 gelten neue YPP-Bedingungen. Wer im Programm ist, muss sie bis 31.1.2027 annehmen. Unsere Animationen brauchen kein KI-Label, das ist nur bei realistischen KI-Bildern oder KI-Musik nötig. Hashtags bleiben bei höchstens 6, weil YouTube ab 60 alle ignoriert.
+**Neu im Repo:** wissen/ (Wissen und Inhaltsverzeichnis), Regeln in 2_regie.md, 3_bau.md und 4_qualitaet.md, Hypothesen in allen 5 Regelbüchern, Clipgang-Punkte in erkenntnisse_clipgang.md. Deine festen Regeln sind unverändert.

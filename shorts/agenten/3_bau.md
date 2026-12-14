@@ -44,6 +44,27 @@ Bei allen Kanal-Renderern nach und nach einbauen (siehe 2_regie.md, DOPAMIN-LOOP
 Testweise rendern, Standbilder alle 2 s ziehen und prüfen, dass nirgends 3 s Stillstand ist.
 
 
+## Render-Techniken aus der Recherche (14.12.2026, Belege: shorts/agenten/wissen/viralitaet_2026-12.md, Punkte 13–22)
+Startwerte, die per Test-Render und Standbild geprüft werden; ein Kanal-Stil wird dadurch nicht geändert.
+- **Untertitel (13):** Wort-für-Wort, 1–3 Wörter gleichzeitig, fette Schrift mit Kontur/Schatten, ca. 80 % weiß, Pointe-Wort in der
+  Akzentfarbe des Kanals (höchstens 2 Farben). Position im oberen Teil des unteren Drittels: Mitte bei y ≈ 1150–1300 (von 1920),
+  nie im unteren Fünftel (App-Bedienelemente). Erstes Wort spätestens 0,5 s nach Start sichtbar.
+- **Kamera (17, gemeinsame Hilfsfunktion z. B. engine/kamera.py für three.js-Kanäle und 2D-Zoom):** Fahrten mit Smootherstep über
+  18–40 Frames; harte Schnitte nur bei großen Sprüngen; ruhiger Dauer-Push-in 0,15–0,35 % pro Frame; Punch-in auf Pointe-Wörtern
+  ca. 0,6 %/Frame für ~35 Frames (an die Wort-Zeitstempel koppeln); leichte Rolle 4–8° über ≥ 18 Frames zur Betonung; Impact-Shake
+  mit Vorzeichenwechsel pro Frame, Abklingen über 7 Frames (Urteil, Reveal, Lohn-Zahl). Mit dem Beat-Sync (engine/takt.py) kombinieren.
+- **Licht & Look (18):** je Szene eine Lichtstimmung (Tag, goldene Stunde, Nacht, innen) statt immer gleich; Bloom sparsam
+  (Schwelle ~1,0, Stärke ~0,5), leichte Tiefenunschärfe mit Fokus auf Gesicht/Hauptobjekt; Text nie unscharf.
+- **Motion Blur (19):** nur auf schnellen Kamerafahrten/Swooshes. Remotion: `<CameraMotionBlur shutterAngle={180} samples={5}>`
+  (5–10 laut Doku, verfälscht Farben, kostet Zeit); `useCurrentFrame()` im Kind-Element innerhalb des Blur-Elements aufrufen.
+- **Loop-Schnitt (14):** Musik am Ende nicht ausblenden, letzten Untertitel 0,2–0,3 s vor Schluss entfernen, letzte und erste
+  Einstellung gleich groß, damit der Übergang ins erste Bild nahtlos wirkt.
+- **Renderzeit (18, 21):** in GitHub Actions nur 1080×1920, Post-Effekte sparsam; Blender rendert, wenn überhaupt, mit EEVEE.
+  Renderzeit pro Video in bau.md notieren; über 15 Min. pro Short = Effekte reduzieren.
+- **Stimmen (22):** keine ElevenLabs-Gratis-Stimmen (nicht kommerziell). Feste Stimmen bleiben unverändert.
+- **Abwechslung (27):** mehrere Kulissen-, Kamera- und Szenenvarianten je Renderer anlegen, damit Videos nicht nach Schablone
+  aussehen (YouTube-Richtlinie "inauthentic content").
+
 ## Werkzeug-Ausbau (Bre, 14.12.2026): neue kostenlose Tools, Reihenfolge = Priorität
 Alles nur mit freien Lizenzen (MIT/Apache/ISC/GPL-Werkzeuge), läuft in GitHub Actions ohne GPU, keine fremden Medien.
 Jede Stufe erst testweise rendern, Standbilder alle 2 s ansehen, dann in den Kanal-Renderer übernehmen; ein Fehler in
