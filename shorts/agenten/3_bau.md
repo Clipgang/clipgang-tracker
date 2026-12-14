@@ -94,5 +94,12 @@ Perplexity: nicht einbauen (API kostenpflichtig, kein Gratis-Kontingent); Recher
 Renderer shorts/kanaele/gehaltscheck.py: Stimme einbauen (wie jura/quizgang, feste Stimme aus shorts/assets/stimmen/gehaltscheck.wav,
 Feld "sprechen" je Szene), animierte grüne "Lohn-Leiter" (Balken wächst zur Zahl, Zähler läuft hoch, Reveal-Sound),
 Countdown-Szene für "Schätz mal!", Ranking-Szene Platz 5 → 1, Berufs-Steckbrief-Szene (Brutto/Netto/Einstieg/10 Jahre/Haken).
-Optik passend zu Profilbild/Banner (dunkel, grüne Glow-Balken, Inter Black).
+OPTIK (Bre, 14.12.2026): 3D-Knete/Clay-Look nach Vorlage shorts/branding/stiltest/lohn_N4_knete.png (Szene: knete.html,
+Render: renderknete.js, three.js headless). Alles wirkt wie aus Knete geformt: matte Pastellfarben, weiches warmes Licht,
+leichte Verformung/Fingerdellen (knete()-Verformung, nahtlos – keine Risse an Deckflächen), runde Formen, weiche Schatten,
+leichte Tiefenunschärfe. Pro Beruf eine eigene Knetfigur mit typischem Merkmal (Pilot: Mütze, Pflege: Kasack, Koch: Mütze …)
+und typischer Kulisse; die Lohn-Leiter als Knet-Münzstapel/Knet-Balken, die animiert wachsen (Stop-Motion-Gefühl: 12 fps
+Bewegung bei 30 fps Video, kleine Squash-and-Stretch-Wackler). Zahlen und Titel in runden, cremefarbenen Knet-Schildern.
+Figuren-Baukasten wiederverwendbar (Kopf, Körper, Arme, Accessoires), damit jeder Beruf schnell entsteht; bei Bedarf
+Figuren mit Blender headless modellieren und als glTF laden.
 

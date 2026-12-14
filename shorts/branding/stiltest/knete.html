@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const W = 1080, H = 1920;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+
+const scene = new THREE.Scene();
+const sky = document.createElement('canvas'); sky.width = 2; sky.height = 512;
+const g = sky.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+gr.addColorStop(0, '#ffd9c2'); gr.addColorStop(.6, '#ffc1a6'); gr.addColorStop(1, '#f6e3c9');
+g.fillStyle = gr; g.fillRect(0, 0, 2, 512);
+const skyTex = new THREE.CanvasTexture(sky); skyTex.colorSpace = THREE.SRGBColorSpace; scene.background = skyTex;
+const cam = new THREE.PerspectiveCamera(36, W / H, .1, 100);
+cam.position.set(-0.4, 4.4, 21); cam.lookAt(-0.4, 2.9, 0);
+scene.add(new THREE.HemisphereLight(0xfff1e6, 0x8a6a6a, 1.4));
+const sun = new THREE.DirectionalLight(0xfff0d8, 2.6); sun.position.set(-6, 10, 8); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8 }); sun.shadow.radius = 6; scene.add(sun);
+const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: .95, metalness: 0, ...Object.fromEntries(Object.entries(o).filter(([k]) => k != 'metalness')) });
+function knete(mesh, amp = .035) {
+  const g = mesh.geometry; if (!g.attributes || !g.attributes.position) return mesh;
+  const p = g.attributes.position; let s = 7;
+  const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const n = g.attributes.normal;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+    const k = (Math.sin(x * 9 + y * 7) * Math.cos(z * 8 - y * 5) + (rnd() - .5) * .6) * amp;
+    if (n) p.setXYZ(i, x + n.getX(i) * k, y + n.getY(i) * k, z + n.getZ(i) * k);
+  }
+  g.computeVertexNormals(); return mesh;
+}
+const box = (w, h, d, mat, x, y, z, rad = .08) => { const m = knete(new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 8, rad), mat), .02); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; scene.add(m); return m; };
+box(30, .2, 30, M(0xa9d8b8), 0, -.1, 0, .02);
+// Rollfeld-Streifen
+for (let i = -4; i < 5; i++) box(.15, .02, 1.2, M(0xfff6e8), i * 1.6, .03, 3.2, .04);
+// Münzstapel als Lohn-Leiter (3 Stufen)
+const gold = M(0xffcf5a);
+const gruen = M(0x4fd47e);
+[[ -1.2, 4], [0.4, 8], [2.0, 13]].forEach(([x, n], i) => {
+  for (let k = 0; k < n; k++) { const c = knete(new THREE.Mesh(new THREE.CylinderGeometry(.55, .55, .18, 40, 3), i == 2 ? gruen : gold), .012); c.position.set(x, .1 + k * .2, 0); c.castShadow = true; c.rotation.y = k * .3; scene.add(c); }
+});
+// Figur: Pilot
+function figur(x, y, z) {
+  const grp = new THREE.Group(); grp.position.set(x, y, z); grp.rotation.y = .5; scene.add(grp);
+  const add = (m, px, py, pz) => { knete(m, .03); m.position.set(px, py, pz); m.castShadow = true; grp.add(m); return m; };
+  const haut = M(0xf3c39c);
+  add(new THREE.Mesh(new THREE.CapsuleGeometry(.42, .7, 8, 24), M(0x4a6fd1)), 0, .8, 0);
+  add(new THREE.Mesh(new THREE.SphereGeometry(.48, 48, 32), haut), 0, 1.78, 0);
+  const kappe = add(new THREE.Mesh(new THREE.CylinderGeometry(.5, .46, .22, 32), M(0x4a6fd1)), 0, 2.15, 0);
+  add(new THREE.Mesh(new THREE.BoxGeometry(.5, .05, .3), M(0x111111)), 0, 2.05, .4);
+  add(new THREE.Mesh(new THREE.BoxGeometry(.22, .1, .02), M(0xf2c94c, { metalness: .7 })), 0, 2.17, .5);
+  const eye = M(0x1a1420); add(new THREE.Mesh(new THREE.SphereGeometry(.06, 16, 12), eye), -.16, 1.82, .44); add(new THREE.Mesh(new THREE.SphereGeometry(.06, 16, 12), eye), .16, 1.82, .44);
+  const mund = add(new THREE.Mesh(new THREE.TorusGeometry(.11, .025, 8, 24, Math.PI), M(0x7a1f2a)), 0, 1.65, .45); mund.rotation.z = Math.PI;
+  add(new THREE.Mesh(new THREE.BoxGeometry(.5, .06, .02), M(0xf2c94c, { metalness: .7 })), 0, 1.15, .43);
+  const arm = add(new THREE.Mesh(new THREE.CapsuleGeometry(.1, .6, 6, 12), M(0x4a6fd1)), .55, 1.25, .1); arm.rotation.z = -2.3;
+}
+figur(-3.2, 0, .6);
+// Flugzeug im Hintergrund
+const fl = new THREE.Group(); fl.position.set(0.3, 6.2, -6); fl.rotation.set(-.35, .5, .15); fl.rotation.set(0, .5, .15); fl.scale.set(.7,.7,.7); scene.add(fl);
+const w = M(0xfff8f0);
+const rumpf = new THREE.Mesh(new THREE.CapsuleGeometry(.5, 4, 8, 24), w); rumpf.rotation.z = Math.PI / 2; fl.add(rumpf);
+const fluegel = new THREE.Mesh(new RoundedBoxGeometry(1.4, .12, 5, 2, .05), w); fluegel.position.x = .2; fl.add(fluegel);
+const leit = new THREE.Mesh(new RoundedBoxGeometry(.8, 1.1, .12, 2, .05), M(0x4fd47e)); leit.position.set(-2.2, .6, 0); fl.add(leit);
+r.render(scene, cam);
+window.FERTIG = true;
+</script></body></html>
