@@ -46,6 +46,16 @@ STIMMEN = {
               "telling a friend something surprising, casual standard German, not exaggerated.",
     "gehaltscheck": "A German man around thirty, curious and lively voice like the host of a popular "
                     "knowledge podcast, natural standard German, engaging rhythm.",
+    # Lohn LOGIK: Stimmvergleich 14.12.2026 (Bre wählt A, B oder C)
+    "gehaltscheck_a": "A German man in his early thirties with a calm, clear and trustworthy voice, like a respected "
+                      "business news anchor explaining money in plain words. Confident, matter-of-fact, relaxed pace, "
+                      "slight smile in the voice, natural standard German without accent.",
+    "gehaltscheck_b": "A German woman around thirty with a clear, confident and friendly voice, like a popular finance "
+                      "explainer on social media. Direct, modern, a bit witty, natural conversational rhythm, "
+                      "standard German without accent.",
+    "gehaltscheck_c": "A young German man in his mid-twenties, energetic but not shouting, curious and slightly "
+                      "cheeky like a creator revealing surprising salary facts to a friend. Natural pauses, lively "
+                      "melody, casual standard German.",
     # Rate MAL: Professor Clever (Strichmännchen-Moderator, ab 07.12.2026)
     # Stimme C aus dem Vergleich vom 07.12.2026 (von Bre ausgewählt)
     "quizgang": "A German professor around sixty with a warm, slightly raspy, deep voice, humorous and charismatic "
@@ -78,6 +88,9 @@ MODUS = {
     "quizgang": {"ref": REF_LEBHAFT, "base": "1.7B", "am_stueck": True, "raum": True},
     "jura": {"base": "0.6B", "am_stueck": True, "raum": True},   # 1.7B verhaspelt sich mit der Jura-Referenz
     "quizgang_a": {"direkt": True},
+    "gehaltscheck_a": {"base": "0.6B", "am_stueck": True, "raum": True},
+    "gehaltscheck_b": {"base": "0.6B", "am_stueck": True, "raum": True},
+    "gehaltscheck_c": {"base": "0.6B", "am_stueck": True, "raum": True},
     "quizgang_b": {"ref": REF_LEBHAFT, "base": "1.7B"},
     "quizgang_c": {"ref": REF_LEBHAFT, "base": "1.7B"},
 }

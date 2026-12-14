@@ -89,3 +89,10 @@ live laden.
 Danach in engine/audio.py eine Funktion sfx(name) bauen, die passende Sounds aus der Bibliothek zieht (mit Variation,
 damit nicht jedes Video gleich klingt) und mit librosa auf den Beat legt. Vorher/Nachher-Hörprobe in bau.md vermerken.
 Perplexity: nicht einbauen (API kostenpflichtig, kein Gratis-Kontingent); Recherche läuft über WebSearch/WebFetch.
+
+## Lohn LOGIK (Bre, 14.12.2026)
+Renderer shorts/kanaele/gehaltscheck.py: Stimme einbauen (wie jura/quizgang, feste Stimme aus shorts/assets/stimmen/gehaltscheck.wav,
+Feld "sprechen" je Szene), animierte grüne "Lohn-Leiter" (Balken wächst zur Zahl, Zähler läuft hoch, Reveal-Sound),
+Countdown-Szene für "Schätz mal!", Ranking-Szene Platz 5 → 1, Berufs-Steckbrief-Szene (Brutto/Netto/Einstieg/10 Jahre/Haken).
+Optik passend zu Profilbild/Banner (dunkel, grüne Glow-Balken, Inter Black).
+

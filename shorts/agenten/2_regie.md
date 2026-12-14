@@ -98,7 +98,7 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
   Antwort (höchstens 15 Wörter, ausformuliert, keine Ziffern), den Professor Clever nach der Auflösung sagt.
   Beispiel KN: "Konstanz liegt direkt am Bodensee und grenzt an die Schweiz." Quelle pro Fakt in regie.md notieren.
   Kein Fakt, wenn er nicht sicher stimmt.
-- gehaltscheck: szenen [hook, zahl, balken, text, ende] mit Werten und `quelle`
+- gehaltscheck: szenen [hook, zahl, balken, text, ende] mit Werten und `quelle`, ab 14.12.2026 mit `sprechen` je Szene und Reihe aus dem Konzept unten
 - gymfakten (`mythos_fakt`): behauptung, urteil (Mythos|Fakt), punkte (2–4), studie {quelle, aussage}, ende
 - jura (`ist_das_legal`): szene_typ, frage, szene_text, urteil (Legal|Illegal|Kommt drauf an), norm, punkte, ende
 - kochen (`unter2`): szenen [hook, zutaten, schritt…, summe, ende] mit sprechen, bild (englische Suchbegriffe),
@@ -145,6 +145,23 @@ Vier Reihen, im Wechsel (pro Woche jede Reihe mindestens zweimal, nie dieselbe R
 Schluss jedes Videos: Frage an die Zuschauer ("Was tut dir am meisten weh? Dazu mache ich die nächste Übung") und
 Vorschläge aus Kommentaren als eigene Folgen umsetzen. Gesundheits-Hinweis in jede Beschreibung
 ("keine medizinische Beratung, bei Beschwerden ärztlich abklären").
+
+## LOHN LOGIK: Konzept "Dein Kompass durch die Arbeitswelt" (Bre, 14.12.2026, ersetzt den reinen Steuer-/Mindestlohn-Mix)
+Zielgruppe: Schüler, Azubis, Studierende, Berufstätige, die wissen wollen, was Jobs wirklich bringen. Jede Zahl mit Quelle
+(Entgeltatlas der Bundesagentur für Arbeit, Tarifverträge, Destatis, Gesetze) und Stand; Netto immer mit Annahme
+(Steuerklasse I, kinderlos, Jahr). Reihen (Anteil pro Woche):
+1. "Was verdient eigentlich …?" (~40 %, Hauptreihe): ein Beruf pro Video – Brutto/Netto beim Einstieg und nach ca. 10 Jahren,
+   Weg (Ausbildung/Studium, Dauer), ein ehrlicher Haken am Job. Hook als Vergleich oder Überraschung ("Pilot oder Fluglotse –
+   wer verdient mehr?"). Berufswünsche aus Kommentaren als eigene Folgen umsetzen (im Video nennen: "Gewünscht von …" ohne
+   Namen, nur "aus euren Kommentaren").
+2. "Schätz mal!" (~20 %): Beruf zeigen → Countdown zum Mitraten → Lohn-Leiter wächst → echte Zahl. Kommentar-Aufruf "Dein Tipp?".
+3. "Top 5" (~15 %): Rankings (z. B. bestbezahlte Ausbildungsberufe, Jobs ohne Studium über 4.000 €), Platz 1 immer zuletzt.
+4. "Job-Hack" (~15 %): Nutzwert mit Geld-/Karriere-Bezug (Gehalt verhandeln, Überstunden, Probezeit, Urlaub, Homeoffice-Jobs,
+   Gehaltsabrechnung lesen). Abgrenzung zu Du hast RECHT: hier zählt das Geld/die Karriere, nicht die Rechtsfrage.
+5. "Lohn-News" (~10 %): Mindestlohn, Tarifrunden, Steuer-/Abgabenänderungen.
+Wiedererkennung: die grüne "Lohn-Leiter" (Balken aus dem Logo) wächst in jedem Video animiert zur Zahl (Manim/HyperFrames).
+Stimme: ab sofort jedes Video mit fester Stimme (Bre wählt aus dem Stimmvergleich A/B/C); bis dahin Feld "stimme" setzen,
+der Renderer nutzt dann die gewählte feste Stimme. Langes Video pro Woche: "10 Berufe im Gehalts-Check" (6–10 min).
 
 ## Langes Video pro Woche (jura, gymfakten, gehaltscheck, kochen; nicht quizgang)
 Pro Kanal 1 Auftrag `format: "lang"` (16:9, 6–10 Min.) mit Slot Samstag 17:00, Kapiteln (je Kapitel Titel,

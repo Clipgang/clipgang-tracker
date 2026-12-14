@@ -2,6 +2,10 @@ name: Stimmtest (nur Audio)
 
 on:
   workflow_dispatch:
+    inputs:
+      skript:
+        description: Testskript
+        default: tools/stimmtest.py
 
 permissions:
   contents: write
@@ -28,7 +32,7 @@ jobs:
           pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet qwen-tts soundfile numpy num2words
       - name: Stimmen erzeugen
-        run: python tools/stimmtest.py
+        run: python ${{ inputs.skript || 'tools/stimmtest.py' }}
       - name: Ergebnis speichern
         run: |
           cd stimmtest && git init -q && git checkout -q -b shorts-stimmtest
