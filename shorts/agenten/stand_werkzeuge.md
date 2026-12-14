@@ -11,11 +11,16 @@ Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shor
   Wort-für-Wort-Untertitel (jura, gymfakten, gehaltscheck; y 1385).
 - 14.12.2026 Lohn LOGIK: Knet-Renderer (Miniaturwelt, Knet-Figuren, Münztürme), feste Stimme Variante A.
 - 14.12.2026 Professor Clever Teil 1: neue Kreidetafel mit Raumtiefe.
+- 14.12.2026 Du hast RECHT Teil 1: `engine/pixelfx.py` (eigener Code statt pixelfx-JS): Licht-Pass (Glut um Fenster/Lampen,
+  gerasterte Vignette), Impact-Shake beim Urteil (7 Frames), Partikel je Urteil (Illegal: Funken, bei Bußgeld Münzregen mit
+  Münz-Sound; Legal: Konfetti; sonst Blitz + Ausrufezeichen). In jura.py eingebaut, Fehler schalten nur die Effekte ab.
+  Testrender 20 s für 24,6 s Video. KW-51-Videos 03–14 zum Neu-Render eingetragen.
 - 14.12.2026 Wissen: `wissen/viralitaet_2026-12.md`, Regeln in 2_regie/3_bau/4_qualitaet, Hypothesen in allen Regelbüchern.
 
 ## Offen (Reihenfolge = Priorität)
-1. FITWISE: 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30". ← als Nächstes
-2. Du hast RECHT: HD-Pixel-Art (pixel_hd.py) + pixelfx-Effekte (Hammer, Münzen, Blitz, Konfetti); 3D-Spielzeug als A/B-Test.
+1. Du hast RECHT Teil 2 (Bre: zuerst RECHT): HD-Figuren mit Schattierung und Mimik, Dithering-Himmel, Parallax-Ebenen nach
+   branding/stiltest/pixel_hd.py; Gerichtshammer-Effekt beim Urteil; danach 3D-Spielzeug als A/B-Test. ← als Nächstes
+2. FITWISE: 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30".
 3. Professor Clever Teil 2: größerer Professor mit Schatten, Timer-Ring, "Frage x/5" in Kreide, Punkte-Kreise.
 4. Kamera-Hilfsfunktion `engine/kamera.py` mit den Werten aus 3_bau.md (Smootherstep-Fahrten, Punch-in auf Pointe-Wörter, Shake).
 5. Untertitel-Position nach Recherche testen (y ≈ 1150–1300 statt 1385), Loop-Schnitt ohne Musik-Fade-out.

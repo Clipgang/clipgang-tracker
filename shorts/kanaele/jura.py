@@ -19,7 +19,9 @@ import zlib
 
 from PIL import Image, ImageDraw
 
-from shorts.engine import audio, pixel
+from PIL import ImageChops
+
+from shorts.engine import audio, pixel, pixelfx
 from shorts.engine.video import FPS, Render, clamp, ease_out_cubic
 
 ROT, GRUEN, GELB = (214, 48, 49), (60, 180, 90), (255, 210, 63)
@@ -1096,6 +1098,19 @@ def render(a, ausgabe, variante=None):
         t0 += dd
     t_szene = starts[1]
     t_urteil = next((st for st, p in zip(starts, plan) if p[0] == "urteil"), None)
+    # HD-Pixel-Effekte (engine/pixelfx.py): Partikel + Shake zum Urteil, passender Sound
+    fx_seed = zlib.crc32(a.get("szene_typ", "").encode()) % 997
+    fx_arten = pixelfx.art_fuer(a.get("urteil", ""), " ".join(
+        [str(x) for x in (a.get("punkte") or []) + (a.get("regeln") or [])] + [a.get("norm") or ""]))
+    if t_urteil is not None:
+        for art, versatz in (("muenzen", 0.35), ("konfetti", 0.2)):
+            if art in fx_arten:
+                try:
+                    klang = audio.sfx(art, variante=fx_seed)
+                    if klang:
+                        spur.setze(max(0.0, t_urteil + versatz - klang[1]), klang[0], 0.6)
+                except Exception:
+                    pass
 
     r = Render(ausgabe, dauer)
     r.untertitel(True)
@@ -1107,6 +1122,17 @@ def render(a, ausgabe, variante=None):
         t_fall = (t - t_szene if typ == "szene" else 0) if typ in ("hook", "szene") else 4.0
         u_t = (t - t_urteil) if t_urteil is not None and t >= t_urteil else None
         szene = szene_fn(t_fall, t, u_t)
+        try:
+            szene = pixelfx.licht(szene)
+            if u_t is not None:
+                for art in fx_arten:
+                    szene = pixelfx.effekt(szene, art, u_t - (0.35 if art == "muenzen" else 0.1), fx_seed)
+                dx, dy = pixelfx.shake(u_t - 0.12)
+                if dx or dy:
+                    szene = ImageChops.offset(szene, dx, dy)
+        except Exception as e:                                   # Effekte dürfen das Video nie blockieren
+            if fi == 0:
+                print("pixelfx aus:", e)
         txt = Image.new("RGBA", (pixel.TB, pixel.TH), (0, 0, 0, 0))
         d = ImageDraw.Draw(txt)
         # Kopfzeile
