@@ -60,6 +60,14 @@ Open Loops halten die Spannung über das ganze Video, Dopamin-Loops liefern zwis
 Grenzen: keine falschen Versprechen, keine Fake-Zahlen, keine Reizüberflutung, die den Inhalt unverständlich macht. Der Inhalt muss stimmen und Nutzen haben.
 Im Auftrag optional `"dopamin": {"wechsel_s": 2.5, "belohnungen": ["…", "…"], "fortschritt": "Frage x/5"}`; was der Renderer noch nicht kann, unter "Für den Bau" beschreiben.
 
+## NATÜRLICHE SPRACHE (Bre, 14.12.2026)
+Sprechtexte, Titel, Beschreibungen und erste Kommentare dürfen nicht nach KI klingen. Vor dem Abschluss jeden Text
+gegen die Muster aus dem Humanizer-Skill prüfen (https://github.com/blader/humanizer, MIT, basiert auf Wikipedias
+"Signs of AI writing"): keine Floskeln ("In der heutigen Zeit", "Tauchen wir ein"), keine Dreier-Aufzählungen aus Gewohnheit,
+keine leeren Verstärker ("wirklich", "unglaublich" ohne Grund), keine Gedankenstrich-Ketten, keine Schein-Gegensätze
+("Es geht nicht um X, sondern um Y"), keine übertriebene Begeisterung. Stattdessen: kurze Sätze, wie ein Mensch redet,
+konkrete Zahlen und Beispiele. Inhalt und Fakten bleiben unverändert.
+
 ## Auftragsformate (genau so, wie die Renderer sie lesen)
 Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
 - quizgang = Kanal "Professor Clever" (`5stufen`, Vorlage: shorts/auftraege/quizgang/014_deutschland.json):

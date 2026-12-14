@@ -19,6 +19,8 @@ Lies `shorts/agenten/README.md` und alle Dateien in `shorts/woche/<JJJJ-KW>/`.
 7. **Dopamin-Loops** (2_regie.md): kein Stillstand über 3 s (Standbilder alle 2 s), Mini-Belohnung alle 5–8 s,
    Fortschritt sichtbar, Reveal-Sounds. Fehlt etwas, Auftrag anpassen oder unter "Für den Bau" melden.
 
+8. **Natürliche Sprache** (2_regie.md): Sprechtext, Titel, Beschreibung ohne typische KI-Muster; sonst umschreiben.
+
 ## Ausgabe
 - Korrekturen an Aufträgen committen (Push rendert neu).
 - `shorts/woche/<JJJJ-KW>/qualitaet.md`: pro Kanal freigegeben / korrigiert / gestrichen mit Grund.
