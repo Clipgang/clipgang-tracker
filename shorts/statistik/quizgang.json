@@ -294,7 +294,7 @@
  {
   "datum": "2026-12-14",
   "abos": 0,
-  "aufrufe": 1702,
+  "aufrufe": 1874,
   "videos": [
    {
     "video": "WBajq-LTLB4",
@@ -311,7 +311,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T07:30:00+01:00",
     "status": "public",
-    "alter_h": 151.8,
+    "alter_h": 157.2,
     "aufrufe": 314,
     "likes": 3,
     "kommentare": 0
@@ -331,7 +331,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T18:30:00+01:00",
     "status": "public",
-    "alter_h": 140.8,
+    "alter_h": 146.2,
     "aufrufe": 202,
     "likes": 1,
     "kommentare": 0
@@ -351,7 +351,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T12:30:00+01:00",
     "status": "public",
-    "alter_h": 122.8,
+    "alter_h": 128.2,
     "aufrufe": 54,
     "likes": 0,
     "kommentare": 0
@@ -371,7 +371,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T15:30:00+01:00",
     "status": "public",
-    "alter_h": 143.8,
+    "alter_h": 149.2,
     "aufrufe": 68,
     "likes": 1,
     "kommentare": 0
@@ -391,7 +391,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T18:30:00+01:00",
     "status": "public",
-    "alter_h": 116.8,
+    "alter_h": 122.2,
     "aufrufe": 3,
     "likes": 0,
     "kommentare": 0
@@ -411,7 +411,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T12:30:00+01:00",
     "status": "public",
-    "alter_h": 98.8,
+    "alter_h": 104.2,
     "aufrufe": 186,
     "likes": 2,
     "kommentare": 0
@@ -431,7 +431,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 92.8,
+    "alter_h": 98.2,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -451,7 +451,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 74.8,
+    "alter_h": 80.2,
     "aufrufe": 19,
     "likes": 0,
     "kommentare": 0
@@ -471,7 +471,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 68.8,
+    "alter_h": 74.2,
     "aufrufe": 58,
     "likes": 1,
     "kommentare": 0
@@ -491,7 +491,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 50.8,
+    "alter_h": 56.2,
     "aufrufe": 72,
     "likes": 0,
     "kommentare": 0
@@ -511,8 +511,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 44.8,
-    "aufrufe": 202,
+    "alter_h": 50.2,
+    "aufrufe": 207,
     "likes": 1,
     "kommentare": 0
    },
@@ -531,8 +531,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 26.8,
-    "aufrufe": 109,
+    "alter_h": 32.2,
+    "aufrufe": 117,
     "likes": 0,
     "kommentare": 0
    },
@@ -551,8 +551,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 20.8,
-    "aufrufe": 581,
+    "alter_h": 26.2,
+    "aufrufe": 582,
     "likes": 3,
     "kommentare": 0
    },
@@ -571,8 +571,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T12:30:00+01:00",
     "status": "public",
-    "alter_h": 2.8,
-    "aufrufe": 9,
+    "alter_h": 8.2,
+    "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
    },
@@ -590,8 +590,8 @@
     "dauer_s": null,
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T18:30:00+01:00",
-    "status": "private",
-    "alter_h": -3.2,
+    "status": "public",
+    "alter_h": 2.2,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -611,7 +611,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T12:30:00+01:00",
     "status": "private",
-    "alter_h": -21.2,
+    "alter_h": -15.8,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "h_EhNw3HjtQ",
+    "auftrag": "auftraege/quizgang/2026-51_04_weihnachtsfilme.json",
+    "format": "5stufen",
+    "titel": "Weihnachtsfilme: Schaffst du alle 5 ohne Hilfe? 🎄 #weihnachten #quiz",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 18,
+    "dauer_s": 70.1,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-15T18:30:00+01:00",
+    "status": "private",
+    "alter_h": -21.8,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

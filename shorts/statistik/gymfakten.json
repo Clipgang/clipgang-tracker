@@ -47,7 +47,7 @@
  {
   "datum": "2026-12-14",
   "abos": 0,
-  "aufrufe": 0,
+  "aufrufe": 171,
   "videos": [
    {
     "video": "m_Tl-pBzO2c",
@@ -64,8 +64,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 7.8,
-    "aufrufe": 1,
+    "alter_h": 13.2,
+    "aufrufe": 3,
     "likes": 0,
     "kommentare": 0
    },
@@ -83,8 +83,8 @@
     "dauer_s": 37.2,
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
-    "status": "private",
-    "alter_h": -4.2,
+    "status": "public",
+    "alter_h": 1.2,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -104,8 +104,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 7.8,
-    "aufrufe": 210,
+    "alter_h": 13.2,
+    "aufrufe": 367,
     "likes": 3,
     "kommentare": 0
    },
@@ -124,7 +124,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "private",
-    "alter_h": -16.2,
+    "alter_h": -10.8,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "qDBdKJ1b79o",
+    "auftrag": "auftraege/gymfakten/2026-51_r03_einschlafen_todo_liste.json",
+    "format": "erklaert",
+    "titel": "Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf",
+    "reihe": "Alltags-Hack",
+    "titel_muster": "studie_trick",
+    "hook_art": "situation",
+    "loop_art": "",
+    "test": "",
+    "stunde": 19,
+    "dauer_s": 30.3,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-15T19:30:00+01:00",
+    "status": "private",
+    "alter_h": -22.8,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
