@@ -28,6 +28,9 @@ def sprechtext_probleme(auftrag):
         from shorts.kanaele.quizgang import sprechtexte
         sp = sprechtexte(auftrag)
         texte = [sp["hook"], sp["ende"]] + sp["ansagen"] + sp["antworten"]
+    elif auftrag["kanal"] == "gehaltscheck":     # "sprechen" je Szene, sonst aus den Szenen gebildet
+        from shorts.kanaele.gehaltscheck import sprechtexte
+        texte = sprechtexte(auftrag)
     else:
         sp = auftrag.get("sprechen")
         if not sp:
@@ -66,7 +69,8 @@ def main():
             if key in erledigt:
                 continue
             auftrag = json.load(open(pfad, encoding="utf-8"))
-            stimme = auftrag.get("stimme", True if kanal in ("kochen", "quizgang") else None)
+            # Lohn LOGIK spricht ab 14.12.2026 immer mit fester Stimme (gehaltscheck.wav, Variante A)
+            stimme = auftrag.get("stimme", True if kanal in ("kochen", "quizgang", "gehaltscheck") else None)
             variante = einstellungen["stimme"] if stimme is True else (stimme or "keine")
             name = f"{kanal}_{os.path.splitext(os.path.basename(pfad))[0]}.mp4"
             if variante != "keine":

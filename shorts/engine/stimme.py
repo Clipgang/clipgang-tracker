@@ -89,6 +89,8 @@ MODUS = {
     "jura": {"base": "0.6B", "am_stueck": True, "raum": True},   # 1.7B verhaspelt sich mit der Jura-Referenz
     "quizgang_a": {"direkt": True},
     "gehaltscheck_a": {"base": "0.6B", "am_stueck": True, "raum": True},
+    # Lohn LOGIK: feste Stimme = Variante A (Bre, 14.12.2026), gleiche Einstellungen wie beim Stimmvergleich
+    "gehaltscheck": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gehaltscheck_b": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gehaltscheck_c": {"base": "0.6B", "am_stueck": True, "raum": True},
     "quizgang_b": {"ref": REF_LEBHAFT, "base": "1.7B"},

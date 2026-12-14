@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// Lohn LOGIK: Knet-/Clay-Miniaturwelt (Vorlage stiltest/stadt_clayneutral.html), Werkzeug-Ausbau 14.12.2026.
+// ?modus=kulisse&u=stadt|land|kueste|berge|industrie  -> Hintergrund 1080x1920 (Platz vorn Mitte für Münztürme)
+// ?modus=figur&v=0..3                                 -> neutrale, erwachsene Block-Figur in Knet-Optik, transparent
+// ?modus=muenze&f=gold|gruen                          -> eine Knet-Münze, transparent
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+const q = new URLSearchParams(location.search);
+const MODUS = q.get('modus') || 'kulisse', U = q.get('u') || 'stadt';
+const W = MODUS === 'kulisse' ? 1080 : 600, H = MODUS === 'kulisse' ? 1920 : (MODUS === 'muenze' ? 300 : 900);
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true });
+r.setSize(W, H); r.setPixelRatio(1);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.15;
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene();
+const HIMMEL = { stadt: 0xf3d9c4, land: 0xf0e2c0, kueste: 0xd8e8ec, berge: 0xdfe4ee, industrie: 0xe6d6cc }[U];
+if (MODUS === 'kulisse') { scene.background = new THREE.Color(HIMMEL); scene.fog = new THREE.Fog(HIMMEL, 52, 95); }
+scene.add(new THREE.HemisphereLight(0xfff0e0, 0xb48a8a, 1.25));
+const sun = new THREE.DirectionalLight(0xffd6a8, 2.7); sun.position.set(-14, 22, 10); sun.castShadow = true;
+sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, far: 80 });
+sun.shadow.radius = 4; sun.shadow.bias = -0.0004; scene.add(sun);
+
+let seed = { stadt: 11, land: 23, kueste: 37, berge: 41, industrie: 53 }[U] || 11;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const pick = a => a[Math.floor(rnd() * a.length)];
+function knete(mesh, amp = .012) {          // leichte Fingerdellen, nahtlos (Verschiebung entlang der Normalen)
+  const g = mesh.geometry, p = g.attributes.position, n = g.attributes.normal;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+    const k = (Math.sin(x * 23 + y * 17) * Math.cos(z * 19 - y * 13)) * amp;
+    p.setXYZ(i, x + n.getX(i) * k, y + n.getY(i) * k, z + n.getZ(i) * k);
+  }
+  g.computeVertexNormals(); return mesh;
+}
+const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: .9, metalness: 0, ...o });
+const add = (geo, mat, x, y, z, parent = scene) => { const m = knete(new THREE.Mesh(geo, mat), .006); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent.add(m); return m; };
+const rbox = (w, h, d, mat, x, y, z, rad = .12, parent = scene) => add(new RoundedBoxGeometry(w, h, d, 4, rad), mat, x, y + h / 2, z, parent);
+
+const WAND = [0xf6e6d6, 0xf2c6b6, 0xbfe0d6, 0xf7d9a8, 0xe8c4d8, 0xcfe3f3];
+const DACH = [0xe98a7a, 0x7fbfae, 0xf0a35e, 0xd97a92];
+const fenster = M(0x5a6f8a, { roughness: .3 });
+const fensterLicht = M(0xffe2a0, { emissive: 0xffc46a, emissiveIntensity: 1.4 });
+function haus(x, z, w, d, h, opts = {}) {
+  rbox(w, h, d, M(opts.farbe ?? pick(WAND)), x, 0, z, .14);
+  for (let fy = .7; fy < h - .4; fy += .85) {
+    for (let fx = -w / 2 + .45; fx <= w / 2 - .45; fx += .6)
+      add(new RoundedBoxGeometry(.32, .42, .06, 2, .04), rnd() < .25 ? fensterLicht : fenster, x + fx, fy, z + d / 2 + .02);
+    for (let fz = -d / 2 + .45; fz <= d / 2 - .45; fz += .6)
+      add(new RoundedBoxGeometry(.06, .42, .32, 2, .04), rnd() < .25 ? fensterLicht : fenster, x + w / 2 + .02, fy, z + fz);
+  }
+  const t = opts.dach ?? Math.floor(rnd() * 3), dm = M(pick(DACH));
+  if (t === 0) add(new THREE.SphereGeometry(Math.min(w, d) * .38, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), dm, x, h, z);
+  else if (t === 1) { const p = add(new THREE.ConeGeometry(Math.max(w, d) * .72, 1.1, 4), dm, x, h + .55, z); p.rotation.y = Math.PI / 4; }
+  else rbox(w + .15, .18, d + .15, dm, x, h, z, .06);
+}
+function baum(x, z, s = 1, nadel = false) {
+  add(new THREE.CylinderGeometry(.08 * s, .1 * s, .5 * s, 8), M(0x9a6a4a), x, .25 * s, z);
+  if (nadel) { add(new THREE.ConeGeometry(.5 * s, 1.3 * s, 10), M(0x5fae8a), x, 1.1 * s, z); }
+  else add(new THREE.IcosahedronGeometry(.55 * s, 1), M(pick([0x7cc4a0, 0x92d08a, 0x6fbf98])), x, .85 * s, z);
+}
+const frei = (x, z) => x > -2.5 && x < 9 && z > -3.5 && z < 6;     // Platz vorn Mitte bleibt frei (Münztürme, Figur)
+
+function kulisse() {
+  const boden = { stadt: 0xe9d2bc, land: 0xbfe0a0, kueste: 0xf2dfb8, berge: 0xcfe3c2, industrie: 0xd9ccc2 }[U];
+  rbox(30, .6, 30, M(boden), 0, -.6, 0, .3);
+  // Platz (Bühne) vorn
+  rbox(10, .05, 8.5, M({ land: 0xe9dcb8, kueste: 0xeedcb0, berge: 0xe6e0d0 }[U] ?? 0xf1e2d0), 3.2, 0, 1.2, .2);
+  if (U === 'stadt' || U === 'industrie') {
+    rbox(30, .02, 2.2, M(0x9aa0aa), 0, 0, -5, .01); rbox(2.2, .02, 30, M(0x9aa0aa), -4.4, 0, 0, .01);
+    for (let i = -14; i < 15; i += 1.4) { rbox(.6, .02, .12, M(0xffffff), i, .01, -5, .02); rbox(.12, .02, .6, M(0xffffff), -4.4, .01, i, .02); }
+  }
+  for (let gx = -13; gx <= 13; gx += 3.1) for (let gz = -13; gz <= 13; gz += 3.1) {
+    if (frei(gx, gz)) continue;
+    if ((U === 'stadt' || U === 'industrie') && (Math.abs(gz + 5) < 2 || Math.abs(gx + 4.4) < 2)) continue;
+    const vorne = gx + gz > 7;
+    if (U === 'stadt') {
+      if (rnd() < .18) { baum(gx, gz, 1.3); baum(gx + .9, gz + .7, 1); continue; }
+      haus(gx, gz, 1.8 + rnd() * .8, 1.8 + rnd() * .8, vorne ? 1.1 + rnd() * .8 : 1.6 + rnd() * 3.8);
+    } else if (U === 'land') {
+      if (rnd() < .45) {          // Feld mit Reihen
+        const c = pick([0xe8cf7a, 0xa8d07a, 0xd9b26a, 0x9cc98a]);
+        rbox(2.7, .12, 2.7, M(c), gx, 0, gz, .1);
+        for (let k = -1; k <= 1; k++) rbox(2.4, .08, .18, M(c - 0x101008), gx, .12, gz + k * .8, .06);
+      } else if (rnd() < .5) { baum(gx, gz, 1.2); baum(gx + .8, gz - .6, .9); }
+      else if (rnd() < .5) { add(new THREE.CylinderGeometry(.45, .45, .7, 24), M(0xe8c56a), gx, .35, gz).rotation.z = Math.PI / 2; }
+      else haus(gx, gz, 2.2, 1.8, 1.2 + rnd() * .6, { dach: 1, farbe: pick([0xf2c6b6, 0xd98a6a, 0xf6e6d6]) });
+    } else if (U === 'kueste') {
+      if (gz < -4) { continue; }   // Meer hinten
+      if (rnd() < .3) baum(gx, gz, 1.1);
+      else haus(gx, gz, 1.6 + rnd() * .6, 1.6 + rnd() * .6, 1 + rnd() * 1.4, { farbe: pick([0xffffff, 0xbfe0d6, 0xcfe3f3, 0xf6e6d6]) });
+    } else if (U === 'berge') {
+      if (rnd() < .55) { baum(gx, gz, 1.1 + rnd() * .5, true); baum(gx + .9, gz + .6, .9, true); }
+      else haus(gx, gz, 2, 1.8, 1.2 + rnd() * .5, { dach: 1, farbe: pick([0xc79a6e, 0xf6e6d6, 0xb88a5e]) });
+    } else if (U === 'industrie') {
+      if (rnd() < .5) {            // Halle mit Sheddach
+        const w = 2.6, d = 2.4, h = 1.4 + rnd();
+        rbox(w, h, d, M(pick([0xcfd6de, 0xe0c9b6, 0xb9c6cf])), gx, 0, gz, .1);
+        for (let k = -1; k <= 1; k++) { const s = add(new THREE.CylinderGeometry(.5, .5, d, 3), M(0x8fa3b5), gx + k * .8, h + .2, gz); s.rotation.x = Math.PI / 2; }
+      } else if (rnd() < .5) {     // Schornstein mit Knet-Rauch
+        add(new THREE.CylinderGeometry(.3, .4, 4.5, 20), M(0xd98a6a), gx, 2.25, gz);
+        for (let k = 0; k < 4; k++) add(new THREE.SphereGeometry(.4 + k * .15, 20, 14), M(0xf4f0ec), gx + k * .35, 4.8 + k * .55, gz - k * .2);
+      } else {                     // Container
+        for (let k = 0; k < 2; k++) rbox(2.2, .8, .9, M(pick([0xe98a7a, 0x7fbfae, 0xf0a35e, 0x6f9fd8])), gx, k * .82, gz, .05);
+      }
+    }
+  }
+  if (U === 'kueste') {          // Meer, Leuchtturm, Boot
+    const wasser = rbox(30, .1, 11, M(0x7cc4d8, { roughness: .35 }), 0, 0, -9.5, .05);
+    for (let i = 0; i < 6; i++) { const lt = 2 * i; add(new THREE.CylinderGeometry(.5 - i * .03, .53 - i * .03, .7, 24), M(i % 2 ? 0xffffff : 0xe36a5a), -2, .35 + i * .7, -3.4); }
+    add(new THREE.SphereGeometry(.4, 20, 12), M(0xffe2a0, { emissive: 0xffc46a, emissiveIntensity: 1.5 }), -2, 4.6, -3.4);
+    const boot = new THREE.Group(); boot.position.set(6, .15, -6.5); scene.add(boot);
+    rbox(2, .4, .8, M(0xffffff), 0, 0, 0, .18, boot); rbox(.08, 1.6, .08, M(0x9a6a4a), 0, .4, 0, .03, boot);
+    add(new THREE.ConeGeometry(.6, 1.2, 3), M(0xf2c6b6), .35, 1.4, 0, boot);
+  }
+  if (U === 'berge') {           // Bergkette hinten mit Schnee
+    for (const [x, z, s] of [[-10, -12, 7], [-3, -13, 9], [5, -12.5, 8], [12, -11, 6.5], [-14, -6, 5]]) {
+      add(new THREE.ConeGeometry(s * .7, s, 7), M(0x9cb0a8), x, s / 2, z);
+      add(new THREE.ConeGeometry(s * .25, s * .36, 7), M(0xffffff), x, s * .82, z);
+    }
+  }
+  // Laternen
+  for (const [x, z] of [[-1.8, 5.6], [8.6, 5.6], [-1.8, -3], [8.6, -3]]) {
+    add(new THREE.CylinderGeometry(.04, .05, 1.2, 8), M(0x555a66), x, .6, z);
+    add(new THREE.SphereGeometry(.13, 16, 12), M(0xffe6a0, { emissive: 0xffc860, emissiveIntensity: 2.2 }), x, 1.25, z);
+    const pl = new THREE.PointLight(0xffc870, 1.2, 3, 2); pl.position.set(x, 1.2, z); scene.add(pl);
+  }
+  const cam = new THREE.PerspectiveCamera(24, W / H, .1, 200);
+  cam.position.set(30, 30, 30); cam.lookAt(2.6, 1.2, -0.4);
+  return cam;
+}
+
+function figur(v) {              // neutrale, erwachsene Block-Figur (keine Berufs-Uniform, keine Marke)
+  const HAUT = [0xe8b893, 0xc99572, 0x9c6b4e, 0xf0c9a8][v % 4];
+  const JACKE = [0x34508f, 0x6f8f72, 0x8a5a6a, 0x5a6f8a][v % 4], HOSE = [0x2c3f80, 0x3a4a40, 0x3a3a44, 0x2f3a4f][v % 4];
+  const HAAR = [0x3a2a22, 0x2a2420, 0x6a4a30, 0x8a8a8a][v % 4];
+  const g = new THREE.Group(); scene.add(g); g.rotation.y = .55;
+  const KM = c => new THREE.MeshStandardMaterial({ color: c, roughness: .97, metalness: 0 });
+  const kb = (w, h, d, c, x, y, z, rad = .07) => { const o = knete(new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 6, rad), KM(c))); o.position.set(x, y, z); o.castShadow = true; g.add(o); return o; };
+  kb(.22, .78, .24, HOSE, -.12, .45, 0); kb(.22, .78, .24, HOSE, .12, .45, 0);
+  kb(.27, .1, .32, 0x3a3a44, -.13, .05, .03, .04); kb(.27, .1, .32, 0x3a3a44, .13, .05, .03, .04);
+  kb(.5, .78, .28, JACKE, 0, 1.22, 0, .06);
+  kb(.13, .42, .02, 0xf4f4f4, 0, 1.36, .145, .02);
+  kb(.17, .72, .2, JACKE, -.34, 1.2, 0, .05); kb(.16, .13, .19, HAUT, -.34, .79, 0, .04);
+  kb(.17, .72, .2, JACKE, .34, 1.2, 0, .05); kb(.16, .13, .19, HAUT, .34, .79, 0, .04);
+  kb(.4, .44, .4, HAUT, 0, 1.86, 0, .06);
+  kb(.42, .12, .42, HAAR, 0, 2.1, -.01, .05);
+  kb(.06, .035, .02, 0x2a1e1e, -.09, 1.9, .2, .012); kb(.06, .035, .02, 0x2a1e1e, .09, 1.9, .2, .012);
+  kb(.09, .02, .015, 0x6a3b30, -.09, 1.95, .205, .008); kb(.09, .02, .015, 0x6a3b30, .09, 1.95, .205, .008);
+  kb(.1, .018, .015, 0x9a5a50, 0, 1.76, .205, .008);
+  kb(.06, .08, .05, HAUT - 0x0c0c0c, 0, 1.84, .215, .02);
+  const cam = new THREE.PerspectiveCamera(24, W / H, .1, 100);
+  cam.position.set(4.2, 3.6, 4.2); cam.lookAt(0, 1.12, 0);
+  return cam;
+}
+
+function muenze(f) {
+  const c = new THREE.Mesh(new THREE.CylinderGeometry(.65, .65, .22, 48), M(f === 'gruen' ? 0x5fd38a : 0xffcf5a, { roughness: .55, metalness: .1 }));
+  knete(c, .01); c.castShadow = true; scene.add(c);
+  const rand = new THREE.Mesh(new THREE.TorusGeometry(.5, .035, 10, 48), M(f === 'gruen' ? 0x46b872 : 0xe8b440));
+  rand.rotation.x = Math.PI / 2; rand.position.y = .115; scene.add(rand);
+  const cam = new THREE.PerspectiveCamera(20, W / H, .1, 100);
+  cam.position.set(0, 1.6, 4.2); cam.lookAt(0, 0, 0);
+  return cam;
+}
+
+const cam = MODUS === 'figur' ? figur(+(q.get('v') || 0)) : MODUS === 'muenze' ? muenze(q.get('f')) : kulisse();
+r.render(scene, cam);
+window.FERTIG = true;
+</script></body></html>

@@ -19,7 +19,7 @@ STIL = {
     "quizgang": {"bahn": (255, 255, 255, 70), "fuell": (255, 236, 150, 235), "punkt": (255, 255, 255), "form": "kreide"},
     "jura": {"bahn": (20, 16, 40, 170), "fuell": (255, 205, 60, 255), "punkt": (255, 240, 180), "form": "pixel"},
     "gymfakten": {"bahn": (10, 30, 50, 150), "fuell": (40, 230, 255, 240), "punkt": (200, 250, 255), "form": "glow"},
-    "gehaltscheck": {"bahn": (255, 246, 225, 150), "fuell": (60, 190, 110, 245), "punkt": (255, 246, 225), "form": "rund"},
+    "gehaltscheck": {"bahn": (70, 55, 40, 120), "fuell": (60, 190, 110, 245), "punkt": (255, 246, 225), "form": "rund"},
     "kochen": {"bahn": (0, 0, 0, 110), "fuell": (255, 140, 60, 245), "punkt": (255, 230, 200), "form": "rund"},
 }
 STANDARD = {"bahn": (0, 0, 0, 110), "fuell": (255, 255, 255, 230), "punkt": (255, 255, 255), "form": "rund"}

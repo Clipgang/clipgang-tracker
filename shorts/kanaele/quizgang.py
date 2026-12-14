@@ -123,6 +123,74 @@ def kreide(text, groesse, farbe=(245, 245, 240), max_b=880, art="hand"):
 
 
 def _hintergrund():
+    """Klassenzimmer im neuen Tafel-Look (Vorlage shorts/branding/stiltest/clever_neu.png, Bre 14.12.2026):
+    Wandpaneele mit Lichteinfall, unscharfes Bücherregal (Raumtiefe), Tafel mit Schatten, Schiefer-Struktur,
+    Wischspuren und Vignette. Layout (TAFEL, Texte, Professor) bleibt unverändert. Fallback: alter Look."""
+    try:
+        return _hintergrund_neu()
+    except Exception as e:
+        print("Neuer Tafel-Look fehlgeschlagen, alter Look:", e)
+        return _hintergrund_alt()
+
+
+def _hintergrund_neu():
+    rng = np.random.default_rng(4)
+    img = Image.new("RGB", (B, H))
+    d = ImageDraw.Draw(img)
+    for y in range(H):   # warme Wand
+        k = y / H
+        d.line([(0, y), (B, y)], fill=(int(236 - 30 * k), int(218 - 36 * k), int(184 - 40 * k)))
+    for x in range(0, B, 46):   # Wandpaneele
+        d.line([(x, 0), (x, H)], fill=(222, 202, 166), width=6)
+    licht = Image.new("L", (B, H), 0)   # Lichteinfall vom Fenster
+    ImageDraw.Draw(licht).polygon([(930, 330), (1080, 330), (420, 1700), (-200, 1700)], fill=70)
+    licht = licht.filter(ImageFilter.GaussianBlur(60))
+    img = Image.composite(Image.new("RGB", (B, H), (255, 240, 200)), img, licht)
+    regal = Image.new("RGBA", (B, H), (0, 0, 0, 0))   # Bücherregal links unten, unscharf
+    rd = ImageDraw.Draw(regal)
+    rd.rectangle((-20, 1080, 230, 1440), fill=(120, 78, 50, 255))
+    farben = [(180, 60, 50), (60, 100, 150), (210, 170, 70), (70, 130, 90), (140, 90, 150)]
+    for sy in (1080, 1200, 1320):
+        x = 0
+        while x < 220:
+            bw = int(rng.integers(18, 34))
+            bh = int(rng.integers(80, 110))
+            rd.rectangle((x, sy + 115 - bh, x + bw - 3, sy + 112), fill=farben[int(rng.integers(5))] + (255,))
+            x += bw
+        rd.rectangle((-20, sy + 112, 230, sy + 120), fill=(90, 56, 36, 255))
+    img.paste(regal.filter(ImageFilter.GaussianBlur(5)), (0, 0), regal.filter(ImageFilter.GaussianBlur(5)))
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, 1430, B, H), fill=(150, 98, 62))    # Holzboden
+    for y in range(1440, H, 38):
+        d.line([(0, y), (B, y)], fill=(128, 82, 52), width=4)
+    d.rectangle((0, 1420, B, 1434), fill=(110, 70, 44))
+    x0, y0, x1, y1 = TAFEL
+    d.rounded_rectangle((x0 - 32, y0 - 16, x1 + 40, y1 + 50), radius=18, fill=(70, 50, 36))   # Schatten
+    d.rounded_rectangle((x0 - 26, y0 - 26, x1 + 26, y1 + 26), radius=18, fill=(128, 84, 52))
+    tw, th = x1 - x0, y1 - y0
+    tafel = Image.new("RGB", (tw, th), (38, 74, 56))
+    noise = Image.effect_noise((tw // 4, th // 4), 40).resize((tw, th), Image.BICUBIC)
+    tafel = Image.blend(tafel, Image.merge("RGB", [noise.point(lambda v: v * .35 + 20)] * 3), .18)
+    wisch = Image.new("L", (tw, th), 0)
+    dw = ImageDraw.Draw(wisch)
+    for _ in range(9):
+        cx, cy = rng.uniform(0, tw), rng.uniform(0, th)
+        dw.ellipse((cx - 260, cy - 40, cx + 260, cy + 40), fill=int(rng.integers(18, 34)))
+    tafel = Image.composite(Image.new("RGB", (tw, th), (210, 225, 215)), tafel, wisch.filter(ImageFilter.GaussianBlur(40)))
+    vig = Image.new("L", (tw, th), 0)
+    ImageDraw.Draw(vig).rectangle((0, 0, tw, th), outline=110, width=60)
+    tafel = Image.composite(Image.new("RGB", (tw, th), (16, 34, 26)), tafel, vig.filter(ImageFilter.GaussianBlur(50)))
+    img.paste(tafel, (x0, y0))
+    d = ImageDraw.Draw(img)
+    d.rectangle((x0 - 30, y1 + 22, x1 + 30, y1 + 42), fill=(110, 72, 44))   # Kreideablage
+    d.rounded_rectangle((180, y1 + 10, 240, y1 + 24), radius=6, fill=(245, 245, 240))
+    d.rounded_rectangle((268, y1 + 12, 306, y1 + 24), radius=6, fill=(250, 214, 90))
+    schild = _banner(BANNER_TEXT)
+    img.paste(schild, ((B - schild.width) // 2, 104), schild)
+    return img
+
+
+def _hintergrund_alt():
     img = Image.new("RGB", (B, H))
     d = ImageDraw.Draw(img)
     for y in range(H):   # warme Klassenzimmer-Wand
