@@ -60,4 +60,25 @@ Lautheit der Testrender: -14,0 bis -16,3 LUFS (QA-Fenster -17,5 bis -12,5).
 ## Neu gerenderte Videos (laufende Woche, noch nicht hochgeladen)
 Sicherheitsregel in `shorts/stapel.py`: Bei Neu-Render (Eintrag in `gerendert/<kanal>.neu.txt`) bleibt das alte Video im
 Lager, wenn das neue fehlschlägt oder die QA (Länge, Lautheit) nicht besteht.
-(Stand wird unten nachgetragen.)
+
+| Kanal | neu gerendert (in Actions, mit Stimme) | Renderzeit pro Video (Actions) | Ergebnis |
+|---|---|---|---|
+| Du hast RECHT | 12/12 (2026-51_03 … _14) | 172–274 s (Ø ~235 s) | alle QA bestanden, im Lager ersetzt |
+| FITWISE | 12/12 (05, 08–11, 13, 14, r02–r06) | 200–298 s (Ø ~230 s) | alle QA bestanden, im Lager ersetzt; r02 (15.12. 07:30) ist schon in neuer Fassung hochgeladen |
+| Lohn LOGIK | 12/12 (03–14), Knet-Renderer + Stimme | 397–492 s (Ø ~434 s) | alle QA bestanden (37–45 s Länge), im Lager ersetzt. Danach Fuß-Schild ("pro Monat") unter die Münztürme verschoben (überdeckte kurz einen Wert) → zweiter Neu-Render, siehe unten |
+| Professor Clever | 12 versucht, 0 ersetzt | – | **Sicherheitsregel griff:** alle neuen Fassungen 62–73 s lang, QA-Grenze 50 s → alte Videos (66–79 s, ebenfalls über der Grenze) bleiben im Lager. Neuer Tafel-Look wirkt ab den nächsten Aufträgen. |
+| Kochen für LAU | – | – | Kanal nicht verbunden, nicht neu gerendert |
+
+**Für Regie/Qualität:** Die Quiz-Aufträge von KW 51 ergeben 62–79 s (Regelbuch-Ziel 35–45 s, QA max. 50 s). Kürzere
+Fragen/Fakten nötig, sonst kann kein neues Quiz-Video die QA bestehen.
+Upload-Slots der nächsten 24 h: alle belegt (hochgeladen oder im Lager), geprüft 14.12. ~06:45 UTC.
+
+## Offene Stufen (Reihenfolge = Priorität für den Sonntags-Bau-Agenten)
+1. Du hast RECHT: HD-Pixel-Art nach pixel_hd.py als Standard + pixelfx-Effekte (Hammer, Münzen, Blitz, Konfetti),
+   3D-Spielzeug (toy_3d.png) als A/B-Test bei ca. jedem 5. Video (`"test": {"name": "stil_pixelhd_vs_3d"}`).
+2. FITWISE: 3D-Low-Poly-Coach (fitwise3d.html) – Idee: wie bei Lohn LOGIK Posen/Bewegungsphasen einmalig mit three.js
+   vorrendern (Sprite-Sheets), dann im Python-Renderer abspielen (kein Chrome in Actions nötig).
+3. Professor Clever Teil 2: größerer Professor mit Schatten, Timer-Ring, "Frage x/5" in Kreide, Kommentar-Aufruf in der Blase.
+4. Lohn LOGIK: Szenen Countdown "Schätz mal!", Ranking Platz 5 → 1, Berufs-Steckbrief; Berufs-Accessoires für Figuren.
+5. Manim-Diagramme (quizgang kreis/balken, Lohn-Leiter), Openverse (Netzfreigabe nötig), kanal-eigene Fortschrittszähler.
+
