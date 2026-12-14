@@ -23,7 +23,7 @@ Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shor
 ## Offen (Reihenfolge = Priorität)
 1. Du hast RECHT Teil 3: Mimik (Mund/Augenbrauen je Stimmung), Parallax-Ebenen (Hintergrund langsamer), Szenen mit eigenem
    Himmel (strasse()) auf pixel.himmel umstellen; danach 3D-Spielzeug als A/B-Test.
-2. FITWISE: ← als Nächstes laut Bre-Reihenfolge offen lassen, bis sie es sagt; 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30".
+2. FITWISE (nächster Kandidat, Bre entscheidet die Reihenfolge): 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30".
 3. Professor Clever Teil 2: größerer Professor mit Schatten, Timer-Ring, "Frage x/5" in Kreide, Punkte-Kreise.
 4. Kamera-Hilfsfunktion `engine/kamera.py` mit den Werten aus 3_bau.md (Smootherstep-Fahrten, Punch-in auf Pointe-Wörter, Shake).
 5. Untertitel-Position nach Recherche testen (y ≈ 1150–1300 statt 1385), Loop-Schnitt ohne Musik-Fade-out.
