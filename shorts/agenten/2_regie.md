@@ -99,6 +99,10 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
   Beispiel KN: "Konstanz liegt direkt am Bodensee und grenzt an die Schweiz." Quelle pro Fakt in regie.md notieren.
   Kein Fakt, wenn er nicht sicher stimmt.
 - gehaltscheck: szenen [hook, zahl, balken, text, ende] mit Werten und `quelle`, ab 14.12.2026 mit `sprechen` je Szene und Reihe aus dem Konzept unten
+  (Bau 14.12.2026: Knet-Renderer spricht immer mit fester Stimme. `sprechen` je Szene = ausformulierter Satz ohne Ziffern/Zeichen;
+  fehlt es, bildet der Renderer den Text aus den Szenen. Optional `"umgebung": "stadt|land|kueste|berge|industrie"` passend zum Beruf,
+  sonst wird sie aus dem Thema erraten. Lohn-Leiter = Münztürme in `balken`, grüne Münzen für Werte mit grüner `farbe`.
+  Mit Stimme wird ein Video etwa doppelt so lang wie die Summe der `dauer`: Sprechtexte kurz halten, Ziel 35–45 s.)
 - gymfakten (`mythos_fakt`): behauptung, urteil (Mythos|Fakt), punkte (2–4), studie {quelle, aussage}, ende
 - jura (`ist_das_legal`): szene_typ, frage, szene_text, urteil (Legal|Illegal|Kommt drauf an), norm, punkte, ende
 - kochen (`unter2`): szenen [hook, zutaten, schritt…, summe, ende] mit sprechen, bild (englische Suchbegriffe),

@@ -37,10 +37,10 @@ in der Beschreibung. Rendering auf GitHub dauert länger: rechtzeitig (späteste
 
 ## Dopamin-Loops in den Renderern (Bre, 14.12.2026)
 Bei allen Kanal-Renderern nach und nach einbauen (siehe 2_regie.md, DOPAMIN-LOOPS):
-- spätestens alle 3 s ein Bildwechsel: sanfter Zoom/Punch-in (z. B. 100 → 108 % in 0,2 s) auf Schlüsselwörter, neue Elemente fliegen ein
-- Fortschrittsanzeige oben (Frage x/5, Tag x/30, Platz x), optisch zum Kanal passend
-- Reveal-Sound (kurzer Ding/Swoosh) auf jede Auflösung, kurzer Riser oder 0,3 s Stille davor; Sounds selbst erzeugt (engine/audio.py), keine fremden Samples
-- Wort-für-Wort-Untertitel mit hervorgehobenem Schlüsselwort, wo Stimme läuft
+- [x] (14.12.) spätestens alle 3 s ein Bildwechsel: sanfter Zoom/Punch-in (z. B. 100 → 108 % in 0,2 s) auf Schlüsselwörter, neue Elemente fliegen ein
+- [x] (14.12., generischer Balken + Belohnungs-Punkte; kanal-eigene Zähler offen) Fortschrittsanzeige oben (Frage x/5, Tag x/30, Platz x), optisch zum Kanal passend
+- [x] (14.12., zusätzlich CC0-Bibliothek) Reveal-Sound (kurzer Ding/Swoosh) auf jede Auflösung, kurzer Riser oder 0,3 s Stille davor; Sounds selbst erzeugt (engine/audio.py), keine fremden Samples
+- [x] (14.12.: jura, gymfakten, gehaltscheck; quizgang = Sprechblase, kochen = eigene 3-Wort-Untertitel) Wort-für-Wort-Untertitel mit hervorgehobenem Schlüsselwort, wo Stimme läuft
 Testweise rendern, Standbilder alle 2 s ziehen und prüfen, dass nirgends 3 s Stillstand ist.
 
 
@@ -48,16 +48,16 @@ Testweise rendern, Standbilder alle 2 s ziehen und prüfen, dass nirgends 3 s St
 Alles nur mit freien Lizenzen (MIT/Apache/ISC/GPL-Werkzeuge), läuft in GitHub Actions ohne GPU, keine fremden Medien.
 Jede Stufe erst testweise rendern, Standbilder alle 2 s ansehen, dann in den Kanal-Renderer übernehmen; ein Fehler in
 einer Stufe darf die anderen Kanäle nie blockieren (Fallback auf den bisherigen Renderer).
-1. **librosa Beat-Sync (alle Kanäle):** Beats/Onsets der Hintergrundmusik bestimmen (engine/audio.py erzeugt die Musik
+1. [x] (14.12., engine/takt.py, Tempo aus audio.py statt librosa) **librosa Beat-Sync (alle Kanäle):** Beats/Onsets der Hintergrundmusik bestimmen (engine/audio.py erzeugt die Musik
    selbst, daher kann das Tempo auch direkt aus den Musik-Parametern kommen). Schnitte, Punch-in-Zooms, Einblendungen und
    Reveal-Sounds auf den nächsten Beat (±80 ms) legen. Neue Hilfsfunktion engine/takt.py, von allen Renderern genutzt.
-2. **pixelfx für Du hast RECHT (jura):** https://github.com/patch-gg/pixelfx (MIT, JS, keine Abhängigkeiten). Effekte per
+2. [ ] OFFEN **pixelfx für Du hast RECHT (jura):** https://github.com/patch-gg/pixelfx (MIT, JS, keine Abhängigkeiten). Effekte per
    Node headless als Bildfolgen rendern und in die Pixel-Art-Szenen setzen: Hammerschlag/Impact beim Urteil, Münzen bei
    Bußgeldern, Blitz/Ausrufezeichen beim Twist, Konfetti bei "Legal". Lizenzhinweis in shorts/LIZENZEN.md.
-3. **Manim (Community Edition, MIT) für Lohn LOGIK und Professor Clever:** animierte Balken, Rankings von unten nach oben,
+3. [ ] OFFEN (Lohn-Leiter vorerst als Knet-Münztürme in Pillow) **Manim (Community Edition, MIT) für Lohn LOGIK und Professor Clever:** animierte Balken, Rankings von unten nach oben,
    hochzählende Zahlen, Kreisdiagramme, die sich aufbauen. Als Clips (transparenter Hintergrund oder Kanal-Hintergrund)
    in die Renderer einsetzen; Vorlage für gehaltscheck-Szenen [zahl, balken] und für quizgang visual kreis/balken.
-4. **3D-Pipeline für FITWISE (und später Story-Shorts):** Remotion (Lizenz für Einzelpersonen/≤3 Mitarbeiter kostenlos –
+4. [ ] OFFEN **3D-Pipeline für FITWISE (und später Story-Shorts):** Remotion (Lizenz für Einzelpersonen/≤3 Mitarbeiter kostenlos –
    beim Einbau prüfen und in LIZENZEN.md festhalten) mit @remotion/three, React Three Fiber und @react-three/rapier (Apache)
    für Physik. Physik pro Frame deterministisch schrittweise rechnen (kein Echtzeit-Takt), Render headless mit
    Chrome/SwiftShader. Den low-poly FITWISE-Coach als Figur bauen (Kniebeuge, Liegestütz, Dehnen als Bewegungs-Presets).
@@ -79,19 +79,19 @@ Regel für jede Quelle: nur Lizenzen, die Monetarisierung erlauben (CC0, CC-BY m
 mit Quelle, Urheber und Lizenz in shorts/assets/sfx/LIZENZEN.json; CC-BY-Sounds automatisch in die Bildnachweise
 (<video>.nachweise.txt) aufnehmen. Sounds einmalig kuratiert ins Repo (shorts/assets/sfx/<kategorie>/), nicht pro Video
 live laden.
-1. **Openverse** (openverse.org, offene API, kostenlos): Audio-Suche mit Lizenzfilter (license=cc0,by), kurze Effekte
+1. [ ] OFFEN (api.openverse.org aus der Bau-Umgebung gesperrt) **Openverse** (openverse.org, offene API, kostenlos): Audio-Suche mit Lizenzfilter (license=cc0,by), kurze Effekte
    für Reveal, Swoosh, Klick, Tafel/Kreide, Gerichtshammer, Münzen, Kochgeräusche, Sport (Ball, Hantel, Atmung).
    Auch als zweite Bildquelle neben Pexels nutzbar (gleiche Lizenzregel).
-2. **SFX Kit von Wyzowl** (https://github.com/wyzowl/sfx-kit, laut Anbieter 320 freie Sounds mit Anleitung für KI-Tools):
+2. [x] (14.12., CC0, 67 Sounds in shorts/assets/sfx/) **SFX Kit von Wyzowl** (https://github.com/wyzowl/sfx-kit, laut Anbieter 320 freie Sounds mit Anleitung für KI-Tools):
    Lizenz im Repo prüfen; wenn kommerzielle Nutzung erlaubt, als Grundbibliothek übernehmen.
-3. **Earshot SFX** (itch.io, Paul Urmson, als royalty-free angeboten): nur übernehmen, wenn der Lizenztext im Download
+3. [ ] OFFEN (Lizenztext nicht prüfbar, weggelassen) **Earshot SFX** (itch.io, Paul Urmson, als royalty-free angeboten): nur übernehmen, wenn der Lizenztext im Download
    kommerzielle Nutzung in Videos ausdrücklich erlaubt; sonst weglassen.
-Danach in engine/audio.py eine Funktion sfx(name) bauen, die passende Sounds aus der Bibliothek zieht (mit Variation,
+[x] (14.12.) Danach in engine/audio.py eine Funktion sfx(name) bauen, die passende Sounds aus der Bibliothek zieht (mit Variation,
 damit nicht jedes Video gleich klingt) und mit librosa auf den Beat legt. Vorher/Nachher-Hörprobe in bau.md vermerken.
 Perplexity: nicht einbauen (API kostenpflichtig, kein Gratis-Kontingent); Recherche läuft über WebSearch/WebFetch.
 
 ## Lohn LOGIK (Bre, 14.12.2026)
-Renderer shorts/kanaele/gehaltscheck.py: Stimme einbauen (wie jura/quizgang, feste Stimme aus shorts/assets/stimmen/gehaltscheck.wav,
+[x] (14.12.: Stimme, Lohn-Leiter als Münztürme, Knet-Miniaturstadt; OFFEN: Countdown-, Ranking-, Steckbrief-Szene) Renderer shorts/kanaele/gehaltscheck.py: Stimme einbauen (wie jura/quizgang, feste Stimme aus shorts/assets/stimmen/gehaltscheck.wav,
 Feld "sprechen" je Szene), animierte grüne "Lohn-Leiter" (Balken wächst zur Zahl, Zähler läuft hoch, Reveal-Sound),
 Countdown-Szene für "Schätz mal!", Ranking-Szene Platz 5 → 1, Berufs-Steckbrief-Szene (Brutto/Netto/Einstieg/10 Jahre/Haken).
 OPTIK (Bre, 14.12.2026): 3D-Knete/Clay-Look nach Vorlage shorts/branding/stiltest/lohn_N4_knete.png (Szene: knete.html,
@@ -103,3 +103,13 @@ Bewegung bei 30 fps Video, kleine Squash-and-Stretch-Wackler). Zahlen und Titel 
 Figuren-Baukasten wiederverwendbar (Kopf, Körper, Arme, Accessoires), damit jeder Beruf schnell entsteht; bei Bedarf
 Figuren mit Blender headless modellieren und als glTF laden.
 
+
+## Stand Werkzeug-Ausbau 14.12.2026 (für den Sonntags-Bau-Agenten)
+Details, Renderzeiten und offene Stufen: shorts/woche/2026-51/bau_werkzeuge.md.
+- Neue Bausteine: engine/takt.py (Beat-Sync), engine/dopamin.py (Punch-in, Anti-Stillstand, Fortschritt, Untertitel; wirkt
+  automatisch in video.Render, Abschalten mit SHORTS_DOPAMIN=0), audio.sfx()/Spur mit Sound-Bibliothek, Riser + Musik-Dip.
+- Lohn LOGIK: kanaele/gehaltscheck.py = Knet-Renderer (Kulissen aus shorts/branding/lohn3d/erzeugen.py), Fallback
+  gehaltscheck_alt.py. Neue Kulisse/Figur: kulisse.html erweitern, erzeugen.py laufen lassen (three.js + Playwright).
+- Professor Clever: neuer Tafel-Hintergrund (quizgang._hintergrund_neu), Layout unverändert.
+- OFFEN Optik: jura HD-Pixel-Art (pixel_hd.py) + pixelfx + 3D-Spielzeug-A/B; FITWISE 3D-Low-Poly-Coach (fitwise3d.html);
+  Professor größer/Timer-Ring aus clever_neu.png; Manim-Diagramme.
