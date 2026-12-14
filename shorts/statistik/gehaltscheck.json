@@ -1,0 +1,49 @@
+[
+ {
+  "datum": "2026-12-14",
+  "abos": 0,
+  "aufrufe": 0,
+  "videos": [
+   {
+    "video": "NtUYDWdnjbE",
+    "auftrag": "auftraege/gehaltscheck/2026-51_01_mindestlohn_netto.json",
+    "format": "brutto_netto",
+    "titel": "Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 11,
+    "dauer_s": null,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-14T11:30:00+01:00",
+    "status": "private",
+    "alter_h": -8.4,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "80iRf5FnXkk",
+    "auftrag": "auftraege/gehaltscheck/2026-51_02_mindestlohn_seit_2015.json",
+    "format": "vergleich",
+    "titel": "Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 17,
+    "dauer_s": null,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-14T17:30:00+01:00",
+    "status": "private",
+    "alter_h": -14.4,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   }
+  ]
+ }
+]

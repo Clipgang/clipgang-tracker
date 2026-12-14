@@ -1,4 +1,7 @@
-# Warnungen (Stand 13.12.2026 22:36 UTC)
+# Warnungen (Stand 14.12.2026 02:05 UTC)
 
-- quizgang: erster Kommentar nicht möglich (Berechtigung fehlt). Kanal bei Gelegenheit neu verbinden (tools/yt_token_shorts.py), dann klappt es.
-- jura: erster Kommentar nicht möglich (Berechtigung fehlt). Kanal bei Gelegenheit neu verbinden (tools/yt_token_shorts.py), dann klappt es.
+Keine.
+
+## Hinweise (kein Notfall)
+- quizgang: erster Kommentar noch nicht möglich (Berechtigung fehlt). Wird automatisch nachgeholt, sobald der Kanal neu verbunden ist.
+- jura: erster Kommentar noch nicht möglich (Berechtigung fehlt). Wird automatisch nachgeholt, sobald der Kanal neu verbunden ist.
