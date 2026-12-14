@@ -46,3 +46,4 @@
 | 13.12. 08:00 | 13.12. 19:30 | ProErsiin dreht in GTA 6 beim Minigolf durch 😭 #gta6 #shorts | https://youtube.com/shorts/6SM7Ij80WzE | private, uploaded |
 | 14.12. 07:58 | 14.12. 12:30 | Schradin fährt in GTA 6 wie ein Profi 😭 #gta6 #shorts | https://youtube.com/shorts/JU8_ZIkBpZg | private, uploaded |
 | 14.12. 08:00 | 14.12. 16:30 | Meloudya entdeckt in GTA 6 ein UFO 👽 #gta6 #shorts | https://youtube.com/shorts/hfB0zqJmStI | private, uploaded |
+| 14.12. 08:02 | 14.12. 19:30 | Darum klaut man in GTA 6 keinen fremden Tesla 😳 #gta6 #shorts | https://youtube.com/shorts/biV0gILfWNQ | private, uploaded |
