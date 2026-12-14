@@ -1,0 +1,62 @@
+{
+ "auftraege/jura/2026-51_03_neu_ab_januar.json": {
+  "dauer_s": 28.2,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_04_schnee_sturz.json": {
+  "dauer_s": 40.7,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_05_essen_am_steuer.json": {
+  "dauer_s": 36.7,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_06_gutschein_verfall.json": {
+  "dauer_s": 39.7,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_07_paket_nachbar.json": {
+  "dauer_s": 41.9,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_08_eu_regeln_2027.json": {
+  "dauer_s": 30.5,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_09_boeller_vorher.json": {
+  "dauer_s": 37.8,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_10_krank_im_urlaub.json": {
+  "dauer_s": 38.1,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_11_lichterkette_balkon.json": {
+  "dauer_s": 40.6,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_12_ausbildung_pflege_2027.json": {
+  "dauer_s": 27.2,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_13_weihnachtsbaum_wald.json": {
+  "dauer_s": 36.2,
+  "lufs": -14.4,
+  "probleme": []
+ },
+ "auftraege/jura/2026-51_14_weihnachtsgeld_anspruch.json": {
+  "dauer_s": 37.2,
+  "lufs": -14.2,
+  "probleme": []
+ }
+}
