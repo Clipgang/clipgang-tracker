@@ -364,7 +364,7 @@ def render_neu(auftrag, ausgabe, variante=None):
                     einsetzen(img, vs, x, oben - 50, plopp(tb)[0])
             if s.get("fuss") and lt > 0.4 + (n - 1) * ab + 1.2:
                 fs = schild(s["fuss"], font("bold", 40), fill=(90, 75, 60), pad=(24, 10))
-                einsetzen(img, fs, B / 2, 520, *plopp(lt - 0.4 - (n - 1) * ab - 1.2))
+                einsetzen(img, fs, B / 2, BASIS + 128, *plopp(lt - 0.4 - (n - 1) * ab - 1.2))
 
         if q_schild is not None:
             einsetzen(img, q_schild, B / 2, 1488, 0.85)
