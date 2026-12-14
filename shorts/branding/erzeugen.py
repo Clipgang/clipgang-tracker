@@ -51,7 +51,7 @@ def gehalt(w, h, profil):
             x = bx + i*95
             dg.rounded_rectangle((x, cy+150-hh, x+70, cy+150), radius=12, fill=gr+(255,))
         ctext(dg, cx, cy-175, 'LOHN LOGIK', font('black', 200), fill=(255,255,255,255))
-        ctext(dg, cx, cy+70, 'Was Berufe wirklich verdienen, brutto und netto', font('bold', 60), fill=(200,230,210,255))
+        ctext(dg, cx, cy+70, 'Dein Kompass durch die Arbeitswelt', font('bold', 60), fill=(200,230,210,255))
     blur = glow.filter(ImageFilter.GaussianBlur(28))
     img.alpha_composite(blur); img.alpha_composite(glow)
     return img.convert('RGB')
