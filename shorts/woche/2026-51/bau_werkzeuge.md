@@ -65,7 +65,7 @@ Lager, wenn das neue fehlschlägt oder die QA (Länge, Lautheit) nicht besteht.
 |---|---|---|---|
 | Du hast RECHT | 12/12 (2026-51_03 … _14) | 172–274 s (Ø ~235 s) | alle QA bestanden, im Lager ersetzt |
 | FITWISE | 12/12 (05, 08–11, 13, 14, r02–r06) | 200–298 s (Ø ~230 s) | alle QA bestanden, im Lager ersetzt; r02 (15.12. 07:30) ist schon in neuer Fassung hochgeladen |
-| Lohn LOGIK | 12/12 (03–14), Knet-Renderer + Stimme | 397–492 s (Ø ~434 s) | alle QA bestanden (37–45 s Länge), im Lager ersetzt. Danach Fuß-Schild ("pro Monat") unter die Münztürme verschoben (überdeckte kurz einen Wert) → zweiter Neu-Render, siehe unten |
+| Lohn LOGIK | 12/12 (03–14), Knet-Renderer + Stimme | 397–492 s (Ø ~434 s) | alle QA bestanden (37–45 s Länge), im Lager ersetzt. Danach Fuß-Schild ("pro Monat") unter die Münztürme verschoben (überdeckte kurz einen Wert) → zweiter Neu-Render 12/12, 297–373 s pro Video, alle QA bestanden, im Lager ersetzt (fertig 14.12. ~07:50 UTC) |
 | Professor Clever | 12 versucht, 0 ersetzt | – | **Sicherheitsregel griff:** alle neuen Fassungen 62–73 s lang, QA-Grenze 50 s → alte Videos (66–79 s, ebenfalls über der Grenze) bleiben im Lager. Neuer Tafel-Look wirkt ab den nächsten Aufträgen. |
 | Kochen für LAU | – | – | Kanal nicht verbunden, nicht neu gerendert |
 
