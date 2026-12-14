@@ -1,506 +1,163 @@
 {
- "generated_at": "2026-12-14T01:48:26Z",
+ "generated_at": "2026-12-14T04:56:07Z",
  "game": {
   "id": "1867279146",
   "name": "Grand Theft Auto VI"
  },
  "live": [
   {
-   "login": "inoiizy",
-   "name": "iNoiizY",
-   "viewers": 806,
-   "title": "🏝️ GTA 6 Grind / Story done 🏝️ // !scuf !AMD !yt !tiktok !insta !dc",
-   "started_at": "2026-12-13T21:00:28Z"
-  },
-  {
    "login": "derkc",
    "name": "DerKC",
-   "viewers": 469,
+   "viewers": 347,
    "title": "Dicker GTA VI Main Story Grind [82%] - maybe morgen Content WL yaa  !prime !eneba !coins",
    "started_at": "2026-12-13T21:09:27Z"
   },
   {
-   "login": "gerbrowny",
-   "name": "gerBrowny",
-   "viewers": 423,
-   "title": "[PS5 PRO|DROPS] Echter Fan! Hype is Real :D 24. Tag | 2806/9000 | !grover !koro !holy !shakes | #Werbung",
-   "started_at": "2026-12-13T13:32:03Z"
-  },
-  {
-   "login": "meloudya",
-   "name": "Meloudya",
-   "viewers": 270,
-   "title": "GTA VI 🩷🧡 2. Kapitel 🚨🌴✨",
-   "started_at": "2026-12-13T19:12:04Z"
-  },
-  {
-   "login": "mrsroni",
-   "name": "MrsRoni",
-   "viewers": 202,
-   "title": "🩷 LATENIGHT GTA VI 🩷 || 1k = 12er || !nyfter !holy !spotify !socials #Werbung",
-   "started_at": "2026-12-13T20:50:06Z"
-  },
-  {
    "login": "amsterdam81",
    "name": "amsterdam81",
-   "viewers": 84,
+   "viewers": 77,
    "title": "Vice City bei Nacht",
    "started_at": "2026-12-13T15:10:15Z"
   },
   {
-   "login": "ch7nti",
-   "name": "ch7nti",
-   "viewers": 78,
-   "title": "Kapitel 1 ABSCHLIEßEN ...endlich ma :D💜// !alerts !dc !socials !scream !lost !peeplost !streamerpotion 💜",
-   "started_at": "2026-12-13T17:55:34Z"
-  },
-  {
-   "login": "ilkeye",
-   "name": "ilkeye",
-   "viewers": 77,
-   "title": "Gta 6 digggi",
-   "started_at": "2026-12-14T00:02:35Z"
-  },
-  {
-   "login": "rayydc",
-   "name": "rayydc",
-   "viewers": 64,
-   "title": "Pennywise Ray macht Boom Boom in GTA 6 (57%) | 5 Subs / 1500 Bits = Glücksrad | !socials",
-   "started_at": "2026-12-13T19:09:41Z"
-  },
-  {
-   "login": "doalumar",
-   "name": "Doalumar",
-   "viewers": 51,
-   "title": "WIR STARTEN VON VORNE!🌴🔴 Kein Mitleid mit Lucia - Mal sehen wo das alles hinführt...",
-   "started_at": "2026-12-13T21:46:23Z"
-  },
-  {
    "login": "matzesworld",
    "name": "MatzesWorld",
-   "viewers": 43,
+   "viewers": 53,
    "title": "🕯️ 3. Advent mit MatzesWorld ❤️ | GTA 6 VOD – Macht es euch gemütlich, schaut rein und genießt den Sonntag! | #nu!gportel !youtube !discord",
    "started_at": "2026-12-13T12:55:46Z"
   },
   {
-   "login": "doscaltv",
-   "name": "DoscalTV",
-   "viewers": 41,
-   "title": "Probiers mal mit Gemütlichkeit Kapitel 3 | Lass mal zocken! | !neo !dc",
-   "started_at": "2026-12-13T19:26:57Z"
-  },
-  {
-   "login": "deryunoo",
-   "name": "deryunoo",
-   "viewers": 39,
-   "title": "GTA 6 Sereflos | Heute mit Kirmizi Gömlek | !vabro",
-   "started_at": "2026-12-13T21:36:52Z"
-  },
-  {
-   "login": "justtrylex",
-   "name": "JustTrylex",
-   "viewers": 38,
-   "title": "DER GTA 6 GRIND MUSS VORAN GEHEN! GTA 6 FIRST PLAYTHROUGH CHAPTER 4!",
-   "started_at": "2026-12-13T21:48:00Z"
-  },
-  {
-   "login": "mitchmellow33",
-   "name": "Mitchmellow33",
-   "viewers": 28,
-   "title": "mal schauen was so kommt",
-   "started_at": "2026-12-13T20:04:52Z"
-  },
-  {
-   "login": "olaymolayyy",
-   "name": "olaymolayyy",
-   "viewers": 27,
-   "title": "LATENIGHT GTA VI // Story 38% ÜBERGANG KAPITEL 3 Sharaflos wer spoilert!! !prime !insta !watchtime !tiktok",
-   "started_at": "2026-12-13T22:00:51Z"
-  },
-  {
-   "login": "blackbrosgaming",
-   "name": "BlackBrosGaming",
-   "viewers": 24,
-   "title": "GTA 6 AUF PLATIN! 🏆 Wir suchen ALLE Easter Eggs & Geheimnisse in Vice City!",
-   "started_at": "2026-12-13T22:21:50Z"
-  },
-  {
-   "login": "dondragenz",
-   "name": "DonDragenz",
-   "viewers": 23,
-   "title": "(CH/DE) GTA 6 🌴 Zurück in Vice City! Heute genau 9 Jahre Twitch-Affiliate 🎉💜",
-   "started_at": "2026-12-13T20:13:20Z"
-  },
-  {
-   "login": "oni_theyokai",
-   "name": "oni_theyokai",
-   "viewers": 21,
-   "title": "🔥🏝️ Weiter Story und Nebenaktivitäten machen. GTA VI, Drops aktiv 🏝️🔥 | !dc !befehle  !instantgaming",
-   "started_at": "2026-12-13T21:43:36Z"
-  },
-  {
-   "login": "danjax04",
-   "name": "danjax04",
-   "viewers": 16,
-   "title": "Klasse A ist die Chillout Zone | !clip !prime !sub !dc !7tv",
-   "started_at": "2026-12-13T20:07:00Z"
-  },
-  {
-   "login": "i_bims_dodo",
-   "name": "I_bims_Dodo",
-   "viewers": 16,
-   "title": "Wundervollen 3 Advent ihr lieben  (Fsk:18j.)",
-   "started_at": "2026-12-13T19:07:21Z"
-  },
-  {
-   "login": "jaezz_",
-   "name": "jaezz_",
-   "viewers": 13,
-   "title": "Dritter Adventsstream (◍•ᴗ•◍) | !goal",
-   "started_at": "2026-12-13T18:12:24Z"
-  },
-  {
-   "login": "mikuer",
-   "name": "MIKUER",
-   "viewers": 12,
-   "title": "🌴GTA 6 ROAD TO PLATIN🔥| !prime !dono !cmds",
-   "started_at": "2026-12-13T20:04:26Z"
-  },
-  {
-   "login": "yxxmina",
-   "name": "yxxmina",
-   "viewers": 12,
-   "title": "first time gta6 | !prime",
-   "started_at": "2026-12-13T22:47:46Z"
-  },
-  {
-   "login": "framesecond",
-   "name": "FrameSecond",
-   "viewers": 12,
-   "title": "[kein BSG] 18+ Stream 🔴 [Kapitel 5 Lets go! Neue Action, neue Probleme (grinden)] 🔴 [Lurker Willkommen]",
-   "started_at": "2026-12-13T23:48:37Z"
+   "login": "mrsronitv",
+   "name": "MrsRoniTV",
+   "viewers": 30,
+   "title": "[24/7 VOD] Stream vom 22.11.26: 🩷 BIRTHDAY STREEAAMM 🩷",
+   "started_at": "2026-12-14T00:48:48Z"
   },
   {
    "login": "mein_schwager",
    "name": "MEIN_SCHWAGER",
-   "viewers": 12,
+   "viewers": 19,
    "title": "Heut wieder etwas früher live. Nur für euch meine Lieblinge ❤️",
    "started_at": "2026-12-14T00:14:45Z"
   },
   {
-   "login": "kaza_45",
-   "name": "Kaza_45",
-   "viewers": 11,
-   "title": "🎮GTA unsicher machen /Vokuhila☑️ Lowrider☑️🎮/LETS GOOHO/Amateur am Werk!!!😅🌆 !dc !tiktok !insta !yt",
-   "started_at": "2026-12-13T19:40:06Z"
+   "login": "framesecond",
+   "name": "FrameSecond",
+   "viewers": 18,
+   "title": "[kein BSG] 18+ Stream 🔴 [Kapitel 5 Lets go! Neue Action, neue Probleme (grinden)] 🔴 [Lurker Willkommen]",
+   "started_at": "2026-12-13T23:48:37Z"
+  },
+  {
+   "login": "oni_theyokai",
+   "name": "oni_theyokai",
+   "viewers": 18,
+   "title": "🔥🏝️ Weiter Story und Nebenaktivitäten machen. GTA VI, Drops aktiv 🏝️🔥 | !dc !befehle  !instantgaming",
+   "started_at": "2026-12-13T21:43:36Z"
+  },
+  {
+   "login": "og_414",
+   "name": "og_414",
+   "viewers": 15,
+   "title": "OscarverdächtiG!! GTAVI 100%! #PLATIN #TU-ES-DAY...!",
+   "started_at": "2026-12-13T20:30:43Z"
   },
   {
    "login": "ladyvanoratv",
    "name": "LadyVanoraTV",
    "viewers": 10,
-   "title": "GTA VI VOD vom 07.12.26 [16/18] | Hauptkanal: @LadyVanora | !links !streamplan",
+   "title": "GTA VI VOD vom 10.12.26 [17/18] | Hauptkanal: @LadyVanora | !links !streamplan",
    "started_at": "2026-12-12T08:47:37Z"
   },
   {
-   "login": "vladyllac_",
-   "name": "VladyLLac_",
+   "login": "yxxmina",
+   "name": "yxxmina",
    "viewers": 10,
-   "title": "WIR SPIELEN GTA 6       !dc",
-   "started_at": "2026-12-13T20:06:11Z"
+   "title": "first time gta6 | !prime",
+   "started_at": "2026-12-14T04:33:11Z"
   },
   {
-   "login": "reda__7272",
-   "name": "REDA__7272",
-   "viewers": 8,
-   "title": "--- KAPITEL III - WIE GEHT ES WEITER? --- !diedeutschen !social !prime  podcast",
-   "started_at": "2026-12-13T23:06:09Z"
+   "login": "pfm__",
+   "name": "pfm__",
+   "viewers": 9,
+   "title": "🎮 Vice City, Baby <3 ! | !cmd !pokehelp",
+   "started_at": "2026-12-14T01:22:54Z"
   },
   {
-   "login": "mertckoo",
-   "name": "mertckoo",
-   "viewers": 8,
-   "title": "Ich kann GTA6 wieder sehen..",
-   "started_at": "2026-12-13T22:53:48Z"
-  },
-  {
-   "login": "thereiskanzler",
-   "name": "TheReisKanzler",
-   "viewers": 8,
-   "title": "Chapter 2",
-   "started_at": "2026-12-13T22:09:49Z"
-  },
-  {
-   "login": "nightymcfly",
-   "name": "NightyMcFly",
+   "login": "olaymolayyy",
+   "name": "olaymolayyy",
    "viewers": 7,
-   "title": "Endlich machen wir Schotter (Kapitel 3 / 50%) | Grand Theft Auto VI |  !say !hallo",
-   "started_at": "2026-12-13T17:53:21Z"
-  },
-  {
-   "login": "panaxxx1",
-   "name": "panaxxx1",
-   "viewers": 7,
-   "title": "Wer reinkommt Mann, wer nicht reinkommt Maus",
-   "started_at": "2026-12-13T22:13:19Z"
-  },
-  {
-   "login": "brohomas",
-   "name": "Brohomas",
-   "viewers": 7,
-   "title": "let's go 🔴 #1 Grinder 🔴",
-   "started_at": "2026-12-13T20:41:28Z"
-  },
-  {
-   "login": "s3ddy__",
-   "name": "S3ddy__",
-   "viewers": 7,
-   "title": "GTA 6 🐊🌴 100h+ und noch immer nicht Beendet! | KAPITEL 4 | Socials: @s3ddy__ | !ehrentafel !dc !insta",
-   "started_at": "2026-12-13T19:31:43Z"
-  },
-  {
-   "login": "kadiir72",
-   "name": "kadiir72",
-   "viewers": 7,
-   "title": "GTA 6 / EASTER EGGS SUCHE / ADVENTSKALENDER!",
-   "started_at": "2026-12-13T21:25:56Z"
-  },
-  {
-   "login": "bakosanto",
-   "name": "BAKOSANTO",
-   "viewers": 7,
-   "title": "GTA 6  NACH 13 JAHREN & EASTER EGGS  !dc !spotify !insta !tikotk",
-   "started_at": "2026-12-13T19:30:32Z"
-  },
-  {
-   "login": "mirtan6266",
-   "name": "mirtan6266",
-   "viewers": 6,
-   "title": "Quaresma",
-   "started_at": "2026-12-14T00:23:06Z"
-  },
-  {
-   "login": "briziv",
-   "name": "BriziV",
-   "viewers": 6,
-   "title": "GTA 6 🎮 #LetsPlay (PS5Pro) (🇩🇪) 🌴 Welcome to Vice City 🌴 #GTA6GOTY #Winners",
-   "started_at": "2026-12-13T22:37:17Z"
-  },
-  {
-   "login": "qurmanci",
-   "name": "Qurmanci",
-   "viewers": 6,
-   "title": "GTA 6 AUF PLATIN GRINDEN | 92% | !sub !prime",
-   "started_at": "2026-12-13T21:24:20Z"
-  },
-  {
-   "login": "bienenk0enig",
-   "name": "bienenk0enig",
-   "viewers": 6,
-   "title": "🔴🐝 | UPLOAD IZZ DA | 📢",
-   "started_at": "2026-12-13T20:03:16Z"
-  },
-  {
-   "login": "alphantom_tv",
-   "name": "ALPHANTOM_TV",
-   "viewers": 6,
-   "title": "ENDLICH MAL GTA 6 SPIELEN UND DAS NEUE VICE CITY ERLEBEN!!!👻🎉🎊🎇🎆",
-   "started_at": "2026-12-12T17:58:02Z"
-  },
-  {
-   "login": "waynetrain94",
-   "name": "WayneTrain94",
-   "viewers": 5,
-   "title": "Ich machen so, Waffe machen so... Überfall. 😏",
-   "started_at": "2026-12-14T00:12:29Z"
-  },
-  {
-   "login": "pole_203",
-   "name": "Pole_203",
-   "viewers": 5,
-   "title": "[DROPS] (80%) WIR WOLLEN 100% & PLATIN!!🥳🌴😶‍🌫️SUB = NAME AN GANGBILD🚀 !clip, !sm, !rank, !dc, !playlist, !prime, !alles",
-   "started_at": "2026-12-13T08:09:56Z"
-  },
-  {
-   "login": "amras_online",
-   "name": "Amras_Online",
-   "viewers": 5,
-   "title": "All Night Streaming | !D&D, !quiz, !fiest",
-   "started_at": "2026-12-13T19:40:02Z"
-  },
-  {
-   "login": "sammcfly87",
-   "name": "SamMcFly87",
-   "viewers": 5,
-   "title": "Trau dich komm rein!     GTA 6 Story Modus 73 %",
-   "started_at": "2026-12-13T19:52:29Z"
-  },
-  {
-   "login": "thisisyeezuzz",
-   "name": "thisisyeezuzz",
-   "viewers": 5,
-   "title": "Ruhe😴🪨🔥",
-   "started_at": "2026-12-13T16:02:42Z"
-  },
-  {
-   "login": "trexhappen",
-   "name": "TRexHappen",
-   "viewers": 5,
-   "title": "Es geht weiter",
-   "started_at": "2026-12-13T21:04:29Z"
-  },
-  {
-   "login": "reddiamond",
-   "name": "ReDDiaMonD",
-   "viewers": 5,
-   "title": "wieder zurück in GTA 6!",
-   "started_at": "2026-12-13T17:57:07Z"
-  },
-  {
-   "login": "mrvicevibe",
-   "name": "MrViceVibe",
-   "viewers": 5,
-   "title": "ENDLICH WIEDER VICE CITY! 🌴 | DIE STORY GEHT WEITER| !discord",
-   "started_at": "2026-12-13T22:42:26Z"
-  },
-  {
-   "login": "0_mickyblue_0",
-   "name": "0_mickyblue_0",
-   "viewers": 5,
-   "title": "LATENIGHT Livestream Live zocken",
-   "started_at": "2026-12-13T22:26:02Z"
-  },
-  {
-   "login": "shewoif",
-   "name": "SheWoIf",
-   "viewers": 5,
-   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
-   "started_at": "2026-12-14T00:50:05Z"
+   "title": "LATENIGHT GTA VI // Story 38% ÜBERGANG KAPITEL 3 Sharaflos wer spoilert!! !prime !insta !watchtime !tiktok",
+   "started_at": "2026-12-13T22:00:51Z"
   },
   {
    "login": "meloonie24",
    "name": "meloonie24",
-   "viewers": 5,
+   "viewers": 7,
    "title": "[24/7 VODs] Melcia ist wieder unterwegs",
    "started_at": "2026-12-13T04:58:50Z"
   },
   {
-   "login": "existenzproduzent",
-   "name": "Existenzproduzent",
+   "login": "chadpot42",
+   "name": "chadpot42",
+   "viewers": 7,
+   "title": "Robert Geiss in GTA 6?  Photomode at 60 FPS Chapter 3",
+   "started_at": "2026-12-14T00:44:21Z"
+  },
+  {
+   "login": "thereiskanzler",
+   "name": "TheReisKanzler",
+   "viewers": 7,
+   "title": "Chapter 2",
+   "started_at": "2026-12-13T22:09:49Z"
+  },
+  {
+   "login": "nythriss",
+   "name": "Nythriss",
+   "viewers": 6,
+   "title": "[CH4 - 61%] We arrived in the Y | NO SPOILER & BSG | 100% des Spiels entdecken",
+   "started_at": "2026-12-14T01:15:12Z"
+  },
+  {
+   "login": "cembolone",
+   "name": "Cembolone",
+   "viewers": 6,
+   "title": "WER BRAUCHT SCHON LUCIA? ICH HABE MANDY! 😂🌴 | GTA VI | GER 🇩🇪",
+   "started_at": "2026-12-14T03:38:14Z"
+  },
+  {
+   "login": "shmoosby_ip",
+   "name": "Shmoosby_Ip",
+   "viewers": 6,
+   "title": "Chapter #1 - Road to Platin 100 % - Keine Gute diese Laune, Respekt, sorry für kein Crazy Shmoosby erstmal <3",
+   "started_at": "2026-12-13T20:42:19Z"
+  },
+  {
+   "login": "xxshooterpurxx",
+   "name": "xxshooterpurxx",
+   "viewers": 5,
+   "title": "GTA VI Grind",
+   "started_at": "2026-12-14T02:33:16Z"
+  },
+  {
+   "login": "trexhappen",
+   "name": "TRexHappen",
    "viewers": 4,
-   "title": "👑Wir sind im 80er Film🌆🌴- ⭐⭐⭐☆ ☆ [Tag 14]👑",
-   "started_at": "2026-12-13T19:07:49Z"
+   "title": "Es geht weiter",
+   "started_at": "2026-12-13T21:04:29Z"
   },
   {
-   "login": "feuermeister2016",
-   "name": "feuermeister2016",
+   "login": "pole_203",
+   "name": "Pole_203",
    "viewers": 4,
-   "title": "Das Leben in Vice City",
-   "started_at": "2026-12-13T21:00:57Z"
+   "title": "[DROPS] (80%) WIR WOLLEN 100% & PLATIN!!🥳🌴😶‍🌫️SUB = NAME AN GANGBILD🚀 !clip, !sm, !rank, !dc, !playlist, !prime, !alles",
+   "started_at": "2026-12-13T08:09:56Z"
   },
   {
-   "login": "aufklaerungsdrohne",
-   "name": "Aufklaerungsdrohne",
+   "login": "caipexde",
+   "name": "CaipexDE",
    "viewers": 4,
-   "title": "GTA 6 : Operation Trojaner Drohne",
-   "started_at": "2026-12-14T00:24:03Z"
-  },
-  {
-   "login": "og_414",
-   "name": "og_414",
-   "viewers": 4,
-   "title": "OscarverdächtiG!! GTAVI 100%! #PLATIN #TU-ES-DAY...!",
-   "started_at": "2026-12-13T20:30:43Z"
-  },
-  {
-   "login": "danoxclusv",
-   "name": "DanoXclusv",
-   "viewers": 4,
-   "title": "✨ lockere Runde ✨",
-   "started_at": "2026-12-13T22:43:28Z"
-  },
-  {
-   "login": "yxsin03",
-   "name": "yxsin03",
-   "viewers": 4,
-   "title": "was geeht endlich auch mal gta …",
-   "started_at": "2026-12-13T21:13:56Z"
-  },
-  {
-   "login": "lowox1",
-   "name": "LOwOX1",
-   "viewers": 4,
-   "title": "14/24 JEDEN TAG LIVE (hat ja gut geklappt)🎯",
-   "started_at": "2026-12-13T23:39:26Z"
-  },
-  {
-   "login": "zareslp",
-   "name": "ZaresLP",
-   "viewers": 3,
-   "title": "GTA VI Nur noch 6% dann Platin!!!",
-   "started_at": "2026-12-13T16:58:04Z"
-  },
-  {
-   "login": "thewhitewolves2025",
-   "name": "thewhitewolves2025",
-   "viewers": 3,
-   "title": "Wir senden wieder live aus dem Irrenhaus von The WhiteWolves2025 😀😀💪💪💪🤣",
-   "started_at": "2026-12-14T00:27:11Z"
-  },
-  {
-   "login": "countercookiesde",
-   "name": "CounterCookiesDE",
-   "viewers": 3,
-   "title": "Welcome to Vice City - Grand Theft Auto VI",
-   "started_at": "2026-12-13T20:41:21Z"
-  },
-  {
-   "login": "iseeyou_from934_misch",
-   "name": "ISeeYou_from934_misch",
-   "viewers": 3,
-   "title": "GTA sidequests and.....things✨🔥",
-   "started_at": "2026-12-14T01:31:36Z"
-  },
-  {
-   "login": "jaabulfaz",
-   "name": "Jaabulfaz",
-   "viewers": 3,
-   "title": "GTA VI sidequests",
-   "started_at": "2026-12-13T22:30:57Z"
-  },
-  {
-   "login": "emmixirene",
-   "name": "emmixirene",
-   "viewers": 3,
-   "title": "Kommt rein auf eine Runde GTA 6",
-   "started_at": "2026-12-13T23:00:08Z"
-  },
-  {
-   "login": "blacksea55_",
-   "name": "blacksea55_",
-   "viewers": 3,
-   "title": "GTA 6 Lets Go :  Flughafenüberfall",
-   "started_at": "2026-12-13T20:55:10Z"
-  },
-  {
-   "login": "ziyaabii",
-   "name": "ziyaabii",
-   "viewers": 3,
-   "title": "🛑GTA 6 AUS DEUTSCHLAND, NICHT NEUSEELAND🛑 !dc !yt !tiktok🛑",
-   "started_at": "2026-12-13T22:25:44Z"
-  },
-  {
-   "login": "doyouknowsami",
-   "name": "DoYouKnowSami",
-   "viewers": 3,
-   "title": "Story geht weiter GTA6 | !socials !dc",
-   "started_at": "2026-12-14T01:15:57Z"
-  },
-  {
-   "login": "letsju04",
-   "name": "letsju04",
-   "viewers": 3,
-   "title": "Von der Fortnite-Lobby nach Vice City 🌴 | Erst ein paar Runden, dann auf Platinjagd 🏆",
-   "started_at": "2026-12-13T21:30:28Z"
+   "title": "Verschiedene Storyenden & 100% Liste. 🩵🩷🌴",
+   "started_at": "2026-12-14T00:59:00Z"
   },
   {
    "login": "vato84",
@@ -510,34 +167,6 @@
    "started_at": "2026-12-13T23:17:27Z"
   },
   {
-   "login": "itzfreedi",
-   "name": "itzFreedi",
-   "viewers": 3,
-   "title": "Seeeeehr gemütlicher GTA6 - Durchspiel (54% / 60FPS)",
-   "started_at": "2026-12-13T21:42:34Z"
-  },
-  {
-   "login": "caposaiya",
-   "name": "CapoSaiya",
-   "viewers": 3,
-   "title": "💥 GTA 6 | 60 FPS | Die Straßen gehören uns!",
-   "started_at": "2026-12-13T18:08:08Z"
-  },
-  {
-   "login": "turrito_el_burrito",
-   "name": "Turrito_El_Burrito",
-   "viewers": 3,
-   "title": "GTA 6 RELEASE! ERSTE PLATIN DER WELT?! 🏆🤣👌 | DAILY STREAM 333 VON 2343",
-   "started_at": "2026-12-13T15:53:16Z"
-  },
-  {
-   "login": "critdamagelive",
-   "name": "CRITdamageLive",
-   "viewers": 3,
-   "title": "Willkommen zurück in VICE CITY 🔴 Keine Cam weil Krank :( 🔴 !f1 !playlists !social",
-   "started_at": "2026-12-13T18:59:19Z"
-  },
-  {
    "login": "setsuna_snow",
    "name": "Setsuna_Snow",
    "viewers": 3,
@@ -545,158 +174,60 @@
    "started_at": "2026-12-13T17:32:05Z"
   },
   {
-   "login": "rel4xo_",
-   "name": "Rel4xo_",
-   "viewers": 2,
-   "title": "Reaching new Heights",
-   "started_at": "2026-12-13T18:59:51Z"
+   "login": "shewoif",
+   "name": "SheWoIf",
+   "viewers": 3,
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
+   "started_at": "2026-12-14T00:50:05Z"
   },
   {
-   "login": "nythriss",
-   "name": "Nythriss",
-   "viewers": 2,
-   "title": "[CH4 - 61%] We arrived in the Y | NO SPOILER & BSG | 100% des Spiels entdecken",
-   "started_at": "2026-12-14T01:15:12Z"
+   "login": "k_ray77",
+   "name": "K_RAY77",
+   "viewers": 3,
+   "title": "GTA 6 | Lu, Jason, du und ich | Newcomer",
+   "started_at": "2026-12-14T03:22:36Z"
   },
   {
-   "login": "hevo1911",
-   "name": "Hevo1911",
-   "viewers": 2,
-   "title": "GTA VI",
-   "started_at": "2026-12-13T23:43:18Z"
+   "login": "sunniebunnnyyy",
+   "name": "sunniebunnnyyy",
+   "viewers": 3,
+   "title": "GTA6 erkunden 💖",
+   "started_at": "2026-12-13T23:52:57Z"
   },
   {
-   "login": "haydarp1",
-   "name": "HaydarP1",
+   "login": "jennodamian09",
+   "name": "jennodamian09",
    "viewers": 2,
-   "title": "Kapitel 4 - Heute Jet klauen? Komm rum!",
-   "started_at": "2026-12-13T23:01:48Z"
-  },
-  {
-   "login": "gamesdean87",
-   "name": "GamesDean87",
-   "viewers": 2,
-   "title": "Zurück in Vice City 🌴 GTA 6",
-   "started_at": "2026-12-13T17:05:22Z"
-  },
-  {
-   "login": "rokers23",
-   "name": "rokers23",
-   "viewers": 2,
-   "title": "G T A   6 ****",
-   "started_at": "2026-12-14T00:33:59Z"
+   "title": "(PS5) Der letzte Rest 282h letzte Mission? (GER)",
+   "started_at": "2026-12-14T04:15:43Z"
   },
   {
    "login": "jannis3d",
    "name": "Jannis3D",
    "viewers": 2,
    "title": "Bisschen GTA dies das Ananas",
-   "started_at": "2026-12-13T22:41:18Z"
+   "started_at": "2026-12-14T04:52:17Z"
   },
   {
-   "login": "kinglenny96",
-   "name": "kinglenny96",
+   "login": "tigirellostraciatello",
+   "name": "TigirelloStraciatello",
    "viewers": 2,
-   "title": "GTA VI _ Story (142 h / 91%) 😮😮😮",
-   "started_at": "2026-12-13T15:42:24Z"
+   "title": "Welcome to Vice City",
+   "started_at": "2026-12-14T02:14:13Z"
   },
   {
-   "login": "noxtel",
-   "name": "Noxtel",
+   "login": "huwyzockt",
+   "name": "huwyzockt",
    "viewers": 2,
-   "title": "Platin grinde 97% 🌴 GTA 6 🌴",
-   "started_at": "2026-12-13T15:56:07Z"
+   "title": "Gta 6",
+   "started_at": "2026-12-14T04:41:50Z"
   },
   {
-   "login": "caipexde",
-   "name": "CaipexDE",
+   "login": "pxlfox",
+   "name": "PXLFOX",
    "viewers": 2,
-   "title": "Verschiedene Storyenden & 100% Liste. 🩵🩷🌴",
-   "started_at": "2026-12-14T00:59:00Z"
-  },
-  {
-   "login": "kereemur",
-   "name": "kereemur",
-   "viewers": 2,
-   "title": "GTA 6",
-   "started_at": "2026-12-14T00:26:09Z"
-  },
-  {
-   "login": "masterjim_",
-   "name": "masterjim_",
-   "viewers": 2,
-   "title": "60fps - Kapitel 5 | @masterjim_",
-   "started_at": "2026-12-13T20:38:33Z"
-  },
-  {
-   "login": "slayonara87",
-   "name": "slayonara87",
-   "viewers": 2,
-   "title": "GTA 6 😱",
-   "started_at": "2026-12-13T22:46:54Z"
-  },
-  {
-   "login": "shadow_reupe",
-   "name": "Shadow_Reupe",
-   "viewers": 2,
-   "title": "GTA 6",
-   "started_at": "2026-12-13T23:52:56Z"
-  },
-  {
-   "login": "elektrozone04",
-   "name": "elektrozone04",
-   "viewers": 2,
-   "title": "❤️‍🔥GTA 6❤️‍🔥",
-   "started_at": "2026-12-14T00:52:57Z"
-  },
-  {
-   "login": "multimediaboycomedy",
-   "name": "MultiMeDiaboyCOMEDY",
-   "viewers": 2,
-   "title": "GTA 6",
-   "started_at": "2026-12-14T00:04:29Z"
-  },
-  {
-   "login": "shmoosby_ip",
-   "name": "Shmoosby_Ip",
-   "viewers": 2,
-   "title": "Chapter #1 - Road to Platin 100 % - Keine Gute diese Laune, Respekt, sorry für kein Crazy Shmoosby erstmal <3",
-   "started_at": "2026-12-13T20:42:19Z"
-  },
-  {
-   "login": "valori___",
-   "name": "valori___",
-   "viewers": 2,
-   "title": "GTA7 mit robi_nella 💋",
-   "started_at": "2026-12-13T22:18:14Z"
-  },
-  {
-   "login": "m1lkyway562",
-   "name": "m1lkyway562",
-   "viewers": 2,
-   "title": "5 Sterne GTA",
-   "started_at": "2026-12-13T16:56:17Z"
-  },
-  {
-   "login": "wilxentv",
-   "name": "wilxenTV",
-   "viewers": 2,
-   "title": "[Rerun] 05.12.2026 – wilxen spielt GTA 6 | UNCUT | Part 28 | 24/7 · !next · live: twitch.tv/wilxenlive",
-   "started_at": "2026-12-13T17:58:26Z"
-  },
-  {
-   "login": "simba_sug",
-   "name": "simba_sug",
-   "viewers": 2,
-   "title": "🚨🚔 EP13: Erst mal n Bubatz aufm Beifahrer und ab nach Vice City!!!! <3 Tell me what to do next! Easteregg Jagt >>> Drops aktiv!! <<< 🚔🚨",
-   "started_at": "2026-12-13T22:49:29Z"
-  },
-  {
-   "login": "xskilllz",
-   "name": "xskilllz",
-   "viewers": 2,
-   "title": "[TAG 24] GTA 6 road to 100% Platin Trophäe! 52/55 Trophäen",
-   "started_at": "2026-12-13T14:32:08Z"
+   "title": "[GER/ENG] Bring´n wir´s zu Ende | GTA 6",
+   "started_at": "2026-12-14T03:44:08Z"
   },
   {
    "login": "kingkotzbrocken",
@@ -706,123 +237,25 @@
    "started_at": "2026-12-13T21:42:26Z"
   },
   {
-   "login": "rebo2505",
-   "name": "rebo2505",
-   "viewers": 2,
-   "title": "GTA VI TAG 22 37% Plan !YT !Insta !Spende !Jiyan !VIP",
-   "started_at": "2026-12-14T01:18:42Z"
-  },
-  {
-   "login": "ballsofwambo",
-   "name": "BallsOfWambo",
-   "viewers": 2,
-   "title": "🔴| GER | 🦩🌴 Chapter 4 lets goooo 🦩🌴",
-   "started_at": "2026-12-13T18:15:33Z"
-  },
-  {
-   "login": "armandelpatron",
-   "name": "armandelpatron",
-   "viewers": 2,
-   "title": "GTA 6 just for fun",
-   "started_at": "2026-12-13T23:38:13Z"
-  },
-  {
-   "login": "aslanburi91",
-   "name": "Aslanburi91",
-   "viewers": 2,
-   "title": "Let's play GTA VI",
-   "started_at": "2026-12-14T01:35:32Z"
-  },
-  {
-   "login": "tlone12",
-   "name": "tlone12",
-   "viewers": 2,
-   "title": "Auf entspannt",
-   "started_at": "2026-12-13T11:27:04Z"
-  },
-  {
-   "login": "sunniebunnnyyy",
-   "name": "sunniebunnnyyy",
-   "viewers": 2,
-   "title": "GTA6 erkunden 💖",
-   "started_at": "2026-12-13T23:52:57Z"
-  },
-  {
-   "login": "xasonil",
-   "name": "Xasonil",
-   "viewers": 2,
-   "title": "[PS5|PC|Ger|18+ ] Entschleunigtes Gameplay, lassen wir uns Zeit und spielen etwas wie eine Sim. schnell kann jeder...",
-   "started_at": "2026-12-13T21:25:06Z"
-  },
-  {
-   "login": "rocketvideos",
-   "name": "RocketVideos",
-   "viewers": 2,
-   "title": "( ͡° ͜ʖ ͡° )🚀Grand Theft Auto VI🚀#schöner 3Advent🕯️🕯️🕯️🎄#18+#Auf der besten PS5 der Welt♥03733/12300🕯️🎄♥RocketVideos♥",
-   "started_at": "2026-12-13T15:33:46Z"
-  },
-  {
-   "login": "030teufelshaze030",
-   "name": "030teufelshaze030",
-   "viewers": 2,
-   "title": "Willkommen zu meinem stream",
-   "started_at": "2026-12-14T01:37:34Z"
-  },
-  {
-   "login": "nurimeo",
-   "name": "nurimeo",
-   "viewers": 2,
-   "title": "GTA 6",
-   "started_at": "2026-12-13T22:45:44Z"
-  },
-  {
-   "login": "nenon_512",
-   "name": "NeNoN_512",
+   "login": "wolfi88888",
+   "name": "wolfi88888",
    "viewers": 1,
-   "title": "🔥 GTA VI || Just Chatting || +12 Stunden stream🔥 | NeNoN",
-   "started_at": "2026-12-13T21:01:03Z"
+   "title": "Grad Heft Auto VI Moin",
+   "started_at": "2026-12-14T02:40:31Z"
   },
   {
-   "login": "emrebjk17",
-   "name": "EmreBJK17",
+   "login": "the_boss_1995",
+   "name": "the_boss_1995",
    "viewers": 1,
-   "title": "Randalieren in GTA6!!",
-   "started_at": "2026-12-14T00:30:56Z"
+   "title": "LWL 1995 CREW HERTZLICH willkommen bei GTA 6",
+   "started_at": "2026-12-14T01:00:55Z"
   },
   {
-   "login": "figge33",
-   "name": "figge33",
+   "login": "hoffi_zockt_wieder",
+   "name": "hoffi_zockt_wieder",
    "viewers": 1,
-   "title": "GTA 6 PS5",
-   "started_at": "2026-12-14T01:18:29Z"
-  },
-  {
-   "login": "emanuel_pedro_faszanatas",
-   "name": "Emanuel_Pedro_Faszanatas",
-   "viewers": 1,
-   "title": "GTA VI – Kapitel 3 – Chapter IV – Roaming Ambrosia (+18)",
-   "started_at": "2026-12-13T22:58:37Z"
-  },
-  {
-   "login": "kashitv_",
-   "name": "KashiTV_",
-   "viewers": 1,
-   "title": "🚨 GTA 6 🚨, 📖 Chapter 1 📖, 📃 Story neu erleben 📃, ⚠️ FSK18+ ⚠️, Deutsch,",
-   "started_at": "2026-12-13T16:08:06Z"
-  },
-  {
-   "login": "papapatriktv",
-   "name": "PapaPatrikTV",
-   "viewers": 1,
-   "title": "🌴 A Runde durch Vice City | [JUGO/DE 🇦🇹]",
-   "started_at": "2026-12-14T00:26:16Z"
-  },
-  {
-   "login": "g59noire",
-   "name": "G59Noire",
-   "viewers": 1,
-   "title": "Gta6",
-   "started_at": "2026-12-13T22:58:46Z"
+   "title": "Willkommen ihr lieben",
+   "started_at": "2026-12-14T03:11:32Z"
   },
   {
    "login": "freak_fruit89",
@@ -839,80 +272,10 @@
    "started_at": "2026-12-13T12:04:09Z"
   },
   {
-   "login": "recklez8",
-   "name": "recklez8",
-   "viewers": 1,
-   "title": "Hallllllllooo❤️ GTA",
-   "started_at": "2026-12-13T12:43:57Z"
-  },
-  {
-   "login": "mejo81",
-   "name": "Mejo81",
-   "viewers": 1,
-   "title": "GTA VI  Kapitel 4",
-   "started_at": "2026-12-13T23:04:36Z"
-  },
-  {
-   "login": "silentdeath7785",
-   "name": "silentdeath7785",
-   "viewers": 1,
-   "title": "GTA 6 chill",
-   "started_at": "2026-12-14T01:36:36Z"
-  },
-  {
-   "login": "burak_2040",
-   "name": "burak_2040",
-   "viewers": 1,
-   "title": "Ben bester mann",
-   "started_at": "2026-12-13T22:58:29Z"
-  },
-  {
-   "login": "nachtnils",
-   "name": "nachtnils",
-   "viewers": 1,
-   "title": "kamera und headset benutze ich nur noch bei anfrage.  camera and headset only by request.  I don't want to buy anything from you.",
-   "started_at": "2026-12-13T21:14:59Z"
-  },
-  {
-   "login": "doktor___gonzo",
-   "name": "doktor___gonzo",
-   "viewers": 1,
-   "title": "Welcome to Vice City GIG GTA6 is geil",
-   "started_at": "2026-12-13T23:58:20Z"
-  },
-  {
-   "login": "darklordt35423090",
-   "name": "darklordt35423090",
-   "viewers": 1,
-   "title": "einfach reden",
-   "started_at": "2026-12-14T00:35:39Z"
-  },
-  {
-   "login": "yu6oslav",
-   "name": "YU6OSLAV",
-   "viewers": 1,
-   "title": "Lets Gooo",
-   "started_at": "2026-12-13T20:48:42Z"
-  },
-  {
-   "login": "therealbergglatze",
-   "name": "therealbergglatze",
-   "viewers": 1,
-   "title": "GTA 6 Kapital 4 Mother Fu",
-   "started_at": "2026-12-14T01:03:43Z"
-  },
-  {
-   "login": "hazeyyy_v1",
-   "name": "hazeyyy_v1",
-   "viewers": 1,
-   "title": "🍗🦖",
-   "started_at": "2026-12-13T11:58:57Z"
-  },
-  {
    "login": "mrschlaufuchstv",
    "name": "MrSchlaufuchsTV",
    "viewers": 1,
-   "title": "VOD vom 30.11.2026 | Mr. Schlaufuchs Content 24/7",
+   "title": "VOD vom 01.12.2026 | Mr. Schlaufuchs Content 24/7",
    "started_at": "2026-12-13T17:15:22Z"
   },
   {
@@ -923,11 +286,11 @@
    "started_at": "2026-12-13T20:54:19Z"
   },
   {
-   "login": "oberthmedia",
-   "name": "Oberthmedia",
+   "login": "ang_eli_na2405",
+   "name": "ang_eli_na2405",
    "viewers": 1,
-   "title": "gta 6 xbox  und pc Cutoms Savegame",
-   "started_at": "2026-12-13T23:25:49Z"
+   "title": "GTA6",
+   "started_at": "2026-12-14T03:05:15Z"
   },
   {
    "login": "leo01nardo",
@@ -944,179 +307,11 @@
    "started_at": "2026-12-13T17:52:32Z"
   },
   {
-   "login": "mayooh94",
-   "name": "mayooh94",
+   "login": "kinglenny96",
+   "name": "kinglenny96",
    "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-14T01:17:58Z"
-  },
-  {
-   "login": "willmser",
-   "name": "Willmser",
-   "viewers": 1,
-   "title": "GTA 6 grind ~ 93%",
-   "started_at": "2026-12-13T15:14:20Z"
-  },
-  {
-   "login": "vaaz92",
-   "name": "Vaaz92",
-   "viewers": 1,
-   "title": "GTA6",
-   "started_at": "2026-12-13T22:21:28Z"
-  },
-  {
-   "login": "gabatv24_7",
-   "name": "GabaTV24_7",
-   "viewers": 1,
-   "title": "🔴 [24/7 REPLAY] _ _DROPS_ GTA 6 - 240 FPS - 82 @GabaTV",
-   "started_at": "2026-12-13T21:10:37Z"
-  },
-  {
-   "login": "andrai_14",
-   "name": "andrai_14",
-   "viewers": 1,
-   "title": "Kriiiiieeegg!!!!",
-   "started_at": "2026-12-14T00:11:57Z"
-  },
-  {
-   "login": "triedeplayz",
-   "name": "triedeplayz",
-   "viewers": 1,
-   "title": "GTA VI",
-   "started_at": "2026-12-13T22:16:40Z"
-  },
-  {
-   "login": "ammiguell",
-   "name": "AmMiguell",
-   "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-13T22:45:22Z"
-  },
-  {
-   "login": "xthelastsurvivorx",
-   "name": "xTheLastSurvivorx",
-   "viewers": 1,
-   "title": "Loenidas ruft! GTA 6",
-   "started_at": "2026-12-14T01:32:32Z"
-  },
-  {
-   "login": "bucuk_buba",
-   "name": "Bucuk_Buba",
-   "viewers": 1,
-   "title": "🔥 Werden Wir Heute Das Ende Sehen? 🔥 !dc !tiktok !socials",
-   "started_at": "2026-12-13T17:38:09Z"
-  },
-  {
-   "login": "panicbuttongta",
-   "name": "panicbuttongta",
-   "viewers": 1,
-   "title": "GTA 6 CHAPTER V THE NEXT DAY",
-   "started_at": "2026-12-13T22:33:56Z"
-  },
-  {
-   "login": "jancarpediem1988",
-   "name": "JanCarpeDiem1988",
-   "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-14T00:29:58Z"
-  },
-  {
-   "login": "neoki_47",
-   "name": "neoki_47",
-   "viewers": 1,
-   "title": "Frohes Neues",
-   "started_at": "2026-12-14T00:23:31Z"
-  },
-  {
-   "login": "buddysspielplatz",
-   "name": "BuddysSpielplatz",
-   "viewers": 1,
-   "title": "Rainer Chanel for Sharplay(No Mic/No Chat)",
-   "started_at": "2026-12-14T00:26:41Z"
-  },
-  {
-   "login": "unluckychickenn",
-   "name": "unluckychickenn",
-   "viewers": 1,
-   "title": "Langsam Richtung dem Ende",
-   "started_at": "2026-12-14T00:00:40Z"
-  },
-  {
-   "login": "ladyeivor1984",
-   "name": "ladyeivor1984",
-   "viewers": 1,
-   "title": "GTA VI",
-   "started_at": "2026-12-14T00:06:13Z"
-  },
-  {
-   "login": "dichtezz",
-   "name": "dichtezz",
-   "viewers": 1,
-   "title": "GTA6",
-   "started_at": "2026-12-13T21:20:57Z"
-  },
-  {
-   "login": "returnforwhat",
-   "name": "returnforwhat",
-   "viewers": 1,
-   "title": "\\ Bissl R6 danach GTA VI 100% Grind / !dc !tiktok !lurk",
-   "started_at": "2026-12-14T00:04:39Z"
-  },
-  {
-   "login": "bujaakasha",
-   "name": "bujaakasha",
-   "viewers": 1,
-   "title": "PS5 GTA6 Let's Play",
-   "started_at": "2026-12-13T21:55:32Z"
-  },
-  {
-   "login": "salty_mc_nugget",
-   "name": "Salty_Mc_Nugget",
-   "viewers": 1,
-   "title": "Test",
-   "started_at": "2026-12-14T00:16:28Z"
-  },
-  {
-   "login": "tom500000",
-   "name": "tom500000",
-   "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-13T20:45:26Z"
-  },
-  {
-   "login": "kevphaze",
-   "name": "KevPhaze",
-   "viewers": 1,
-   "title": "🚨 Rein in Vice City AAAA 🚨",
-   "started_at": "2026-12-13T22:55:11Z"
-  },
-  {
-   "login": "tigirellostraciatello",
-   "name": "TigirelloStraciatello",
-   "viewers": 1,
-   "title": "Welcome to Vice City",
-   "started_at": "2026-12-13T22:24:11Z"
-  },
-  {
-   "login": "din4000",
-   "name": "Din4000",
-   "viewers": 1,
-   "title": "Lustiges Gamen",
-   "started_at": "2026-12-13T22:46:29Z"
-  },
-  {
-   "login": "jakuboffiziell",
-   "name": "jakuboffiziell",
-   "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-14T00:40:03Z"
-  },
-  {
-   "login": "ichbinschuld1",
-   "name": "ichbinschuld1",
-   "viewers": 1,
-   "title": "GTA VI ohne Kommentare :)",
-   "started_at": "2026-12-14T00:43:43Z"
+   "title": "GTA VI _ Story (142 h / 91%) 😮😮😮",
+   "started_at": "2026-12-13T15:42:24Z"
   },
   {
    "login": "brother_lupe",
@@ -1126,25 +321,81 @@
    "started_at": "2026-12-13T20:40:06Z"
   },
   {
-   "login": "thcboy94",
-   "name": "thcboy94",
+   "login": "gabatv24_7",
+   "name": "GabaTV24_7",
    "viewers": 1,
-   "title": "GTA6 PS5  viel Spass beim Zuschauen",
-   "started_at": "2026-12-14T00:54:37Z"
+   "title": "🔴 [24/7 REPLAY] _ _DROPS_ GTA 6 - 240 FPS - 82 @GabaTV",
+   "started_at": "2026-12-13T21:10:37Z"
   },
   {
-   "login": "denne141",
-   "name": "Denne141",
+   "login": "gadeneden",
+   "name": "gadeneden",
    "viewers": 1,
-   "title": "Vice City",
-   "started_at": "2026-12-13T22:45:58Z"
+   "title": "GTA Real life",
+   "started_at": "2026-12-14T01:18:34Z"
   },
   {
-   "login": "bananenbusch21",
-   "name": "bananenbusch21",
+   "login": "semo20155",
+   "name": "semo20155",
    "viewers": 1,
-   "title": "Microsoft Florida Simulator 2026",
-   "started_at": "2026-12-13T20:34:35Z"
+   "title": "GTA 6",
+   "started_at": "2026-12-14T04:39:30Z"
+  },
+  {
+   "login": "xthelastsurvivorx",
+   "name": "xTheLastSurvivorx",
+   "viewers": 1,
+   "title": "Loenidas ruft! GTA 6",
+   "started_at": "2026-12-14T01:32:32Z"
+  },
+  {
+   "login": "mario_dj_naga",
+   "name": "mario_dj_naga",
+   "viewers": 1,
+   "title": "Gta6",
+   "started_at": "2026-12-14T00:20:08Z"
+  },
+  {
+   "login": "sikim_tv",
+   "name": "Sikim_Tv",
+   "viewers": 1,
+   "title": "HAADI VICE CITY NEW LIFE !!!",
+   "started_at": "2026-12-14T02:11:28Z"
+  },
+  {
+   "login": "buddysspielplatz",
+   "name": "BuddysSpielplatz",
+   "viewers": 1,
+   "title": "Rainer Chanel for Sharplay(No Mic/No Chat)",
+   "started_at": "2026-12-14T00:26:41Z"
+  },
+  {
+   "login": "mr_canooo",
+   "name": "mr_canooo",
+   "viewers": 1,
+   "title": "GTA IV",
+   "started_at": "2026-12-14T02:38:26Z"
+  },
+  {
+   "login": "poperzen_peter98",
+   "name": "poperzen_peter98",
+   "viewers": 1,
+   "title": "Mooooin noch klein aber fein😛🤓✌🏻💸",
+   "started_at": "2026-12-14T03:14:11Z"
+  },
+  {
+   "login": "killagnom",
+   "name": "KillaGnom",
+   "viewers": 1,
+   "title": "- GTA 6 - New Game No Mercy Rockstar is a b***ch - Killa on the roof, see ya. baby, coming from hell -",
+   "started_at": "2026-12-14T03:54:07Z"
+  },
+  {
+   "login": "papapatriktv",
+   "name": "PapaPatrikTV",
+   "viewers": 1,
+   "title": "🌴 A Runde durch Vice City | [JUGO/DE 🇦🇹]",
+   "started_at": "2026-12-14T00:26:16Z"
   },
   {
    "login": "vipexgoeeshuge",
@@ -1154,46 +405,11 @@
    "started_at": "2026-12-14T01:16:28Z"
   },
   {
-   "login": "manoulooo",
-   "name": "Manoulooo",
-   "viewers": 1,
-   "title": "GTA VI",
-   "started_at": "2026-12-13T22:32:36Z"
-  },
-  {
-   "login": "monstergamer1712",
-   "name": "monstergamer1712",
-   "viewers": 1,
-   "title": "GTA 6 18",
-   "started_at": "2026-12-13T22:35:29Z"
-  },
-  {
    "login": "valentin_yt22tv",
    "name": "valentin_yt22TV",
    "viewers": 1,
-   "title": "[24/7 VOD] Wiederholung vom 20.11.2026 - valentin_yt22  Wiedeholung",
+   "title": "[24/7 CLIP] pflanzen Dealer hahaha kein Ban bitte ist nur Gta Grass - valentin_yt22  | 29.10.2021",
    "started_at": "2026-12-12T13:25:39Z"
-  },
-  {
-   "login": "odaaso",
-   "name": "OdaasO",
-   "viewers": 1,
-   "title": "Grand Theft Auto 6",
-   "started_at": "2026-12-13T22:52:15Z"
-  },
-  {
-   "login": "neako710",
-   "name": "neako710",
-   "viewers": 1,
-   "title": "GTA 6 ♥️",
-   "started_at": "2026-12-13T20:29:33Z"
-  },
-  {
-   "login": "xonnelmm",
-   "name": "xonnelmm",
-   "viewers": 1,
-   "title": "GTA6😲😲😲😲😲😲",
-   "started_at": "2026-12-13T19:27:18Z"
   },
   {
    "login": "matzesworld_vod_24_7",
@@ -1203,81 +419,18 @@
    "started_at": "2026-12-13T03:03:00Z"
   },
   {
-   "login": "lara_wob",
-   "name": "vicechaosclips6",
+   "login": "smoky22309",
+   "name": "smoky22309",
    "viewers": 1,
-   "title": "Vice City hat ein Problem: Wir sind online!",
-   "started_at": "2026-12-13T21:19:02Z"
+   "title": "GTA 6 GER/ENG",
+   "started_at": "2026-12-13T16:55:21Z"
   },
   {
-   "login": "barbossa_2025",
-   "name": "barbossa_2025",
+   "login": "skp_tvv",
+   "name": "skp_tvv",
    "viewers": 1,
-   "title": "GTA 6 Kapitel 4",
-   "started_at": "2026-12-13T21:14:54Z"
-  },
-  {
-   "login": "denyzio",
-   "name": "denyzio",
-   "viewers": 1,
-   "title": "8 Instrumente und null Plan  Link's Awakening Randomizer LIVE! 🎶😅 Teil 2",
-   "started_at": "2026-12-13T20:58:33Z"
-  },
-  {
-   "login": "playspektive",
-   "name": "Playspektive",
-   "viewers": 1,
-   "title": "GTA 6 My road to Platinum 033",
-   "started_at": "2026-12-13T18:34:35Z"
-  },
-  {
-   "login": "mrledger33",
-   "name": "mrledger33",
-   "viewers": 1,
-   "title": "AUF LOGGER DIE CITYY UNSICHER MACHEN GTA6 👻☠️💀🃏",
-   "started_at": "2026-12-13T17:50:22Z"
-  },
-  {
-   "login": "fugat65",
-   "name": "fugat65",
-   "viewers": 1,
-   "title": "GTA 6 [no commentary]",
-   "started_at": "2026-12-14T01:16:11Z"
-  },
-  {
-   "login": "krawattmann",
-   "name": "krawattmann",
-   "viewers": 1,
-   "title": "GTAmann",
-   "started_at": "2026-12-13T21:49:05Z"
-  },
-  {
-   "login": "the_boss_1995",
-   "name": "the_boss_1995",
-   "viewers": 1,
-   "title": "LWL 1995 CREW HERTZLICH willkommen bei GTA 6",
-   "started_at": "2026-12-14T01:00:55Z"
-  },
-  {
-   "login": "ronnytv13",
-   "name": "ronnytv13",
-   "viewers": 1,
-   "title": "Zocken und Spaß haben",
-   "started_at": "2026-12-13T23:56:05Z"
-  },
-  {
-   "login": "nicoszockerecke",
-   "name": "nicoszockerecke",
-   "viewers": 1,
-   "title": "Heute bis zum Finale? GTA VI Story 🔥",
-   "started_at": "2026-12-13T21:10:29Z"
-  },
-  {
-   "login": "darthjulez",
-   "name": "DarthJulez",
-   "viewers": 1,
-   "title": "🌴🩷EASTER EGG HUNTER🩷🌴KAPITEL 3🌴🩷 FENG SHUI🌴🩷",
-   "started_at": "2026-12-13T20:34:05Z"
+   "title": "🌴  GTA 6 RELEASE 🌴 Ich spiele GTA VI LIVE | Deutsch",
+   "started_at": "2026-12-13T21:26:56Z"
   },
   {
    "login": "darth_prazy",
@@ -1287,46 +440,11 @@
    "started_at": "2026-12-13T20:53:36Z"
   },
   {
-   "login": "dokkojp",
-   "name": "DokkoJP",
-   "viewers": 1,
-   "title": "GTA VI | auf entspannt",
-   "started_at": "2026-12-13T22:56:16Z"
-  },
-  {
    "login": "siebkuchen",
    "name": "Siebkuchen",
    "viewers": 1,
    "title": "GTA VI - mal reinschau'n wie oder was geht",
    "started_at": "2026-12-13T15:49:08Z"
-  },
-  {
-   "login": "anilovic95",
-   "name": "anilovic95",
-   "viewers": 1,
-   "title": "GTA VI",
-   "started_at": "2026-12-14T00:39:08Z"
-  },
-  {
-   "login": "bigpazzoo",
-   "name": "bigpazzoo",
-   "viewers": 1,
-   "title": "Fortnite",
-   "started_at": "2026-12-13T23:10:53Z"
-  },
-  {
-   "login": "markusbarosh_tv",
-   "name": "MarkusBarosh_TV",
-   "viewers": 1,
-   "title": "GTA6 PS5 Pro",
-   "started_at": "2026-12-13T22:24:10Z"
-  },
-  {
-   "login": "destinynchaos",
-   "name": "DesTinYnChAoS",
-   "viewers": 1,
-   "title": "Gta VI - Searching the Gliding Man",
-   "started_at": "2026-12-14T00:00:12Z"
   },
   {
    "login": "fuchsou",
@@ -1336,39 +454,11 @@
    "started_at": "2026-12-13T18:05:06Z"
   },
   {
-   "login": "helveciapatriot",
-   "name": "helveciapatriot",
-   "viewers": 1,
-   "title": "X-BOX gaming",
-   "started_at": "2026-12-13T11:01:20Z"
-  },
-  {
    "login": "duke223344",
    "name": "duke223344",
    "viewers": 1,
    "title": "GTA6🐦‍🔥PS5pro",
    "started_at": "2026-12-13T23:03:14Z"
-  },
-  {
-   "login": "thegermanbrotherhood",
-   "name": "TheGermanBrotherhood",
-   "viewers": 1,
-   "title": "GTA VI",
-   "started_at": "2026-12-13T21:13:58Z"
-  },
-  {
-   "login": "irealfusion",
-   "name": "iRealFusion",
-   "viewers": 1,
-   "title": "Gta",
-   "started_at": "2026-12-14T00:58:14Z"
-  },
-  {
-   "login": "bloodyalboz",
-   "name": "BloodyAlboZ",
-   "viewers": 1,
-   "title": "GTA 6 - Kapitel 2 ! || 37% #ps5 || #eracom",
-   "started_at": "2026-12-13T23:42:42Z"
   },
   {
    "login": "geisterpingu",
@@ -1381,36 +471,8 @@
    "login": "zanyyeu",
    "name": "zanyyeu",
    "viewers": 1,
-   "title": "Grand Theft Auto VI auf entspannt chapter 2",
+   "title": "Grand Theft Auto VI auf entspannt platin",
    "started_at": "2026-12-12T23:03:03Z"
-  },
-  {
-   "login": "dealbiin",
-   "name": "DEALBIIN",
-   "viewers": 1,
-   "title": "GTA 6 LATENIGHT ACTION",
-   "started_at": "2026-12-13T23:41:04Z"
-  },
-  {
-   "login": "demilo90",
-   "name": "demilo90",
-   "viewers": 1,
-   "title": "GTA 6 Zufälliger Sonntag Stream bis ich keine lust mehr habe",
-   "started_at": "2026-12-13T21:35:53Z"
-  },
-  {
-   "login": "rabanstudios",
-   "name": "rabanstudios",
-   "viewers": 1,
-   "title": "Verbannter Ritter ER bis New Game +7",
-   "started_at": "2026-12-13T21:16:14Z"
-  },
-  {
-   "login": "madmahdie",
-   "name": "madmahdie",
-   "viewers": 1,
-   "title": "GTA VI 52%",
-   "started_at": "2026-12-14T00:55:30Z"
   },
   {
    "login": "king_simba_99",
@@ -1420,60 +482,11 @@
    "started_at": "2026-12-13T19:11:52Z"
   },
   {
-   "login": "skorpionmaxi",
-   "name": "SkorpionMaxi",
-   "viewers": 1,
-   "title": "Tag 5 in Ascendend mal gucken was geht :) 👻🤞",
-   "started_at": "2026-12-13T15:44:03Z"
-  },
-  {
-   "login": "jassy_vorteil",
-   "name": "jassy_vorteil",
-   "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-13T18:25:39Z"
-  },
-  {
-   "login": "kisame126",
-   "name": "kisame126",
-   "viewers": 1,
-   "title": "GTA VI",
-   "started_at": "2026-12-14T01:41:04Z"
-  },
-  {
-   "login": "ayzeytv",
-   "name": "ayzeytv",
-   "viewers": 1,
-   "title": "Gta 6 Lets goo !!!!",
-   "started_at": "2026-12-13T23:24:48Z"
-  },
-  {
-   "login": "amasu_live",
-   "name": "Amasu_Live",
-   "viewers": 1,
-   "title": "Grand Theft Auto IV (GTA 6) (PS5)",
-   "started_at": "2026-12-13T21:51:04Z"
-  },
-  {
-   "login": "ultimatedjango",
-   "name": "UltimateDjango",
-   "viewers": 1,
-   "title": "Rum Hustlen....",
-   "started_at": "2026-12-13T21:47:17Z"
-  },
-  {
-   "login": "svenvanstampf",
-   "name": "SvenvanStampf",
-   "viewers": 1,
-   "title": "Ger🇩🇪 PS5 🔞 18🟢ü40 Schwabe zockt🌴GTA VI Kapitel 3",
-   "started_at": "2026-12-14T01:06:35Z"
-  },
-  {
    "login": "ottomatgaming",
    "name": "OttomatGaming",
    "viewers": 1,
-   "title": "GTA 6 Kapitel 3",
-   "started_at": "2026-12-13T18:44:49Z"
+   "title": "GTA 6 100% Grind",
+   "started_at": "2026-12-14T01:57:10Z"
   },
   {
    "login": "kario187",
@@ -1483,25 +496,25 @@
    "started_at": "2026-12-14T00:01:47Z"
   },
   {
-   "login": "laaambii",
-   "name": "laaambii",
+   "login": "phosphorx",
+   "name": "phosphorx",
    "viewers": 1,
-   "title": "GTA6 Story",
-   "started_at": "2026-12-13T23:42:51Z"
+   "title": "[GER] GTA HYPE #hunter #geilsteCommunity #feelFree2Chat #trollfactory",
+   "started_at": "2026-12-14T02:11:25Z"
   },
   {
    "login": "realredoz",
    "name": "REALREDOZ",
    "viewers": 1,
-   "title": "Has anyone tried this stunt idea?? PS5  gameplay",
-   "started_at": "2026-12-13T23:58:15Z"
+   "title": "Has anyone tried this??",
+   "started_at": "2026-12-14T03:52:06Z"
   },
   {
-   "login": "blackwhite_tv",
-   "name": "blackwhite_tv",
+   "login": "wilxentv",
+   "name": "wilxenTV",
    "viewers": 1,
-   "title": "Fornite For Fun",
-   "started_at": "2026-12-13T21:08:11Z"
+   "title": "[Rerun] 04.12.2026 – wilxen spielt GTA 6 | UNCUT | Part 25 | 24/7 · !next · live: twitch.tv/wilxenlive",
+   "started_at": "2026-12-13T17:58:26Z"
   },
   {
    "login": "samed19o7",
@@ -1518,53 +531,18 @@
    "started_at": "2026-12-13T11:55:01Z"
   },
   {
-   "login": "chadpot42",
-   "name": "chadpot42",
+   "login": "nurimeo",
+   "name": "nurimeo",
    "viewers": 1,
-   "title": "Robert Geiss in GTA 6?  Photomode at 60 FPS Chapter 3",
-   "started_at": "2026-12-14T00:44:21Z"
-  },
-  {
-   "login": "hadokami",
-   "name": "hadokami",
-   "viewers": 1,
-   "title": "GTA VI BEST DRIVER / CHAT",
-   "started_at": "2026-12-14T01:20:49Z"
-  },
-  {
-   "login": "branis420",
-   "name": "branis420",
-   "viewers": 1,
-   "title": "GTA VI / Prostatamassage all night long",
-   "started_at": "2026-12-13T19:55:54Z"
-  },
-  {
-   "login": "emready1907",
-   "name": "emready1907",
-   "viewers": 1,
-   "title": "Vice City Baby 🔞",
-   "started_at": "2026-12-13T23:32:10Z"
-  },
-  {
-   "login": "call_of_violence",
-   "name": "call_of_violence",
-   "viewers": 1,
-   "title": "🧟🤪🥷1.] GTA 6<> Kapitel 3 ...livin in a Gangsta's paradise 😂😂🥷😂😂,,schaut rein ,,freue mich🧟🤪🥷🏼",
-   "started_at": "2026-12-13T23:17:36Z"
-  },
-  {
-   "login": "wezaemon0",
-   "name": "wezaemon0",
-   "viewers": 1,
-   "title": "Gta 6 road to platin💯",
-   "started_at": "2026-12-13T14:34:45Z"
+   "title": "GTA 6",
+   "started_at": "2026-12-14T04:17:39Z"
   },
   {
    "login": "shadowz_rob",
    "name": "shadowz_rob",
    "viewers": 1,
-   "title": "es geht weiter :)  !dc",
-   "started_at": "2026-12-13T18:40:25Z"
+   "title": "es geht weiter :)",
+   "started_at": "2026-12-14T04:08:34Z"
   },
   {
    "login": "1_lvl_up",
@@ -1574,48 +552,6 @@
    "started_at": "2026-12-13T12:08:29Z"
   },
   {
-   "login": "blackeagle_1992",
-   "name": "blackeagle_1992",
-   "viewers": 1,
-   "title": "🔥 Keine Werbung 🔥 BlackEagle spielt GTA6 😎🦅",
-   "started_at": "2026-12-13T18:58:20Z"
-  },
-  {
-   "login": "cayan63",
-   "name": "cayan63",
-   "viewers": 1,
-   "title": "GTA 6 !!!!! - Road to 100 Follower!",
-   "started_at": "2026-12-14T01:22:07Z"
-  },
-  {
-   "login": "taypacino",
-   "name": "Taypacino",
-   "viewers": 1,
-   "title": "Der schlechteste RP´ler aber bester Unc in Bänke Rauben. Komm rein Chayee",
-   "started_at": "2026-12-13T21:06:07Z"
-  },
-  {
-   "login": "funkymunkyyy",
-   "name": "FunkyMunkyyy",
-   "viewers": 1,
-   "title": "GTA VI",
-   "started_at": "2026-12-13T20:37:34Z"
-  },
-  {
-   "login": "julezelpistolero",
-   "name": "JulezElPistolero",
-   "viewers": 1,
-   "title": "DISCO SUNDAY | LATE NIGHT GAMING am 13.12.2026",
-   "started_at": "2026-12-13T22:47:35Z"
-  },
-  {
-   "login": "xxlittle_princexxx",
-   "name": "xxlittle_princexxx",
-   "viewers": 1,
-   "title": "Gta VI",
-   "started_at": "2026-12-13T12:10:28Z"
-  },
-  {
    "login": "chobanthailand",
    "name": "ChobanThailand",
    "viewers": 1,
@@ -1623,123 +559,53 @@
    "started_at": "2026-12-13T08:43:59Z"
   },
   {
-   "login": "marceldielegende1",
-   "name": "marceldielegende1",
+   "login": "multigenregaming_2",
+   "name": "multigenregaming_2",
    "viewers": 1,
-   "title": "🔴 GTA 6 STORY 💜 Vice City mit Marcel! | Deutsch | marceldielegende1",
-   "started_at": "2026-12-13T21:14:09Z"
+   "title": "[Ger] - Grand Theft Auto VI (GTA 6) PS5 Pro 🏆 Trophys 9/55",
+   "started_at": "2026-12-14T03:21:46Z"
   },
   {
-   "login": "robi_nella",
-   "name": "robi_nella",
+   "login": "bizarrebeast1988",
+   "name": "bizarrebeast1988",
    "viewers": 1,
-   "title": "GTA 7 mit Valori___💋",
-   "started_at": "2026-12-13T22:23:45Z"
+   "title": "Livebb",
+   "started_at": "2026-12-14T03:53:46Z"
   },
   {
-   "login": "alpay_a_",
-   "name": "Alpay_A_",
+   "login": "nd_deinerbln15",
+   "name": "nd_deinerbln15",
    "viewers": 1,
-   "title": "Wieso hänge ich noch in Chapter 3?!🔥 !insta !playlist !dc",
-   "started_at": "2026-12-13T21:26:52Z"
-  },
-  {
-   "login": "shadeoffuture",
-   "name": "ShadeOfFuture",
-   "viewers": 1,
-   "title": "Heute der große Coup?",
-   "started_at": "2026-12-14T00:20:54Z"
-  },
-  {
-   "login": "sir_deadass",
-   "name": "Sir_deadass",
-   "viewers": 1,
-   "title": "GTA 6 X Tokio Drift🫪?????",
-   "started_at": "2026-12-14T00:46:27Z"
+   "title": "GTA VI story 100% 2nd playthrough",
+   "started_at": "2026-12-14T03:19:51Z"
   },
   {
    "login": "mightysonics",
    "name": "MightySonics",
    "viewers": 1,
    "title": "Grand Theft Auto 6 - Mighty am PS5 Pro daddeln",
-   "started_at": "2026-12-13T19:49:42Z"
-  },
-  {
-   "login": "firesmaug28",
-   "name": "FireSmaug28",
-   "viewers": 1,
-   "title": "GTA 6 Kapitel 4",
-   "started_at": "2026-12-14T01:28:23Z"
-  },
-  {
-   "login": "itzravenog",
-   "name": "itzravenog",
-   "viewers": 1,
-   "title": "GTA6",
-   "started_at": "2026-12-13T23:58:06Z"
-  },
-  {
-   "login": "kazz_offizial",
-   "name": "kazz_offizial",
-   "viewers": 1,
-   "title": "Kazz on Board",
-   "started_at": "2026-12-13T23:49:06Z"
+   "started_at": "2026-12-14T02:58:44Z"
   },
   {
    "login": "jasonlemm",
    "name": "JasonLemm",
    "viewers": 1,
    "title": "🎮 JASONLEMM 🔴 | Gaming VODs 24/7 – GTA 6, Gameplay & mehr",
-   "started_at": "2026-12-12T02:43:41Z"
+   "started_at": "2026-12-14T02:43:44Z"
   },
   {
-   "login": "skp_tvv",
-   "name": "skp_tvv",
+   "login": "theraptor888",
+   "name": "TheRaptor888",
    "viewers": 1,
-   "title": "🌴  GTA 6 RELEASE 🌴 Ich spiele GTA VI LIVE | Deutsch",
-   "started_at": "2026-12-13T21:26:56Z"
+   "title": "Endlich GTA IV zocken [FSK18]",
+   "started_at": "2026-12-13T22:14:04Z"
   },
   {
-   "login": "nexobyte",
-   "name": "nexobyte",
+   "login": "flokes53",
+   "name": "flokes53",
    "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-13T22:52:05Z"
-  },
-  {
-   "login": "chocolatito_86",
-   "name": "chocolatito_86",
-   "viewers": 1,
-   "title": "GTA 6 🥶",
-   "started_at": "2026-12-14T01:01:02Z"
-  },
-  {
-   "login": "flexo_onstream",
-   "name": "flexo_onstream",
-   "viewers": 1,
-   "title": "GTAVI/R6 Facecam",
-   "started_at": "2026-12-14T00:48:21Z"
-  },
-  {
-   "login": "xe_4542",
-   "name": "xe_4542",
-   "viewers": 1,
-   "title": "GTA 6 GODMODE GLITCH!",
-   "started_at": "2026-12-14T01:14:24Z"
-  },
-  {
-   "login": "tobyvontwitch",
-   "name": "tobyvontwitch",
-   "viewers": 1,
-   "title": "Just gaming",
-   "started_at": "2026-12-13T20:12:27Z"
-  },
-  {
-   "login": "drerecife",
-   "name": "drerecife",
-   "viewers": 1,
-   "title": "GTA 6",
-   "started_at": "2026-12-13T22:09:12Z"
+   "title": "GTA6❤️ via Remote Play",
+   "started_at": "2026-12-14T02:27:15Z"
   },
   {
    "login": "i3lack_ghost",
@@ -1749,6 +615,27 @@
    "started_at": "2026-12-13T14:43:26Z"
   },
   {
+   "login": "anes_19",
+   "name": "Anes_19",
+   "viewers": 0,
+   "title": "GTA VI FREEROAM | !commands !Discord | Deutsch",
+   "started_at": "2026-12-14T04:04:54Z"
+  },
+  {
+   "login": "rel4xo_",
+   "name": "Rel4xo_",
+   "viewers": 0,
+   "title": "Müllstory zuendebringen",
+   "started_at": "2026-12-14T03:50:16Z"
+  },
+  {
+   "login": "nicontinue",
+   "name": "Nicontinue",
+   "viewers": 0,
+   "title": "[55%] Chapter III | Chilling Nice in Vice | GTA VI",
+   "started_at": "2026-12-14T04:26:45Z"
+  },
+  {
    "login": "polebanata",
    "name": "PoleBanata",
    "viewers": 0,
@@ -1756,130 +643,53 @@
    "started_at": "2026-12-13T23:16:49Z"
   },
   {
-   "login": "koenigshaki95",
-   "name": "koenigshaki95",
+   "login": "deraltezockeropa",
+   "name": "deraltezockeropa",
    "viewers": 0,
-   "title": "GTA6 Trophy Hunting 53/55",
-   "started_at": "2026-12-14T01:33:28Z"
+   "title": "Live November 24",
+   "started_at": "2026-12-14T04:17:01Z"
   },
   {
-   "login": "sheriffsabrina",
-   "name": "sheriffsabrina",
+   "login": "elian_belucci",
+   "name": "elian_belucci",
    "viewers": 0,
-   "title": "💯",
-   "started_at": "2026-12-14T00:36:46Z"
+   "title": "Uff typii 😊💕😁😍 GTA 6",
+   "started_at": "2026-12-14T03:41:12Z"
   },
   {
-   "login": "nived4you",
-   "name": "Nived4You",
+   "login": "nikinuts64",
+   "name": "nikinuts64",
    "viewers": 0,
-   "title": "Chaos in Vice City 🌴",
-   "started_at": "2026-12-13T22:53:07Z"
+   "title": "GTA VI LATE NIGHT ZEIGEN WIES GEHTSI NikiNuts64",
+   "started_at": "2026-12-14T04:49:59Z"
   },
   {
-   "login": "gadeneden",
-   "name": "gadeneden",
+   "login": "cherry7boomb",
+   "name": "Cherry7Boomb",
    "viewers": 0,
-   "title": "GTA Real life",
-   "started_at": "2026-12-14T01:18:34Z"
+   "title": "GTA 6 Gameplay ihr entscheidet jetzt!",
+   "started_at": "2026-12-14T04:50:37Z"
   },
   {
-   "login": "mario_dj_naga",
-   "name": "mario_dj_naga",
+   "login": "knarre_",
+   "name": "Knarre_",
    "viewers": 0,
-   "title": "Gta6",
-   "started_at": "2026-12-14T00:20:08Z"
+   "title": "Mit Delphin Homies chillen",
+   "started_at": "2026-12-14T04:34:46Z"
   },
   {
-   "login": "gametoart",
-   "name": "GameToArt",
+   "login": "propaganda23",
+   "name": "Propaganda23",
    "viewers": 0,
-   "title": "GTA6",
-   "started_at": "2026-12-13T22:13:45Z"
+   "title": "✌️😉👍",
+   "started_at": "2026-12-14T04:17:58Z"
   },
   {
-   "login": "gjggws1",
-   "name": "gjggws1",
+   "login": "frankdafurta",
+   "name": "FrankDaFurta",
    "viewers": 0,
-   "title": "GTA 6",
-   "started_at": "2026-12-14T01:07:41Z"
-  },
-  {
-   "login": "xoftllafkx",
-   "name": "xoftllafkx",
-   "viewers": 0,
-   "title": "97%",
-   "started_at": "2026-12-13T23:34:59Z"
-  },
-  {
-   "login": "echoempress",
-   "name": "EchoEmpress",
-   "viewers": 0,
-   "title": "Gta6",
-   "started_at": "2026-12-14T01:31:38Z"
-  },
-  {
-   "login": "rawr_kingcash93",
-   "name": "RawR_KingCash93",
-   "viewers": 0,
-   "title": "💙❤️🧡🔥GTA VI🔥💙❤️🧡",
-   "started_at": "2026-12-13T20:13:28Z"
-  },
-  {
-   "login": "mxny45",
-   "name": "mxny45",
-   "viewers": 0,
-   "title": "GTAIV Kapitel 4 Komme Nicht Weiter",
-   "started_at": "2026-12-14T00:19:31Z"
-  },
-  {
-   "login": "jamjumhellome",
-   "name": "jamjumhellome",
-   "viewers": 0,
-   "title": "Stream via RTMP (OBS, Vmix, Zoom) with Restream",
-   "started_at": "2026-12-14T01:45:10Z"
-  },
-  {
-   "login": "smoky22309",
-   "name": "smoky22309",
-   "viewers": 0,
-   "title": "GTA 6 GER/ENG",
-   "started_at": "2026-12-13T16:55:21Z"
-  },
-  {
-   "login": "yt_tryingmantv",
-   "name": "yt_tryingmantv",
-   "viewers": 0,
-   "title": "GTA 6 Premiere",
-   "started_at": "2026-12-14T01:28:06Z"
-  },
-  {
-   "login": "yakob824",
-   "name": "yakob824",
-   "viewers": 0,
-   "title": "GTA VI",
-   "started_at": "2026-12-13T22:20:03Z"
-  },
-  {
-   "login": "huwyzockt",
-   "name": "huwyzockt",
-   "viewers": 0,
-   "title": "Gta 6",
-   "started_at": "2026-12-14T01:25:46Z"
-  },
-  {
-   "login": "moop82",
-   "name": "Moop82",
-   "viewers": 0,
-   "title": "Keine Ahnung!",
-   "started_at": "2026-12-13T23:57:58Z"
-  },
-  {
-   "login": "theraptor888",
-   "name": "TheRaptor888",
-   "viewers": 0,
-   "title": "Endlich GTA IV zocken [FSK18]",
-   "started_at": "2026-12-13T22:14:04Z"
+   "title": "HunTKantenstyle",
+   "started_at": "2026-12-14T04:47:16Z"
   }
  ],
  "clips": [
@@ -1888,7 +698,7 @@
    "streamer": "SCHRADIN",
    "login": "schradin",
    "title": "schradin leakt Überraschungsgast bei paul frege",
-   "views": 288,
+   "views": 308,
    "duration": 22,
    "created_at": "2026-12-13T12:13:06Z",
    "url": "https://www.twitch.tv/schradin/clip/SpeedyConfidentPoultryDoggo-xSnfRpu6haynWyxN"
@@ -1898,7 +708,7 @@
    "streamer": "Dili",
    "login": "dili",
    "title": "Das ist genau die richtige PO-se",
-   "views": 93,
+   "views": 115,
    "duration": 31,
    "created_at": "2026-12-13T12:27:37Z",
    "url": "https://www.twitch.tv/dili/clip/CogentSpinelessFerretDancingBaby-7zNnX-6njFs8RQHf"
@@ -1908,7 +718,7 @@
    "streamer": "CmdKrieger",
    "login": "cmdkrieger",
    "title": "Warum man niemals den Tesla einer andere Person klaut",
-   "views": 77,
+   "views": 89,
    "duration": 57,
    "created_at": "2026-12-13T13:20:11Z",
    "url": "https://www.twitch.tv/cmdkrieger/clip/StrangeGlamorousDolphinWutFace-7-NLKwQaRzPRJYJC"
@@ -1918,97 +728,97 @@
    "streamer": "SCHRADIN",
    "login": "schradin",
    "title": "Der Profi",
-   "views": 67,
+   "views": 72,
    "duration": 27,
    "created_at": "2026-12-13T12:30:48Z",
    "url": "https://www.twitch.tv/schradin/clip/BoringMoralBeefJonCarnage-7klvUaavg7aZYj1M"
-  },
-  {
-   "id": "MushySilkyPotBudBlast-Ojt_Lc5h3oNPL5Jz",
-   "streamer": "HeyStan",
-   "login": "heystan",
-   "title": "99,9% 🏆 PLATIN ENDSPURT GTA 6 | 🏆212 Platin/100% Games | 🔗 !grover !holzkern",
-   "views": 65,
-   "duration": 30,
-   "created_at": "2026-12-13T17:46:38Z",
-   "url": "https://www.twitch.tv/heystan/clip/MushySilkyPotBudBlast-Ojt_Lc5h3oNPL5Jz"
   },
   {
    "id": "RefinedOptimisticYamOptimizePrime-6T_-ONvHbkGLw0hQ",
    "streamer": "Kedos",
    "login": "kedos",
    "title": "Kryptobros Party",
-   "views": 65,
+   "views": 71,
    "duration": 30,
    "created_at": "2026-12-13T13:18:29Z",
    "url": "https://www.twitch.tv/kedos/clip/RefinedOptimisticYamOptimizePrime-6T_-ONvHbkGLw0hQ"
   },
   {
-   "id": "AliveSaltyBibimbapBudBlast-elAkK-J4qhcpmcji",
-   "streamer": "itsgeasy",
-   "login": "itsgeasy",
-   "title": "Tschiisi wird zum chäs im sandwich",
-   "views": 47,
-   "duration": 33,
-   "created_at": "2026-12-13T03:02:13Z",
-   "url": "https://www.twitch.tv/itsgeasy/clip/AliveSaltyBibimbapBudBlast-elAkK-J4qhcpmcji"
-  },
-  {
-   "id": "CooperativeAdventurousFinchMingLee-vfczWrQSf-X6S_A1",
-   "streamer": "Timgioh",
-   "login": "timgioh",
-   "title": "er hat auf mich reagiert",
-   "views": 46,
+   "id": "MushySilkyPotBudBlast-Ojt_Lc5h3oNPL5Jz",
+   "streamer": "HeyStan",
+   "login": "heystan",
+   "title": "99,9% 🏆 PLATIN ENDSPURT GTA 6 | 🏆212 Platin/100% Games | 🔗 !grover !holzkern",
+   "views": 70,
    "duration": 30,
-   "created_at": "2026-12-13T16:24:27Z",
-   "url": "https://www.twitch.tv/timgioh/clip/CooperativeAdventurousFinchMingLee-vfczWrQSf-X6S_A1"
-  },
-  {
-   "id": "ResourcefulCleverSalmonNerfBlueBlaster-Nix5WxepDP4VIpOi",
-   "streamer": "Okisebi",
-   "login": "okisebi",
-   "title": "für alle die verpasst haben",
-   "views": 38,
-   "duration": 38,
-   "created_at": "2026-12-13T09:02:30Z",
-   "url": "https://www.twitch.tv/okisebi/clip/ResourcefulCleverSalmonNerfBlueBlaster-Nix5WxepDP4VIpOi"
+   "created_at": "2026-12-13T17:46:38Z",
+   "url": "https://www.twitch.tv/heystan/clip/MushySilkyPotBudBlast-Ojt_Lc5h3oNPL5Jz"
   },
   {
    "id": "PopularColorfulClipsmomDuDudu-RVgOgR6qKd_6VNAz",
    "streamer": "freakingmagical",
    "login": "freakingmagical",
    "title": "Fast & Furious",
-   "views": 35,
+   "views": 58,
    "duration": 58,
    "created_at": "2026-12-13T17:15:23Z",
    "url": "https://www.twitch.tv/freakingmagical/clip/PopularColorfulClipsmomDuDudu-RVgOgR6qKd_6VNAz"
+  },
+  {
+   "id": "CooperativeAdventurousFinchMingLee-vfczWrQSf-X6S_A1",
+   "streamer": "Timgioh",
+   "login": "timgioh",
+   "title": "er hat auf mich reagiert",
+   "views": 49,
+   "duration": 30,
+   "created_at": "2026-12-13T16:24:27Z",
+   "url": "https://www.twitch.tv/timgioh/clip/CooperativeAdventurousFinchMingLee-vfczWrQSf-X6S_A1"
   },
   {
    "id": "ExcitedInexpensivePangolinChocolateRain--ZkX2R02p9WLFTqQ",
    "streamer": "kingmorteezy",
    "login": "kingmorteezy",
    "title": "Sturz",
-   "views": 34,
+   "views": 46,
    "duration": 21,
    "created_at": "2026-12-13T20:15:57Z",
    "url": "https://www.twitch.tv/kingmorteezy/clip/ExcitedInexpensivePangolinChocolateRain--ZkX2R02p9WLFTqQ"
   },
   {
-   "id": "IntelligentMistySrirachaTwitchRPG-PWgQEQZSVovPlvr2",
-   "streamer": "SCHRADIN",
-   "login": "schradin",
-   "title": "wunja lul",
-   "views": 32,
-   "duration": 40,
-   "created_at": "2026-12-13T12:04:59Z",
-   "url": "https://www.twitch.tv/schradin/clip/IntelligentMistySrirachaTwitchRPG-PWgQEQZSVovPlvr2"
+   "id": "HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo",
+   "streamer": "Meloudya",
+   "login": "meloudya",
+   "title": "unter den Wolken oder so..",
+   "views": 41,
+   "duration": 31,
+   "created_at": "2026-12-14T01:28:54Z",
+   "url": "https://www.twitch.tv/meloudya/clip/HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo"
+  },
+  {
+   "id": "ResourcefulCleverSalmonNerfBlueBlaster-Nix5WxepDP4VIpOi",
+   "streamer": "Okisebi",
+   "login": "okisebi",
+   "title": "für alle die verpasst haben",
+   "views": 40,
+   "duration": 38,
+   "created_at": "2026-12-13T09:02:30Z",
+   "url": "https://www.twitch.tv/okisebi/clip/ResourcefulCleverSalmonNerfBlueBlaster-Nix5WxepDP4VIpOi"
+  },
+  {
+   "id": "SavageKnottyRadishDogFace-HiUTPgzio8Gg1Btn",
+   "streamer": "sallydinosaur_",
+   "login": "sallydinosaur_",
+   "title": "6/10",
+   "views": 34,
+   "duration": 6,
+   "created_at": "2026-12-13T16:37:12Z",
+   "url": "https://www.twitch.tv/sallydinosaur_/clip/SavageKnottyRadishDogFace-HiUTPgzio8Gg1Btn"
   },
   {
    "id": "TangibleDaintyChowderAMPEnergy-u6SzednjmKaG-HFm",
    "streamer": "DerKC",
    "login": "derkc",
    "title": "hahahahahahaha",
-   "views": 32,
+   "views": 34,
    "duration": 30,
    "created_at": "2026-12-13T05:42:09Z",
    "url": "https://www.twitch.tv/derkc/clip/TangibleDaintyChowderAMPEnergy-u6SzednjmKaG-HFm"
@@ -2018,27 +828,47 @@
    "streamer": "HeyStan",
    "login": "heystan",
    "title": "PLATIN ENDSPURT 99,1% GTA 6 | 🏆212 Platin/100% Games | 🔗 !grover !holzkern",
-   "views": 31,
+   "views": 34,
    "duration": 30,
    "created_at": "2026-12-13T13:16:52Z",
    "url": "https://www.twitch.tv/heystan/clip/InquisitiveObservantSrirachaMVGame-POBxzsfzu94tG74I"
   },
   {
-   "id": "BumblingDeterminedWormSquadGoals-nMZhigm32nyv1eUf",
-   "streamer": "SahirMahati12",
-   "login": "sahirmahati12",
-   "title": "😂",
-   "views": 29,
-   "duration": 30,
-   "created_at": "2026-12-13T04:31:27Z",
-   "url": "https://www.twitch.tv/sahirmahati12/clip/BumblingDeterminedWormSquadGoals-nMZhigm32nyv1eUf"
+   "id": "IntelligentMistySrirachaTwitchRPG-PWgQEQZSVovPlvr2",
+   "streamer": "SCHRADIN",
+   "login": "schradin",
+   "title": "wunja lul",
+   "views": 33,
+   "duration": 40,
+   "created_at": "2026-12-13T12:04:59Z",
+   "url": "https://www.twitch.tv/schradin/clip/IntelligentMistySrirachaTwitchRPG-PWgQEQZSVovPlvr2"
+  },
+  {
+   "id": "TenuousFilthySmoothieFrankerZ-s9zFGDx7pAo2VMfa",
+   "streamer": "Meloudya",
+   "login": "meloudya",
+   "title": "Ufo",
+   "views": 32,
+   "duration": 29,
+   "created_at": "2026-12-13T23:03:13Z",
+   "url": "https://www.twitch.tv/meloudya/clip/TenuousFilthySmoothieFrankerZ-s9zFGDx7pAo2VMfa"
+  },
+  {
+   "id": "PunchySquareBorkAMPEnergyCherry-I54YK2tDFmPIel4g",
+   "streamer": "JenNyan",
+   "login": "jennyan",
+   "title": "🌴 02.12.2026 🌴",
+   "views": 30,
+   "duration": 60,
+   "created_at": "2026-12-13T12:03:04Z",
+   "url": "https://www.twitch.tv/jennyan/clip/PunchySquareBorkAMPEnergyCherry-I54YK2tDFmPIel4g"
   },
   {
    "id": "FurryAlertBatBrainSlug-m_NTY07tpKB0rONV",
    "streamer": "Kunshikitty",
    "login": "kunshikitty",
    "title": "xdd3",
-   "views": 28,
+   "views": 30,
    "duration": 36,
    "created_at": "2026-12-13T12:55:00Z",
    "url": "https://www.twitch.tv/kunshikitty/clip/FurryAlertBatBrainSlug-m_NTY07tpKB0rONV"
@@ -2048,10 +878,30 @@
    "streamer": "dexus",
    "login": "dexus",
    "title": "Rasen mähen",
-   "views": 27,
+   "views": 30,
    "duration": 20,
    "created_at": "2026-12-13T12:43:33Z",
    "url": "https://www.twitch.tv/dexus/clip/PiliableSmoggyYakTBTacoRight-NDQPO3hP_zl5UHSx"
+  },
+  {
+   "id": "PolishedHelplessPuppyPermaSmug-Hp6nWFzCwi8gNrZ9",
+   "streamer": "kingmorteezy",
+   "login": "kingmorteezy",
+   "title": "auaaaaa",
+   "views": 29,
+   "duration": 30,
+   "created_at": "2026-12-13T20:15:04Z",
+   "url": "https://www.twitch.tv/kingmorteezy/clip/PolishedHelplessPuppyPermaSmug-Hp6nWFzCwi8gNrZ9"
+  },
+  {
+   "id": "LachrymoseEndearingGrouseRickroll-G7WLyrIgKNJ-K_xf",
+   "streamer": "LisaIstLost",
+   "login": "lisaistlost",
+   "title": "WEIHNACHTSBAUM FÄLLT",
+   "views": 29,
+   "duration": 30,
+   "created_at": "2026-12-13T14:37:47Z",
+   "url": "https://www.twitch.tv/lisaistlost/clip/LachrymoseEndearingGrouseRickroll-G7WLyrIgKNJ-K_xf"
   },
   {
    "id": "SoftSuaveCardPanicVis-hfu2gVa1LgG5jjnV",
@@ -2064,24 +914,14 @@
    "url": "https://www.twitch.tv/timgioh/clip/SoftSuaveCardPanicVis-hfu2gVa1LgG5jjnV"
   },
   {
-   "id": "VainToughCormorantPicoMause-ZUrhNMR7I4Rjoa8x",
-   "streamer": "SahirMahati12",
-   "login": "sahirmahati12",
-   "title": "Auto ist done",
-   "views": 27,
-   "duration": 38,
-   "created_at": "2026-12-13T04:38:19Z",
-   "url": "https://www.twitch.tv/sahirmahati12/clip/VainToughCormorantPicoMause-ZUrhNMR7I4Rjoa8x"
-  },
-  {
-   "id": "SavageKnottyRadishDogFace-HiUTPgzio8Gg1Btn",
-   "streamer": "sallydinosaur_",
-   "login": "sallydinosaur_",
-   "title": "6/10",
+   "id": "HeartlessSpeedyPassionfruitGOWSkull-JJ4PHSX0MoXDHITr",
+   "streamer": "Meloudya",
+   "login": "meloudya",
+   "title": "Mülltrennung",
    "views": 25,
-   "duration": 6,
-   "created_at": "2026-12-13T16:37:12Z",
-   "url": "https://www.twitch.tv/sallydinosaur_/clip/SavageKnottyRadishDogFace-HiUTPgzio8Gg1Btn"
+   "duration": 15,
+   "created_at": "2026-12-13T21:17:22Z",
+   "url": "https://www.twitch.tv/meloudya/clip/HeartlessSpeedyPassionfruitGOWSkull-JJ4PHSX0MoXDHITr"
   },
   {
    "id": "EmpathicDelightfulOxLitty-etPZpJcqiz5P5-Qc",
@@ -2094,41 +934,41 @@
    "url": "https://www.twitch.tv/dili/clip/EmpathicDelightfulOxLitty-etPZpJcqiz5P5-Qc"
   },
   {
-   "id": "LachrymoseEndearingGrouseRickroll-G7WLyrIgKNJ-K_xf",
-   "streamer": "LisaIstLost",
-   "login": "lisaistlost",
-   "title": "WEIHNACHTSBAUM FÄLLT",
-   "views": 23,
-   "duration": 30,
-   "created_at": "2026-12-13T14:37:47Z",
-   "url": "https://www.twitch.tv/lisaistlost/clip/LachrymoseEndearingGrouseRickroll-G7WLyrIgKNJ-K_xf"
-  },
-  {
    "id": "NastyFriendlySaladRalpherZ-Y6x6rj5AUbBsZhI7",
    "streamer": "yxxmina",
    "login": "yxxmina",
    "title": "einfsch Schreibmaschine xd",
-   "views": 22,
+   "views": 25,
    "duration": 13,
    "created_at": "2026-12-13T23:11:22Z",
    "url": "https://www.twitch.tv/yxxmina/clip/NastyFriendlySaladRalpherZ-Y6x6rj5AUbBsZhI7"
   },
   {
-   "id": "ClumsyUnusualHareDancingBanana-EbruWtpCBK5x9GA8",
-   "streamer": "itsgeasy",
-   "login": "itsgeasy",
-   "title": "höhö",
-   "views": 22,
-   "duration": 20,
-   "created_at": "2026-12-13T03:25:47Z",
-   "url": "https://www.twitch.tv/itsgeasy/clip/ClumsyUnusualHareDancingBanana-EbruWtpCBK5x9GA8"
+   "id": "BoringRenownedMonitorBloodTrail-FrUrxiH0B_bHKbLB",
+   "streamer": "LadyOnlyFails",
+   "login": "ladyonlyfails",
+   "title": "nur kurz über(rollen)holen :D",
+   "views": 24,
+   "duration": 14,
+   "created_at": "2026-12-13T14:41:48Z",
+   "url": "https://www.twitch.tv/ladyonlyfails/clip/BoringRenownedMonitorBloodTrail-FrUrxiH0B_bHKbLB"
+  },
+  {
+   "id": "NiceStupidNightingaleKeepo-upbMFM0ewnnqhENG",
+   "streamer": "Heideltraut",
+   "login": "heideltraut",
+   "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
+   "views": 24,
+   "duration": 30,
+   "created_at": "2026-12-13T15:12:42Z",
+   "url": "https://www.twitch.tv/heideltraut/clip/NiceStupidNightingaleKeepo-upbMFM0ewnnqhENG"
   },
   {
    "id": "SmellyMuddyAnacondaArsonNoSexy-s0CxwKd5kwD0I5E-",
    "streamer": "SCHRADIN",
    "login": "schradin",
    "title": "grüße schratze",
-   "views": 22,
+   "views": 23,
    "duration": 14,
    "created_at": "2026-12-13T14:20:03Z",
    "url": "https://www.twitch.tv/schradin/clip/SmellyMuddyAnacondaArsonNoSexy-s0CxwKd5kwD0I5E-"
@@ -2138,10 +978,70 @@
    "streamer": "fraugross24",
    "login": "fraugross24",
    "title": "dominic toretto",
-   "views": 21,
+   "views": 22,
    "duration": 8,
    "created_at": "2026-12-13T11:54:13Z",
    "url": "https://www.twitch.tv/fraugross24/clip/RealSlipperySalsifyPartyTime-w0PMY27MPWbcQDa3"
+  },
+  {
+   "id": "DeliciousGlutenFreeCormorantCopyThis-MZh1fkwsUsXXcVjK",
+   "streamer": "Visky",
+   "login": "visky",
+   "title": "Ansage an Gilde",
+   "views": 22,
+   "duration": 55,
+   "created_at": "2026-12-13T23:58:54Z",
+   "url": "https://www.twitch.tv/visky/clip/DeliciousGlutenFreeCormorantCopyThis-MZh1fkwsUsXXcVjK"
+  },
+  {
+   "id": "SourProductiveStinkbugWTRuck-wHeR1En4mnc0JIRQ",
+   "streamer": "alea_saltatio",
+   "login": "alea_saltatio",
+   "title": "Die Schildkrötte",
+   "views": 22,
+   "duration": 30,
+   "created_at": "2026-12-13T21:01:59Z",
+   "url": "https://www.twitch.tv/alea_saltatio/clip/SourProductiveStinkbugWTRuck-wHeR1En4mnc0JIRQ"
+  },
+  {
+   "id": "SarcasticAmazingGnatChefFrank-nq1u90VMkeVUw0XN",
+   "streamer": "Meloudya",
+   "login": "meloudya",
+   "title": "Das wars schon?",
+   "views": 22,
+   "duration": 30,
+   "created_at": "2026-12-14T00:02:34Z",
+   "url": "https://www.twitch.tv/meloudya/clip/SarcasticAmazingGnatChefFrank-nq1u90VMkeVUw0XN"
+  },
+  {
+   "id": "RockyAthleticSproutDerp-M8q0MzcV34IC8ol_",
+   "streamer": "Heideltraut",
+   "login": "heideltraut",
+   "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
+   "views": 21,
+   "duration": 30,
+   "created_at": "2026-12-13T16:07:19Z",
+   "url": "https://www.twitch.tv/heideltraut/clip/RockyAthleticSproutDerp-M8q0MzcV34IC8ol_"
+  },
+  {
+   "id": "InterestingViscousFrogAsianGlow-cu4akq05bupEKkOQ",
+   "streamer": "heloelqalban",
+   "login": "heloelqalban",
+   "title": "helo holt lucia mit kaputten auto ab…..",
+   "views": 21,
+   "duration": 60,
+   "created_at": "2026-12-13T18:22:09Z",
+   "url": "https://www.twitch.tv/heloelqalban/clip/InterestingViscousFrogAsianGlow-cu4akq05bupEKkOQ"
+  },
+  {
+   "id": "BreakableBlushingMilkFUNgineer--dRg74lYtpgFTeXR",
+   "streamer": "Heideltraut",
+   "login": "heideltraut",
+   "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
+   "views": 20,
+   "duration": 30,
+   "created_at": "2026-12-13T16:06:16Z",
+   "url": "https://www.twitch.tv/heideltraut/clip/BreakableBlushingMilkFUNgineer--dRg74lYtpgFTeXR"
   },
   {
    "id": "SuperSoftWaspBrokeBack-7127sq35igqR4Dli",
@@ -2164,61 +1064,11 @@
    "url": "https://www.twitch.tv/timgioh/clip/KawaiiEntertainingBoarCoolCat-3eSzi4sdfy88Ud1i"
   },
   {
-   "id": "TangibleHelplessWallabyYouDontSay-AEbhO9dyCeCMQHKh",
-   "streamer": "fabiovamoz",
-   "login": "fabiovamoz",
-   "title": "Immer diese Pfosten",
-   "views": 20,
-   "duration": 58,
-   "created_at": "2026-12-13T02:47:04Z",
-   "url": "https://www.twitch.tv/fabiovamoz/clip/TangibleHelplessWallabyYouDontSay-AEbhO9dyCeCMQHKh"
-  },
-  {
-   "id": "NiceStupidNightingaleKeepo-upbMFM0ewnnqhENG",
-   "streamer": "Heideltraut",
-   "login": "heideltraut",
-   "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
-   "views": 18,
-   "duration": 30,
-   "created_at": "2026-12-13T15:12:42Z",
-   "url": "https://www.twitch.tv/heideltraut/clip/NiceStupidNightingaleKeepo-upbMFM0ewnnqhENG"
-  },
-  {
-   "id": "QuaintPricklyReubenPogChamp-8onivNhCGuRnJZ6O",
-   "streamer": "Der_Mattze",
-   "login": "der_mattze",
-   "title": "alle lieben die maus",
-   "views": 17,
-   "duration": 60,
-   "created_at": "2026-12-13T02:42:56Z",
-   "url": "https://www.twitch.tv/der_mattze/clip/QuaintPricklyReubenPogChamp-8onivNhCGuRnJZ6O"
-  },
-  {
-   "id": "BreakableBlushingMilkFUNgineer--dRg74lYtpgFTeXR",
-   "streamer": "Heideltraut",
-   "login": "heideltraut",
-   "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
-   "views": 16,
-   "duration": 30,
-   "created_at": "2026-12-13T16:06:16Z",
-   "url": "https://www.twitch.tv/heideltraut/clip/BreakableBlushingMilkFUNgineer--dRg74lYtpgFTeXR"
-  },
-  {
-   "id": "RockyAthleticSproutDerp-M8q0MzcV34IC8ol_",
-   "streamer": "Heideltraut",
-   "login": "heideltraut",
-   "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
-   "views": 16,
-   "duration": 30,
-   "created_at": "2026-12-13T16:07:19Z",
-   "url": "https://www.twitch.tv/heideltraut/clip/RockyAthleticSproutDerp-M8q0MzcV34IC8ol_"
-  },
-  {
    "id": "ObservantExcitedMacaroniUncleNox-X1tBTt85lSfhJ6wS",
    "streamer": "Heideltraut",
    "login": "heideltraut",
    "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
-   "views": 14,
+   "views": 18,
    "duration": 30,
    "created_at": "2026-12-13T15:36:36Z",
    "url": "https://www.twitch.tv/heideltraut/clip/ObservantExcitedMacaroniUncleNox-X1tBTt85lSfhJ6wS"
@@ -2228,20 +1078,10 @@
    "streamer": "Heideltraut",
    "login": "heideltraut",
    "title": "💛🌴 LUCKYV.de -> Wie geht es heute weiter? | -> @heideltraut | !lvm !scuf !bluebrixx | #Werbung",
-   "views": 13,
+   "views": 18,
    "duration": 30,
    "created_at": "2026-12-13T15:46:23Z",
    "url": "https://www.twitch.tv/heideltraut/clip/SpeedySeductiveBeanNomNom-Sx6mRmYWP3AHRclG"
-  },
-  {
-   "id": "TentativeRenownedFlamingoAsianGlow-2D3H6X3PwBfKRe7J",
-   "streamer": "Der_Mattze",
-   "login": "der_mattze",
-   "title": "Lächelmausi",
-   "views": 12,
-   "duration": 25,
-   "created_at": "2026-12-13T02:50:24Z",
-   "url": "https://www.twitch.tv/der_mattze/clip/TentativeRenownedFlamingoAsianGlow-2D3H6X3PwBfKRe7J"
   },
   {
    "id": "TawdryHomelyOstrichDerp-gkGOgpNGkJH-PG9N",
@@ -2314,16 +1154,6 @@
    "url": "https://www.twitch.tv/okisebi/clip/ResilientBlightedDaikonPupper-Pw4G5qZGvednQEcW"
   },
   {
-   "id": "SarcasticAmazingGnatChefFrank-nq1u90VMkeVUw0XN",
-   "streamer": "Meloudya",
-   "login": "meloudya",
-   "title": "Das wars schon?",
-   "views": 7,
-   "duration": 30,
-   "created_at": "2026-12-14T00:02:34Z",
-   "url": "https://www.twitch.tv/meloudya/clip/SarcasticAmazingGnatChefFrank-nq1u90VMkeVUw0XN"
-  },
-  {
    "id": "DrabSeductiveMinkTinyFace-77fGksWrp_dZnGeI",
    "streamer": "FlouhLP",
    "login": "flouhlp",
@@ -2354,6 +1184,16 @@
    "url": "https://www.twitch.tv/trexhappen/clip/SolidGrossCheetahPupper-Df9uXW6dsfr2HtEi"
   },
   {
+   "id": "HungryLazyDurianBrainSlug-mYIhkHP90oTIDwaV",
+   "streamer": "MEIN_SCHWAGER",
+   "login": "mein_schwager",
+   "title": "13.12.2026 - 05:51",
+   "views": 6,
+   "duration": 60,
+   "created_at": "2026-12-13T04:51:15Z",
+   "url": "https://www.twitch.tv/mein_schwager/clip/HungryLazyDurianBrainSlug-mYIhkHP90oTIDwaV"
+  },
+  {
    "id": "IronicBreakableBaboonPermaSmug-5J4nCiT32H2tJoRF",
    "streamer": "LisaIstLost",
    "login": "lisaistlost",
@@ -2362,16 +1202,6 @@
    "duration": 30,
    "created_at": "2026-12-13T09:18:30Z",
    "url": "https://www.twitch.tv/lisaistlost/clip/IronicBreakableBaboonPermaSmug-5J4nCiT32H2tJoRF"
-  },
-  {
-   "id": "FragileArtsyAntBIRB-I_50Aw19Yuq8AYO0",
-   "streamer": "Yankeeunit91",
-   "login": "yankeeunit91",
-   "title": "Wir machen Jason und Lucia perfekt!",
-   "views": 6,
-   "duration": 30,
-   "created_at": "2026-12-13T02:14:21Z",
-   "url": "https://www.twitch.tv/yankeeunit91/clip/FragileArtsyAntBIRB-I_50Aw19Yuq8AYO0"
   },
   {
    "id": "BlindingComfortableTruffleVoteYea-mLmE56WtqqEucK7x",
@@ -2404,16 +1234,6 @@
    "url": "https://www.twitch.tv/jamootv/clip/ThirstyBlightedStorkBatChest-kBENbHvZjVLtSK6D"
   },
   {
-   "id": "BlindingTenderGrouseDAESuppy-vzUBexPbp81mhfDk",
-   "streamer": "ch7nti",
-   "login": "ch7nti",
-   "title": "... ins Boot ... ins Boot .. ins Boot!",
-   "views": 5,
-   "duration": 43,
-   "created_at": "2026-12-13T19:07:25Z",
-   "url": "https://www.twitch.tv/ch7nti/clip/BlindingTenderGrouseDAESuppy-vzUBexPbp81mhfDk"
-  },
-  {
    "id": "ConsiderateAmericanStingrayBigBrother-GVLpOE6TO7WCHO_j",
    "streamer": "TRexHappen",
    "login": "trexhappen",
@@ -2424,14 +1244,14 @@
    "url": "https://www.twitch.tv/trexhappen/clip/ConsiderateAmericanStingrayBigBrother-GVLpOE6TO7WCHO_j"
   },
   {
-   "id": "HeartlessSpeedyPassionfruitGOWSkull-JJ4PHSX0MoXDHITr",
-   "streamer": "Meloudya",
-   "login": "meloudya",
-   "title": "Mülltrennung",
+   "id": "TiredFlirtyOrcaPhilosoraptor-7aQ-L5tjWl1uJDln",
+   "streamer": "Papaplatte",
+   "login": "papaplatte",
+   "title": "test",
    "views": 5,
-   "duration": 15,
-   "created_at": "2026-12-13T21:17:22Z",
-   "url": "https://www.twitch.tv/meloudya/clip/HeartlessSpeedyPassionfruitGOWSkull-JJ4PHSX0MoXDHITr"
+   "duration": 13,
+   "created_at": "2026-12-13T18:11:52Z",
+   "url": "https://www.twitch.tv/papaplatte/clip/TiredFlirtyOrcaPhilosoraptor-7aQ-L5tjWl1uJDln"
   },
   {
    "id": "OpenCautiousPanPlanking-FlLp_-0l2AE7Iv5v",
@@ -2494,6 +1314,16 @@
    "url": "https://www.twitch.tv/flouhlp/clip/ObedientNeighborlyZucchiniDAESuppy-CxTvGFZFjrJyHPbc"
   },
   {
+   "id": "BlindingTenderGrouseDAESuppy-vzUBexPbp81mhfDk",
+   "streamer": "ch7nti",
+   "login": "ch7nti",
+   "title": "... ins Boot ... ins Boot .. ins Boot!",
+   "views": 5,
+   "duration": 43,
+   "created_at": "2026-12-13T19:07:25Z",
+   "url": "https://www.twitch.tv/ch7nti/clip/BlindingTenderGrouseDAESuppy-vzUBexPbp81mhfDk"
+  },
+  {
    "id": "StylishNastyClintmullinsAMPTropPunch-65eLKWGSFC6GkVbL",
    "streamer": "NadiiXvx",
    "login": "nadiixvx",
@@ -2504,16 +1334,6 @@
    "url": "https://www.twitch.tv/nadiixvx/clip/StylishNastyClintmullinsAMPTropPunch-65eLKWGSFC6GkVbL"
   },
   {
-   "id": "WanderingHotWhaleTwitchRPG-DLx4BQMtwDvJi7un",
-   "streamer": "NadiiXvx",
-   "login": "nadiixvx",
-   "title": "Männer mögen was ? - den Hintereingang 🤣",
-   "views": 5,
-   "duration": 30,
-   "created_at": "2026-12-13T01:56:52Z",
-   "url": "https://www.twitch.tv/nadiixvx/clip/WanderingHotWhaleTwitchRPG-DLx4BQMtwDvJi7un"
-  },
-  {
    "id": "AlluringAgileSangFutureMan-9OZF6e23eXHzIgnU",
    "streamer": "AladdinTV",
    "login": "aladdintv",
@@ -2522,36 +1342,6 @@
    "duration": 30,
    "created_at": "2026-12-13T21:12:00Z",
    "url": "https://www.twitch.tv/aladdintv/clip/AlluringAgileSangFutureMan-9OZF6e23eXHzIgnU"
-  },
-  {
-   "id": "TiredFlirtyOrcaPhilosoraptor-7aQ-L5tjWl1uJDln",
-   "streamer": "Papaplatte",
-   "login": "papaplatte",
-   "title": "test",
-   "views": 4,
-   "duration": 13,
-   "created_at": "2026-12-13T18:11:52Z",
-   "url": "https://www.twitch.tv/papaplatte/clip/TiredFlirtyOrcaPhilosoraptor-7aQ-L5tjWl1uJDln"
-  },
-  {
-   "id": "CautiousCloudyHummingbirdANELE-3iNdnRgvOqNhxUjm",
-   "streamer": "S3ddy__",
-   "login": "s3ddy__",
-   "title": "Lucia Houdini ?",
-   "views": 4,
-   "duration": 9,
-   "created_at": "2026-12-13T02:51:54Z",
-   "url": "https://www.twitch.tv/s3ddy__/clip/CautiousCloudyHummingbirdANELE-3iNdnRgvOqNhxUjm"
-  },
-  {
-   "id": "HungryLazyDurianBrainSlug-mYIhkHP90oTIDwaV",
-   "streamer": "MEIN_SCHWAGER",
-   "login": "mein_schwager",
-   "title": "13.12.2026 - 05:51",
-   "views": 4,
-   "duration": 60,
-   "created_at": "2026-12-13T04:51:15Z",
-   "url": "https://www.twitch.tv/mein_schwager/clip/HungryLazyDurianBrainSlug-mYIhkHP90oTIDwaV"
   },
   {
    "id": "SmilingRelentlessEggplantCorgiDerp-5AXqQeZzaA1yThi_",
@@ -2704,16 +1494,6 @@
    "url": "https://www.twitch.tv/karagorni/clip/EphemeralCreativeWhaleStrawBeary-Xjr8D9x-YR9uzxxh"
   },
   {
-   "id": "HandsomeDarlingMangetoutKappa-T15ht6YqAvj6pf3C",
-   "streamer": "ch7nti",
-   "login": "ch7nti",
-   "title": "Ups hab ich mich erschreckt?!",
-   "views": 3,
-   "duration": 5,
-   "created_at": "2026-12-13T18:05:50Z",
-   "url": "https://www.twitch.tv/ch7nti/clip/HandsomeDarlingMangetoutKappa-T15ht6YqAvj6pf3C"
-  },
-  {
    "id": "ManlyCulturedPotGingerPower-x2KEw0ZdZ2QFAqpi",
    "streamer": "TRexHappen",
    "login": "trexhappen",
@@ -2724,36 +1504,6 @@
    "url": "https://www.twitch.tv/trexhappen/clip/ManlyCulturedPotGingerPower-x2KEw0ZdZ2QFAqpi"
   },
   {
-   "id": "GiftedLittleBulgogiLeeroyJenkins-dval2_o7zl60UMJz",
-   "streamer": "Mitchmellow33",
-   "login": "mitchmellow33",
-   "title": "Mahlzeit",
-   "views": 3,
-   "duration": 5,
-   "created_at": "2026-12-13T20:22:16Z",
-   "url": "https://www.twitch.tv/mitchmellow33/clip/GiftedLittleBulgogiLeeroyJenkins-dval2_o7zl60UMJz"
-  },
-  {
-   "id": "EnthusiasticSweetSnailAllenHuhu-sZgJ8PVRFOwIiYQ3",
-   "streamer": "mertckoo",
-   "login": "mertckoo",
-   "title": "jason tollpatschig",
-   "views": 3,
-   "duration": 30,
-   "created_at": "2026-12-14T01:14:24Z",
-   "url": "https://www.twitch.tv/mertckoo/clip/EnthusiasticSweetSnailAllenHuhu-sZgJ8PVRFOwIiYQ3"
-  },
-  {
-   "id": "GrossWimpyBillPJSugar-dBjsp7cM88F54BYA",
-   "streamer": "rayydc",
-   "login": "rayydc",
-   "title": "Pennywise Ray macht Boom Boom in GTA 6 (57%) | 5 Subs / 1500 Bits = Glücksrad | !socials",
-   "views": 3,
-   "duration": 30,
-   "created_at": "2026-12-14T00:37:36Z",
-   "url": "https://www.twitch.tv/rayydc/clip/GrossWimpyBillPJSugar-dBjsp7cM88F54BYA"
-  },
-  {
    "id": "FuriousPlayfulSnoodPlanking-uba02v7TLvG_p5aT",
    "streamer": "olaymolayyy",
    "login": "olaymolayyy",
@@ -2762,16 +1512,6 @@
    "duration": 60,
    "created_at": "2026-12-13T22:35:49Z",
    "url": "https://www.twitch.tv/olaymolayyy/clip/FuriousPlayfulSnoodPlanking-uba02v7TLvG_p5aT"
-  },
-  {
-   "id": "CleverNimbleBeanSmoocherZ-SUjQLT4_cWRezTbi",
-   "streamer": "LisaIstLost",
-   "login": "lisaistlost",
-   "title": "Sie hatte wohl eine Idde",
-   "views": 3,
-   "duration": 30,
-   "created_at": "2026-12-13T02:38:27Z",
-   "url": "https://www.twitch.tv/lisaistlost/clip/CleverNimbleBeanSmoocherZ-SUjQLT4_cWRezTbi"
   },
   {
    "id": "ArborealHardCoffeeSuperVinlin-s8SD8h-fCWWQ4MR4",
@@ -2874,16 +1614,6 @@
    "url": "https://www.twitch.tv/schradin/clip/GentleDoubtfulPassionfruitPeteZarollTie-5byoqNCSItNepWaN"
   },
   {
-   "id": "BoringRenownedMonitorBloodTrail-FrUrxiH0B_bHKbLB",
-   "streamer": "LadyOnlyFails",
-   "login": "ladyonlyfails",
-   "title": "nur kurz über(rollen)holen :D",
-   "views": 3,
-   "duration": 14,
-   "created_at": "2026-12-13T14:41:48Z",
-   "url": "https://www.twitch.tv/ladyonlyfails/clip/BoringRenownedMonitorBloodTrail-FrUrxiH0B_bHKbLB"
-  },
-  {
    "id": "ExpensiveSassyWormCoolStoryBro-oiGj_17kGJoCMOt-",
    "streamer": "DONSELVAS",
    "login": "donselvas",
@@ -2974,6 +1704,16 @@
    "url": "https://www.twitch.tv/lucyhellenbrecht_live/clip/BigBlatantMelonYouWHY-RV8nbP657XL-oLtn"
   },
   {
+   "id": "HandsomeDarlingMangetoutKappa-T15ht6YqAvj6pf3C",
+   "streamer": "ch7nti",
+   "login": "ch7nti",
+   "title": "Ups hab ich mich erschreckt?!",
+   "views": 3,
+   "duration": 5,
+   "created_at": "2026-12-13T18:05:50Z",
+   "url": "https://www.twitch.tv/ch7nti/clip/HandsomeDarlingMangetoutKappa-T15ht6YqAvj6pf3C"
+  },
+  {
    "id": "BigCaringTomatoDatBoi-WXZSAArC_-DlsYda",
    "streamer": "MonStaRR_84",
    "login": "monstarr_84",
@@ -3044,104 +1784,64 @@
    "url": "https://www.twitch.tv/karagorni/clip/SaltySmallWombatKlappa-yGGAEe4Pj8umDcYO"
   },
   {
-   "id": "GloriousRenownedCakeNotATK-OrbIxs0kQLFqJD9b",
-   "streamer": "ch7nti",
-   "login": "ch7nti",
-   "title": "im coming home xD",
-   "views": 2,
-   "duration": 42,
-   "created_at": "2026-12-14T00:15:34Z",
-   "url": "https://www.twitch.tv/ch7nti/clip/GloriousRenownedCakeNotATK-OrbIxs0kQLFqJD9b"
+   "id": "GiftedLittleBulgogiLeeroyJenkins-dval2_o7zl60UMJz",
+   "streamer": "Mitchmellow33",
+   "login": "mitchmellow33",
+   "title": "Mahlzeit",
+   "views": 3,
+   "duration": 5,
+   "created_at": "2026-12-13T20:22:16Z",
+   "url": "https://www.twitch.tv/mitchmellow33/clip/GiftedLittleBulgogiLeeroyJenkins-dval2_o7zl60UMJz"
   },
   {
-   "id": "ExpensiveSincerePepperoniVoteYea-rf_H-gKbpCWWUPH7",
-   "streamer": "ch7nti",
-   "login": "ch7nti",
-   "title": "u a u a eieiei",
-   "views": 2,
-   "duration": 10,
-   "created_at": "2026-12-13T19:34:16Z",
-   "url": "https://www.twitch.tv/ch7nti/clip/ExpensiveSincerePepperoniVoteYea-rf_H-gKbpCWWUPH7"
+   "id": "EnthusiasticSweetSnailAllenHuhu-sZgJ8PVRFOwIiYQ3",
+   "streamer": "mertckoo",
+   "login": "mertckoo",
+   "title": "jason tollpatschig",
+   "views": 3,
+   "duration": 30,
+   "created_at": "2026-12-14T01:14:24Z",
+   "url": "https://www.twitch.tv/mertckoo/clip/EnthusiasticSweetSnailAllenHuhu-sZgJ8PVRFOwIiYQ3"
   },
   {
-   "id": "HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo",
-   "streamer": "Meloudya",
-   "login": "meloudya",
-   "title": "unter den Wolken oder so..",
-   "views": 2,
-   "duration": 31,
-   "created_at": "2026-12-14T01:28:54Z",
-   "url": "https://www.twitch.tv/meloudya/clip/HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo"
+   "id": "GrossWimpyBillPJSugar-dBjsp7cM88F54BYA",
+   "streamer": "rayydc",
+   "login": "rayydc",
+   "title": "Pennywise Ray macht Boom Boom in GTA 6 (57%) | 5 Subs / 1500 Bits = Glücksrad | !socials",
+   "views": 3,
+   "duration": 30,
+   "created_at": "2026-12-14T00:37:36Z",
+   "url": "https://www.twitch.tv/rayydc/clip/GrossWimpyBillPJSugar-dBjsp7cM88F54BYA"
   },
   {
-   "id": "AnnoyingSlipperyAlpacaCeilingCat-s-AsIqnkmlIMTY3U",
-   "streamer": "MrsRoni",
-   "login": "mrsroni",
-   "title": "sie gibt es endlich zu",
+   "id": "HotPoorAlbatrossSmoocherZ-EbUlitCD6tzhVdte",
+   "streamer": "Pole_203",
+   "login": "pole_203",
+   "title": "[DROPS] (80%) WIR WOLLEN 100% & PLATIN!!🥳🌴😶‍🌫️SUB = NAME AN GANGBILD🚀 !clip, !sm, !rank, !dc, !playlist, !prime, !alles",
    "views": 2,
    "duration": 30,
-   "created_at": "2026-12-14T00:51:13Z",
-   "url": "https://www.twitch.tv/mrsroni/clip/AnnoyingSlipperyAlpacaCeilingCat-s-AsIqnkmlIMTY3U"
+   "created_at": "2026-12-13T21:30:01Z",
+   "url": "https://www.twitch.tv/pole_203/clip/HotPoorAlbatrossSmoocherZ-EbUlitCD6tzhVdte"
   },
   {
-   "id": "PlayfulHelpfulJalapenoBrokeBack-tD2ormKyWArMeFBL",
-   "streamer": "CounterCookiesDE",
-   "login": "countercookiesde",
-   "title": "Tobi zeigt mal wieder sein Fahrskill.",
+   "id": "YawningSavageSnailTBTacoLeft-Ck4KCZo4B3pdvULN",
+   "streamer": "MEIN_SCHWAGER",
+   "login": "mein_schwager",
+   "title": "wann DSDS",
    "views": 2,
-   "duration": 32,
-   "created_at": "2026-12-14T00:52:51Z",
-   "url": "https://www.twitch.tv/countercookiesde/clip/PlayfulHelpfulJalapenoBrokeBack-tD2ormKyWArMeFBL"
+   "duration": 17,
+   "created_at": "2026-12-13T23:02:05Z",
+   "url": "https://www.twitch.tv/mein_schwager/clip/YawningSavageSnailTBTacoLeft-Ck4KCZo4B3pdvULN"
   },
   {
-   "id": "LaconicRoughChamoisRiPepperonis-rN37JLGet1g47uln",
-   "streamer": "DonDragenz",
-   "login": "dondragenz",
-   "title": "Highlight – Grand Theft Auto VI",
+   "id": "ObservantUglyVampireMau5-8wfUT9Wr7C4T87x8",
+   "streamer": "TheReisKanzler",
+   "login": "thereiskanzler",
+   "title": "Lucia kann kein Auto fahren",
    "views": 2,
-   "duration": 60,
-   "created_at": "2026-12-14T00:13:29Z",
-   "url": "https://www.twitch.tv/dondragenz/clip/LaconicRoughChamoisRiPepperonis-rN37JLGet1g47uln"
-  },
-  {
-   "id": "CaringExquisiteMetalCopyThis-iYYTbe78EUHGwNCw",
-   "streamer": "Jaabulfaz",
-   "login": "jaabulfaz",
-   "title": "maximal verwirrt",
-   "views": 2,
-   "duration": 30,
-   "created_at": "2026-12-13T23:35:07Z",
-   "url": "https://www.twitch.tv/jaabulfaz/clip/CaringExquisiteMetalCopyThis-iYYTbe78EUHGwNCw"
-  },
-  {
-   "id": "ScaryFrailBaboonGivePLZ-t8ukirHBGJyWvtB7",
-   "streamer": "iNoiizY",
-   "login": "inoiizy",
-   "title": "einkauswagen",
-   "views": 2,
-   "duration": 59,
-   "created_at": "2026-12-14T00:27:11Z",
-   "url": "https://www.twitch.tv/inoiizy/clip/ScaryFrailBaboonGivePLZ-t8ukirHBGJyWvtB7"
-  },
-  {
-   "id": "GorgeousVibrantOxKippa-tyBEWUskaEoc2L0G",
-   "streamer": "Existenzproduzent",
-   "login": "existenzproduzent",
-   "title": "iced matcha latte",
-   "views": 2,
-   "duration": 30,
-   "created_at": "2026-12-13T20:24:18Z",
-   "url": "https://www.twitch.tv/existenzproduzent/clip/GorgeousVibrantOxKippa-tyBEWUskaEoc2L0G"
-  },
-  {
-   "id": "OriginalGrotesqueHawkCorgiDerp-xwlpAsqpbVxwjyKn",
-   "streamer": "tmozy_exc",
-   "login": "tmozy_exc",
-   "title": "handy brennt ?!",
-   "views": 2,
-   "duration": 24,
-   "created_at": "2026-12-13T01:53:45Z",
-   "url": "https://www.twitch.tv/tmozy_exc/clip/OriginalGrotesqueHawkCorgiDerp-xwlpAsqpbVxwjyKn"
+   "duration": 23,
+   "created_at": "2026-12-14T03:27:01Z",
+   "url": "https://www.twitch.tv/thereiskanzler/clip/ObservantUglyVampireMau5-8wfUT9Wr7C4T87x8"
   },
   {
    "id": "DignifiedAmazonianWaffleMoreCowbell-uwu7wubXXZHV7n7-",
@@ -3324,56 +2024,6 @@
    "url": "https://www.twitch.tv/dizzl/clip/DeadSpineyPuddingPastaThat-JfuTHzYuKu-dGIdg"
   },
   {
-   "id": "PolishedHelplessPuppyPermaSmug-Hp6nWFzCwi8gNrZ9",
-   "streamer": "kingmorteezy",
-   "login": "kingmorteezy",
-   "title": "auaaaaa",
-   "views": 2,
-   "duration": 30,
-   "created_at": "2026-12-13T20:15:04Z",
-   "url": "https://www.twitch.tv/kingmorteezy/clip/PolishedHelplessPuppyPermaSmug-Hp6nWFzCwi8gNrZ9"
-  },
-  {
-   "id": "SmellyTardyOilMrDestructoid-K7_VRtiMRGxnEpa8",
-   "streamer": "NadiiXvx",
-   "login": "nadiixvx",
-   "title": "Das wissen wir schon 🤣",
-   "views": 2,
-   "duration": 16,
-   "created_at": "2026-12-13T02:00:26Z",
-   "url": "https://www.twitch.tv/nadiixvx/clip/SmellyTardyOilMrDestructoid-K7_VRtiMRGxnEpa8"
-  },
-  {
-   "id": "DarlingWildCoyoteChefFrank-RGHY_kZWXxmyvobT",
-   "streamer": "NadiiXvx",
-   "login": "nadiixvx",
-   "title": "Pascal du….",
-   "views": 2,
-   "duration": 22,
-   "created_at": "2026-12-13T02:01:57Z",
-   "url": "https://www.twitch.tv/nadiixvx/clip/DarlingWildCoyoteChefFrank-RGHY_kZWXxmyvobT"
-  },
-  {
-   "id": "MoralBluePassionfruitStrawBeary-qZwF_TRKrAm9ad0J",
-   "streamer": "NadiiXvx",
-   "login": "nadiixvx",
-   "title": "in der selben Lackierung aber silber blau hä?",
-   "views": 2,
-   "duration": 30,
-   "created_at": "2026-12-13T02:10:29Z",
-   "url": "https://www.twitch.tv/nadiixvx/clip/MoralBluePassionfruitStrawBeary-qZwF_TRKrAm9ad0J"
-  },
-  {
-   "id": "PoliteTangentialWombatKappa-OBI6USuo5l-a4cOB",
-   "streamer": "NadiiXvx",
-   "login": "nadiixvx",
-   "title": "OH BABY",
-   "views": 2,
-   "duration": 28,
-   "created_at": "2026-12-13T02:19:07Z",
-   "url": "https://www.twitch.tv/nadiixvx/clip/PoliteTangentialWombatKappa-OBI6USuo5l-a4cOB"
-  },
-  {
    "id": "LittleGrossAardvarkMingLee-nVQm9NYLoQWHjUif",
    "streamer": "Ina0fficial",
    "login": "ina0fficial",
@@ -3412,6 +2062,16 @@
    "duration": 26,
    "created_at": "2026-12-13T21:57:29Z",
    "url": "https://www.twitch.tv/dermomi/clip/HorribleThoughtfulPeppermintWoofer-mFxR0E4CsosQBVg8"
+  },
+  {
+   "id": "ExpensiveSincerePepperoniVoteYea-rf_H-gKbpCWWUPH7",
+   "streamer": "ch7nti",
+   "login": "ch7nti",
+   "title": "u a u a eieiei",
+   "views": 2,
+   "duration": 10,
+   "created_at": "2026-12-13T19:34:16Z",
+   "url": "https://www.twitch.tv/ch7nti/clip/ExpensiveSincerePepperoniVoteYea-rf_H-gKbpCWWUPH7"
   },
   {
    "id": "FrailPoliteGuanacoDancingBanana-1-OeYrl841Q69xjD",
@@ -3474,44 +2134,104 @@
    "url": "https://www.twitch.tv/adeptusgeilmann/clip/SassyJollySparrowAMPEnergyCherry-ryH3OZwPDmrTAUih"
   },
   {
-   "id": "SmilingTriumphantHedgehogJKanStyle-cN7v_3EBDqeDu7K_",
+   "id": "GloriousRenownedCakeNotATK-OrbIxs0kQLFqJD9b",
    "streamer": "ch7nti",
    "login": "ch7nti",
-   "title": "\"anstrengender\" Tag, erstmal duschen",
-   "views": 1,
-   "duration": 22,
-   "created_at": "2026-12-14T00:38:48Z",
-   "url": "https://www.twitch.tv/ch7nti/clip/SmilingTriumphantHedgehogJKanStyle-cN7v_3EBDqeDu7K_"
+   "title": "im coming home xD",
+   "views": 2,
+   "duration": 42,
+   "created_at": "2026-12-14T00:15:34Z",
+   "url": "https://www.twitch.tv/ch7nti/clip/GloriousRenownedCakeNotATK-OrbIxs0kQLFqJD9b"
   },
   {
-   "id": "NastyHumbleMagpieYee-526crXBleXDADIjk",
-   "streamer": "ch7nti",
-   "login": "ch7nti",
-   "title": "Kann ich ihn irgendwie ausknocken?",
-   "views": 1,
-   "duration": 40,
-   "created_at": "2026-12-13T23:51:42Z",
-   "url": "https://www.twitch.tv/ch7nti/clip/NastyHumbleMagpieYee-526crXBleXDADIjk"
+   "id": "AnnoyingSlipperyAlpacaCeilingCat-s-AsIqnkmlIMTY3U",
+   "streamer": "MrsRoni",
+   "login": "mrsroni",
+   "title": "sie gibt es endlich zu",
+   "views": 2,
+   "duration": 30,
+   "created_at": "2026-12-14T00:51:13Z",
+   "url": "https://www.twitch.tv/mrsroni/clip/AnnoyingSlipperyAlpacaCeilingCat-s-AsIqnkmlIMTY3U"
   },
   {
-   "id": "BadDependableTurnipSaltBae-WucZXXo3tLR7cydY",
-   "streamer": "ch7nti",
-   "login": "ch7nti",
-   "title": "\"Guter Raub\"",
-   "views": 1,
-   "duration": 21,
-   "created_at": "2026-12-13T23:04:28Z",
-   "url": "https://www.twitch.tv/ch7nti/clip/BadDependableTurnipSaltBae-WucZXXo3tLR7cydY"
+   "id": "PlayfulHelpfulJalapenoBrokeBack-tD2ormKyWArMeFBL",
+   "streamer": "CounterCookiesDE",
+   "login": "countercookiesde",
+   "title": "Tobi zeigt mal wieder sein Fahrskill.",
+   "views": 2,
+   "duration": 32,
+   "created_at": "2026-12-14T00:52:51Z",
+   "url": "https://www.twitch.tv/countercookiesde/clip/PlayfulHelpfulJalapenoBrokeBack-tD2ormKyWArMeFBL"
   },
   {
-   "id": "TenuousFilthySmoothieFrankerZ-s9zFGDx7pAo2VMfa",
-   "streamer": "Meloudya",
-   "login": "meloudya",
-   "title": "Ufo",
+   "id": "LaconicRoughChamoisRiPepperonis-rN37JLGet1g47uln",
+   "streamer": "DonDragenz",
+   "login": "dondragenz",
+   "title": "Highlight – Grand Theft Auto VI",
+   "views": 2,
+   "duration": 60,
+   "created_at": "2026-12-14T00:13:29Z",
+   "url": "https://www.twitch.tv/dondragenz/clip/LaconicRoughChamoisRiPepperonis-rN37JLGet1g47uln"
+  },
+  {
+   "id": "CaringExquisiteMetalCopyThis-iYYTbe78EUHGwNCw",
+   "streamer": "Jaabulfaz",
+   "login": "jaabulfaz",
+   "title": "maximal verwirrt",
+   "views": 2,
+   "duration": 30,
+   "created_at": "2026-12-13T23:35:07Z",
+   "url": "https://www.twitch.tv/jaabulfaz/clip/CaringExquisiteMetalCopyThis-iYYTbe78EUHGwNCw"
+  },
+  {
+   "id": "ScaryFrailBaboonGivePLZ-t8ukirHBGJyWvtB7",
+   "streamer": "iNoiizY",
+   "login": "inoiizy",
+   "title": "einkauswagen",
+   "views": 2,
+   "duration": 59,
+   "created_at": "2026-12-14T00:27:11Z",
+   "url": "https://www.twitch.tv/inoiizy/clip/ScaryFrailBaboonGivePLZ-t8ukirHBGJyWvtB7"
+  },
+  {
+   "id": "GorgeousVibrantOxKippa-tyBEWUskaEoc2L0G",
+   "streamer": "Existenzproduzent",
+   "login": "existenzproduzent",
+   "title": "iced matcha latte",
+   "views": 2,
+   "duration": 30,
+   "created_at": "2026-12-13T20:24:18Z",
+   "url": "https://www.twitch.tv/existenzproduzent/clip/GorgeousVibrantOxKippa-tyBEWUskaEoc2L0G"
+  },
+  {
+   "id": "RichSuperHabaneroHeyGirl-PZeoEMvhs96uv8IO",
+   "streamer": "1_LVL_UP",
+   "login": "1_lvl_up",
+   "title": "Weisheit fürs Leben",
    "views": 1,
-   "duration": 29,
-   "created_at": "2026-12-13T23:03:13Z",
-   "url": "https://www.twitch.tv/meloudya/clip/TenuousFilthySmoothieFrankerZ-s9zFGDx7pAo2VMfa"
+   "duration": 9,
+   "created_at": "2026-12-13T13:00:05Z",
+   "url": "https://www.twitch.tv/1_lvl_up/clip/RichSuperHabaneroHeyGirl-PZeoEMvhs96uv8IO"
+  },
+  {
+   "id": "DistinctWimpyPoultryMcaT-kTfBjReJD8lZrfD7",
+   "streamer": "Jannis3D",
+   "login": "jannis3d",
+   "title": "wuzz up",
+   "views": 1,
+   "duration": 11,
+   "created_at": "2026-12-14T03:09:38Z",
+   "url": "https://www.twitch.tv/jannis3d/clip/DistinctWimpyPoultryMcaT-kTfBjReJD8lZrfD7"
+  },
+  {
+   "id": "RenownedColdAnacondaOhMyDog-X-SoE_W1HWvkwGWW",
+   "streamer": "DerKC",
+   "login": "derkc",
+   "title": "hahahahahaha",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T00:24:29Z",
+   "url": "https://www.twitch.tv/derkc/clip/RenownedColdAnacondaOhMyDog-X-SoE_W1HWvkwGWW"
   },
   {
    "id": "ComfortablePlacidGnatBloodTrail-CrWiv-8YoL6vIdjo",
@@ -3534,16 +2254,6 @@
    "url": "https://www.twitch.tv/derkc/clip/EvilDependableMangetoutGivePLZ-nZoxIvMQeg_WddzK"
   },
   {
-   "id": "RenownedColdAnacondaOhMyDog-X-SoE_W1HWvkwGWW",
-   "streamer": "DerKC",
-   "login": "derkc",
-   "title": "hahahahahaha",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-14T00:24:29Z",
-   "url": "https://www.twitch.tv/derkc/clip/RenownedColdAnacondaOhMyDog-X-SoE_W1HWvkwGWW"
-  },
-  {
    "id": "EphemeralHilariousAdminUncleNox-KvuCpIvI5YrqvA8Z",
    "streamer": "DerKC",
    "login": "derkc",
@@ -3554,24 +2264,14 @@
    "url": "https://www.twitch.tv/derkc/clip/EphemeralHilariousAdminUncleNox-KvuCpIvI5YrqvA8Z"
   },
   {
-   "id": "BeautifulBlitheStrawberryRickroll-XDD58Lx8zNhgTb3B",
-   "streamer": "Doalumar",
-   "login": "doalumar",
-   "title": "WIR STARTEN VON VORNE!🌴🔴 Kein Mitleid mit Lucia - Mal sehen wo das alles hinführt...",
+   "id": "CrowdedTangentialDolphinAsianGlow-zNh1fP0Os8LbLnXr",
+   "streamer": "og_414",
+   "login": "og_414",
+   "title": "das wäre jetzt so krass gewesen XD",
    "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-13T23:54:10Z",
-   "url": "https://www.twitch.tv/doalumar/clip/BeautifulBlitheStrawberryRickroll-XDD58Lx8zNhgTb3B"
-  },
-  {
-   "id": "ZealousGrotesqueThymeAMPEnergy-XJp4OZ4x8PsaRKdl",
-   "streamer": "MrsRoni",
-   "login": "mrsroni",
-   "title": "oh",
-   "views": 1,
-   "duration": 25,
-   "created_at": "2026-12-13T23:50:03Z",
-   "url": "https://www.twitch.tv/mrsroni/clip/ZealousGrotesqueThymeAMPEnergy-XJp4OZ4x8PsaRKdl"
+   "duration": 48,
+   "created_at": "2026-12-13T21:47:10Z",
+   "url": "https://www.twitch.tv/og_414/clip/CrowdedTangentialDolphinAsianGlow-zNh1fP0Os8LbLnXr"
   },
   {
    "id": "ColdApatheticCocoaUncleNox-E0EYdBCj57KA-aUs",
@@ -3594,44 +2294,274 @@
    "url": "https://www.twitch.tv/og_414/clip/EnjoyableRenownedLemurSeemsGood--ISJZC0RAZLCfJrW"
   },
   {
-   "id": "CrowdedTangentialDolphinAsianGlow-zNh1fP0Os8LbLnXr",
-   "streamer": "og_414",
-   "login": "og_414",
-   "title": "das wäre jetzt so krass gewesen XD",
+   "id": "SpotlessUnusualPigeonKlappa-WLLRK9_QKt912WJ5",
+   "streamer": "Shmoosby_Ip",
+   "login": "shmoosby_ip",
+   "title": "Shmoos Grafiktest",
    "views": 1,
-   "duration": 48,
-   "created_at": "2026-12-13T21:47:10Z",
-   "url": "https://www.twitch.tv/og_414/clip/CrowdedTangentialDolphinAsianGlow-zNh1fP0Os8LbLnXr"
+   "duration": 42,
+   "created_at": "2026-12-14T04:55:01Z",
+   "url": "https://www.twitch.tv/shmoosby_ip/clip/SpotlessUnusualPigeonKlappa-WLLRK9_QKt912WJ5"
   },
   {
-   "id": "HotPoorAlbatrossSmoocherZ-EbUlitCD6tzhVdte",
-   "streamer": "Pole_203",
-   "login": "pole_203",
-   "title": "[DROPS] (80%) WIR WOLLEN 100% & PLATIN!!🥳🌴😶‍🌫️SUB = NAME AN GANGBILD🚀 !clip, !sm, !rank, !dc, !playlist, !prime, !alles",
+   "id": "SavoryTolerantPotThisIsSparta-MxEXXbODgqcA1mrX",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "bullet proof car spot",
    "views": 1,
    "duration": 30,
-   "created_at": "2026-12-13T21:30:01Z",
-   "url": "https://www.twitch.tv/pole_203/clip/HotPoorAlbatrossSmoocherZ-EbUlitCD6tzhVdte"
+   "created_at": "2026-12-14T04:37:47Z",
+   "url": "https://www.twitch.tv/realredoz/clip/SavoryTolerantPotThisIsSparta-MxEXXbODgqcA1mrX"
   },
   {
-   "id": "NimbleEntertainingRadishCeilingCat-JxcKFybgH23GUix6",
-   "streamer": "DonDragenz",
-   "login": "dondragenz",
-   "title": "Highlight – Grand Theft Auto VI",
+   "id": "RacyCleanWeaselHassaanChop--xZXGeUjDE5kxwb_",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "crash jason schleifen",
    "views": 1,
-   "duration": 60,
-   "created_at": "2026-12-13T23:49:02Z",
-   "url": "https://www.twitch.tv/dondragenz/clip/NimbleEntertainingRadishCeilingCat-JxcKFybgH23GUix6"
+   "duration": 30,
+   "created_at": "2026-12-14T01:42:05Z",
+   "url": "https://www.twitch.tv/realredoz/clip/RacyCleanWeaselHassaanChop--xZXGeUjDE5kxwb_"
   },
   {
-   "id": "PatientAntediluvianFalconPJSalt-qDY8WiXU6kQQrUCq",
-   "streamer": "DonDragenz",
-   "login": "dondragenz",
-   "title": "Highlight – Grand Theft Auto VI",
+   "id": "ResourcefulTenaciousPlumageKappaPride-gXbR2_mWRXFv_6ek",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "gold gun spot",
    "views": 1,
-   "duration": 60,
-   "created_at": "2026-12-14T00:29:20Z",
-   "url": "https://www.twitch.tv/dondragenz/clip/PatientAntediluvianFalconPJSalt-qDY8WiXU6kQQrUCq"
+   "duration": 30,
+   "created_at": "2026-12-14T04:14:34Z",
+   "url": "https://www.twitch.tv/realredoz/clip/ResourcefulTenaciousPlumageKappaPride-gXbR2_mWRXFv_6ek"
+  },
+  {
+   "id": "AlluringProtectiveLorisTheThing-vAonwqJG-IsFijP0",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "egg",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T03:23:15Z",
+   "url": "https://www.twitch.tv/realredoz/clip/AlluringProtectiveLorisTheThing-vAonwqJG-IsFijP0"
+  },
+  {
+   "id": "AntediluvianCoyMageTwitchRPG-YYfsT76b-ZRIzlzJ",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "egg",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T03:21:05Z",
+   "url": "https://www.twitch.tv/realredoz/clip/AntediluvianCoyMageTwitchRPG-YYfsT76b-ZRIzlzJ"
+  },
+  {
+   "id": "LittleFriendlyDragonflyPRChase--ESy5bi6iydFNqYC",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "egg",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T03:15:13Z",
+   "url": "https://www.twitch.tv/realredoz/clip/LittleFriendlyDragonflyPRChase--ESy5bi6iydFNqYC"
+  },
+  {
+   "id": "LovelyPoliteDragonPanicBasket-1cT8aswUwMMFUSpJ",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "collector card",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:56:57Z",
+   "url": "https://www.twitch.tv/realredoz/clip/LovelyPoliteDragonPanicBasket-1cT8aswUwMMFUSpJ"
+  },
+  {
+   "id": "SavoryRichLemurSuperVinlin-8Yf8Zac051JgGd_g",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "egg",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T03:20:30Z",
+   "url": "https://www.twitch.tv/realredoz/clip/SavoryRichLemurSuperVinlin-8Yf8Zac051JgGd_g"
+  },
+  {
+   "id": "EntertainingTalentedSnailPraiseIt-YmLcfwh4GHGMBbZc",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "npc trolling",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T00:18:51Z",
+   "url": "https://www.twitch.tv/realredoz/clip/EntertainingTalentedSnailPraiseIt-YmLcfwh4GHGMBbZc"
+  },
+  {
+   "id": "ZealousSneakyJaguarKappaRoss-Rk9yHvRs8JHJYNKi",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "meteorit",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T00:27:40Z",
+   "url": "https://www.twitch.tv/realredoz/clip/ZealousSneakyJaguarKappaRoss-Rk9yHvRs8JHJYNKi"
+  },
+  {
+   "id": "UglyHeartlessOkapiLitty-N1kD7n94VRiQwhGP",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "collector card",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:19:29Z",
+   "url": "https://www.twitch.tv/realredoz/clip/UglyHeartlessOkapiLitty-N1kD7n94VRiQwhGP"
+  },
+  {
+   "id": "CrypticEndearingCroquetteRitzMitz-gpOILYFbZFIeiUAN",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "13 years parachute",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:18:06Z",
+   "url": "https://www.twitch.tv/realredoz/clip/CrypticEndearingCroquetteRitzMitz-gpOILYFbZFIeiUAN"
+  },
+  {
+   "id": "MushyDaintyFloofItsBoshyTime-GbfuwxWyy2ZweLtm",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "hidden bike",
+   "views": 1,
+   "duration": 13,
+   "created_at": "2026-12-14T01:35:33Z",
+   "url": "https://www.twitch.tv/realredoz/clip/MushyDaintyFloofItsBoshyTime-GbfuwxWyy2ZweLtm"
+  },
+  {
+   "id": "DignifiedUninterestedWolverineFunRun-IzoER01dIXbv_41J",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "wtf fallschirm bug",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:01:47Z",
+   "url": "https://www.twitch.tv/realredoz/clip/DignifiedUninterestedWolverineFunRun-IzoER01dIXbv_41J"
+  },
+  {
+   "id": "NaivePlacidPepperBrainSlug-iAD7fc-rH6xbuoKN",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "uhrwatch",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T04:58:20Z",
+   "url": "https://www.twitch.tv/realredoz/clip/NaivePlacidPepperBrainSlug-iAD7fc-rH6xbuoKN"
+  },
+  {
+   "id": "ObliviousNaiveCookieNononoCat-A1mEMWAui2Voglph",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "gold pistol spot",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T04:59:31Z",
+   "url": "https://www.twitch.tv/realredoz/clip/ObliviousNaiveCookieNononoCat-A1mEMWAui2Voglph"
+  },
+  {
+   "id": "PreciousRockyTofuFUNgineer-XdUmSxPWwgqJLHGS",
+   "streamer": "REALREDOZ",
+   "login": "realredoz",
+   "title": "gold gun spot",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T04:40:11Z",
+   "url": "https://www.twitch.tv/realredoz/clip/PreciousRockyTofuFUNgineer-XdUmSxPWwgqJLHGS"
+  },
+  {
+   "id": "DrabInterestingPrariedogPMSTwin-zzZ693umyiwWxhhM",
+   "streamer": "shadowz_rob",
+   "login": "shadowz_rob",
+   "title": "es geht weiter :)  !dc",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T21:24:56Z",
+   "url": "https://www.twitch.tv/shadowz_rob/clip/DrabInterestingPrariedogPMSTwin-zzZ693umyiwWxhhM"
+  },
+  {
+   "id": "SweetPleasantHyenaSuperVinlin-JF09anpI4hgiCgBG",
+   "streamer": "shadowz_rob",
+   "login": "shadowz_rob",
+   "title": "es geht weiter :)  !dc",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T20:36:24Z",
+   "url": "https://www.twitch.tv/shadowz_rob/clip/SweetPleasantHyenaSuperVinlin-JF09anpI4hgiCgBG"
+  },
+  {
+   "id": "AthleticPerfectDragonHeyGuys-5rU056E4j4Fe2erS",
+   "streamer": "shadowz_rob",
+   "login": "shadowz_rob",
+   "title": "es geht weiter :)  !dc",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T21:34:12Z",
+   "url": "https://www.twitch.tv/shadowz_rob/clip/AthleticPerfectDragonHeyGuys-5rU056E4j4Fe2erS"
+  },
+  {
+   "id": "AlluringCovertTrayGOWSkull-CYHCwQeVsFJ5kDte",
+   "streamer": "shadowz_rob",
+   "login": "shadowz_rob",
+   "title": "es geht weiter :)  !dc",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T00:41:07Z",
+   "url": "https://www.twitch.tv/shadowz_rob/clip/AlluringCovertTrayGOWSkull-CYHCwQeVsFJ5kDte"
+  },
+  {
+   "id": "GorgeousPiercingDragonflyFUNgineer-20JDSHqM798oeVHb",
+   "streamer": "shadowz_rob",
+   "login": "shadowz_rob",
+   "title": "es geht weiter :)  !dc",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T22:52:02Z",
+   "url": "https://www.twitch.tv/shadowz_rob/clip/GorgeousPiercingDragonflyFUNgineer-20JDSHqM798oeVHb"
+  },
+  {
+   "id": "ZealousEnthusiasticVampireMoreCowbell--YjWhmkMX3aUpfcq",
+   "streamer": "SheWoIf",
+   "login": "shewoif",
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T02:31:24Z",
+   "url": "https://www.twitch.tv/shewoif/clip/ZealousEnthusiasticVampireMoreCowbell--YjWhmkMX3aUpfcq"
+  },
+  {
+   "id": "SuccessfulJazzyTurtleTTours-abgLJdFTrKKxU5Wh",
+   "streamer": "SheWoIf",
+   "login": "shewoif",
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T03:58:45Z",
+   "url": "https://www.twitch.tv/shewoif/clip/SuccessfulJazzyTurtleTTours-abgLJdFTrKKxU5Wh"
+  },
+  {
+   "id": "BoxyBraveTrollResidentSleeper-pzr5Iyad8Lt842-g",
+   "streamer": "SheWoIf",
+   "login": "shewoif",
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T02:21:24Z",
+   "url": "https://www.twitch.tv/shewoif/clip/BoxyBraveTrollResidentSleeper-pzr5Iyad8Lt842-g"
+  },
+  {
+   "id": "IgnorantFurtiveAsparagusTF2John-VKMiGK2D9RAfUS2l",
+   "streamer": "SheWoIf",
+   "login": "shewoif",
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T02:21:50Z",
+   "url": "https://www.twitch.tv/shewoif/clip/IgnorantFurtiveAsparagusTF2John-VKMiGK2D9RAfUS2l"
   },
   {
    "id": "PowerfulCoyOrangeGOWSkull-hF64sRQhVx9OUNaQ",
@@ -3644,414 +2574,34 @@
    "url": "https://www.twitch.tv/shewoif/clip/PowerfulCoyOrangeGOWSkull-hF64sRQhVx9OUNaQ"
   },
   {
-   "id": "HungryShakingStarlingDatSheffy-iGyLZaXlv41jIus1",
-   "streamer": "BlackBrosGaming",
-   "login": "blackbrosgaming",
-   "title": "Tiger Angriff",
-   "views": 1,
-   "duration": 19,
-   "created_at": "2026-12-13T23:23:47Z",
-   "url": "https://www.twitch.tv/blackbrosgaming/clip/HungryShakingStarlingDatSheffy-iGyLZaXlv41jIus1"
-  },
-  {
-   "id": "FancyBigWalrusDansGame-2GFjDlx9EOyo2w7P",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Die wollen mich tot sehen",
-   "views": 1,
-   "duration": 14,
-   "created_at": "2026-12-13T02:18:29Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/FancyBigWalrusDansGame-2GFjDlx9EOyo2w7P"
-  },
-  {
-   "id": "DifferentCoweringMeerkatKappaRoss-Nkpx_4n6GBh6gBRF",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Der Strommast",
-   "views": 1,
-   "duration": 20,
-   "created_at": "2026-12-13T01:57:00Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/DifferentCoweringMeerkatKappaRoss-Nkpx_4n6GBh6gBRF"
-  },
-  {
-   "id": "StormyHonorableDonkeyYee-VarmLf6GnYyNPrDz",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Direkt Karma kassiert",
-   "views": 1,
-   "duration": 36,
-   "created_at": "2026-12-13T02:12:24Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/StormyHonorableDonkeyYee-VarmLf6GnYyNPrDz"
-  },
-  {
-   "id": "ViscousSuperWebKappa-1qrK9r_dij4vxU_F",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Finanzamt nicht deep",
-   "views": 1,
-   "duration": 17,
-   "created_at": "2026-12-13T02:04:05Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/ViscousSuperWebKappa-1qrK9r_dij4vxU_F"
-  },
-  {
-   "id": "RamshacklePuzzledCookieArsonNoSexy-KqJN19aEsQ1snuCl",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "AUA!!",
-   "views": 1,
-   "duration": 12,
-   "created_at": "2026-12-13T02:09:33Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/RamshacklePuzzledCookieArsonNoSexy-KqJN19aEsQ1snuCl"
-  },
-  {
-   "id": "BlazingSullenNewtSoBayed-PhITCYqTHQttqHqS",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Das war sehr knapp",
-   "views": 1,
-   "duration": 24,
-   "created_at": "2026-12-13T02:07:59Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/BlazingSullenNewtSoBayed-PhITCYqTHQttqHqS"
-  },
-  {
-   "id": "CautiousTolerantEyeballDAESuppy-ZXuoQTian8KTaE-2",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Who's next?",
-   "views": 1,
-   "duration": 22,
-   "created_at": "2026-12-13T02:26:19Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/CautiousTolerantEyeballDAESuppy-ZXuoQTian8KTaE-2"
-  },
-  {
-   "id": "SarcasticAliveDotterelAllenHuhu-JJ45AmscK4YKcvVe",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Scooter-Brother buggt",
-   "views": 1,
-   "duration": 20,
-   "created_at": "2026-12-13T02:21:27Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/SarcasticAliveDotterelAllenHuhu-JJ45AmscK4YKcvVe"
-  },
-  {
-   "id": "HonorableSpinelessDoveFutureMan-NgNnOrdN8T_qDyM_",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Was passiert hier?",
-   "views": 1,
-   "duration": 20,
-   "created_at": "2026-12-13T02:23:16Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/HonorableSpinelessDoveFutureMan-NgNnOrdN8T_qDyM_"
-  },
-  {
-   "id": "AdorableSeductiveLaptopChocolateRain-pa6nIDNGQNMXj520",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Was ein Plan",
-   "views": 1,
-   "duration": 18,
-   "created_at": "2026-12-13T02:01:32Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/AdorableSeductiveLaptopChocolateRain-pa6nIDNGQNMXj520"
-  },
-  {
-   "id": "StylishKindSandpiperUncleNox-QL1zpEKr5yNFueo9",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "Ich will nochmal",
-   "views": 1,
-   "duration": 28,
-   "created_at": "2026-12-13T02:28:05Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/StylishKindSandpiperUncleNox-QL1zpEKr5yNFueo9"
-  },
-  {
-   "id": "TemperedVivaciousFrogRickroll-H5PBQ57jLT_OlFgD",
-   "streamer": "ziyaabii",
-   "login": "ziyaabii",
-   "title": "KG trifft auf Raul",
-   "views": 1,
-   "duration": 32,
-   "created_at": "2026-12-13T02:30:43Z",
-   "url": "https://www.twitch.tv/ziyaabii/clip/TemperedVivaciousFrogRickroll-H5PBQ57jLT_OlFgD"
-  },
-  {
-   "id": "ManlyBoldSkirretNomNom-KDUDmWcIu4SB8gLv",
-   "streamer": "iNoiizY",
-   "login": "inoiizy",
-   "title": "haha",
-   "views": 1,
-   "duration": 52,
-   "created_at": "2026-12-14T00:18:07Z",
-   "url": "https://www.twitch.tv/inoiizy/clip/ManlyBoldSkirretNomNom-KDUDmWcIu4SB8gLv"
-  },
-  {
-   "id": "HealthyCooperativeFalconKeepo-9V3bc_b1iJEeUkhp",
-   "streamer": "iNoiizY",
-   "login": "inoiizy",
-   "title": "🏝️ GTA 6 Grind / Story done 🏝️ // !scuf !AMD !yt !tiktok !insta !dc",
+   "id": "AdventurousCoyKuduPupper-D7USE7xmKnZjuJB4",
+   "streamer": "SheWoIf",
+   "login": "shewoif",
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
    "views": 1,
    "duration": 30,
-   "created_at": "2026-12-13T23:41:51Z",
-   "url": "https://www.twitch.tv/inoiizy/clip/HealthyCooperativeFalconKeepo-9V3bc_b1iJEeUkhp"
+   "created_at": "2026-12-14T04:01:35Z",
+   "url": "https://www.twitch.tv/shewoif/clip/AdventurousCoyKuduPupper-D7USE7xmKnZjuJB4"
   },
   {
-   "id": "HandsomeCovertPresidentVoHiYo-SRdu2WnfHIFa0lFz",
-   "streamer": "iNoiizY",
-   "login": "inoiizy",
-   "title": "🏝️ GTA 6 Grind / Story done 🏝️ // !scuf !AMD !yt !tiktok !insta !dc",
-   "views": 1,
-   "duration": 60,
-   "created_at": "2026-12-13T23:32:11Z",
-   "url": "https://www.twitch.tv/inoiizy/clip/HandsomeCovertPresidentVoHiYo-SRdu2WnfHIFa0lFz"
-  },
-  {
-   "id": "ProudStrongIguanaPanicVis-gfcq8YchYcv9MnT4",
-   "streamer": "iNoiizY",
-   "login": "inoiizy",
-   "title": "🏝️ GTA 6 Grind / Story done 🏝️ // !scuf !AMD !yt !tiktok !insta !dc",
-   "views": 1,
-   "duration": 45,
-   "created_at": "2026-12-13T23:38:05Z",
-   "url": "https://www.twitch.tv/inoiizy/clip/ProudStrongIguanaPanicVis-gfcq8YchYcv9MnT4"
-  },
-  {
-   "id": "ColdAlivePotatoLeeroyJenkins-JkWytbl1KeetIHFL",
-   "streamer": "iNoiizY",
-   "login": "inoiizy",
-   "title": "goodboy",
+   "id": "RoughCloudyQuailBudBlast-C055hk8SIGkzjVxP",
+   "streamer": "SheWoIf",
+   "login": "shewoif",
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
    "views": 1,
    "duration": 30,
-   "created_at": "2026-12-13T23:33:23Z",
-   "url": "https://www.twitch.tv/inoiizy/clip/ColdAlivePotatoLeeroyJenkins-JkWytbl1KeetIHFL"
+   "created_at": "2026-12-14T04:13:15Z",
+   "url": "https://www.twitch.tv/shewoif/clip/RoughCloudyQuailBudBlast-C055hk8SIGkzjVxP"
   },
   {
-   "id": "RelievedGoodPepperoniMrDestructoid-aTXVHikgY2nBaC8m",
-   "streamer": "itzFreedi",
-   "login": "itzfreedi",
-   "title": "Seeeeehr gemütlicher GTA6 - Durchspiel (54% / 60FPS)",
+   "id": "CaringOilyCucumberBrokeBack-_FkizZkJHTlCG-qL",
+   "streamer": "SheWoIf",
+   "login": "shewoif",
+   "title": "Bitte nicht meinen Fahrstil kommentieren LMAO | !discord  !clip",
    "views": 1,
    "duration": 30,
-   "created_at": "2026-12-13T23:40:34Z",
-   "url": "https://www.twitch.tv/itzfreedi/clip/RelievedGoodPepperoniMrDestructoid-aTXVHikgY2nBaC8m"
-  },
-  {
-   "id": "SpikyPerfectRaisinVoteNay-QCXLeG0mRkrKmZ0q",
-   "streamer": "S3ddy__",
-   "login": "s3ddy__",
-   "title": "Was war die Mission ?",
-   "views": 1,
-   "duration": 8,
-   "created_at": "2026-12-13T20:11:07Z",
-   "url": "https://www.twitch.tv/s3ddy__/clip/SpikyPerfectRaisinVoteNay-QCXLeG0mRkrKmZ0q"
-  },
-  {
-   "id": "YawningSavageSnailTBTacoLeft-Ck4KCZo4B3pdvULN",
-   "streamer": "MEIN_SCHWAGER",
-   "login": "mein_schwager",
-   "title": "wann DSDS",
-   "views": 1,
-   "duration": 17,
-   "created_at": "2026-12-13T23:02:05Z",
-   "url": "https://www.twitch.tv/mein_schwager/clip/YawningSavageSnailTBTacoLeft-Ck4KCZo4B3pdvULN"
-  },
-  {
-   "id": "SpikyNastyWrenHeyGuys-bywOXwxOCxHP96Wj",
-   "streamer": "SamMcFly87",
-   "login": "sammcfly87",
-   "title": "Trau dich komm rein!    GTA 6 Story Modus 73%",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-13T21:24:54Z",
-   "url": "https://www.twitch.tv/sammcfly87/clip/SpikyNastyWrenHeyGuys-bywOXwxOCxHP96Wj"
-  },
-  {
-   "id": "GiftedScrumptiousHornetDxCat-mjmJV_CInpXIul9N",
-   "streamer": "mertckoo",
-   "login": "mertckoo",
-   "title": "Samet erschreckt sich",
-   "views": 1,
-   "duration": 20,
-   "created_at": "2026-12-14T01:34:40Z",
-   "url": "https://www.twitch.tv/mertckoo/clip/GiftedScrumptiousHornetDxCat-mjmJV_CInpXIul9N"
-  },
-  {
-   "id": "AgreeableFaintClipsmomAliens-DwXCjYYL3IMju9IS",
-   "streamer": "mertckoo",
-   "login": "mertckoo",
-   "title": "zuck anfall",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-14T01:40:52Z",
-   "url": "https://www.twitch.tv/mertckoo/clip/AgreeableFaintClipsmomAliens-DwXCjYYL3IMju9IS"
-  },
-  {
-   "id": "KindDreamyGalagoLitty-zC0lVhi2yDzzbPrL",
-   "streamer": "mertckoo",
-   "login": "mertckoo",
-   "title": "samet macht zahn kaputt",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-14T01:25:25Z",
-   "url": "https://www.twitch.tv/mertckoo/clip/KindDreamyGalagoLitty-zC0lVhi2yDzzbPrL"
-  },
-  {
-   "id": "HilariousColdKiwiVoHiYo-3fdZvq7q5Xi0vfeq",
-   "streamer": "mertckoo",
-   "login": "mertckoo",
-   "title": "tövbe tövbee",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-14T01:42:02Z",
-   "url": "https://www.twitch.tv/mertckoo/clip/HilariousColdKiwiVoHiYo-3fdZvq7q5Xi0vfeq"
-  },
-  {
-   "id": "ThirstySoftDonkeyRedCoat-Ii_gAp04uWqjQaWe",
-   "streamer": "MIKUER",
-   "login": "mikuer",
-   "title": "nur die harten komm in garten",
-   "views": 1,
-   "duration": 60,
-   "created_at": "2026-12-13T23:54:52Z",
-   "url": "https://www.twitch.tv/mikuer/clip/ThirstySoftDonkeyRedCoat-Ii_gAp04uWqjQaWe"
-  },
-  {
-   "id": "TameThoughtfulBarracudaFrankerZ-3aIKRSE9PopbqweB",
-   "streamer": "MIKUER",
-   "login": "mikuer",
-   "title": "frankfurt junkie",
-   "views": 1,
-   "duration": 25,
-   "created_at": "2026-12-13T23:19:38Z",
-   "url": "https://www.twitch.tv/mikuer/clip/TameThoughtfulBarracudaFrankerZ-3aIKRSE9PopbqweB"
-  },
-  {
-   "id": "ThirstyHumbleButterflyPipeHype-va-ue2xYzKckk1Uj",
-   "streamer": "MIKUER",
-   "login": "mikuer",
-   "title": "\"ich bin schneller\"",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-13T23:16:30Z",
-   "url": "https://www.twitch.tv/mikuer/clip/ThirstyHumbleButterflyPipeHype-va-ue2xYzKckk1Uj"
-  },
-  {
-   "id": "ArtsyRichAnacondaCharlietheUnicorn-8vJ-a11fEvJK2yFe",
-   "streamer": "MIKUER",
-   "login": "mikuer",
-   "title": "zenkairp",
-   "views": 1,
-   "duration": 51,
-   "created_at": "2026-12-13T21:17:58Z",
-   "url": "https://www.twitch.tv/mikuer/clip/ArtsyRichAnacondaCharlietheUnicorn-8vJ-a11fEvJK2yFe"
-  },
-  {
-   "id": "DirtyEmpathicPlumageArgieB8-FPRXsQd4CwWDx4nK",
-   "streamer": "MIKUER",
-   "login": "mikuer",
-   "title": "supa",
-   "views": 1,
-   "duration": 22,
-   "created_at": "2026-12-13T22:40:13Z",
-   "url": "https://www.twitch.tv/mikuer/clip/DirtyEmpathicPlumageArgieB8-FPRXsQd4CwWDx4nK"
-  },
-  {
-   "id": "AbrasiveWanderingBeeNotATK-fpz1lzoXcAPrItqm",
-   "streamer": "Qurmanci",
-   "login": "qurmanci",
-   "title": "GTA 6 AUF PLATIN GRINDEN | 92% | !sub !prime",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-13T23:05:55Z",
-   "url": "https://www.twitch.tv/qurmanci/clip/AbrasiveWanderingBeeNotATK-fpz1lzoXcAPrItqm"
-  },
-  {
-   "id": "SillySuspiciousPhoneLitty-taLe4RF8bVBTgAkW",
-   "streamer": "VladyLLac_",
-   "login": "vladyllac_",
-   "title": "hahhaa",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-14T01:20:43Z",
-   "url": "https://www.twitch.tv/vladyllac_/clip/SillySuspiciousPhoneLitty-taLe4RF8bVBTgAkW"
-  },
-  {
-   "id": "EnchantingSmilingButterNomNom-AryOFW9QnBTAp5jv",
-   "streamer": "rayydc",
-   "login": "rayydc",
-   "title": "Pennywise Ray macht Boom Boom in GTA 6 (57%) | 5 Subs / 1500 Bits = Glücksrad | !socials",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-14T01:13:31Z",
-   "url": "https://www.twitch.tv/rayydc/clip/EnchantingSmilingButterNomNom-AryOFW9QnBTAp5jv"
-  },
-  {
-   "id": "SteamyObliqueKoupreyWow-AKh0fkdifKD70DE3",
-   "streamer": "Existenzproduzent",
-   "login": "existenzproduzent",
-   "title": "auto",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-13T23:42:46Z",
-   "url": "https://www.twitch.tv/existenzproduzent/clip/SteamyObliqueKoupreyWow-AKh0fkdifKD70DE3"
-  },
-  {
-   "id": "OriginalDeterminedGiraffePoooound-sW4qnFwtzeALehUR",
-   "streamer": "Existenzproduzent",
-   "login": "existenzproduzent",
-   "title": "schnee",
-   "views": 1,
-   "duration": 37,
-   "created_at": "2026-12-13T21:58:32Z",
-   "url": "https://www.twitch.tv/existenzproduzent/clip/OriginalDeterminedGiraffePoooound-sW4qnFwtzeALehUR"
-  },
-  {
-   "id": "AmazonianToughTriangleHeyGuys-Wq2N8UHuXDSobxOE",
-   "streamer": "NiklasWilson",
-   "login": "niklaswilson",
-   "title": "HYPE 02:49",
-   "views": 1,
-   "duration": 45,
-   "created_at": "2026-12-13T01:50:04Z",
-   "url": "https://www.twitch.tv/niklaswilson/clip/AmazonianToughTriangleHeyGuys-Wq2N8UHuXDSobxOE"
-  },
-  {
-   "id": "FrailRoughVultureTinyFace-4ZSTcBJFQAXNHuBb",
-   "streamer": "XitsPaddyX",
-   "login": "xitspaddyx",
-   "title": "WzBot CLIP | 🔴Der Ex-Soldat und die Mutti🔴|GTA VI|deine Unterhaltung gegen Langewe (by xitspaddyx)",
-   "views": 1,
-   "duration": 60,
-   "created_at": "2026-12-13T03:06:57Z",
-   "url": "https://www.twitch.tv/xitspaddyx/clip/FrailRoughVultureTinyFace-4ZSTcBJFQAXNHuBb"
-  },
-  {
-   "id": "EntertainingCheerfulHornetEleGiggle-stagC34xH2EXxlMi",
-   "streamer": "labayou41",
-   "login": "labayou41",
-   "title": "ein bonbon",
-   "views": 1,
-   "duration": 9,
-   "created_at": "2026-12-13T02:45:52Z",
-   "url": "https://www.twitch.tv/labayou41/clip/EntertainingCheerfulHornetEleGiggle-stagC34xH2EXxlMi"
-  },
-  {
-   "id": "OilyThankfulPigJonCarnage-eRUd3AA-I3lRZCrg",
-   "streamer": "budibros",
-   "login": "budibros",
-   "title": "Absturtz",
-   "views": 1,
-   "duration": 16,
-   "created_at": "2026-12-13T04:46:23Z",
-   "url": "https://www.twitch.tv/budibros/clip/OilyThankfulPigJonCarnage-eRUd3AA-I3lRZCrg"
-  },
-  {
-   "id": "TastyFurryStinkbugTebowing-dCSX-jwJ160peWdE",
-   "streamer": "Goennii",
-   "login": "goennii",
-   "title": "🏆 Die Welt gehört uns, Ma — Grand Theft Auto VI",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-13T03:11:55Z",
-   "url": "https://www.twitch.tv/goennii/clip/TastyFurryStinkbugTebowing-dCSX-jwJ160peWdE"
+   "created_at": "2026-12-14T04:15:25Z",
+   "url": "https://www.twitch.tv/shewoif/clip/CaringOilyCucumberBrokeBack-_FkizZkJHTlCG-qL"
   },
   {
    "id": "CrispyLittleWatercressKippa-0lzgL99z0c5_O-OG",
@@ -5044,16 +3594,6 @@
    "url": "https://www.twitch.tv/letskido/clip/HealthyKindFriseeFUNgineer-pR1DmqETTA4YxwQF"
   },
   {
-   "id": "IntelligentZanyOrangePJSugar-xSzvlF2APlgXofO8",
-   "streamer": "sarahley",
-   "login": "sarahley",
-   "title": "Aus dem Weg!",
-   "views": 1,
-   "duration": 44,
-   "created_at": "2026-12-13T01:52:33Z",
-   "url": "https://www.twitch.tv/sarahley/clip/IntelligentZanyOrangePJSugar-xSzvlF2APlgXofO8"
-  },
-  {
    "id": "AdventurousAwkwardTitanBCouch-BI_b_ysklyzn-tBL",
    "streamer": "STENGERT",
    "login": "stengert",
@@ -5774,26 +4314,6 @@
    "url": "https://www.twitch.tv/nadiixvx/clip/PiliableSpoopyStorkPartyTime-DI0Qp3kFLdwqLZAu"
   },
   {
-   "id": "PeppyHardHamLeeroyJenkins-CjFTkzlHII8YI1ic",
-   "streamer": "NadiiXvx",
-   "login": "nadiixvx",
-   "title": "oha Delle ins Auto getreten",
-   "views": 1,
-   "duration": 23,
-   "created_at": "2026-12-13T02:06:49Z",
-   "url": "https://www.twitch.tv/nadiixvx/clip/PeppyHardHamLeeroyJenkins-CjFTkzlHII8YI1ic"
-  },
-  {
-   "id": "CrepuscularPiliableWitchSaltBae-w8OtMafkMXjYK2uH",
-   "streamer": "NadiiXvx",
-   "login": "nadiixvx",
-   "title": "Jason vermasselt Lucia klärt",
-   "views": 1,
-   "duration": 30,
-   "created_at": "2026-12-13T02:16:29Z",
-   "url": "https://www.twitch.tv/nadiixvx/clip/CrepuscularPiliableWitchSaltBae-w8OtMafkMXjYK2uH"
-  },
-  {
    "id": "DeafWittyGalagoDancingBaby-5jCLznQx8_YvEln9",
    "streamer": "schurik_59",
    "login": "schurik_59",
@@ -5982,6 +4502,16 @@
    "duration": 58,
    "created_at": "2026-12-13T20:55:29Z",
    "url": "https://www.twitch.tv/sullikappa/clip/EnergeticUgliestJalapenoBIRB-Ka00qC2lIJ25XDqI"
+  },
+  {
+   "id": "ArtsyRichAnacondaCharlietheUnicorn-8vJ-a11fEvJK2yFe",
+   "streamer": "MIKUER",
+   "login": "mikuer",
+   "title": "zenkairp",
+   "views": 1,
+   "duration": 51,
+   "created_at": "2026-12-13T21:17:58Z",
+   "url": "https://www.twitch.tv/mikuer/clip/ArtsyRichAnacondaCharlietheUnicorn-8vJ-a11fEvJK2yFe"
   },
   {
    "id": "AcceptableAbstemiousKoalaSpicyBoy-3Y_pARvkaVJS41vx",
@@ -6282,119 +4812,407 @@
    "duration": 30,
    "created_at": "2026-12-13T22:06:27Z",
    "url": "https://www.twitch.tv/sebo/clip/AnnoyingCrispyPieRedCoat-gqgvJBWI2XtRbFZr"
+  },
+  {
+   "id": "SmilingTriumphantHedgehogJKanStyle-cN7v_3EBDqeDu7K_",
+   "streamer": "ch7nti",
+   "login": "ch7nti",
+   "title": "\"anstrengender\" Tag, erstmal duschen",
+   "views": 1,
+   "duration": 22,
+   "created_at": "2026-12-14T00:38:48Z",
+   "url": "https://www.twitch.tv/ch7nti/clip/SmilingTriumphantHedgehogJKanStyle-cN7v_3EBDqeDu7K_"
+  },
+  {
+   "id": "NastyHumbleMagpieYee-526crXBleXDADIjk",
+   "streamer": "ch7nti",
+   "login": "ch7nti",
+   "title": "Kann ich ihn irgendwie ausknocken?",
+   "views": 1,
+   "duration": 40,
+   "created_at": "2026-12-13T23:51:42Z",
+   "url": "https://www.twitch.tv/ch7nti/clip/NastyHumbleMagpieYee-526crXBleXDADIjk"
+  },
+  {
+   "id": "BadDependableTurnipSaltBae-WucZXXo3tLR7cydY",
+   "streamer": "ch7nti",
+   "login": "ch7nti",
+   "title": "\"Guter Raub\"",
+   "views": 1,
+   "duration": 21,
+   "created_at": "2026-12-13T23:04:28Z",
+   "url": "https://www.twitch.tv/ch7nti/clip/BadDependableTurnipSaltBae-WucZXXo3tLR7cydY"
+  },
+  {
+   "id": "BeautifulBlitheStrawberryRickroll-XDD58Lx8zNhgTb3B",
+   "streamer": "Doalumar",
+   "login": "doalumar",
+   "title": "WIR STARTEN VON VORNE!🌴🔴 Kein Mitleid mit Lucia - Mal sehen wo das alles hinführt...",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T23:54:10Z",
+   "url": "https://www.twitch.tv/doalumar/clip/BeautifulBlitheStrawberryRickroll-XDD58Lx8zNhgTb3B"
+  },
+  {
+   "id": "ZealousGrotesqueThymeAMPEnergy-XJp4OZ4x8PsaRKdl",
+   "streamer": "MrsRoni",
+   "login": "mrsroni",
+   "title": "oh",
+   "views": 1,
+   "duration": 25,
+   "created_at": "2026-12-13T23:50:03Z",
+   "url": "https://www.twitch.tv/mrsroni/clip/ZealousGrotesqueThymeAMPEnergy-XJp4OZ4x8PsaRKdl"
+  },
+  {
+   "id": "NimbleEntertainingRadishCeilingCat-JxcKFybgH23GUix6",
+   "streamer": "DonDragenz",
+   "login": "dondragenz",
+   "title": "Highlight – Grand Theft Auto VI",
+   "views": 1,
+   "duration": 60,
+   "created_at": "2026-12-13T23:49:02Z",
+   "url": "https://www.twitch.tv/dondragenz/clip/NimbleEntertainingRadishCeilingCat-JxcKFybgH23GUix6"
+  },
+  {
+   "id": "PatientAntediluvianFalconPJSalt-qDY8WiXU6kQQrUCq",
+   "streamer": "DonDragenz",
+   "login": "dondragenz",
+   "title": "Highlight – Grand Theft Auto VI",
+   "views": 1,
+   "duration": 60,
+   "created_at": "2026-12-14T00:29:20Z",
+   "url": "https://www.twitch.tv/dondragenz/clip/PatientAntediluvianFalconPJSalt-qDY8WiXU6kQQrUCq"
+  },
+  {
+   "id": "HungryShakingStarlingDatSheffy-iGyLZaXlv41jIus1",
+   "streamer": "BlackBrosGaming",
+   "login": "blackbrosgaming",
+   "title": "Tiger Angriff",
+   "views": 1,
+   "duration": 19,
+   "created_at": "2026-12-13T23:23:47Z",
+   "url": "https://www.twitch.tv/blackbrosgaming/clip/HungryShakingStarlingDatSheffy-iGyLZaXlv41jIus1"
+  },
+  {
+   "id": "ManlyBoldSkirretNomNom-KDUDmWcIu4SB8gLv",
+   "streamer": "iNoiizY",
+   "login": "inoiizy",
+   "title": "haha",
+   "views": 1,
+   "duration": 52,
+   "created_at": "2026-12-14T00:18:07Z",
+   "url": "https://www.twitch.tv/inoiizy/clip/ManlyBoldSkirretNomNom-KDUDmWcIu4SB8gLv"
+  },
+  {
+   "id": "HealthyCooperativeFalconKeepo-9V3bc_b1iJEeUkhp",
+   "streamer": "iNoiizY",
+   "login": "inoiizy",
+   "title": "🏝️ GTA 6 Grind / Story done 🏝️ // !scuf !AMD !yt !tiktok !insta !dc",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T23:41:51Z",
+   "url": "https://www.twitch.tv/inoiizy/clip/HealthyCooperativeFalconKeepo-9V3bc_b1iJEeUkhp"
+  },
+  {
+   "id": "HandsomeCovertPresidentVoHiYo-SRdu2WnfHIFa0lFz",
+   "streamer": "iNoiizY",
+   "login": "inoiizy",
+   "title": "🏝️ GTA 6 Grind / Story done 🏝️ // !scuf !AMD !yt !tiktok !insta !dc",
+   "views": 1,
+   "duration": 60,
+   "created_at": "2026-12-13T23:32:11Z",
+   "url": "https://www.twitch.tv/inoiizy/clip/HandsomeCovertPresidentVoHiYo-SRdu2WnfHIFa0lFz"
+  },
+  {
+   "id": "ProudStrongIguanaPanicVis-gfcq8YchYcv9MnT4",
+   "streamer": "iNoiizY",
+   "login": "inoiizy",
+   "title": "🏝️ GTA 6 Grind / Story done 🏝️ // !scuf !AMD !yt !tiktok !insta !dc",
+   "views": 1,
+   "duration": 45,
+   "created_at": "2026-12-13T23:38:05Z",
+   "url": "https://www.twitch.tv/inoiizy/clip/ProudStrongIguanaPanicVis-gfcq8YchYcv9MnT4"
+  },
+  {
+   "id": "ColdAlivePotatoLeeroyJenkins-JkWytbl1KeetIHFL",
+   "streamer": "iNoiizY",
+   "login": "inoiizy",
+   "title": "goodboy",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T23:33:23Z",
+   "url": "https://www.twitch.tv/inoiizy/clip/ColdAlivePotatoLeeroyJenkins-JkWytbl1KeetIHFL"
+  },
+  {
+   "id": "RelievedGoodPepperoniMrDestructoid-aTXVHikgY2nBaC8m",
+   "streamer": "itzFreedi",
+   "login": "itzfreedi",
+   "title": "Seeeeehr gemütlicher GTA6 - Durchspiel (54% / 60FPS)",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T23:40:34Z",
+   "url": "https://www.twitch.tv/itzfreedi/clip/RelievedGoodPepperoniMrDestructoid-aTXVHikgY2nBaC8m"
+  },
+  {
+   "id": "SpikyPerfectRaisinVoteNay-QCXLeG0mRkrKmZ0q",
+   "streamer": "S3ddy__",
+   "login": "s3ddy__",
+   "title": "Was war die Mission ?",
+   "views": 1,
+   "duration": 8,
+   "created_at": "2026-12-13T20:11:07Z",
+   "url": "https://www.twitch.tv/s3ddy__/clip/SpikyPerfectRaisinVoteNay-QCXLeG0mRkrKmZ0q"
+  },
+  {
+   "id": "SpikyNastyWrenHeyGuys-bywOXwxOCxHP96Wj",
+   "streamer": "SamMcFly87",
+   "login": "sammcfly87",
+   "title": "Trau dich komm rein!    GTA 6 Story Modus 73%",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T21:24:54Z",
+   "url": "https://www.twitch.tv/sammcfly87/clip/SpikyNastyWrenHeyGuys-bywOXwxOCxHP96Wj"
+  },
+  {
+   "id": "GiftedScrumptiousHornetDxCat-mjmJV_CInpXIul9N",
+   "streamer": "mertckoo",
+   "login": "mertckoo",
+   "title": "Samet erschreckt sich",
+   "views": 1,
+   "duration": 20,
+   "created_at": "2026-12-14T01:34:40Z",
+   "url": "https://www.twitch.tv/mertckoo/clip/GiftedScrumptiousHornetDxCat-mjmJV_CInpXIul9N"
+  },
+  {
+   "id": "AgreeableFaintClipsmomAliens-DwXCjYYL3IMju9IS",
+   "streamer": "mertckoo",
+   "login": "mertckoo",
+   "title": "zuck anfall",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:40:52Z",
+   "url": "https://www.twitch.tv/mertckoo/clip/AgreeableFaintClipsmomAliens-DwXCjYYL3IMju9IS"
+  },
+  {
+   "id": "KindDreamyGalagoLitty-zC0lVhi2yDzzbPrL",
+   "streamer": "mertckoo",
+   "login": "mertckoo",
+   "title": "samet macht zahn kaputt",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:25:25Z",
+   "url": "https://www.twitch.tv/mertckoo/clip/KindDreamyGalagoLitty-zC0lVhi2yDzzbPrL"
+  },
+  {
+   "id": "HilariousColdKiwiVoHiYo-3fdZvq7q5Xi0vfeq",
+   "streamer": "mertckoo",
+   "login": "mertckoo",
+   "title": "tövbe tövbee",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:42:02Z",
+   "url": "https://www.twitch.tv/mertckoo/clip/HilariousColdKiwiVoHiYo-3fdZvq7q5Xi0vfeq"
+  },
+  {
+   "id": "ThirstySoftDonkeyRedCoat-Ii_gAp04uWqjQaWe",
+   "streamer": "MIKUER",
+   "login": "mikuer",
+   "title": "nur die harten komm in garten",
+   "views": 1,
+   "duration": 60,
+   "created_at": "2026-12-13T23:54:52Z",
+   "url": "https://www.twitch.tv/mikuer/clip/ThirstySoftDonkeyRedCoat-Ii_gAp04uWqjQaWe"
+  },
+  {
+   "id": "TameThoughtfulBarracudaFrankerZ-3aIKRSE9PopbqweB",
+   "streamer": "MIKUER",
+   "login": "mikuer",
+   "title": "frankfurt junkie",
+   "views": 1,
+   "duration": 25,
+   "created_at": "2026-12-13T23:19:38Z",
+   "url": "https://www.twitch.tv/mikuer/clip/TameThoughtfulBarracudaFrankerZ-3aIKRSE9PopbqweB"
+  },
+  {
+   "id": "ThirstyHumbleButterflyPipeHype-va-ue2xYzKckk1Uj",
+   "streamer": "MIKUER",
+   "login": "mikuer",
+   "title": "\"ich bin schneller\"",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T23:16:30Z",
+   "url": "https://www.twitch.tv/mikuer/clip/ThirstyHumbleButterflyPipeHype-va-ue2xYzKckk1Uj"
+  },
+  {
+   "id": "DirtyEmpathicPlumageArgieB8-FPRXsQd4CwWDx4nK",
+   "streamer": "MIKUER",
+   "login": "mikuer",
+   "title": "supa",
+   "views": 1,
+   "duration": 22,
+   "created_at": "2026-12-13T22:40:13Z",
+   "url": "https://www.twitch.tv/mikuer/clip/DirtyEmpathicPlumageArgieB8-FPRXsQd4CwWDx4nK"
+  },
+  {
+   "id": "AbrasiveWanderingBeeNotATK-fpz1lzoXcAPrItqm",
+   "streamer": "Qurmanci",
+   "login": "qurmanci",
+   "title": "GTA 6 AUF PLATIN GRINDEN | 92% | !sub !prime",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T23:05:55Z",
+   "url": "https://www.twitch.tv/qurmanci/clip/AbrasiveWanderingBeeNotATK-fpz1lzoXcAPrItqm"
+  },
+  {
+   "id": "SillySuspiciousPhoneLitty-taLe4RF8bVBTgAkW",
+   "streamer": "VladyLLac_",
+   "login": "vladyllac_",
+   "title": "hahhaa",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:20:43Z",
+   "url": "https://www.twitch.tv/vladyllac_/clip/SillySuspiciousPhoneLitty-taLe4RF8bVBTgAkW"
+  },
+  {
+   "id": "EnchantingSmilingButterNomNom-AryOFW9QnBTAp5jv",
+   "streamer": "rayydc",
+   "login": "rayydc",
+   "title": "Pennywise Ray macht Boom Boom in GTA 6 (57%) | 5 Subs / 1500 Bits = Glücksrad | !socials",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-14T01:13:31Z",
+   "url": "https://www.twitch.tv/rayydc/clip/EnchantingSmilingButterNomNom-AryOFW9QnBTAp5jv"
+  },
+  {
+   "id": "SteamyObliqueKoupreyWow-AKh0fkdifKD70DE3",
+   "streamer": "Existenzproduzent",
+   "login": "existenzproduzent",
+   "title": "auto",
+   "views": 1,
+   "duration": 30,
+   "created_at": "2026-12-13T23:42:46Z",
+   "url": "https://www.twitch.tv/existenzproduzent/clip/SteamyObliqueKoupreyWow-AKh0fkdifKD70DE3"
+  },
+  {
+   "id": "OriginalDeterminedGiraffePoooound-sW4qnFwtzeALehUR",
+   "streamer": "Existenzproduzent",
+   "login": "existenzproduzent",
+   "title": "schnee",
+   "views": 1,
+   "duration": 37,
+   "created_at": "2026-12-13T21:58:32Z",
+   "url": "https://www.twitch.tv/existenzproduzent/clip/OriginalDeterminedGiraffePoooound-sW4qnFwtzeALehUR"
   }
  ],
  "profiles": {
-  "zarbex": "https://static-cdn.jtvnw.net/jtv_user_pictures/436a50ca-f8e9-4cc0-aae8-def977448ac7-profile_image-300x300.png",
-  "papaplatte": "https://static-cdn.jtvnw.net/jtv_user_pictures/04abc1b4-7bad-4b55-8da8-c0f1cf031bda-profile_image-300x300.png",
   "reeze": "https://static-cdn.jtvnw.net/jtv_user_pictures/2138caa8-520e-472a-a3f6-85ab2501592f-profile_image-300x300.png",
+  "montanablack88": "https://static-cdn.jtvnw.net/jtv_user_pictures/6f36c08a-6f7d-40f1-a9e8-12eee2ff0f93-profile_image-300x300.png",
   "eliasn97": "https://static-cdn.jtvnw.net/jtv_user_pictures/4fb94c7a-b4c0-4ed1-9782-b630a59915d5-profile_image-300x300.png",
+  "xrohat": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc99030e-69b1-4e11-b381-e1507c991ff0-profile_image-300x300.png",
   "mcky": "https://static-cdn.jtvnw.net/jtv_user_pictures/7f7a5c58-c187-44b2-ac3a-4319733b82d8-profile_image-300x300.jpg",
   "trymacs": "https://static-cdn.jtvnw.net/jtv_user_pictures/22a56845-20d0-4e14-932e-0ec099b088eb-profile_image-300x300.png",
   "heideltraut": "https://static-cdn.jtvnw.net/jtv_user_pictures/d8debf3a-3410-4cb3-a88a-a0c5ae61f0d8-profile_image-300x300.png",
-  "montanablack88": "https://static-cdn.jtvnw.net/jtv_user_pictures/6f36c08a-6f7d-40f1-a9e8-12eee2ff0f93-profile_image-300x300.png",
   "fregepaul": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c0b01a-1b0a-41d3-a257-24c1a842ffcb-profile_image-300x300.png",
-  "xrohat": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc99030e-69b1-4e11-b381-e1507c991ff0-profile_image-300x300.png",
-  "yxsin03": "https://static-cdn.jtvnw.net/jtv_user_pictures/81c45a35-5e73-48a4-bbd3-dc4b4b08707e-profile_image-300x300.png",
-  "emmixirene": "https://static-cdn.jtvnw.net/jtv_user_pictures/3e05950e-b494-4471-a5b7-8ae65fa1970f-profile_image-300x300.png",
-  "haydarp1": "https://static-cdn.jtvnw.net/jtv_user_pictures/8435e270-6922-4f4c-ae92-bb5623538562-profile_image-300x300.png",
-  "multimediaboycomedy": "https://static-cdn.jtvnw.net/jtv_user_pictures/f87b46d0-75d1-4fa0-839d-18df29df6f44-profile_image-300x300.png",
-  "meloudya": "https://static-cdn.jtvnw.net/jtv_user_pictures/1f77dcf0-3cad-4356-937b-821433fa2a35-profile_image-300x300.png",
-  "kaza_45": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cc30716-3a91-4ac3-b496-bd7c21370a68-profile_image-300x300.png",
-  "alphantom_tv": "https://static-cdn.jtvnw.net/jtv_user_pictures/e8618b09-8994-43ce-a0cd-153307be482b-profile_image-300x300.jpeg",
-  "pole_203": "https://static-cdn.jtvnw.net/jtv_user_pictures/9dff1d80-9538-4352-8255-fd96e183bf62-profile_image-300x300.png",
-  "letsju04": "https://static-cdn.jtvnw.net/jtv_user_pictures/6ee1c69f-cf3e-4deb-80c9-a9c8538b3147-profile_image-300x300.png",
-  "shadow_reupe": "https://static-cdn.jtvnw.net/user-default-pictures-uv/cdd517fe-def4-11e9-948e-784f43822e80-profile_image-300x300.png",
-  "mrsroni": "https://static-cdn.jtvnw.net/jtv_user_pictures/3c4c6e76-0392-41e1-bd86-2876f4a64ef8-profile_image-300x300.png",
-  "matzesworld": "https://static-cdn.jtvnw.net/jtv_user_pictures/360468cd-e2f2-427e-817c-6a622c2bca49-profile_image-300x300.png",
-  "danjax04": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bc37250-52eb-437b-8e9c-055415a0b74b-profile_image-300x300.jpeg",
-  "bakosanto": "https://static-cdn.jtvnw.net/jtv_user_pictures/2f72976c-32d9-482d-a692-4e74b231c3d1-profile_image-300x300.png",
-  "amras_online": "https://static-cdn.jtvnw.net/jtv_user_pictures/04b7f526-ed7b-4c3b-92e3-c654d217d76c-profile_image-300x300.png",
-  "og_414": "https://static-cdn.jtvnw.net/jtv_user_pictures/a355187f-128b-4f81-80d2-2990585984cf-profile_image-300x300.png",
-  "itzfreedi": "https://static-cdn.jtvnw.net/jtv_user_pictures/79a2ce17-3b97-4418-90a9-cf1c94bc7c42-profile_image-300x300.png",
-  "hevo1911": "https://static-cdn.jtvnw.net/jtv_user_pictures/a49a2e0b-4016-4550-a7f6-0c071eabc68b-profile_image-300x300.png",
-  "yxxmina": "https://static-cdn.jtvnw.net/jtv_user_pictures/5166a6b9-f3c9-4ab3-aef4-d7428d8b7fae-profile_image-300x300.png",
-  "thereiskanzler": "https://static-cdn.jtvnw.net/jtv_user_pictures/7749405a-6196-436c-b154-89877c7069d5-profile_image-300x300.png",
-  "kadiir72": "https://static-cdn.jtvnw.net/jtv_user_pictures/d7ed8a87-91d5-4dd9-8349-827bae49acf9-profile_image-300x300.png",
-  "danoxclusv": "https://static-cdn.jtvnw.net/jtv_user_pictures/f09958b8-df32-45c8-81c5-6398c4b79181-profile_image-300x300.png",
-  "thewhitewolves2025": "https://static-cdn.jtvnw.net/jtv_user_pictures/46d57646-38c0-42af-9b7d-3496fedecce5-profile_image-300x300.jpeg",
-  "turrito_el_burrito": "https://static-cdn.jtvnw.net/jtv_user_pictures/9237cbdd-6ce8-4ece-965d-b22e5ebbb9b6-profile_image-300x300.png",
-  "elektrozone04": "https://static-cdn.jtvnw.net/jtv_user_pictures/7785f5dd-d230-4a00-8396-65e12054ce5b-profile_image-300x300.png",
-  "gerbrowny": "https://static-cdn.jtvnw.net/jtv_user_pictures/0ceb0243-ae43-4bb4-b95a-302ddf076a25-profile_image-300x300.png",
-  "doscaltv": "https://static-cdn.jtvnw.net/jtv_user_pictures/228e87f6-7695-4db3-95f8-e731aae97cbe-profile_image-300x300.jpg",
-  "shewoif": "https://static-cdn.jtvnw.net/jtv_user_pictures/95bbb507-5d14-43bd-b6ae-21a626a8ac9c-profile_image-300x300.png",
-  "meloonie24": "https://static-cdn.jtvnw.net/jtv_user_pictures/36f8a698-4c1c-4767-843a-0f4e8d4a13b3-profile_image-300x300.png",
-  "rokers23": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d0f4d2f-e1c1-45bf-a0a0-5ba0025305e0-profile_image-300x300.png",
-  "nightymcfly": "https://static-cdn.jtvnw.net/jtv_user_pictures/a57e4672-e406-4184-9f6e-b3f9f945e00e-profile_image-300x300.png",
-  "s3ddy__": "https://static-cdn.jtvnw.net/jtv_user_pictures/3f4d4dc7-c25c-4506-821b-59b86fa15f25-profile_image-300x300.png",
-  "mirtan6266": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6d52675-9e9a-44f0-a73f-f38737f2c6c6-profile_image-300x300.png",
-  "reddiamond": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6cca9c4-a8e0-4e21-8589-63876d42e0ab-profile_image-300x300.png",
-  "existenzproduzent": "https://static-cdn.jtvnw.net/jtv_user_pictures/0302a0f6-e136-490b-a77d-e3e3920b3954-profile_image-300x300.png",
-  "kingkotzbrocken": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3d39630-60de-4cf0-afac-46a25585269a-profile_image-300x300.png",
-  "i_bims_dodo": "https://static-cdn.jtvnw.net/jtv_user_pictures/f9203677-7481-4ff9-8829-cedc3b2e6e7c-profile_image-300x300.jpeg",
-  "briziv": "https://static-cdn.jtvnw.net/jtv_user_pictures/178c04b1-bcf2-4d5e-9e0e-c032139f78c7-profile_image-300x300.png",
-  "qurmanci": "https://static-cdn.jtvnw.net/jtv_user_pictures/c9f0aab7-240c-47b4-a5d8-70bb051b850d-profile_image-300x300.png",
-  "thisisyeezuzz": "https://static-cdn.jtvnw.net/jtv_user_pictures/394a8c86-c55f-4ced-bb34-205e05a7f0d2-profile_image-300x300.png",
-  "zareslp": "https://static-cdn.jtvnw.net/jtv_user_pictures/a49ccd59-f140-4fd1-b216-d5fbd2195e31-profile_image-300x300.png",
-  "jaezz_": "https://static-cdn.jtvnw.net/jtv_user_pictures/1220ff9f-7f36-4355-a35f-96341e10867f-profile_image-300x300.jpeg",
-  "m1lkyway562": "https://static-cdn.jtvnw.net/jtv_user_pictures/30898dd8-b31e-458e-8e82-015ec750e833-profile_image-300x300.jpeg",
-  "doalumar": "https://static-cdn.jtvnw.net/jtv_user_pictures/192a2cbf-1a44-4159-b11d-fb496373b41e-profile_image-300x300.png",
-  "deryunoo": "https://static-cdn.jtvnw.net/jtv_user_pictures/96a8d947-5cb6-4d68-a551-4e0944e27624-profile_image-300x300.png",
-  "framesecond": "https://static-cdn.jtvnw.net/jtv_user_pictures/ae94d43b-e17d-4d8a-ba16-2c436b7b80d1-profile_image-300x300.png",
-  "vladyllac_": "https://static-cdn.jtvnw.net/jtv_user_pictures/afbab9df-fbed-4cb1-bfab-0ca6d257918c-profile_image-300x300.png",
-  "jaabulfaz": "https://static-cdn.jtvnw.net/jtv_user_pictures/837befff-c787-485b-b5b1-a2b4ffc92cba-profile_image-300x300.png",
-  "caposaiya": "https://static-cdn.jtvnw.net/jtv_user_pictures/a5c4fe4f-b008-4da0-b69c-d342c954aac7-profile_image-300x300.png",
-  "rel4xo_": "https://static-cdn.jtvnw.net/jtv_user_pictures/9fe04678-62c0-48ac-979b-af5e7abb0ce1-profile_image-300x300.png",
-  "xskilllz": "https://static-cdn.jtvnw.net/jtv_user_pictures/efe733af-9913-46ec-918d-9f565bbde01b-profile_image-300x300.png",
-  "derkc": "https://static-cdn.jtvnw.net/jtv_user_pictures/2fe02f82-5e5c-4e21-bdbc-28fcb88bf0aa-profile_image-300x300.jpeg",
-  "sammcfly87": "https://static-cdn.jtvnw.net/jtv_user_pictures/9ed84983-6d1f-4db8-8f89-82c29c059a5f-profile_image-300x300.png",
-  "vato84": "https://static-cdn.jtvnw.net/jtv_user_pictures/b02d247a-38ff-429d-ba52-d54c050078da-profile_image-300x300.png",
-  "gamesdean87": "https://static-cdn.jtvnw.net/jtv_user_pictures/b72ccc99-a18c-438b-bef5-1258a5b83116-profile_image-300x300.png",
-  "inoiizy": "https://static-cdn.jtvnw.net/jtv_user_pictures/6c1b590b-e8a1-4091-a245-ce7dc6dd23d5-profile_image-300x300.png",
-  "ch7nti": "https://static-cdn.jtvnw.net/jtv_user_pictures/637187e1-90c0-4be5-b7b9-23f0dac24eaa-profile_image-300x300.png",
-  "mitchmellow33": "https://static-cdn.jtvnw.net/jtv_user_pictures/2c1ca338-7a87-41eb-85c6-a031979558c7-profile_image-300x300.png",
-  "trexhappen": "https://static-cdn.jtvnw.net/jtv_user_pictures/e739d8f4-f84a-468f-858b-78fc0c7bfb53-profile_image-300x300.jpeg",
-  "0_mickyblue_0": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6269cfe-6de6-449d-80aa-cd7ccdfce4be-profile_image-300x300.png",
-  "lowox1": "https://static-cdn.jtvnw.net/jtv_user_pictures/06cb343e-612f-4016-9074-946425d37e2d-profile_image-300x300.png",
-  "countercookiesde": "https://static-cdn.jtvnw.net/jtv_user_pictures/7f105f0c-4d55-4afb-bec7-b0ae27f09cad-profile_image-300x300.png",
-  "ziyaabii": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5f18ab1-5a7e-447d-b27a-c3bdf59b14c6-profile_image-300x300.png",
-  "justtrylex": "https://static-cdn.jtvnw.net/jtv_user_pictures/92200724-c46d-436e-b738-7110ddcddc0b-profile_image-300x300.png",
-  "olaymolayyy": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cfffc62-97f9-4148-b1bb-3a28ce302105-profile_image-300x300.jpeg",
-  "mertckoo": "https://static-cdn.jtvnw.net/jtv_user_pictures/1213eeb0-fee5-4555-bbe6-971402721288-profile_image-300x300.png",
-  "mrvicevibe": "https://static-cdn.jtvnw.net/jtv_user_pictures/b8a2bc0b-b6d8-4e1b-b011-4be6b5e2d37a-profile_image-300x300.png",
-  "feuermeister2016": "https://static-cdn.jtvnw.net/jtv_user_pictures/65743226-be49-42ae-9dbe-510205741b59-profile_image-300x300.jpeg",
-  "aufklaerungsdrohne": "https://static-cdn.jtvnw.net/jtv_user_pictures/43965574-f538-41db-9e72-f588eb810a15-profile_image-300x300.png",
-  "critdamagelive": "https://static-cdn.jtvnw.net/jtv_user_pictures/7fadefe9-f7ed-4910-9728-dc7908307b37-profile_image-300x300.png",
-  "setsuna_snow": "https://static-cdn.jtvnw.net/jtv_user_pictures/cb10f1c5-168a-4996-806f-1454cb909d6a-profile_image-300x300.png",
-  "oni_theyokai": "https://static-cdn.jtvnw.net/jtv_user_pictures/28bd161c-f72b-41e4-9864-a360843aa600-profile_image-300x300.png",
-  "mikuer": "https://static-cdn.jtvnw.net/jtv_user_pictures/389acaf1-b294-4e3b-8cdb-5243462734f2-profile_image-300x300.png",
-  "reda__7272": "https://static-cdn.jtvnw.net/jtv_user_pictures/0339243a-539e-4237-8552-e28f412604e7-profile_image-300x300.png",
-  "brohomas": "https://static-cdn.jtvnw.net/jtv_user_pictures/f5b12e90-dedc-4914-b6d3-6629dcb1d2fb-profile_image-300x300.png",
-  "waynetrain94": "https://static-cdn.jtvnw.net/jtv_user_pictures/3344616e-ad71-4a0b-8404-d84a3ab05165-profile_image-300x300.png",
-  "blacksea55_": "https://static-cdn.jtvnw.net/jtv_user_pictures/0377be55-35a3-4646-8d83-6a7bb46f4f81-profile_image-300x300.png",
-  "nythriss": "https://static-cdn.jtvnw.net/jtv_user_pictures/e0af7534-1d3d-4c7b-9691-f4a1d3843f3f-profile_image-300x300.jpeg",
-  "noxtel": "https://static-cdn.jtvnw.net/jtv_user_pictures/838ebbbc-4399-4e2f-9c75-2792d9a48be1-profile_image-300x300.png",
-  "rayydc": "https://static-cdn.jtvnw.net/jtv_user_pictures/a58dd6df-0ed0-4869-9319-00973773a0ce-profile_image-300x300.png",
-  "blackbrosgaming": "https://static-cdn.jtvnw.net/jtv_user_pictures/a35b8ec6-b953-4501-b179-8c67b05747e1-profile_image-300x300.jpeg",
+  "zarbex": "https://static-cdn.jtvnw.net/jtv_user_pictures/436a50ca-f8e9-4cc0-aae8-def977448ac7-profile_image-300x300.png",
+  "papaplatte": "https://static-cdn.jtvnw.net/jtv_user_pictures/04abc1b4-7bad-4b55-8da8-c0f1cf031bda-profile_image-300x300.png",
   "ladyvanoratv": "https://static-cdn.jtvnw.net/jtv_user_pictures/965ca4b1-2eff-4383-848d-7f209919a1a9-profile_image-300x300.png",
-  "jannis3d": "https://static-cdn.jtvnw.net/jtv_user_pictures/377baecc-c3cd-496e-b329-4c2eb1fe568c-profile_image-300x300.png",
+  "wolfi88888": "https://static-cdn.jtvnw.net/jtv_user_pictures/f31395fd-dc9b-4aea-b9d6-ff089006bc49-profile_image-300x300.jpeg",
+  "the_boss_1995": "https://static-cdn.jtvnw.net/jtv_user_pictures/32e03cf3-044b-4228-a16b-db411ef3604a-profile_image-300x300.jpeg",
+  "freak_fruit89": "https://static-cdn.jtvnw.net/user-default-pictures-uv/de130ab0-def7-11e9-b668-784f43822e80-profile_image-300x300.png",
+  "mrschlaufuchstv": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2439539-0c01-43e2-9d49-66c664194164-profile_image-300x300.png",
+  "fuchsou": "https://static-cdn.jtvnw.net/jtv_user_pictures/2c966379-2003-41cc-a0e2-c66608f1eedd-profile_image-300x300.png",
+  "geisterpingu": "https://static-cdn.jtvnw.net/jtv_user_pictures/f5749031-6c61-43ec-937a-365032f3176e-profile_image-300x300.png",
+  "kario187": "https://static-cdn.jtvnw.net/jtv_user_pictures/b00acb1d-9978-4b49-9a0f-0fb78cc2aff2-profile_image-300x300.png",
+  "derkc": "https://static-cdn.jtvnw.net/jtv_user_pictures/2fe02f82-5e5c-4e21-bdbc-28fcb88bf0aa-profile_image-300x300.jpeg",
+  "setsuna_snow": "https://static-cdn.jtvnw.net/jtv_user_pictures/cb10f1c5-168a-4996-806f-1454cb909d6a-profile_image-300x300.png",
+  "pxlfox": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7f149bf-451d-48f1-af5b-54dd4db045ef-profile_image-300x300.png",
   "kinglenny96": "https://static-cdn.jtvnw.net/jtv_user_pictures/d41ee077-9373-49b1-921b-f1b10bf0bcf9-profile_image-300x300.jpeg",
-  "caipexde": "https://static-cdn.jtvnw.net/jtv_user_pictures/07ed60e3-2e3d-449e-8bda-6ea03a22cd54-profile_image-300x300.png",
-  "shmoosby_ip": "https://static-cdn.jtvnw.net/jtv_user_pictures/88227958-7289-4f99-9f34-c6a66998fc0c-profile_image-300x300.png",
-  "wilxentv": "https://static-cdn.jtvnw.net/jtv_user_pictures/469419ea-74aa-4eeb-b6a6-48c16bae9425-profile_image-300x300.png",
-  "ilkeye": "https://static-cdn.jtvnw.net/jtv_user_pictures/25b5f722-8b26-49fe-85c9-03df4aaa426a-profile_image-300x300.png",
-  "slayonara87": "https://static-cdn.jtvnw.net/jtv_user_pictures/4447a522-6afe-4d23-865b-8ea130227003-profile_image-300x300.png",
-  "valori___": "https://static-cdn.jtvnw.net/jtv_user_pictures/2af5e97a-5ead-4869-8f5d-7ce0a962593a-profile_image-300x300.jpeg",
-  "simba_sug": "https://static-cdn.jtvnw.net/jtv_user_pictures/e36ce926-e8b5-40e3-906c-4f969df5d799-profile_image-300x300.png",
-  "mein_schwager": "https://static-cdn.jtvnw.net/jtv_user_pictures/6259c6f9-c1e8-4b9e-960b-314d83eae3a0-profile_image-300x300.png",
-  "panaxxx1": "https://static-cdn.jtvnw.net/jtv_user_pictures/55f4cda7-3304-43c7-aa21-af538e8f5797-profile_image-300x300.jpeg",
-  "bienenk0enig": "https://static-cdn.jtvnw.net/jtv_user_pictures/76eaed8b-0235-42c7-8c07-733089bca411-profile_image-300x300.png",
-  "iseeyou_from934_misch": "https://static-cdn.jtvnw.net/jtv_user_pictures/e55539cd-f721-419f-94eb-c98055267c88-profile_image-300x300.png",
-  "doyouknowsami": "https://static-cdn.jtvnw.net/jtv_user_pictures/610b3a3b-6991-490e-8aba-9ab3e17e80bb-profile_image-300x300.png",
-  "kereemur": "https://static-cdn.jtvnw.net/jtv_user_pictures/33d5eba0-f4fc-4312-834c-b8ecb3702f39-profile_image-300x300.png",
-  "masterjim_": "https://static-cdn.jtvnw.net/jtv_user_pictures/efe1badd-06a2-4ee6-9764-f06ab81936a7-profile_image-300x300.png",
+  "semo20155": "https://static-cdn.jtvnw.net/jtv_user_pictures/6eb33d46-1979-4971-afc2-00478a80fb70-profile_image-300x300.png",
+  "phosphorx": "https://static-cdn.jtvnw.net/jtv_user_pictures/b5308399-113f-44de-acf7-164f99935d8f-profile_image-300x300.png",
+  "nurimeo": "https://static-cdn.jtvnw.net/jtv_user_pictures/bb210c68-f094-453f-b276-84fe2fc4059c-profile_image-300x300.png",
+  "og_414": "https://static-cdn.jtvnw.net/jtv_user_pictures/a355187f-128b-4f81-80d2-2990585984cf-profile_image-300x300.png",
+  "thereiskanzler": "https://static-cdn.jtvnw.net/jtv_user_pictures/7749405a-6196-436c-b154-89877c7069d5-profile_image-300x300.png",
   "amsterdam81": "https://static-cdn.jtvnw.net/jtv_user_pictures/2b40c656-38a2-4465-8d28-44e2c7335380-profile_image-300x300.png",
-  "dondragenz": "https://static-cdn.jtvnw.net/jtv_user_pictures/4420dd60-58b2-4c4d-abcc-242a286e12a1-profile_image-300x300.png"
+  "matzesworld_vod_24_7": "https://static-cdn.jtvnw.net/jtv_user_pictures/083dc296-dc1d-4110-96b7-c7729fa190a0-profile_image-300x300.png",
+  "multigenregaming_2": "https://static-cdn.jtvnw.net/jtv_user_pictures/042038bd-60d2-491f-b93d-9df5a7620cb3-profile_image-300x300.png",
+  "elian_belucci": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff051f60-efb5-4679-934c-1a150d4dfd95-profile_image-300x300.jpeg",
+  "knarre_": "https://static-cdn.jtvnw.net/jtv_user_pictures/db3f5501-86d7-47fc-9479-3f369ee08b78-profile_image-300x300.jpg",
+  "cembolone": "https://static-cdn.jtvnw.net/jtv_user_pictures/0ea7bfab-9f1c-488a-bf2d-eb0faf3004cd-profile_image-300x300.png",
+  "tigirellostraciatello": "https://static-cdn.jtvnw.net/jtv_user_pictures/696b99cb-14c0-45fe-89eb-b021ecf55fcc-profile_image-300x300.jpeg",
+  "ang_eli_na2405": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ead5c8b2-a4c9-4724-b1dd-9f00b46cbd3d-profile_image-300x300.png",
+  "valentin_yt22tv": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a18e3f4-a834-4fd3-9411-561fed361665-profile_image-300x300.png",
+  "smoky22309": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png",
+  "shadowz_rob": "https://static-cdn.jtvnw.net/jtv_user_pictures/d26cd47b-fb16-42d6-89cf-b885e7fec53d-profile_image-300x300.png",
+  "mightysonics": "https://static-cdn.jtvnw.net/jtv_user_pictures/07df1be1-6a59-41f8-bd50-e2a2ee8230b1-profile_image-300x300.png",
+  "cherry7boomb": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png",
+  "meloonie24": "https://static-cdn.jtvnw.net/jtv_user_pictures/36f8a698-4c1c-4767-843a-0f4e8d4a13b3-profile_image-300x300.png",
+  "vato84": "https://static-cdn.jtvnw.net/jtv_user_pictures/b02d247a-38ff-429d-ba52-d54c050078da-profile_image-300x300.png",
+  "philipp13498": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png",
+  "buddysspielplatz": "https://static-cdn.jtvnw.net/jtv_user_pictures/f1964dda-d091-4149-a7ba-595ac95e5bcc-profile_image-300x300.png",
+  "poperzen_peter98": "https://static-cdn.jtvnw.net/jtv_user_pictures/4317ff99-a482-434a-8860-96ba0c9eb9da-profile_image-300x300.jpeg",
+  "zanyyeu": "https://static-cdn.jtvnw.net/jtv_user_pictures/49296a46-e15b-41f5-8ca2-c8deb5ff9116-profile_image-300x300.png",
+  "wilxentv": "https://static-cdn.jtvnw.net/jtv_user_pictures/469419ea-74aa-4eeb-b6a6-48c16bae9425-profile_image-300x300.png",
+  "bizarrebeast1988": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png",
+  "mein_schwager": "https://static-cdn.jtvnw.net/jtv_user_pictures/6259c6f9-c1e8-4b9e-960b-314d83eae3a0-profile_image-300x300.png",
+  "shmoosby_ip": "https://static-cdn.jtvnw.net/jtv_user_pictures/88227958-7289-4f99-9f34-c6a66998fc0c-profile_image-300x300.png",
+  "shewoif": "https://static-cdn.jtvnw.net/jtv_user_pictures/95bbb507-5d14-43bd-b6ae-21a626a8ac9c-profile_image-300x300.png",
+  "kingkotzbrocken": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3d39630-60de-4cf0-afac-46a25585269a-profile_image-300x300.png",
+  "duke223344": "https://static-cdn.jtvnw.net/jtv_user_pictures/0060a690-9012-44bf-a0ad-a71d2543c1b6-profile_image-300x300.jpeg",
+  "flokes53": "https://static-cdn.jtvnw.net/jtv_user_pictures/0d40ae45-308c-450d-88b1-923f6b9b03fb-profile_image-300x300.png",
+  "nicontinue": "https://static-cdn.jtvnw.net/jtv_user_pictures/8cd1807a-5127-4956-9ad9-a60fc56c6311-profile_image-300x300.png",
+  "polebanata": "https://static-cdn.jtvnw.net/jtv_user_pictures/f38009ba-b97a-42d6-9deb-335a6351a43a-profile_image-300x300.png",
+  "leo01nardo": "https://static-cdn.jtvnw.net/jtv_user_pictures/e9c8f03f-471c-4c9b-be24-afa6411996f7-profile_image-300x300.png",
+  "killagnom": "https://static-cdn.jtvnw.net/jtv_user_pictures/d5b0fa59-c748-416f-920d-c21646db59d7-profile_image-300x300.jpeg",
+  "darth_prazy": "https://static-cdn.jtvnw.net/jtv_user_pictures/504fad62-0bb0-499d-974f-1da448861595-profile_image-300x300.png",
+  "propaganda23": "https://static-cdn.jtvnw.net/jtv_user_pictures/5a351ef4-9093-4344-8867-cd80b638885e-profile_image-300x300.png",
+  "frankdafurta": "https://static-cdn.jtvnw.net/jtv_user_pictures/ebe069ad-dae6-468e-ab70-dd65407005c0-profile_image-300x300.png",
+  "papapatriktv": "https://static-cdn.jtvnw.net/jtv_user_pictures/9827777e-0d3c-4289-bb40-244f5a834de5-profile_image-300x300.jpeg",
+  "matzesworld": "https://static-cdn.jtvnw.net/jtv_user_pictures/360468cd-e2f2-427e-817c-6a622c2bca49-profile_image-300x300.png",
+  "mrsronitv": "https://static-cdn.jtvnw.net/jtv_user_pictures/13cb9f00-eb1d-4afc-9a20-5c83ac2572a2-profile_image-300x300.png",
+  "pole_203": "https://static-cdn.jtvnw.net/jtv_user_pictures/9dff1d80-9538-4352-8255-fd96e183bf62-profile_image-300x300.png",
+  "jennodamian09": "https://static-cdn.jtvnw.net/jtv_user_pictures/e25c8d53-3ce3-41b7-a0d7-6a4e5dda58d8-profile_image-300x300.png",
+  "anes_19": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd9d87e3-2097-47be-a567-4bf2ead616ac-profile_image-300x300.png",
+  "rel4xo_": "https://static-cdn.jtvnw.net/jtv_user_pictures/9fe04678-62c0-48ac-979b-af5e7abb0ce1-profile_image-300x300.png",
+  "deraltezockeropa": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d33a476-4fe7-49fb-80f4-1284f3638d0a-profile_image-300x300.png",
+  "mario_dj_naga": "https://static-cdn.jtvnw.net/jtv_user_pictures/ac0ca3db-1fe8-47e8-a063-3f66c4098565-profile_image-300x300.png",
+  "jannis3d": "https://static-cdn.jtvnw.net/jtv_user_pictures/377baecc-c3cd-496e-b329-4c2eb1fe568c-profile_image-300x300.png",
+  "brother_lupe": "https://static-cdn.jtvnw.net/jtv_user_pictures/bbf0e3d6-45a6-472d-96a4-a83264f1d3b5-profile_image-300x300.png",
+  "bockofgta_vi": "https://static-cdn.jtvnw.net/jtv_user_pictures/12a5b707-7464-4481-b7f7-2c523dfe4bd9-profile_image-300x300.jpeg",
+  "nikinuts64": "https://static-cdn.jtvnw.net/jtv_user_pictures/cd9aa0de-f4b0-43a5-a8f8-5c7f7dec239c-profile_image-300x300.png",
+  "oni_theyokai": "https://static-cdn.jtvnw.net/jtv_user_pictures/28bd161c-f72b-41e4-9864-a360843aa600-profile_image-300x300.png",
+  "yxxmina": "https://static-cdn.jtvnw.net/jtv_user_pictures/5166a6b9-f3c9-4ab3-aef4-d7428d8b7fae-profile_image-300x300.png",
+  "caipexde": "https://static-cdn.jtvnw.net/jtv_user_pictures/07ed60e3-2e3d-449e-8bda-6ea03a22cd54-profile_image-300x300.png",
+  "gabatv24_7": "https://static-cdn.jtvnw.net/jtv_user_pictures/76cdec3e-8c34-4a00-8776-e6b8bdd1e870-profile_image-300x300.png",
+  "vipexgoeeshuge": "https://static-cdn.jtvnw.net/jtv_user_pictures/8391a181-963f-4034-bf14-41b061c9cffa-profile_image-300x300.jpeg",
+  "ottomatgaming": "https://static-cdn.jtvnw.net/jtv_user_pictures/94300269-3e7d-46da-a7d8-13f1aa4285f5-profile_image-300x300.png",
+  "1_lvl_up": "https://static-cdn.jtvnw.net/jtv_user_pictures/1ffd99cf-af44-4c54-a546-850196550c24-profile_image-300x300.png",
+  "pfm__": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed0cb564-de35-4a43-92ea-463661124765-profile_image-300x300.png",
+  "huwyzockt": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8087a5c-53d4-4d54-9798-a9bd765c18c6-profile_image-300x300.png",
+  "rememberonr": "https://static-cdn.jtvnw.net/jtv_user_pictures/e2848a4b-6e01-49db-8872-b92986c83dd3-profile_image-300x300.png",
+  "gadeneden": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebb84563-db81-4b9c-8940-64ed33ccfc7b-profile_image-300x300.png",
+  "sikim_tv": "https://static-cdn.jtvnw.net/jtv_user_pictures/825bfd6e-75eb-4112-a5ef-e0a49923e7ad-profile_image-300x300.png",
+  "skp_tvv": "https://static-cdn.jtvnw.net/jtv_user_pictures/ea72b90f-0e85-491c-955a-f2d4a77a3af7-profile_image-300x300.png",
+  "chobanthailand": "https://static-cdn.jtvnw.net/jtv_user_pictures/0b1f7146-99bc-4cff-bc1e-0d73a34a4d37-profile_image-300x300.png",
+  "framesecond": "https://static-cdn.jtvnw.net/jtv_user_pictures/ae94d43b-e17d-4d8a-ba16-2c436b7b80d1-profile_image-300x300.png",
+  "nythriss": "https://static-cdn.jtvnw.net/jtv_user_pictures/e0af7534-1d3d-4c7b-9691-f4a1d3843f3f-profile_image-300x300.jpeg",
+  "xxshooterpurxx": "https://static-cdn.jtvnw.net/jtv_user_pictures/371c8f19-69d4-4016-b665-c83a4b2bc45f-profile_image-300x300.jpeg",
+  "trexhappen": "https://static-cdn.jtvnw.net/jtv_user_pictures/e739d8f4-f84a-468f-858b-78fc0c7bfb53-profile_image-300x300.jpeg",
+  "hoffi_zockt_wieder": "https://static-cdn.jtvnw.net/jtv_user_pictures/e2a9ef8a-6ca3-4674-b400-648af8d008c8-profile_image-300x300.jpeg",
+  "insayn420": "https://static-cdn.jtvnw.net/jtv_user_pictures/7cea24b2-3b4c-4441-8830-a1578b872106-profile_image-300x300.jpeg",
+  "king_simba_99": "https://static-cdn.jtvnw.net/jtv_user_pictures/01212cbd-e4bb-4459-83e7-3be92fda08ee-profile_image-300x300.png",
+  "samed19o7": "https://static-cdn.jtvnw.net/jtv_user_pictures/8767dbbf-78dd-4cd3-a881-dfcc226058cb-profile_image-300x300.png",
+  "jasonlemm": "https://static-cdn.jtvnw.net/jtv_user_pictures/830c5d32-90d8-40f6-b78b-4ca524efd6ef-profile_image-300x300.png",
+  "theraptor888": "https://static-cdn.jtvnw.net/user-default-pictures-uv/75305d54-c7cc-40d1-bb9c-91fbe85943c7-profile_image-300x300.png",
+  "sunniebunnnyyy": "https://static-cdn.jtvnw.net/jtv_user_pictures/abdedfa5-bc33-4b86-b19f-c667e021624a-profile_image-300x300.jpeg",
+  "xthelastsurvivorx": "https://static-cdn.jtvnw.net/jtv_user_pictures/533eac4e-0b1c-4803-b4c5-81f67fdebda3-profile_image-300x300.png",
+  "realredoz": "https://static-cdn.jtvnw.net/jtv_user_pictures/3fa67508-c79f-4bf5-83c4-603e4cfd96c9-profile_image-300x300.png",
+  "olaymolayyy": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cfffc62-97f9-4148-b1bb-3a28ce302105-profile_image-300x300.jpeg",
+  "chadpot42": "https://static-cdn.jtvnw.net/jtv_user_pictures/c5f9cd0f-0cfe-485e-9bf1-faeacf8366c3-profile_image-300x300.png",
+  "k_ray77": "https://static-cdn.jtvnw.net/jtv_user_pictures/623c203b-76df-42a6-8c5e-974456e11eac-profile_image-300x300.png",
+  "mr_canooo": "https://static-cdn.jtvnw.net/jtv_user_pictures/00304634-f8e1-413d-988b-be22d05bf56c-profile_image-300x300.png",
+  "siebkuchen": "https://static-cdn.jtvnw.net/jtv_user_pictures/d8e6e7fe-fa19-4331-94b0-0e677b335022-profile_image-300x300.png",
+  "nd_deinerbln15": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5bda806-2a21-4efc-bd44-65ebbdc016d6-profile_image-300x300.jpeg",
+  "i3lack_ghost": "https://static-cdn.jtvnw.net/user-default-pictures-uv/41780b5a-def8-11e9-94d9-784f43822e80-profile_image-300x300.png"
  },
- "fetched_clips": 111
+ "fetched_clips": 87
 }
