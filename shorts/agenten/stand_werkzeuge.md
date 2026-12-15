@@ -21,9 +21,14 @@ Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shor
   (pixelfx "hammer"), Vignette weicher. Testrender Böller, Essen am Steuer, Paket Nachbar ok. KW 51 erneut zum Neu-Render.
 - 14.12.2026 Wissen: `wissen/viralitaet_2026-12.md`, Regeln in 2_regie/3_bau/4_qualitaet, Hypothesen in allen Regelbüchern.
 
+- 16.12.2026 Du hast RECHT Teil 3: Mimik je Phase (pixel.STIMMUNG: neutral, nachdenklich bei der Abstimmung, beim Urteil
+  froh/geschockt/nachdenklich je Effekt-Art; Brauen + Mund auf HD-Sprites), Parallax-Ebene `pixel.ferne()` (ferne Skyline
+  driftet 1 px/s hinter allen Außenszenen, Wolken schneller), strasse() mit gerastertem Himmel. Wald-Szene ohne Skyline.
+  Testrender Böller + Schnee-Sturz ok (24,6 s, je ~35 s Renderzeit lokal). Offene KW-Videos zum Neu-Render eingetragen.
+
 ## Offen (Reihenfolge = Priorität)
-1. Du hast RECHT Teil 3: Mimik (Mund/Augenbrauen je Stimmung), Parallax-Ebenen (Hintergrund langsamer), Szenen mit eigenem
-   Himmel (strasse()) auf pixel.himmel umstellen; danach 3D-Spielzeug als A/B-Test.
+1. Du hast RECHT: 3D-Spielzeug-Look als A/B-Test – Bre entscheidet, ob er überhaupt kommt (braucht eigene 3D-Szene pro
+   Szenentyp, großer Aufwand); bis dahin ist Du hast RECHT fertig (HD-Pixel ist Standard).
 2. FITWISE (nächster Kandidat, Bre entscheidet die Reihenfolge): 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30".
 3. Professor Clever Teil 2: größerer Professor mit Schatten, Timer-Ring, "Frage x/5" in Kreide, Punkte-Kreise.
 4. Kamera-Hilfsfunktion `engine/kamera.py` mit den Werten aus 3_bau.md (Smootherstep-Fahrten, Punch-in auf Pointe-Wörter, Shake).

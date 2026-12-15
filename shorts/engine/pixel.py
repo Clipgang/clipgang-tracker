@@ -46,6 +46,32 @@ POLIZEI = [
 
 
 _SPRITES = {}
+STIMMUNG = "neutral"        # wird vom Renderer je Phase gesetzt: neutral, nachdenklich, geschockt, froh, wuetend
+ZEIT = 0.0                  # aktuelle Videozeit (für Parallax-Ebenen), vom Renderer gesetzt
+
+
+def _mimik(img, augen, skala, stimmung):
+    """Augenbrauen und Mund je Stimmung auf das fertige HD-Sprite zeichnen (Kontur-Versatz 1 px)."""
+    if stimmung == "neutral" or not augen or skala < 2:
+        return img
+    d = ImageDraw.Draw(img)
+    dunkel, mund_rot = (35, 25, 30, 255), (120, 40, 45, 255)
+    for ex, ey in augen:
+        cx, cy = 1 + ex * skala + skala // 2, 1 + ey * skala + max(0, skala // 2 - 1)
+        mx, my = cx - 1, 1 + (ey + 1) * skala + skala // 2
+        if stimmung == "geschockt":
+            d.line((cx - 1, cy - 3, cx + 1, cy - 3), fill=dunkel)
+            d.rectangle((mx - 1, my - 1, mx, my + 1), fill=mund_rot)
+        elif stimmung == "froh":
+            d.line((cx - 1, cy - 2, cx + 1, cy - 2), fill=dunkel)
+            d.point([(mx - 2, my - 1), (mx - 1, my), (mx, my), (mx + 1, my - 1)], fill=dunkel)
+        elif stimmung == "wuetend":
+            d.line((cx - 2, cy - 3, cx + 1, cy - 1), fill=dunkel)
+            d.line((mx - 2, my, mx + 1, my), fill=mund_rot)
+        elif stimmung == "nachdenklich":
+            d.line((cx - 1, cy - 3, cx + 1, cy - 2), fill=dunkel)
+            d.line((mx - 1, my, mx + 1, my), fill=dunkel)
+    return img
 
 
 def _hd(img, augen, skala):
@@ -84,8 +110,9 @@ def _hd(img, augen, skala):
     return kontur
 
 
-def sprite(muster, spiegeln=False, palette=None, skala=2):
-    key = (tuple(muster), spiegeln, tuple(sorted((palette or {}).items())), skala)
+def sprite(muster, spiegeln=False, palette=None, skala=2, stimmung=None):
+    stimmung = stimmung or STIMMUNG
+    key = (tuple(muster), spiegeln, tuple(sorted((palette or {}).items())), skala, stimmung)
     if key in _SPRITES:
         return _SPRITES[key]
     pal = dict(PALETTE, **(palette or {}))
@@ -101,6 +128,7 @@ def sprite(muster, spiegeln=False, palette=None, skala=2):
                     augen.append((x, y))
     try:
         img = _hd(img, augen, skala)
+        img = _mimik(img, augen, skala, stimmung)
     except Exception:
         if skala != 1:
             img = img.resize((w * skala, h * skala), Image.NEAREST)
@@ -157,13 +185,13 @@ def strasse(baeckerei=True, t=0.0):
     """Straßenszene: Himmel, Häuser, Bäckerei, Gehweg, Fahrbahn."""
     s = Image.new("RGBA", (SB, SH), (0, 0, 0, 255))
     d = ImageDraw.Draw(s)
-    for y in range(0, 140):                      # Himmel-Verlauf
-        c = (90 + y // 3, 150 + y // 4, 230)
-        d.line((0, y, SB, y), fill=c)
-    wx = int(t * 3) % 220                        # ziehende Wolke
-    for cx in (wx - 40, wx + 60):
+    _himmel(d, (70, 130, 220), (150, 200, 240), bis=140)  # gerasterter Himmel
+    wx = int(t * 4) % 220                        # ziehende Wolken (schnellste Ebene am Himmel)
+    for cx in (wx - 40, wx + 60, wx + 150):
         d.rectangle((cx, 40, cx + 26, 46), fill=(250, 250, 255))
         d.rectangle((cx + 6, 36, cx + 20, 40), fill=(250, 250, 255))
+        d.rectangle((cx + 2, 46, cx + 24, 47), fill=(215, 225, 240))
+    ferne(d, t, 132)                             # Parallax: ferne Skyline, langsamer als die Wolken
     # Häuser
     d.rectangle((0, 110, 52, 232), fill=(200, 140, 110))
     d.rectangle((128, 96, 180, 232), fill=(150, 170, 190))
@@ -193,6 +221,23 @@ def strasse(baeckerei=True, t=0.0):
         d.rectangle((x + 4, 285, x + 16, 287), fill=(240, 240, 240))
     d.rectangle((0, 306, SB, SH), fill=(30, 32, 40))
     return s
+
+
+def ferne(d, t, boden, farbe=(120, 150, 190), fenster=(190, 205, 225)):
+    """Ferne Skyline als Parallax-Ebene: driftet langsam (1 px/s), damit die Szene Tiefe bekommt."""
+    versatz = int(t * 1.0) % 36
+    x = -versatz
+    i = 0
+    while x < SB + 36:
+        hoehe = (18, 30, 24, 38, 22, 34)[i % 6]
+        breite = (14, 10, 12, 16)[i % 4]
+        d.rectangle((x, boden - hoehe, x + breite, boden), fill=farbe)
+        for fy in range(boden - hoehe + 4, boden - 3, 6):
+            d.point((x + 3, fy), fill=fenster)
+            if breite > 10:
+                d.point((x + breite - 4, fy), fill=fenster)
+        x += breite + 2
+        i += 1
 
 
 # ---------------------------------------------------------------- wiederverwendbare Bausteine
@@ -244,8 +289,16 @@ _BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
 _HIMMEL = {}
 
 
-def himmel(d, oben, unten, bis=180):
-    """Himmel als Verlauf in 7 Farbstufen mit Bayer-Rasterung (HD-Pixel-Look)."""
+def himmel(d, oben, unten, bis=180, ferne_ebene=True):
+    """Himmel als Verlauf in 7 Farbstufen mit Bayer-Rasterung (HD-Pixel-Look) + ferne Skyline als Parallax-Ebene."""
+    _himmel(d, oben, unten, bis)
+    if ferne_ebene and bis >= 160:
+        farbe = tuple(int(u * 0.55 + z * 0.45) for u, z in zip(unten, (60, 70, 110)))
+        licht = tuple(min(255, int(c * 1.35 + 30)) for c in farbe)
+        ferne(d, ZEIT, int(bis * 0.62), farbe, licht)
+
+
+def _himmel(d, oben, unten, bis=180):
     ziel = getattr(d, "_image", None)
     if ziel is None:
         for y in range(0, bis):

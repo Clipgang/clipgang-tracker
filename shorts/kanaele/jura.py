@@ -812,7 +812,7 @@ def _szene_weihnachtsbaum_wald(t_fall, t, urteil_t=None):
     """'weihnachtsbaum_wald': Wald mit Tannen, Figur sägt eine kleine Tanne um, Förster taucht am Rand auf."""
     s = Image.new("RGBA", (pixel.SB, pixel.SH), (0, 0, 0, 255))
     d = ImageDraw.Draw(s)
-    pixel.himmel(d, (150, 180, 215), (225, 232, 240), 240)
+    pixel.himmel(d, (150, 180, 215), (225, 232, 240), 240, ferne_ebene=False)
     for i, x in enumerate(range(-10, 200, 22)):
         _tanne(d, x, 200 + i % 3 * 6, 90 + i % 2 * 20, (30, 90, 55), schnee=True)
     d.rectangle((0, 212, 180, 320), fill=(232, 236, 244))
@@ -1121,6 +1121,14 @@ def render(a, ausgabe, variante=None):
         lt = t - starts[k]
         t_fall = (t - t_szene if typ == "szene" else 0) if typ in ("hook", "szene") else 4.0
         u_t = (t - t_urteil) if t_urteil is not None and t >= t_urteil else None
+        pixel.ZEIT = t
+        if u_t is not None:                                       # Mimik: Reaktion aufs Urteil
+            pixel.STIMMUNG = ("froh" if "konfetti" in fx_arten else
+                              "geschockt" if ("muenzen" in fx_arten or "funken" in fx_arten) else "nachdenklich")
+        elif typ == "abstimmung":
+            pixel.STIMMUNG = "nachdenklich"
+        else:
+            pixel.STIMMUNG = "neutral"
         szene = szene_fn(t_fall, t, u_t)
         try:
             szene = pixelfx.licht(szene)
