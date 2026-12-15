@@ -88,7 +88,7 @@
  },
  {
   "datum": "2026-12-15",
-  "abos": 0,
+  "abos": 1,
   "aufrufe": 5,
   "videos": [
    {
@@ -106,8 +106,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 21.9,
-    "aufrufe": 5,
+    "alter_h": 27.5,
+    "aufrufe": 7,
     "likes": 0,
     "kommentare": 0
    },
@@ -126,7 +126,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 15.9,
+    "alter_h": 21.5,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -145,10 +145,10 @@
     "dauer_s": 37.6,
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
-    "status": "private",
-    "alter_h": -2.1,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 3.5,
+    "aufrufe": 102,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -166,7 +166,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "private",
-    "alter_h": -8.1,
+    "alter_h": -2.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "DFHG07q7WOU",
+    "auftrag": "auftraege/gehaltscheck/2026-51_05_tarifrunde_ranking.json",
+    "format": "ranking",
+    "titel": "Tarifrunde 2027: Diese Branche bekommt am meisten 📊 #gehalt #tarif",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 11,
+    "dauer_s": 39.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-16T11:30:00+01:00",
+    "status": "private",
+    "alter_h": -20.5,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
