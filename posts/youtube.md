@@ -49,3 +49,4 @@
 | 14.12. 08:02 | 14.12. 19:30 | Darum klaut man in GTA 6 keinen fremden Tesla 😳 #gta6 #shorts | https://youtube.com/shorts/biV0gILfWNQ | private, uploaded |
 | 15.12. 07:58 | 15.12. 12:30 | Sebos Flugzeug-Stunt in GTA 6 geht schief 💀 #gta6 #shorts | https://youtube.com/shorts/-4WNDR9NHlc | private, uploaded |
 | 15.12. 08:01 | 15.12. 16:30 | xPandorya verliert in GTA 6 die Geduld 😭 #gta6 #shorts | https://youtube.com/shorts/hUkIOqObFPE | private, uploaded |
+| 15.12. 08:03 | 15.12. 19:30 | Aimbrot trifft in GTA 6 die Klau-Oma 😳 #gta6 #shorts | https://youtube.com/shorts/jv9QiRo3Lh0 | private, uploaded |
