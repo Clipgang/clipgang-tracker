@@ -1,9 +1,12 @@
-# YouTube-Statistik (15.12.2026 07:47)
+# YouTube-Statistik (15.12.2026 08:05)
 
 Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.
 
 | Live seit | Tag | Uhrzeit | Alter h | Views | Likes | Komm. | Layout | Status | Titel | ID | Tags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 15.12. | Di | 19:30 | 0 | 0 | 0 | 0 | vollbild | private | Aimbrot trifft in GTA 6 die Klau-Oma 😳 #gta6 #shorts | jv9QiRo3Lh0 | aimbrot aimbrot gta 6 gta 6 gta 6 clips gta 6 oma gta vi gta6 gta6 deutsch twitch clips |
+| 15.12. | Di | 16:30 | 0 | 0 | 0 | 0 | standard | private | xPandorya verliert in GTA 6 die Geduld 😭 #gta6 #shorts | hUkIOqObFPE | gta 6 gta 6 clips gta 6 taxi gta vi gta6 gta6 deutsch twitch clips xpandorya xpandorya gta 6 |
+| 15.12. | Di | 12:30 | 0 | 0 | 0 | 0 | standard | private | Sebos Flugzeug-Stunt in GTA 6 geht schief 💀 #gta6 #shorts | -4WNDR9NHlc | gta 6 gta 6 flugzeug gta 6 stunt gta vi gta6 gta6 deutsch sebo sebo gta 6 twitch clips |
 | 14.12. | Mo | 19:30 | 12 | 109 | 0 | 0 | standard | public | Darum klaut man in GTA 6 keinen fremden Tesla 😳 #gta6 #shorts | biV0gILfWNQ | cmdkrieger gta 6 gta 6 auto klauen gta 6 easter egg gta 6 tesla gta vi gta6 gta6 deutsch twitch clips |
 | 14.12. | Mo | 16:30 | 15 | 163 | 0 | 0 | standard | public | Meloudya entdeckt in GTA 6 ein UFO 👽 #gta6 #shorts | hfB0zqJmStI | gta 6 gta 6 alien gta 6 easter egg gta 6 ufo gta vi gta6 gta6 deutsch meloudya twitch clips |
 | 14.12. | Mo | 12:30 | 19 | 806 | 6 | 0 | vollbild | public | Schradin fährt in GTA 6 wie ein Profi 😭 #gta6 #shorts | JU8_ZIkBpZg | gta 6 gta 6 fahren gta 6 highway gta vi gta6 gta6 deutsch schradin schradin gta 6 twitch clips |
@@ -43,9 +46,9 @@ Alter = Stunden seit Veroeffentlichung. Bewertung erst ab 72 h.
 | 01.12. | Di | 19:30 | 324 | 4 | 0 | 0 | - | public | Zarbex springt in GTA 6 und dann das 💀 #gta6 #shorts | utd_nneb0KU | gta 6 gta 6 clips gta 6 fail gta vi gta6 gta6 deutsch twitch clips zarbex zarbex gta 6 |
 | 01.12. | Di | 16:30 | 327 | 45 | 0 | 0 | - | public | So gewinnt Bonjwa ein Rennen in GTA 6 😭 #gta6 #shorts | 9AcZo1wEDCk | bonjwa bonjwa gta 6 gta 6 gta 6 clips gta 6 rennen gta vi gta6 gta6 deutsch twitch clips |
 | 01.12. | Di | 12:30 | 331 | 11 | 0 | 0 | - | public | derHardi klettert in GTA 6 wie eine Katze 😭 #gta6 #shorts | pxCxJi3ixRE | derhardi gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch hardi gta 6 twitch clips |
-| 30.11. | Mo | 22:00 | 345 | 1 | 0 | 0 | - | public | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | dmBWSqlo3dY | gta 6 gta 6 clips gta vi gta6 gta6 deutsch montanablack montanablack gta 6 monte gta 6 twitch clips |
-| 30.11. | Mo | 21:00 | 346 | 10 | 0 | 0 | - | public | xRohat kann in GTA 6 nicht mehr 😭 #gta6 #shorts | XZCXmzUOnwQ | gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch twitch clips xrohat xrohat gta 6 |
+| 30.11. | Mo | 22:00 | 346 | 1 | 0 | 0 | - | public | MontanaBlack lacht sich in GTA 6 kaputt 😭 #gta6 #shorts | dmBWSqlo3dY | gta 6 gta 6 clips gta vi gta6 gta6 deutsch montanablack montanablack gta 6 monte gta 6 twitch clips |
+| 30.11. | Mo | 21:00 | 347 | 10 | 0 | 0 | - | public | xRohat kann in GTA 6 nicht mehr 😭 #gta6 #shorts | XZCXmzUOnwQ | gta 6 gta 6 clips gta 6 lustig gta vi gta6 gta6 deutsch twitch clips xrohat xrohat gta 6 |
 | 30.11. | Mo | 19:30 | 348 | 70 | 0 | 0 | - | public | Melina erkennt Eli in GTA 6 nicht wieder 😭 #gta6 #shorts | -1FVGR_ySXU | eli gta 6 eliasn97 gta 6 gta 6 clips gta vi gta6 gta6 deutsch melina twitch clips |
 | 30.11. | Mo | 18:30 | 349 | 20 | 1 | 0 | - | public | KDRkitten ist in GTA 6 komplett empört 😳 #gta6 #shorts | WwwJUrFtZyk | gta 6 gta 6 clips gta 6 reaktion gta vi gta6 gta6 deutsch kdrkitten kdrkitten gta 6 twitch clips |
 | 30.11. | Mo | 17:30 | 350 | 5 | 0 | 0 | - | public | DIBONIDAS ultimativer Fail in GTA 6 💀 #gta6 #shorts | iD0DwVCxjvs | dibonidas dibonidas gta 6 gta 6 gta 6 clips gta 6 fail gta vi gta6 gta6 deutsch twitch clips |
-| 29.11. | So | 18:00 | 373 | 3 | 0 | 0 | - | public | BauPenner findet ein Alien in GTA 6 👽 #gta6 #shorts | DLzoQGtcFwI | baupenner gta 6 gta 6 alien gta 6 clips gta vi gta6 gta6 deutsch gta6 easter egg twitch clips |
+| 29.11. | So | 18:00 | 374 | 3 | 0 | 0 | - | public | BauPenner findet ein Alien in GTA 6 👽 #gta6 #shorts | DLzoQGtcFwI | baupenner gta 6 gta 6 alien gta 6 clips gta vi gta6 gta6 deutsch gta6 easter egg twitch clips |
