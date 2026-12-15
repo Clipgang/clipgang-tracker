@@ -2,7 +2,7 @@
   "kanal": "jura",
   "format": "ist_das_legal",
   "szene_typ": "weihnachtsbaum_wald",
-  "frage": "Den Weihnachtsbaum einfach im Wald absägen?",
+  "frage": "Den Weihnachtsbaum einfach im Wald absägen? Es gibt einen legalen Trick.",
   "szene_text": "\"Der Wald hat doch genug!\"",
   "urteil": "Illegal",
   "norm": "§ 242 StGB",
@@ -13,16 +13,16 @@
   ],
   "ende": "Echter Baum oder Plastik?",
   "sprechen": {
-    "hook": "Warum Geld für einen Baum ausgeben? Darfst du dir deinen Weihnachtsbaum einfach im Wald absägen?",
+    "hook": "Warum Geld für einen Baum ausgeben? Darfst du dir deinen Weihnachtsbaum einfach im Wald absägen? Bleib dran, am Ende kommt der legale Weg.",
     "szene": "Du denkst dir: Der Wald hat doch genug davon.",
     "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
-    "urteil": "Die Antwort: Das ist illegal!",
+    "urteil": "Die Antwort: Das ist illegal! Aber es gibt einen legalen Weg.",
     "punkte": [
       "Jeder Baum im Wald hat einen Besitzer. Wer ihn einfach absägt, begeht Diebstahl.",
       "Dazu kann je nach Bundesland noch ein Bußgeld kommen.",
       "Legal geht es so: Viele Förster und Weihnachtsbaumhöfe lassen dich deinen Baum selbst schlagen."
     ],
-    "ende": "Echter Baum oder Plastikbaum? Schreib es in die Kommentare."
+    "ende": "Echter Baum oder Plastikbaum? Schreib es in die Kommentare. Im nächsten Video: Hat wirklich jeder Anspruch auf Weihnachtsgeld?"
   },
   "stimme": true,
   "slot": "2026-12-20T13:00",
@@ -36,5 +36,22 @@
       "istdaslegal",
       "jura"
     ]
-  }
+  },
+  "erster_kommentar": "Echter Baum oder Plastik? 🌲👇",
+  "loops": {
+    "art": "legaler_weg",
+    "offen": "Am Ende kommt der legale Weg.",
+    "rehook": "Der Wald hat doch genug.",
+    "zu": "Selbst schlagen beim Förster",
+    "ende": "Im nächsten Video: Weihnachtsgeld"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "hook_art": "frage"
 }

@@ -2,7 +2,7 @@
   "kanal": "jura",
   "format": "mythos_wahrheit",
   "szene_typ": "weihnachtsgeld",
-  "frage": "Hat jeder Anspruch auf Weihnachtsgeld?",
+  "frage": "Hat jeder Anspruch auf Weihnachtsgeld? Ein Detail entscheidet alles.",
   "behauptung": "Weihnachtsgeld steht jedem zu.",
   "szene_text": "\"Dieses Jahr leider nicht...\"",
   "urteil": "Mythos",
@@ -14,16 +14,16 @@
   ],
   "ende": "Bekommst du Weihnachtsgeld?",
   "sprechen": {
-    "hook": "Dein Chef sagt: Dieses Jahr gibt es kein Weihnachtsgeld. Darf er das?",
+    "hook": "Dein Chef sagt: Dieses Jahr gibt es kein Weihnachtsgeld. Darf er das? Ein kleines Detail entscheidet darüber.",
     "szene": "Dieses Jahr leider nicht, sagt der Chef.",
     "abstimmung": "Was meinst du: Hat jeder Anspruch, Mythos oder Wahrheit? Schreib es in die Kommentare.",
-    "urteil": "Die Antwort: Das ist ein Mythos!",
+    "urteil": "Die Antwort: Das ist ein Mythos! Aber schau genau hin.",
     "punkte": [
       "Kein Gesetz in Deutschland schreibt Weihnachtsgeld vor.",
       "Einen Anspruch hast du, wenn es im Arbeitsvertrag, im Tarifvertrag oder in einer Betriebsvereinbarung steht.",
       "Oder durch betriebliche Übung: Hat dein Chef drei Jahre lang ohne Vorbehalt gezahlt, darf er nicht einfach aufhören."
     ],
-    "ende": "Bekommst du Weihnachtsgeld? Schreib es in die Kommentare."
+    "ende": "Bekommst du Weihnachtsgeld? Schreib es in die Kommentare. Und folg mir, nächste Woche kommen die wichtigsten Rechtsfragen rund um Silvester."
   },
   "stimme": true,
   "slot": "2026-12-20T19:00",
@@ -37,5 +37,22 @@
       "recht",
       "jura"
     ]
-  }
+  },
+  "erster_kommentar": "Gab's bei dir dieses Jahr Weihnachtsgeld? 💰👇",
+  "loops": {
+    "art": "ein_detail",
+    "offen": "Ein kleines Detail entscheidet darüber.",
+    "rehook": "Dieses Jahr leider nicht.",
+    "zu": "Vertrag oder drei Jahre ohne Vorbehalt gezahlt",
+    "ende": "Nächste Woche: Rechtsfragen zu Silvester"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "hook_art": "frage"
 }

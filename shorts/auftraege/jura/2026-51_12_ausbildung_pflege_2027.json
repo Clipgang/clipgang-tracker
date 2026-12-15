@@ -2,7 +2,7 @@
   "kanal": "jura",
   "format": "neu_ab_2027",
   "szene_typ": "kalender_2027",
-  "frage": "Mehr Geld 2027: Diese Gruppen bekommen es per Gesetz",
+  "frage": "Mehr Geld 2027: Diese Gruppen bekommen es per Gesetz. Gehörst du dazu?",
   "regeln": [
     {
       "datum": "01.01.2027",
@@ -24,14 +24,14 @@
   ],
   "ende": "Was verdienst du in der Ausbildung?",
   "sprechen": {
-    "hook": "Zwei Gruppen bekommen zweitausendsiebenundzwanzig per Gesetz mehr Geld. Gehörst du dazu?",
-    "szene": "Neue Mindestbeträge im Gesetz.",
+    "hook": "Zwei Gruppen bekommen zweitausendsiebenundzwanzig per Gesetz mehr Geld. Gehörst du dazu? Bei der zweiten Gruppe geht es um einen Stundenlohn, den viele unterschätzen.",
+    "szene": "Neue Mindestbeträge im Gesetz. Erst die Azubis.",
     "punkte": [
       "Wer zweitausendsiebenundzwanzig eine Ausbildung beginnt, bekommt im ersten Lehrjahr mindestens siebenhundertvierundsechzig Euro im Monat.",
       "Im zweiten Lehrjahr sind es achtzehn Prozent mehr, im dritten fünfunddreißig Prozent mehr.",
       "Und Pflegefachkräfte in der Pflegebranche bekommen ab Juli mindestens einundzwanzig Euro achtundfünfzig pro Stunde."
     ],
-    "ende": "Was verdienst du in deiner Ausbildung? Schreib es in die Kommentare."
+    "ende": "Was verdienst du in deiner Ausbildung? Schreib es in die Kommentare. Im nächsten Video: Darfst du deinen Weihnachtsbaum einfach im Wald absägen?"
   },
   "stimme": true,
   "slot": "2026-12-19T19:00",
@@ -45,5 +45,22 @@
       "neue gesetze 2027",
       "jura"
     ]
-  }
+  },
+  "erster_kommentar": "Azubi gewesen? Was hast du im ersten Lehrjahr verdient? 💶👇",
+  "loops": {
+    "art": "gehoerst_du_dazu",
+    "offen": "Gehörst du dazu?",
+    "rehook": "Erst die Azubis.",
+    "zu": "Pflegefachkräfte ab Juli 21,58 €",
+    "ende": "Im nächsten Video: Weihnachtsbaum im Wald"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "hook_art": "frage"
 }

@@ -2,7 +2,7 @@
   "kanal": "jura",
   "format": "was_wuerdest_du_tun",
   "szene_typ": "paket_nachbar",
-  "frage": "Paket für den Nachbarn angenommen, es fällt runter. Musst du zahlen?",
+  "frage": "Paket vom Nachbarn fällt runter: Musst du zahlen? Die Antwort überrascht fast alle.",
   "optionen": [
     "A: Ja, immer",
     "B: Nur bei grober Schlamperei"
@@ -17,16 +17,16 @@
   ],
   "ende": "Nimmst du Pakete für Nachbarn an?",
   "sprechen": {
-    "hook": "Du nimmst ein Paket für deinen Nachbarn an, und es fällt dir runter. Musst du den Schaden zahlen?",
-    "szene": "Es klirrt. Da war wohl etwas Zerbrechliches drin.",
+    "hook": "Du nimmst ein Paket für deinen Nachbarn an, und es fällt dir runter. Musst du den Schaden zahlen? Die Antwort überrascht fast alle.",
+    "szene": "Es klirrt. Und jetzt wird es spannend.",
     "abstimmung": "Was glaubst du: A, du zahlst immer, oder B, nur bei grober Schlamperei? Schreib es in die Kommentare.",
-    "urteil": "Die Antwort ist B!",
+    "urteil": "Die Antwort ist B! Aber es gibt einen Haken.",
     "punkte": [
       "Wer ein Paket gratis für jemand anderen aufbewahrt, haftet laut Gesetz nur so, wie er mit seinen eigenen Sachen umgeht.",
       "Ein kleines Missgeschick ist deshalb meist kein Problem. Grob fahrlässig darfst du aber nicht sein.",
       "Und übrigens: Annehmen musst du Pakete für deine Nachbarn nie."
     ],
-    "ende": "Nimmst du Pakete für deine Nachbarn an? Schreib es in die Kommentare."
+    "ende": "Nimmst du Pakete für deine Nachbarn an? Schreib es in die Kommentare. Und im nächsten Video: zwei EU-Regeln, die zweitausendsiebenundzwanzig deinen Alltag ändern."
   },
   "stimme": true,
   "slot": "2026-12-17T13:00",
@@ -40,5 +40,22 @@
       "haftung",
       "jura"
     ]
-  }
+  },
+  "erster_kommentar": "Hand aufs Herz: Hast du schon mal ein Paket für den Nachbarn kaputt gemacht? 📦👇",
+  "loops": {
+    "art": "antwort_ueberrascht",
+    "offen": "Die Antwort überrascht fast alle.",
+    "rehook": "Und jetzt wird es spannend.",
+    "zu": "B, aber nur bei grober Schlamperei",
+    "ende": "Im nächsten Video: zwei EU-Regeln für 2027"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "hook_art": "frage"
 }

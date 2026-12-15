@@ -2,7 +2,7 @@
   "kanal": "jura",
   "format": "ist_das_legal",
   "szene_typ": "boeller",
-  "frage": "Schon vor Silvester Böller zünden: Ist das erlaubt?",
+  "frage": "Schon vor Silvester Böller zünden: Ist das erlaubt? Die Strafe ist höher, als du denkst.",
   "szene_text": "\"Nur zum Testen!\"",
   "urteil": "Illegal",
   "norm": "§ 23 1. SprengV",
@@ -13,16 +13,16 @@
   ],
   "ende": "Böllerst du an Silvester?",
   "sprechen": {
-    "hook": "Die Böller liegen schon im Schrank. Darfst du einen davon schon vor Silvester testen?",
-    "szene": "Du denkst dir: Nur ein einziger, zum Testen.",
+    "hook": "Die Böller liegen schon im Schrank. Darfst du einen davon schon vor Silvester testen? Die mögliche Strafe ist höher, als du denkst.",
+    "szene": "Du denkst dir: Nur ein einziger, zum Testen. Was soll schon passieren?",
     "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
-    "urteil": "Die Antwort: Das ist illegal!",
+    "urteil": "Die Antwort: Das ist illegal! Und jetzt kommt die Zahl.",
     "punkte": [
       "Normale Böller und Raketen darfst du nur am einunddreißigsten Dezember und am ersten Januar zünden.",
       "Verkauft werden sie nur an den letzten drei Werktagen des Jahres.",
       "Wer früher knallt, riskiert ein Bußgeld. Im Extremfall sind bis zu fünfzigtausend Euro möglich."
     ],
-    "ende": "Böllerst du an Silvester, oder bist du dagegen? Schreib es in die Kommentare."
+    "ende": "Böllerst du an Silvester, oder bist du dagegen? Schreib es in die Kommentare. Im nächsten Video: Du bist im Urlaub krank. Sind die Tage dann weg?"
   },
   "stimme": true,
   "slot": "2026-12-18T13:00",
@@ -36,5 +36,22 @@
       "istdaslegal",
       "jura"
     ]
-  }
+  },
+  "erster_kommentar": "Team Böller oder Team ruhiges Silvester? 🧨👇",
+  "loops": {
+    "art": "strafe_hoeher",
+    "offen": "Die mögliche Strafe ist höher, als du denkst.",
+    "rehook": "Was soll schon passieren?",
+    "zu": "bis zu 50.000 € im Extremfall",
+    "ende": "Im nächsten Video: krank im Urlaub"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "hook_art": "frage"
 }

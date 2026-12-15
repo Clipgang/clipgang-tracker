@@ -2,7 +2,7 @@
   "kanal": "jura",
   "format": "was_wuerdest_du_tun",
   "szene_typ": "lichterkette",
-  "frage": "Vermieter sagt: Lichterkette am Balkon ab! Was tust du?",
+  "frage": "Vermieter sagt: Lichterkette am Balkon ab! Was tust du? Eine Sache darf er wirklich verbieten.",
   "optionen": [
     "A: Sofort abhängen",
     "B: Hängen lassen"
@@ -17,16 +17,16 @@
   ],
   "ende": "Wie viel Deko hängt bei dir?",
   "sprechen": {
-    "hook": "Dein Vermieter schreibt dir: Die Lichterkette am Balkon muss weg. Was machst du?",
+    "hook": "Dein Vermieter schreibt dir: Die Lichterkette am Balkon muss weg. Was machst du? Eine Sache darf er dir tatsächlich verbieten.",
     "szene": "Der Zettel im Treppenhaus sagt: Das muss weg.",
     "abstimmung": "Was glaubst du: A, sofort abhängen, oder B, hängen lassen? Schreib es in die Kommentare.",
-    "urteil": "Die Antwort ist meistens B!",
+    "urteil": "Die Antwort ist meistens B! Aber pass bei einer Sache auf.",
     "punkte": [
       "Weihnachtliche Deko am Balkon gehört in der Regel zum normalen Gebrauch deiner Wohnung.",
       "Sie darf aber niemanden stören. Also kein grelles Dauerblinken ins Fenster der Nachbarn, und nachts lieber aus.",
       "In die Fassade bohren darfst du nur mit Erlaubnis des Vermieters, und nach der Weihnachtszeit kommt die Deko wieder ab."
     ],
-    "ende": "Wie viel Weihnachtsdeko hängt bei dir? Schreib es in die Kommentare."
+    "ende": "Wie viel Weihnachtsdeko hängt bei dir? Schreib es in die Kommentare. Im nächsten Video: Wer zweitausendsiebenundzwanzig per Gesetz mehr Geld bekommt."
   },
   "stimme": true,
   "slot": "2026-12-19T13:00",
@@ -40,5 +40,22 @@
       "recht",
       "jura"
     ]
-  }
+  },
+  "erster_kommentar": "Wie viele Lichterketten hängen bei dir? ✨👇",
+  "loops": {
+    "art": "eine_sache_verboten",
+    "offen": "Eine Sache darf er dir tatsächlich verbieten.",
+    "rehook": "Der Zettel sagt: Das muss weg.",
+    "zu": "Bohren in die Fassade nur mit Erlaubnis",
+    "ende": "Im nächsten Video: mehr Geld 2027"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "hook_art": "frage"
 }
