@@ -1,70 +1,69 @@
-# Clipgang Report – 15.12.2026 20:32 Uhr
+# Clipgang Report – 15.12.2026 23:23 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | xPandorya | [Geduld!!!](https://www.twitch.tv/xpandorya/clip/CarefulBoringSpiderKlappa-DIovzUIDkwjbq0hv) | 256 | 27s |
-| 2 | BauPenner | [Wenn man verfolt wird 🤣](https://www.twitch.tv/baupenner/clip/SteamyDarkWhaleGrammarKing-O5D_tZP9t8eGE90d) | 157 | 14s |
-| 3 | Myko | [das war so smooth](https://www.twitch.tv/myko/clip/PoliteCarelessKoalaWOOP-XynxFn9aWS9JRgZ6) | 127 | 60s |
-| 4 | Elquaria | [Sam noch nie so sprachlos gewesen](https://www.twitch.tv/elquaria/clip/CharmingBlightedFalconSpicyBoy-A2A52gSQddRzcJTO) | 88 | 44s |
-| 5 | gerBrowny | [Bester Stunt ever!](https://www.twitch.tv/gerbrowny/clip/DifferentSolidChoughJonCarnage-SaQwfVIB3GvvlFpu) | 65 | 33s |
-| 6 | gerBrowny | [Sie kann euch sehen, Chat!](https://www.twitch.tv/gerbrowny/clip/PluckyRudeCrocodileOSfrog-uHVJvF400hYmNb0j) | 59 | 60s |
-| 7 | Ernesto | [ööö](https://www.twitch.tv/ernesto/clip/EasyCrispyTomatoKappa-sPKTUoaFL3DCSAf_) | 57 | 60s |
-| 8 | CSYON | [er findet das easteregg](https://www.twitch.tv/csyon/clip/NurturingPoisedAyeayePoooound-9Z-hEo7r9Bt4SmnV) | 56 | 60s |
-| 9 | SelfmadeTV | [KITTY er hat’s schon wieder getan!](https://www.twitch.tv/selfmadetv/clip/GlamorousConcernedSquidHumbleLife-qODFuK4iOFugdkbl) | 49 | 24s |
-| 10 | Dekii | [heute 3/10](https://www.twitch.tv/dekii/clip/VenomousInspiringMoonBigBrother-AJByfxQvfNUcxc8c) | 40 | 7s |
-| 11 | JustTrylex | [JustAlpi](https://www.twitch.tv/justtrylex/clip/TrappedChillyTapirTBCheesePull-GeN6bp3eiRomdQCZ) | 36 | 52s |
-| 12 | Wolverous | [hää?](https://www.twitch.tv/wolverous/clip/TubularLachrymoseBaboonBIRB-K_0f4QiXwmNYFuNR) | 36 | 38s |
-| 13 | Karagorni | [Das ist nur Muud](https://www.twitch.tv/karagorni/clip/SmokyOddRedpandaANELE-Yjp4C5Ptwj6zl8U4) | 35 | 12s |
-| 14 | serafino_sinto | [Bischen libe hinter lassen](https://www.twitch.tv/serafino_sinto/clip/TubularAltruisticVultureSaltBae-360icPIDElIaTl0h) | 34 | 30s |
-| 15 | FloydSchov | [Slay Girl Auto](https://www.twitch.tv/floydschov/clip/AcceptableFurryCocoaHotPokket-4OnEzNGwGAnkUR3H) | 33 | 5s |
+| 1 | BauPenner | [Wenn man verfolt wird 🤣](https://www.twitch.tv/baupenner/clip/SteamyDarkWhaleGrammarKing-O5D_tZP9t8eGE90d) | 556 | 14s |
+| 2 | BauPenner | [E- Scooter Profi 🤣🤣](https://www.twitch.tv/baupenner/clip/CleverImportantStinkbugDxCat-0mzberS8lVD1vFYu) | 414 | 14s |
+| 3 | BauPenner | [Die Ohrfeige ! 🤣 🤣](https://www.twitch.tv/baupenner/clip/SmokyGlutenFreeWolfStrawBeary-MQ9j_Rgvi5p58DBv) | 312 | 22s |
+| 4 | Elquaria | [Sam noch nie so sprachlos gewesen](https://www.twitch.tv/elquaria/clip/CharmingBlightedFalconSpicyBoy-A2A52gSQddRzcJTO) | 202 | 44s |
+| 5 | CSYON | [er findet das easteregg](https://www.twitch.tv/csyon/clip/NurturingPoisedAyeayePoooound-9Z-hEo7r9Bt4SmnV) | 82 | 60s |
+| 6 | gerBrowny | [Bester Stunt ever!](https://www.twitch.tv/gerbrowny/clip/DifferentSolidChoughJonCarnage-SaQwfVIB3GvvlFpu) | 72 | 33s |
+| 7 | SelfmadeTV | [KITTY er hat’s schon wieder getan!](https://www.twitch.tv/selfmadetv/clip/GlamorousConcernedSquidHumbleLife-qODFuK4iOFugdkbl) | 64 | 24s |
+| 8 | gerBrowny | [Sie kann euch sehen, Chat!](https://www.twitch.tv/gerbrowny/clip/PluckyRudeCrocodileOSfrog-uHVJvF400hYmNb0j) | 63 | 60s |
+| 9 | Myko | [geiler typ](https://www.twitch.tv/myko/clip/CuteSpikyWheelNinjaGrumpy-tDv7vYYhamsXQ-XI) | 51 | 60s |
+| 10 | JustTrylex | [JustAlpi](https://www.twitch.tv/justtrylex/clip/TrappedChillyTapirTBCheesePull-GeN6bp3eiRomdQCZ) | 46 | 52s |
+| 11 | Kedos | [Das Abkürzungsbike](https://www.twitch.tv/kedos/clip/ResourcefulUninterestedTapirCorgiDerp-GqWk0iAO-aXciPVk) | 42 | 47s |
+| 12 | Karagorni | [Das ist nur Muud](https://www.twitch.tv/karagorni/clip/SmokyOddRedpandaANELE-Yjp4C5Ptwj6zl8U4) | 39 | 12s |
+| 13 | lenimaria | [GTA6 Leni vs das stabile Tor](https://www.twitch.tv/lenimaria/clip/DignifiedStylishDadNotATK-AuZUcwOWTxOsW2Hr) | 36 | 18s |
+| 14 | serafino_sinto | [Bischen libe hinter lassen](https://www.twitch.tv/serafino_sinto/clip/TubularAltruisticVultureSaltBae-360icPIDElIaTl0h) | 35 | 30s |
+| 15 | FloydSchov | [Slay Girl Auto](https://www.twitch.tv/floydschov/clip/AcceptableFurryCocoaHotPokket-4OnEzNGwGAnkUR3H) | 34 | 5s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| SCHRADIN | 3.229 | REACTION, GTA VI STORY |
-| Elquaria | 1.130 | [72%] DATINGSIMULATOR EXPERIENCE !insta |
-| anaaja | 897 | [92/100%] 🔴 FLUSH EASTEREGG 🔴 GTA VI PSYCHO Platin Run 🔴 NEUE HAARE 🔴  |
-| RuethTV | 538 | 🔴LIVE - GTA VI // !socials // !247 // !vod // !insta // !tiktok // !dc |
-| RealMrMovement | 333 | 🎄 TÜRCHEN NR. 15🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
-| Inzaynia | 288 | ✨ STREAMZEMBER Tag 15/27 - Suche Ablenkung - Biete Stream ✨ !partner |
-| DonFreez | 285 | [!Goals]❄️Stoy 100% - Platin Run & EasterEggs❄️!GtaRP▫️!Grover▫️!LevlU |
-| WhiteyDude | 262 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
-| TORRO | 261 | 🏝️🦩🏝️ 𝐃𝐋𝐒𝐒𝟓 𝐦𝐢𝐭 𝐕𝐲𝐫𝐚 & 𝐊𝐈 - 𝐒𝐜𝐡𝐚𝐟𝐟𝐞𝐧 𝐰𝐢𝐫 𝐝𝐞𝐧 𝐑𝐮𝐧 𝐩𝐞𝐫𝐟𝐞𝐤𝐭 ?🏝️🦩🏝️ |
-| Sebo | 230 | ✅ PLATIN RUN GTA6 - 96%! RACING!  #29 ✅ /!zugut / !GPORTAL / !holy / # |
-| Emmo | 219 | Streamraum aufhübschen YIBBIE 🤍!baumi🎄 !ytp !insta 🤍!ahead !emp !meini |
-| Herr_Currywurst | 184 | 🔥 HALLOOOOOOOOOO 🔥 GTA6 Releasathon Pausiert! WAHRSCHEINLICH Morgen Fo |
-| ipanema__ | 159 | Helloooo / GTA VI Kapitel 3 50% [Tag 19/ PS5Pro] |
-| maxiliecuy | 135 | 💫[!Badge][57%] GTA 6 spieli⭐ !msi !insta !tiktok !prepmymeal !nyfter ! |
-| ErkanUndStefan | 130 | STEFAN cozy am GTA am Zocken !alarm !gamersupps |
+| SCHRADIN | 2.295 | REACTION, GTA VI STORY |
+| Zombey | 1.195 | GTA6 wieder reinfinden - Stream 11 |
+| anaaja | 962 | [92/100%] 🔴 VICE CITY EASTEREGG 🔴 GTA VI PSYCHO Platin Run 🔴 / !Weihna |
+| Ernesto | 714 | GTA 6 FINALE !!! mit COPYRIGHT MUSIK und OHNE FILTER 🔥🔥🔥 |
+| Visky | 452 | / ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 11 / Raid Ready machen!!! !c |
+| Dekii | 439 | Die VERRÜCKTESTEN Raubüberfälle in GTA 6! /  !vpn !operagx !tipsy !4ow |
+| gerBrowny | 411 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 26. Tag / 2808/9000 / !gro |
+| Timgioh | 402 | Gute Laune ist Pflicht, Skill ist optional! |
+| DerKC | 308 | letzte Vorbereitungen (Easter Egg + 2Mio $) dann das große GTA VI Fina |
+| Sebo | 300 | ✅ PLATIN RUN GTA6 - 96%! RACING!  #29 ✅ /!zugut / !GPORTAL / !holy / # |
+| der_cyberpunk | 263 | ツ [Submarathon Vol.2 Tag 106] Hey Papi, wanna hang? !Goals / #ads !Pro |
+| WhiteyDude | 234 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
+| Herr_Currywurst | 216 | 🔥 HALLOOOOOOOOOO 🔥 GTA6 Releasathon Pausiert! WAHRSCHEINLICH Morgen Fo |
+| ipanema__ | 146 | Helloooo / GTA VI Kapitel 3 50% [Tag 19/ PS5Pro] |
+| MrsSparkk | 140 | GTA VI Interaktiv, IHR könnt mir !MISSIONEN geben!🦩🌴🔥!ps5gewinnspiel ! |
 
 ## Story-Fortschritt laut Stream-Titel
 
 | Streamer | Fortschritt | Zuschauer |
 |---|---|---|
-| anaaja | 92 % | 897 |
-| Elquaria | 72 % | 1.130 |
+| anaaja | 92 % | 962 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| xPandorya | 256 | 1 | – | – |
-| gerBrowny | 163 | 10 | – | – |
-| BauPenner | 157 | 1 | – | – |
-| Myko | 138 | 4 | – | – |
-| Ernesto | 112 | 12 | – | – |
-| Der_Mattze | 109 | 18 | – | – |
-| Elquaria | 89 | 2 | 1.130 | 0,08 |
-| Wolverous | 62 | 4 | 109 | 0,57 |
-| CSYON | 60 | 2 | – | – |
-| n1c0c2 | 54 | 2 | – | – |
-| SelfmadeTV | 49 | 1 | – | – |
-| TORRO | 46 | 4 | 261 | 0,18 |
-| Dekii | 40 | 1 | – | – |
+| BauPenner | 1.282 | 3 | – | – |
+| Elquaria | 203 | 2 | – | – |
+| gerBrowny | 181 | 8 | 411 | 0,44 |
+| Der_Mattze | 111 | 14 | 82 | 1,35 |
+| CSYON | 86 | 2 | – | – |
+| Myko | 80 | 3 | – | – |
+| SelfmadeTV | 64 | 1 | – | – |
+| FloydSchov | 60 | 3 | – | – |
+| TORRO | 59 | 4 | – | – |
+| Karagorni | 56 | 5 | 72 | 0,78 |
+| christolini | 52 | 45 | 18 | 2,89 |
+| Kedos | 48 | 7 | – | – |
+| JustTrylex | 47 | 2 | – | – |
+| anaaja | 40 | 5 | 962 | 0,04 |
 | ViceNicoTV | 40 | 40 | – | – |
-| FloydSchov | 39 | 3 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
