@@ -85,5 +85,92 @@
     "kommentare": 0
    }
   ]
+ },
+ {
+  "datum": "2026-12-15",
+  "abos": 0,
+  "aufrufe": 0,
+  "videos": [
+   {
+    "video": "NtUYDWdnjbE",
+    "auftrag": "auftraege/gehaltscheck/2026-51_01_mindestlohn_netto.json",
+    "format": "brutto_netto",
+    "titel": "Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 11,
+    "dauer_s": null,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-14T11:30:00+01:00",
+    "status": "public",
+    "alter_h": 15.5,
+    "aufrufe": 5,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "80iRf5FnXkk",
+    "auftrag": "auftraege/gehaltscheck/2026-51_02_mindestlohn_seit_2015.json",
+    "format": "vergleich",
+    "titel": "Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 17,
+    "dauer_s": null,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-14T17:30:00+01:00",
+    "status": "public",
+    "alter_h": 9.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "1OC-E8QPdc4",
+    "auftrag": "auftraege/gehaltscheck/2026-51_03_minijob_stunden.json",
+    "format": "rechnung",
+    "titel": "Minijob 2027: So viele Stunden darfst du arbeiten ⏱️ #minijob #gehalt",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 11,
+    "dauer_s": 37.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-15T11:30:00+01:00",
+    "status": "private",
+    "alter_h": -8.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "gki7IQ-xeQs",
+    "auftrag": "auftraege/gehaltscheck/2026-51_04_azubi_mindestlohn.json",
+    "format": "schaetz_mal",
+    "titel": "Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 17,
+    "dauer_s": 43.0,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-15T17:30:00+01:00",
+    "status": "private",
+    "alter_h": -14.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   }
+  ]
  }
 ]

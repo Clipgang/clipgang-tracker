@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 14.12.2026 19:44 UTC)
+# Auswertung für die Agenten (Stand 15.12.2026 02:00 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -9,20 +9,20 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 5stufen | 11 | 68 | 7.5 | 0.0 |
+| 5stufen | 11 | 72 | 7.5 | 0.0 |
 
 **Titelmuster**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Frage im Titel | 11 | 68 | 7.5 | 0.0 |
+| Frage im Titel | 11 | 72 | 7.5 | 0.0 |
 
 **Uhrzeit (UTC+1)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 7:00 | 1 | 314 | 9.6 | 0.0 |
-| 15:00 | 1 | 68 | 14.7 | 0.0 |
+| 15:00 | 1 | 72 | 13.9 | 0.0 |
 | 12:00 | 4 | 63 | 6.0 | 0.0 |
 | 18:00 | 5 | 58 | 6.2 | 0.0 |
 
