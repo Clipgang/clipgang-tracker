@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 15.12.2026 02:00 UTC)
+# Auswertung für die Agenten (Stand 15.12.2026 08:21 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
