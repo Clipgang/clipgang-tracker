@@ -154,7 +154,7 @@
  {
   "datum": "2026-12-15",
   "abos": 1,
-  "aufrufe": 500,
+  "aufrufe": 665,
   "videos": [
    {
     "video": "m_Tl-pBzO2c",
@@ -171,8 +171,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 31.5,
-    "aufrufe": 8,
+    "alter_h": 37.3,
+    "aufrufe": 12,
     "likes": 0,
     "kommentare": 0
    },
@@ -191,8 +191,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 19.5,
-    "aufrufe": 3,
+    "alter_h": 25.3,
+    "aufrufe": 6,
     "likes": 0,
     "kommentare": 0
    },
@@ -211,8 +211,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 31.5,
-    "aufrufe": 572,
+    "alter_h": 37.3,
+    "aufrufe": 590,
     "likes": 5,
     "kommentare": 0
    },
@@ -231,9 +231,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 7.5,
-    "aufrufe": 79,
-    "likes": 0,
+    "alter_h": 13.3,
+    "aufrufe": 151,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -250,8 +250,8 @@
     "dauer_s": 30.3,
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
-    "status": "private",
-    "alter_h": -4.5,
+    "status": "public",
+    "alter_h": 1.3,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -271,7 +271,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
     "status": "private",
-    "alter_h": -16.5,
+    "alter_h": -10.7,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "GUov6DdWOp8",
+    "auftrag": "auftraege/gymfakten/2026-51_r04_atemuebung_stress.json",
+    "format": "erklaert",
+    "titel": "Gestresst? Diese Atemübung in 5 Minuten 🌬️ #stress #atmen",
+    "reihe": "Mach mit",
+    "titel_muster": "mach_mit_minuten",
+    "hook_art": "frage",
+    "loop_art": "",
+    "test": "",
+    "stunde": 19,
+    "dauer_s": 35.4,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-16T19:30:00+01:00",
+    "status": "private",
+    "alter_h": -22.7,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

@@ -641,7 +641,7 @@
  {
   "datum": "2026-12-15",
   "abos": 0,
-  "aufrufe": 2072,
+  "aufrufe": 2240,
   "videos": [
    {
     "video": "WBajq-LTLB4",
@@ -658,7 +658,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T07:30:00+01:00",
     "status": "public",
-    "alter_h": 175.5,
+    "alter_h": 181.3,
     "aufrufe": 314,
     "likes": 3,
     "kommentare": 0
@@ -678,7 +678,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T18:30:00+01:00",
     "status": "public",
-    "alter_h": 164.5,
+    "alter_h": 170.3,
     "aufrufe": 202,
     "likes": 1,
     "kommentare": 0
@@ -698,7 +698,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T12:30:00+01:00",
     "status": "public",
-    "alter_h": 146.5,
+    "alter_h": 152.3,
     "aufrufe": 54,
     "likes": 0,
     "kommentare": 0
@@ -718,8 +718,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T15:30:00+01:00",
     "status": "public",
-    "alter_h": 167.5,
-    "aufrufe": 72,
+    "alter_h": 173.3,
+    "aufrufe": 73,
     "likes": 1,
     "kommentare": 0
    },
@@ -738,7 +738,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T18:30:00+01:00",
     "status": "public",
-    "alter_h": 140.5,
+    "alter_h": 146.3,
     "aufrufe": 4,
     "likes": 0,
     "kommentare": 0
@@ -758,7 +758,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T12:30:00+01:00",
     "status": "public",
-    "alter_h": 122.5,
+    "alter_h": 128.3,
     "aufrufe": 186,
     "likes": 2,
     "kommentare": 0
@@ -778,7 +778,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 116.5,
+    "alter_h": 122.3,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -798,7 +798,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 98.5,
+    "alter_h": 104.3,
     "aufrufe": 19,
     "likes": 0,
     "kommentare": 0
@@ -818,7 +818,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 92.5,
+    "alter_h": 98.3,
     "aufrufe": 58,
     "likes": 1,
     "kommentare": 0
@@ -838,7 +838,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 74.5,
+    "alter_h": 80.3,
     "aufrufe": 72,
     "likes": 0,
     "kommentare": 0
@@ -858,7 +858,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 68.5,
+    "alter_h": 74.3,
     "aufrufe": 207,
     "likes": 1,
     "kommentare": 0
@@ -878,7 +878,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 50.5,
+    "alter_h": 56.3,
     "aufrufe": 138,
     "likes": 0,
     "kommentare": 0
@@ -898,8 +898,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 44.5,
-    "aufrufe": 603,
+    "alter_h": 50.3,
+    "aufrufe": 611,
     "likes": 3,
     "kommentare": 0
    },
@@ -918,8 +918,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T12:30:00+01:00",
     "status": "public",
-    "alter_h": 26.5,
-    "aufrufe": 29,
+    "alter_h": 32.3,
+    "aufrufe": 37,
     "likes": 0,
     "kommentare": 0
    },
@@ -938,10 +938,10 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T18:30:00+01:00",
     "status": "public",
-    "alter_h": 20.5,
-    "aufrufe": 270,
-    "likes": 1,
-    "kommentare": 0
+    "alter_h": 26.3,
+    "aufrufe": 392,
+    "likes": 5,
+    "kommentare": 1
    },
    {
     "video": "AQPhRJBvJvU",
@@ -958,8 +958,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T12:30:00+01:00",
     "status": "public",
-    "alter_h": 2.5,
-    "aufrufe": 50,
+    "alter_h": 8.3,
+    "aufrufe": 81,
     "likes": 1,
     "kommentare": 0
    },
@@ -977,9 +977,9 @@
     "dauer_s": 70.1,
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T18:30:00+01:00",
-    "status": "private",
-    "alter_h": -3.5,
-    "aufrufe": 0,
+    "status": "public",
+    "alter_h": 2.3,
+    "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
    },
@@ -998,7 +998,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T12:30:00+01:00",
     "status": "private",
-    "alter_h": -21.5,
+    "alter_h": -15.7,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "ddityW39280",
+    "auftrag": "auftraege/quizgang/2026-51_06_beast_games_rechnen.json",
+    "format": "5stufen",
+    "titel": "5 Millionen Euro: Wie lange müsstest du dafür arbeiten? 💰 #quiz #geld",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 18,
+    "dauer_s": 71.8,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-16T18:30:00+01:00",
+    "status": "private",
+    "alter_h": -21.7,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

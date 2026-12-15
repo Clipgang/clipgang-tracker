@@ -407,7 +407,7 @@
  {
   "datum": "2026-12-15",
   "abos": 1,
-  "aufrufe": 6143,
+  "aufrufe": 6410,
   "videos": [
    {
     "video": "rJTG88YUkTQ",
@@ -424,7 +424,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 116.5,
+    "alter_h": 122.3,
     "aufrufe": 11,
     "likes": 0,
     "kommentare": 0
@@ -444,7 +444,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 98.5,
+    "alter_h": 104.3,
     "aufrufe": 527,
     "likes": 3,
     "kommentare": 0
@@ -464,7 +464,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 92.5,
+    "alter_h": 98.3,
     "aufrufe": 366,
     "likes": 1,
     "kommentare": 0
@@ -484,8 +484,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 74.5,
-    "aufrufe": 1036,
+    "alter_h": 80.3,
+    "aufrufe": 1037,
     "likes": 13,
     "kommentare": 0
    },
@@ -504,7 +504,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 68.5,
+    "alter_h": 74.3,
     "aufrufe": 1009,
     "likes": 3,
     "kommentare": 1
@@ -524,8 +524,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 50.5,
-    "aufrufe": 1006,
+    "alter_h": 56.3,
+    "aufrufe": 1008,
     "likes": 11,
     "kommentare": 0
    },
@@ -544,10 +544,10 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 44.5,
-    "aufrufe": 1019,
+    "alter_h": 50.3,
+    "aufrufe": 1026,
     "likes": 5,
-    "kommentare": 0
+    "kommentare": 1
    },
    {
     "video": "M4TbtV5gtK4",
@@ -564,8 +564,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T13:00:00+01:00",
     "status": "public",
-    "alter_h": 26.0,
-    "aufrufe": 953,
+    "alter_h": 31.8,
+    "aufrufe": 968,
     "likes": 11,
     "kommentare": 0
    },
@@ -584,8 +584,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:00:00+01:00",
     "status": "public",
-    "alter_h": 20.0,
-    "aufrufe": 481,
+    "alter_h": 25.8,
+    "aufrufe": 479,
     "likes": 2,
     "kommentare": 0
    },
@@ -604,8 +604,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T13:00:00+01:00",
     "status": "public",
-    "alter_h": 2.0,
-    "aufrufe": 312,
+    "alter_h": 7.8,
+    "aufrufe": 465,
     "likes": 1,
     "kommentare": 0
    },
@@ -623,8 +623,8 @@
     "dauer_s": 40.7,
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:00:00+01:00",
-    "status": "private",
-    "alter_h": -4.0,
+    "status": "public",
+    "alter_h": 1.8,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -644,7 +644,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T13:00:00+01:00",
     "status": "private",
-    "alter_h": -22.0,
+    "alter_h": -16.2,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "sfcE63P6xMk",
+    "auftrag": "auftraege/jura/2026-51_06_gutschein_verfall.json",
+    "format": "mythos_wahrheit",
+    "titel": "Gutschein nach 1 Jahr abgelaufen? Meistens nicht! 🎁 #recht #gutschein",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 19,
+    "dauer_s": 39.7,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-16T19:00:00+01:00",
+    "status": "private",
+    "alter_h": -22.2,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
