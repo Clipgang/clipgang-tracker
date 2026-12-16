@@ -88,5 +88,15 @@
   "dauer_s": 34.6,
   "lufs": -14.2,
   "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r07_fruehstueck_teil2_overnight.json": {
+  "dauer_s": 54.3,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_r08_fruehstueck_teil3_herzhaft.json": {
+  "dauer_s": 50.1,
+  "lufs": -14.2,
+  "probleme": []
  }
 }
