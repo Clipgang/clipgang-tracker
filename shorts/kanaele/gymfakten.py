@@ -47,6 +47,7 @@ LIME = (0, 229, 255)
 ROT = (255, 64, 88)
 GRUEN = (57, 255, 140)
 GELB = (255, 210, 63)
+UNTEN_MAX = 880          # bis hier darf Bildtext reichen; ab 890 laufen die Untertitel (dopamin ut_y 905)
 T = {"hook": 2.4, "abstimmung": 2.6, "stempel": 2.0, "zahl": 3.0, "ergebnis": 2.8, "punkt": 3.2, "studie": 3.4,
      "ende": 3.2, "uebung": 5.0, "statistik": 4.4}
 FALSCH_DAUER = 2.6
@@ -345,7 +346,14 @@ def _punkt_karte(img, d, a, idx, lt, n, bild):
         d.text((cx - d.textlength(str(j + 1), font=fz) / 2, 322 - fz.size * 0.62), str(j + 1), font=fz,
                fill=(10, 10, 20))
     text = a["punkte"][idx]
-    f, zeilen = _passend(d, text, 800, 3, start=64, minimum=40)
+    # Platz bis UNTEN_MAX (darunter laufen die Untertitel): Schrift notfalls kleiner, damit sich nichts überdeckt
+    platz = UNTEN_MAX - 40 - ((380 + bild.height + 34) if bild is not None else 470)
+    start = 64
+    while True:
+        f, zeilen = _passend(d, text, 800, 3, start=start, minimum=34)
+        if len(zeilen) * f.size * 1.18 <= platz or start <= 36:
+            break
+        start -= 4
     h_text = len(zeilen) * f.size * 1.18
     y_bild = 380
     if bild is not None:
@@ -570,7 +578,7 @@ def _bilder(a, nachweise):
             name = v if isinstance(v, str) else _icon_fuer(p + " " + (a.get("sprechen", {}).get("punkte") or [""] * 9)[i],
                                                          ausser=benutzt[-1:])
             if name:
-                ic = _icon(name, 250)
+                ic = _icon(name, 210)
                 if ic is not None:
                     bild = _glow(ic)
                     benutzt.append(name)
@@ -696,13 +704,15 @@ def _render(a, ausgabe, variante=None):
             p = ease_out_back(lt / 0.45)
             eb = Image.new("RGBA", (B, 640), (0, 0, 0, 0))
             de = ImageDraw.Draw(eb)
-            f, zeilen = _passend(de, _titel(a), 960, 4, start=108, minimum=64)
+            f, zeilen = _passend(de, _titel(a), 960, 4, start=108, minimum=56)
+            while 380 + len(zeilen) * f.size * 1.12 > UNTEN_MAX and f.size > 56:
+                f, zeilen = _passend(de, _titel(a), 960, 4, start=f.size - 6, minimum=56)
             yy = 30
             for zl in zeilen:
                 w = de.textlength(zl, font=f)
                 de.text((B / 2 - w / 2, yy), zl, font=f, fill=(255, 255, 255), stroke_width=8, stroke_fill=(0, 0, 0))
                 yy += f.size * 1.12
-            skaliert_einfuegen(img, eb, B / 2, 700, max(0.01, p))
+            skaliert_einfuegen(img, eb, B / 2, 670, max(0.01, p))
             d = ImageDraw.Draw(img, "RGBA")
             hook_pille = {"erklaert": a.get("reihe", "ERKLÄRT").upper(), "zahl": "DIE ZAHL DES TAGES",
                           "rechnung": "SCHÄTZ MAL!"}.get(fmt, "MYTHOS ODER FAKT?")
@@ -807,7 +817,8 @@ def _render(a, ausgabe, variante=None):
                 yb = 790
             if lt > 1.4 and z.get("label"):
                 al = int(255 * clamp((lt - 1.4) / 0.3))
-                fl, zl = _passend(d, z["label"], 900, 2, start=46, minimum=32, gewicht="bold")
+                fl, zl = _passend(d, z["label"], 900, 2, start=46, minimum=30, gewicht="bold")
+                yb = min(yb, UNTEN_MAX - len(zl) * fl.size * 1.15)
                 for i, zz in enumerate(zl):
                     d.text((B / 2 - d.textlength(zz, font=fl) / 2, yb + i * fl.size * 1.15), zz, font=fl,
                            fill=(255, 255, 255, al), stroke_width=3, stroke_fill=(0, 0, 0))
