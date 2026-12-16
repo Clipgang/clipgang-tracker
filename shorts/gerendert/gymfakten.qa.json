@@ -30,13 +30,13 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_r05_eltern_bewegungsminuten.json": {
-  "dauer_s": 38.0,
-  "lufs": -14.1,
+  "dauer_s": 36.9,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_r06_zuegig_gehen_herz.json": {
-  "dauer_s": 37.8,
-  "lufs": -14.2,
+  "dauer_s": 36.7,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_05_bauchfett_crunches.json": {
@@ -45,18 +45,18 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_08_leichte_gewichte.json": {
-  "dauer_s": 36.2,
-  "lufs": -14.2,
+  "dauer_s": 37.6,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_09_schritte_7000.json": {
-  "dauer_s": 37.9,
-  "lufs": -14.3,
+  "dauer_s": 36.6,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_10_kreatin_erklaert.json": {
-  "dauer_s": 35.3,
-  "lufs": -14.3,
+  "dauer_s": 35.5,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_11_protein_30g.json": {
@@ -65,27 +65,27 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_13_verletzungen_vorbeugen.json": {
-  "dauer_s": 32.1,
-  "lufs": -14.2,
-  "probleme": []
- },
- "auftraege/gymfakten/2026-51_14_neujahrsvorsatz_55.json": {
-  "dauer_s": 38.1,
+  "dauer_s": 31.5,
   "lufs": -14.1,
   "probleme": []
  },
- "auftraege/gymfakten/2026-51_06_genz_kraftsport.json": {
+ "auftraege/gymfakten/2026-51_14_neujahrsvorsatz_55.json": {
   "dauer_s": 38.2,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-51_06_genz_kraftsport.json": {
+  "dauer_s": 37.2,
   "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_07_abnehmspritze_muskeln.json": {
-  "dauer_s": 36.1,
+  "dauer_s": 37.0,
   "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-51_12_wochenrechnung_kraft.json": {
-  "dauer_s": 34.1,
+  "dauer_s": 34.6,
   "lufs": -14.2,
   "probleme": []
  }
