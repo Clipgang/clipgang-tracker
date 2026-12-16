@@ -1028,7 +1028,7 @@
  {
   "datum": "2026-12-16",
   "abos": 0,
-  "aufrufe": 2564,
+  "aufrufe": 2680,
   "videos": [
    {
     "video": "WBajq-LTLB4",
@@ -1045,8 +1045,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T07:30:00+01:00",
     "status": "public",
-    "alter_h": 198.8,
-    "aufrufe": 314,
+    "alter_h": 204.5,
+    "aufrufe": 315,
     "likes": 3,
     "kommentare": 0
    },
@@ -1065,7 +1065,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T18:30:00+01:00",
     "status": "public",
-    "alter_h": 187.8,
+    "alter_h": 193.5,
     "aufrufe": 202,
     "likes": 1,
     "kommentare": 0
@@ -1085,7 +1085,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T12:30:00+01:00",
     "status": "public",
-    "alter_h": 169.8,
+    "alter_h": 175.5,
     "aufrufe": 54,
     "likes": 0,
     "kommentare": 0
@@ -1105,7 +1105,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T15:30:00+01:00",
     "status": "public",
-    "alter_h": 190.8,
+    "alter_h": 196.5,
     "aufrufe": 73,
     "likes": 1,
     "kommentare": 0
@@ -1125,7 +1125,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T18:30:00+01:00",
     "status": "public",
-    "alter_h": 163.8,
+    "alter_h": 169.5,
     "aufrufe": 4,
     "likes": 0,
     "kommentare": 0
@@ -1145,7 +1145,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T12:30:00+01:00",
     "status": "public",
-    "alter_h": 145.8,
+    "alter_h": 151.5,
     "aufrufe": 186,
     "likes": 2,
     "kommentare": 0
@@ -1165,7 +1165,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 139.8,
+    "alter_h": 145.5,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -1185,7 +1185,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 121.8,
+    "alter_h": 127.5,
     "aufrufe": 19,
     "likes": 0,
     "kommentare": 0
@@ -1205,7 +1205,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 115.8,
+    "alter_h": 121.5,
     "aufrufe": 58,
     "likes": 1,
     "kommentare": 0
@@ -1225,7 +1225,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 97.8,
+    "alter_h": 103.5,
     "aufrufe": 72,
     "likes": 0,
     "kommentare": 0
@@ -1245,7 +1245,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 91.8,
+    "alter_h": 97.5,
     "aufrufe": 207,
     "likes": 1,
     "kommentare": 0
@@ -1265,7 +1265,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 73.8,
+    "alter_h": 79.5,
     "aufrufe": 138,
     "likes": 0,
     "kommentare": 0
@@ -1285,8 +1285,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 67.8,
-    "aufrufe": 611,
+    "alter_h": 73.5,
+    "aufrufe": 610,
     "likes": 3,
     "kommentare": 0
    },
@@ -1305,8 +1305,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T12:30:00+01:00",
     "status": "public",
-    "alter_h": 49.8,
-    "aufrufe": 46,
+    "alter_h": 55.5,
+    "aufrufe": 48,
     "likes": 0,
     "kommentare": 0
    },
@@ -1325,8 +1325,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T18:30:00+01:00",
     "status": "public",
-    "alter_h": 43.8,
-    "aufrufe": 557,
+    "alter_h": 49.5,
+    "aufrufe": 671,
     "likes": 5,
     "kommentare": 1
    },
@@ -1345,8 +1345,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T12:30:00+01:00",
     "status": "public",
-    "alter_h": 25.8,
-    "aufrufe": 87,
+    "alter_h": 31.5,
+    "aufrufe": 92,
     "likes": 1,
     "kommentare": 0
    },
@@ -1365,8 +1365,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T18:30:00+01:00",
     "status": "public",
-    "alter_h": 19.8,
-    "aufrufe": 39,
+    "alter_h": 25.5,
+    "aufrufe": 48,
     "likes": 0,
     "kommentare": 0
    },
@@ -1385,8 +1385,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T12:30:00+01:00",
     "status": "public",
-    "alter_h": 1.8,
-    "aufrufe": 1,
+    "alter_h": 7.5,
+    "aufrufe": 26,
     "likes": 0,
     "kommentare": 0
    },
@@ -1404,9 +1404,9 @@
     "dauer_s": 71.8,
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T18:30:00+01:00",
-    "status": "private",
-    "alter_h": -4.2,
-    "aufrufe": 0,
+    "status": "public",
+    "alter_h": 1.5,
+    "aufrufe": 65,
     "likes": 0,
     "kommentare": 0
    },
@@ -1425,7 +1425,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T12:30:00+01:00",
     "status": "private",
-    "alter_h": -22.2,
+    "alter_h": -16.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "aEo4uDWRYfE",
+    "auftrag": "auftraege/quizgang/2026-51_08_warum_fragen.json",
+    "format": "5stufen",
+    "titel": "Warum ist der Himmel blau? Kannst du's erklären? 🤔 #wissen #quiz",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 18,
+    "dauer_s": 46.1,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-17T18:30:00+01:00",
+    "status": "private",
+    "alter_h": -22.5,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

@@ -216,7 +216,7 @@
  {
   "datum": "2026-12-16",
   "abos": 1,
-  "aufrufe": 230,
+  "aufrufe": 266,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -233,8 +233,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 50.8,
-    "aufrufe": 8,
+    "alter_h": 56.5,
+    "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
    },
@@ -253,7 +253,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 44.8,
+    "alter_h": 50.5,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -273,8 +273,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 26.8,
-    "aufrufe": 145,
+    "alter_h": 32.5,
+    "aufrufe": 147,
     "likes": 1,
     "kommentare": 0
    },
@@ -293,9 +293,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 20.8,
-    "aufrufe": 113,
-    "likes": 1,
+    "alter_h": 26.5,
+    "aufrufe": 119,
+    "likes": 0,
     "kommentare": 0
    },
    {
@@ -313,8 +313,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 2.8,
-    "aufrufe": 31,
+    "alter_h": 8.5,
+    "aufrufe": 75,
     "likes": 0,
     "kommentare": 0
    },
@@ -332,10 +332,10 @@
     "dauer_s": 39.8,
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
-    "status": "private",
-    "alter_h": -3.2,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 2.5,
+    "aufrufe": 64,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -353,7 +353,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "private",
-    "alter_h": -21.2,
+    "alter_h": -15.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "Z5OKGqVG-uQ",
+    "auftrag": "auftraege/gehaltscheck/2026-51_08_grundfreibetrag.json",
+    "format": "schaetz_mal",
+    "titel": "Bis zu diesem Gehalt zahlst du 0 € Steuern 🤯 #steuern #gehalt",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 17,
+    "dauer_s": 39.5,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-17T17:30:00+01:00",
+    "status": "private",
+    "alter_h": -21.5,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
