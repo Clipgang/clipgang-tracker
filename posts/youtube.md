@@ -52,3 +52,4 @@
 | 15.12. 08:03 | 15.12. 19:30 | Aimbrot trifft in GTA 6 die Klau-Oma 😳 #gta6 #shorts | https://youtube.com/shorts/jv9QiRo3Lh0 | private, uploaded |
 | 16.12. 07:59 | 16.12. 12:30 | In GTA 6 fährt ein Hund Jetski 🐶 #gta6 #shorts | https://youtube.com/shorts/jhkXZtqWGBc | private, uploaded |
 | 16.12. 08:02 | 16.12. 16:30 | Torro fliegt in GTA 6 mit dem Jeep 😳 #gta6 #shorts | https://youtube.com/shorts/imx7O1YpzFo | private, uploaded |
+| 16.12. 08:04 | 16.12. 19:30 | Kedos nimmt in GTA 6 die Abkürzung 💀 #gta6 #shorts | https://youtube.com/shorts/T87slBqDXBo | private, uploaded |
