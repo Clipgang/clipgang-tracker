@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 15.12.2026 19:48 UTC)
+# Auswertung für die Agenten (Stand 16.12.2026 01:29 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -51,7 +51,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | 12:00 | 3 | 1008 | 10.5 | 0.0 |
 | 18:00 | 4 | 688 | 3.7 | 0.8 |
 
-**Top 3:** 1037 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1026 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket | 1009 – Krankgeschrieben auf den Weihnachtsmarkt: Legal? 🤒 #recht #arbeit
+**Top 3:** 1037 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1031 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket | 1010 – Krankgeschrieben auf den Weihnachtsmarkt: Legal? 🤒 #recht #arbeit
 **Flop 3:** 527 – Motor beim Eiskratzen laufen lassen: Ist das legal? ❄️ #recht #auto | 366 – Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten | 11 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht
 
 ## Lohn LOGIK (gehaltscheck), 0 Shorts
