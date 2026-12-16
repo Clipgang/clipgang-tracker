@@ -528,6 +528,30 @@ def _einblenden(img, bild, cx, cy, fortschritt, alpha=1.0):
 
 
 # ---------- Zeitplan ----------
+def _stille_weg(st, schwelle=0.012, rand=0.06):
+    """Stille am Anfang/Ende eines Satzes kappen (laesst 60 ms Luft)."""
+    a = np.abs(np.asarray(st, dtype=np.float32))
+    idx = np.where(a > schwelle)[0]
+    if len(idx) == 0:
+        return st
+    r = int(rand * audio.SR)
+    return st[max(0, idx[0] - r): min(len(st), idx[-1] + r)]
+
+
+def _tempo(st, f):
+    """Sprechtempo mit ffmpeg atempo (Tonhoehe bleibt gleich)."""
+    import subprocess
+    if f <= 1.01:
+        return st
+    roh = np.asarray(st, dtype=np.float32).tobytes()
+    p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(audio.SR), "-ac", "1", "-i", "pipe:0",
+                        "-filter:a", f"atempo={f:.3f}", "-f", "f32le", "-ar", str(audio.SR), "-ac", "1", "pipe:1"],
+                       input=roh, capture_output=True)
+    if p.returncode != 0 or not p.stdout:
+        return st
+    return np.frombuffer(p.stdout, dtype=np.float32).copy()
+
+
 def _zeitplan(dauern):
     """dauern: Sprechdauer je Satz. Gibt Szenen mit Start/Ende zurück."""
     plan, t = [], 0.0
@@ -582,7 +606,23 @@ def render(auftrag, ausgabe, variante=None):
                 stimmen[k] = stimme.fuer_szenen([kurz], variante, auftrag.get("stimm_design", "quizgang"))[0]
             dauern["antworten"][i] = _dauer(k, kurz)
             plan, dauer = _zeitplan(dauern)
-        print(f"Professor Clever: {dauer:.1f} s")
+    # Immer noch zu lang: Stille an den Satzrändern kappen, dann notfalls Stimme leicht beschleunigen (max. 12 %)
+    if dauer > ZIEL_DAUER and any(st is not None for st in stimmen):
+        stimmen = [_stille_weg(st) if st is not None else None for st in stimmen]
+        dauern = {"hook": _dauer(0, reihe[0]), "ansagen": [_dauer(1 + i, reihe[1 + i]) for i in range(n5)],
+                  "antworten": [_dauer(1 + n5 + i, reihe[1 + n5 + i]) for i in range(n5)],
+                  "ende": _dauer(len(reihe) - 1, reihe[-1])}
+        plan, dauer = _zeitplan(dauern)
+        if dauer > ZIEL_DAUER:
+            sprech = dauern["hook"] + sum(dauern["ansagen"]) + sum(dauern["antworten"]) + dauern["ende"]
+            f = min(1.12, sprech / max(1.0, sprech - (dauer - ZIEL_DAUER)))
+            stimmen = [_tempo(st, f) if st is not None else None for st in stimmen]
+            dauern = {"hook": _dauer(0, reihe[0]), "ansagen": [_dauer(1 + i, reihe[1 + i]) for i in range(n5)],
+                      "antworten": [_dauer(1 + n5 + i, reihe[1 + n5 + i]) for i in range(n5)],
+                      "ende": _dauer(len(reihe) - 1, reihe[-1])}
+            plan, dauer = _zeitplan(dauern)
+            print(f"Professor Clever: Tempo x{f:.2f}")
+    print(f"Professor Clever: {dauer:.1f} s")
 
     # Wann spricht der Professor was? (start, dauer, text, stimm-index)
     reden = [(0.35, dauern["hook"], reihe[0], 0)]
