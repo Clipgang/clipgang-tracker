@@ -16,3 +16,5 @@ höchstens 15 Regeln. Agent 2 hält sich daran. Unbewiesenes gehört nach "Hypot
 - 14.12.2026 (Recherche, Punkt 25): Google-Jahresrückblick 2026 (WM, Buckelwal Timmy, Handball-EM, GTA 6, Stranger Things,
   "Warum ist Diesel teurer als Benzin?") als Jahresrückblick-Quiz bis Silvester – passt zur Regel "Zeitbezug schlägt zeitlos".
 - 14.12.2026 (Recherche, Punkt 7): Professor-Clever-Folgen als YouTube-Serie ("Staffel 1") bündeln, Folgennummer im Titel.
+- 16.12.2026 (Mittwochs-Check): Aussage-/Challenge-Titel schlagen Frage-Titel: Wissenschaft "Das schafft fast keiner!" 611, Darts "Nur echte Fans schaffen 5 von 5" 525 (38 h), dagegen Frage-Titel Median 72 (n = 11) und diese Woche Google 43, Jugendwort 85. Noch n = 3 bei Aussage, daher Hypothese.
+- 16.12.2026 (Mittwochs-Check): Nicht die Themenwelt zählt, sondern das laufende Ereignis: Sport zeitlos 10 Aufrufe, Darts während der WM 525. Rückblick-Quiz (Google-Jahresrückblick 43) eher schwach. Test: "Darts-WM Teil 2" (Sa 19.12. 18:30) als erste Folge einer Gewinner-Reihe.

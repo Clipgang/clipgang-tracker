@@ -1,0 +1,69 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Alltags-Hack",
+  "folge": "Schnelles Frühstück, Teil 2",
+  "titel_muster": "in_x_minuten",
+  "hook_art": "situation",
+  "bausteine": ["bilder", "statistik", "loops", "teaser"],
+  "kulisse": "kueche",
+  "frage": "Frühstück Teil 2: heute Abend 2 Minuten",
+  "punkte": [
+    "Haferflocken + Milch oder Joghurt ins Glas",
+    "Deckel drauf, über Nacht in den Kühlschrank",
+    "Morgens Obst und ein paar Nüsse drauf"
+  ],
+  "bilder": ["haferflocken", "foto:overnight oats jar", "nuesse"],
+  "statistik": {
+    "art": "balken",
+    "titel": "DGE: so viel pro Tag",
+    "werte": [
+      {"label": "Obst", "wert": 250, "einheit": "g"},
+      {"label": "Nüsse", "wert": 25, "einheit": "g"}
+    ],
+    "quelle": "DGE 2024",
+    "nach_punkt": 3
+  },
+  "studie": {
+    "quelle": "DGE, Ernährungsempfehlungen 2024",
+    "aussage": "Möglichst Vollkorn, täglich Milchprodukte, rund 250 g Obst und eine kleine Handvoll Nüsse."
+  },
+  "loops": {
+    "art": "aufloesung_morgens",
+    "chip": "Gleich: was über Nacht im Glas passiert",
+    "chip_bis": "punkt:1",
+    "offen": "Morgen früh null Minuten Arbeit. Dafür brauchst du heute Abend nur zwei.",
+    "rehook": "Und was über Nacht passiert, macht den Unterschied.",
+    "zu": "Die Flocken saugen die Milch auf und sind morgens weich wie Porridge, ganz ohne Kochen.",
+    "ende": "Samstag: die herzhafte Variante, auch in zwei Minuten."
+  },
+  "teaser": "Samstag: Teil 3 – herzhaft in 2 Minuten",
+  "ende": "Süß oder herzhaft?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Morgen früh null Minuten Arbeit. Dafür brauchst du heute Abend nur zwei.",
+    "punkte": [
+      "Vier bis fünf Esslöffel Haferflocken in ein Glas, Milch oder Naturjoghurt drauf, kurz umrühren.",
+      "Deckel drauf und ab in den Kühlschrank. Und was über Nacht passiert, macht den Unterschied: Die Flocken saugen die Milch auf und sind morgens weich wie Porridge, ganz ohne Kochen.",
+      "Morgens nur noch Obst und ein paar Nüsse oben drauf, fertig zum Mitnehmen."
+    ],
+    "statistik": "Die Deutsche Gesellschaft für Ernährung empfiehlt rund zweihundertfünfzig Gramm Obst am Tag und eine kleine Handvoll Nüsse.",
+    "studie": "Dazu möglichst Vollkorn und jeden Tag Milchprodukte. Dein Glas hat beides.",
+    "ende": "Stell dir das heute Abend in den Kühlschrank. Und schreib mir: süß oder herzhaft?",
+    "teaser": "Am Samstag kommt Teil drei: die herzhafte Variante, auch in zwei Minuten."
+  },
+  "erster_kommentar": "Team süß oder Team herzhaft am Morgen? Teil 3 kommt Samstag 🥣🥪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-17T19:30",
+  "youtube": {
+    "titel": "Frühstück Teil 2: abends 2 Min., morgens fertig 🥣 #frühstück",
+    "beschreibung": "Morgens keine Zeit? Haferflocken mit Milch oder Joghurt ins Glas, über Nacht in den Kühlschrank, morgens Obst und Nüsse drauf. Teil 2 unserer Reihe Schnelles Frühstück.\n\nSüß oder herzhaft? Schreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter. Teil 3 (herzhaft) kommt Samstag.\n\nQuellen: Deutsche Gesellschaft für Ernährung (DGE), lebensmittelbezogene Ernährungsempfehlungen 2024: möglichst Vollkorn, Milch und Milchprodukte täglich, rund 400 g Gemüse und 250 g Obst am Tag, täglich eine kleine Handvoll Nüsse (ca. 25 g). Zusammenfassungen: DAK https://www.dak.de/dak/gesundheit/essen-und-trinken/ernaehrungstipps/10-regeln-der-dge_17726 · aponet https://www.aponet.de/artikel/gesund-essen-und-trinken-was-experten-jetzt-empfehlen-30143\n\nHinweis: Keine medizinische Beratung. Bei Beschwerden ärztlich abklären lassen.\n\n#frühstück #overnightoats #haferflocken #fitwise",
+    "tags": [
+      "overnight oats",
+      "schnelles frühstück",
+      "haferflocken",
+      "gesundes frühstück",
+      "fitwise"
+    ]
+  }
+}

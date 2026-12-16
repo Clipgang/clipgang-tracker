@@ -15,3 +15,4 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
   Kommentaren; "3 Dinge, die dein Vermieter nicht darf"; Ausnahme-Twist), nie mehr als 2 gleiche Urteile hintereinander.
 - 14.12.2026 (Recherche, Punkt 24): Suchbegriff vorn ("Vermieter darf …?", "Krankgeschrieben: …?") gegen das bewährte
   "<Situation>: Ist das legal?" als A/B-Test – die bestehende Regel bleibt, bis die Auswertung etwas anderes zeigt.
+- 16.12.2026 (Mittwochs-Check): ist_das_legal hält ~1.000 (Streusalz 1.003 in 43 h). Neue Formate liegen darunter: mythos_wahrheit 482 (37 h), neu_ab_2027 511 (19 h), was_wuerdest_du_tun 0 nach 13 h (auffällig, prüfen). Jeweils n = 1, Entscheidung frühestens bei n ≥ 3.

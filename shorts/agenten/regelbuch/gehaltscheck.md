@@ -7,3 +7,4 @@ Verbunden seit 14.12.2026 (Projekt S2). Konzept: 2_regie.md "LOHN LOGIK: Konzept
 - 14.12.2026 (Recherche, wissen/viralitaet_2026-12.md Punkt 24): Suchbegriff in die ersten 30 Zeichen ("Pilot Gehalt: …",
   "Mindestlohn 2027: …"), weil Berufs-/Gehaltsfragen gesucht werden. "Was verdient eigentlich …?" als Serie mit Folgennummer.
 - 14.12.2026 (Recherche, Punkt 27): Knetfigur und Kulisse je Beruf wechseln (keine identische Szene mit neuer Zahl).
+- 16.12.2026 (Mittwochs-Check): Themen für junge Leute laufen besser: Minijob 142 (21 h), Azubi-Mindestlohn 104 (15 h) gegen Mindestlohn netto 8 und Mindestlohn seit 2015 1 (je ~40 h). Hypothese: Zielgruppe Schüler/Azubis/Minijobber direkt ansprechen. Noch zu wenig Daten (alle < 48 h).

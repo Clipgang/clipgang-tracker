@@ -17,3 +17,5 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
 - 14.12.2026 (Recherche, wissen/viralitaet_2026-12.md Punkt 7): "30-Tage-Challenge" als YouTube-Serie anlegen (Folgen werden
   nacheinander abgespielt); jede Folge allein nutzbar (Nutzwert-Pflicht bleibt), Titel "Tag X von 30: <Übung>".
 - 14.12.2026 (Recherche, Punkt 8): "Was tut dir am meisten weh?"-Antworten als eigene Folge mit "Aus euren Kommentaren".
+- 16.12.2026 (Mittwochs-Check): Nutzwert-Reihen schlagen das alte Konzept deutlich: Frühstück in 2 Minuten 602, Rücken mitmachen 232 (25 h), alte Trend-/Mythos-Videos 12 und 7. Mythos-oder-Fakt-Reste der Woche nach und nach ersetzen.
+- 16.12.2026 (Mittwochs-Check): Essen am Morgen um 07:30 trifft die Situation des Zuschauers. Test: Frühstück-Reihe Teil 2 (Do 19:30, abends vorbereiten) und Teil 3 (Sa 07:30); hält die Reihe, wird "Schnelles Frühstück" feste Reihe mit Folgennummer (Teil 4 aus den Kommentaren ist im Video versprochen).

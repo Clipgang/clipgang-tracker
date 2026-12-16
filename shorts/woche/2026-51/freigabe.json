@@ -575,18 +575,19 @@
   },
   {
    "kanal": "gymfakten",
-   "nr": "08",
-   "auftrag": "auftraege/gymfakten/2026-51_08_leichte_gewichte.json",
+   "nr": "r07",
+   "auftrag": "auftraege/gymfakten/2026-51_r07_fruehstueck_teil2_overnight.json",
    "slot": "2026-12-17T19:30",
-   "titel": "Bauen leichte Gewichte auch Muskeln auf? 🏋️ Mythos oder Fakt #gym",
-   "beschreibung": "Quelle: Schoenfeld B. J., Grgic J., Ogborn D., Krieger J. W. (2017), Journal of Strength and Conditioning Research: Meta-Analyse, Sätze bis zum Muskelversagen: ähnliche Hypertrophie bei niedrigen und hohen Lasten, Maximalkraft besser mit hohen Lasten.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #muskelaufbau",
+   "titel": "Frühstück Teil 2: abends 2 Min., morgens fertig 🥣 #frühstück",
+   "beschreibung": "Morgens keine Zeit? Haferflocken mit Milch oder Joghurt ins Glas, über Nacht in den Kühlschrank, morgens Obst und Nüsse drauf. Teil 2 unserer Reihe Schnelles Frühstück.\n\nSüß oder herzhaft? Schreib's in die Kommentare und abonnier FITWISE: Jeden Tag 1 Minute fitter. Teil 3 (herzhaft) kommt Samstag.\n\nQuellen: Deutsche Gesellschaft für Ernährung (DGE), lebensmittelbezogene Ernährungsempfehlungen 2024: möglichst Vollkorn, Milch und Milchprodukte täglich, rund 400 g Gemüse und 250 g Obst am Tag, täglich eine kleine Handvoll Nüsse (ca. 25 g). Zusammenfassungen: DAK https://www.dak.de/dak/gesundheit/essen-und-trinken/ernaehrungstipps/10-regeln-der-dge_17726 · aponet https://www.aponet.de/artikel/gesund-essen-und-trinken-was-experten-jetzt-empfehlen-30143\n\nHinweis: Keine medizinische Beratung. Bei Beschwerden ärztlich abklären lassen.\n\n#frühstück #overnightoats #haferflocken #fitwise",
    "tags": [
-    "muskelaufbau",
-    "gewichte",
-    "gym mythen",
-    "training",
+    "overnight oats",
+    "schnelles frühstück",
+    "haferflocken",
+    "gesundes frühstück",
     "fitwise"
-   ]
+   ],
+   "mittwochs_check": "2026-12-16"
   },
   {
    "kanal": "gymfakten",
@@ -740,18 +741,19 @@
   },
   {
    "kanal": "gymfakten",
-   "nr": "11",
-   "auftrag": "auftraege/gymfakten/2026-51_11_protein_30g.json",
+   "nr": "r08",
+   "auftrag": "auftraege/gymfakten/2026-51_r08_fruehstueck_teil3_herzhaft.json",
    "slot": "2026-12-19T07:30",
-   "titel": "Mehr als 30 g Protein pro Mahlzeit sinnlos? 🥩 Mythos oder Fakt #gym",
-   "beschreibung": "Quelle: Trommelen J. et al. (2023), Cell Reports Medicine: 100 g vs. 25 g Protein nach dem Training, größere und länger anhaltende anabole Reaktion.\n\nWelchen Gym-Mythos soll ich als Nächstes checken?\n\n#gym #fitness #protein",
+   "titel": "Herzhaft frühstücken in 2 Minuten: Teil 3 🥪 #frühstück #gesund",
+   "beschreibung": "Herzhaft frühstücken in 2 Minuten: Vollkornbrot, Quark oder Frischkäse und Gemüse obendrauf. Teil 3 unserer Reihe Schnelles Frühstück.\n\nWas isst du morgens? Das beste Frühstück aus den Kommentaren wird Teil 4. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Deutsche Gesellschaft für Ernährung (DGE), lebensmittelbezogene Ernährungsempfehlungen 2024: möglichst Vollkorn, Milch und Milchprodukte täglich, rund 400 g Gemüse und 250 g Obst am Tag. Zusammenfassungen: DAK https://www.dak.de/dak/gesundheit/essen-und-trinken/ernaehrungstipps/10-regeln-der-dge_17726 · aponet https://www.aponet.de/artikel/gesund-essen-und-trinken-was-experten-jetzt-empfehlen-30143\n\nHinweis: Keine medizinische Beratung. Bei Beschwerden ärztlich abklären lassen.\n\n#frühstück #gesundessen #vollkorn #fitwise",
    "tags": [
-    "protein",
-    "eiweiß",
-    "muskelaufbau",
-    "gym mythen",
+    "herzhaftes frühstück",
+    "schnelles frühstück",
+    "vollkornbrot",
+    "gesundes frühstück",
     "fitwise"
-   ]
+   ],
+   "mittwochs_check": "2026-12-16"
   },
   {
    "kanal": "kochen",
@@ -845,18 +847,20 @@
   },
   {
    "kanal": "quizgang",
-   "nr": "12",
-   "auftrag": "auftraege/quizgang/2026-51_12_wm_2026_rueckblick.json",
+   "nr": "12b",
+   "auftrag": "auftraege/quizgang/2026-51_12b_darts_wm_teil2.json",
    "slot": "2026-12-19T18:30",
-   "titel": "WM 2026: Weißt du noch, wer im Finale traf? ⚽ #wm2026 #quiz",
-   "beschreibung": "Spanien ist Weltmeister: Was weißt du noch von der WM? Professor Clever stellt dir fünf Fragen von leicht bis fast unmöglich. Wie viele hattest du? Schreib deine Punktzahl in die Kommentare!\n\nQuellen: FIFA (inside.fifa.com): Spanien gewinnt die WM 2026 in New York/New Jersey; zdfheute: Ferran Torres schießt Spanien nach Verlängerung gegen Argentinien zum Titel; Turnierformat 48 Teams, drei Gastgeber (FIFA); Spanien Weltmeister 2010 in Südafrika\n\n#quiz #wm2026 #allgemeinwissen #lernen",
+   "titel": "Darts-WM Teil 2: Stufe 5 schafft fast keiner 🎯 #darts #quiz",
+   "beschreibung": "Darts-WM, Teil 2: Stufe 5 schafft fast keiner! Professor Clever stellt dir fünf Fragen zur WM im Ally Pally, von leicht bis fast unmöglich. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever!\n\nQuellen: PDC-Regeln (Double Out); WorldinSport, 02.12.2026: WM 11.12.2026–03.01.2027 im Alexandra Palace, 128 Spieler, 1 Mio. £ für den Sieger, 5 Mio. £ gesamt, 2024/25 noch 96 Spieler und 500.000 £, Titelverteidiger Luke Littler (Weltmeister 2025 und 2026) https://worldinsport.com/pdc-world-darts-championship-2027-prize-money/ ; Flashscore: Preisgeld WM 2026/27 https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2026-27-prize-money-how-much-does-the-winner-get/ldeAhfi3/ ; ITV, 04.01.2025: Littler mit 17 jüngster Weltmeister, Rekord Phil Taylor 16 WM-Titel https://www.itv.com/news/2025-01-03/luke-littler-becomes-youngest-ever-player-to-win-world-darts-championships\n\n#quiz #darts #dartswm #allgemeinwissen",
    "tags": [
-    "wm 2026",
-    "spanien weltmeister",
-    "fußball",
+    "darts",
+    "darts wm",
+    "darts wm 2027",
     "quiz",
+    "luke littler",
     "professor clever"
-   ]
+   ],
+   "mittwochs_check": "2026-12-16"
   },
   {
    "kanal": "jura",
@@ -1050,6 +1054,15 @@
     "2026-51_06_genz_kraftsport",
     "2026-51_07_abnehmspritze_muskeln",
     "2026-51_12_wochenrechnung_kraft"
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "grund": "Mittwochs-Check: Gewinner-Reihen verstärken (Darts-WM 525 Aufrufe in 38 h bei Kanal-Median 73; FITWISE Frühstück 602 bei Median 12), gleicher Slot",
+   "videos": [
+    "2026-51_12_wm_2026_rueckblick",
+    "2026-51_08_leichte_gewichte",
+    "2026-51_11_protein_30g"
    ]
   }
  ]

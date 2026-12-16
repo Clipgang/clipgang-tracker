@@ -1,0 +1,121 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Sport",
+  "reihe": "Darts-WM",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "stimme": true,
+  "hook": "Darts-WM, Teil 2: Triffst du alle fünf?",
+  "frage": "Darts-WM Teil 2",
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 schafft fast keiner",
+    "offen": "Stufe fünf schafft fast keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Sechzehn WM-Titel: der Rekord von Phil Taylor",
+    "ende": "Morgen: Was ist älter, Adventskranz oder Coca-Cola?"
+  },
+  "sprechen": {
+    "hook": "Darts, Teil zwei!",
+    "ansagen": [
+      "Stufe eins. Wo muss der letzte Pfeil landen?",
+      "Wie viele Spieler starten bei dieser WM?",
+      "Wie viel Geld bekommt der Weltmeister?",
+      "Jetzt wird es schwer. Wie alt war Luke Littler bei seinem ersten WM-Titel?",
+      "Stufe fünf! Wie viele WM-Titel hat Rekordmann Phil Taylor?"
+    ],
+    "antworten": [
+      "Im Doppel! Darum heißt die Regel Double Out.",
+      "Hundertachtundzwanzig! Bis vor einem Jahr waren es nur sechsundneunzig.",
+      "Eine Million Pfund! Doppelt so viel wie noch zweitausendfünfundzwanzig.",
+      "Siebzehn! Kein Weltmeister war je jünger.",
+      "Sechzehn! Littler hat schon zwei und jagt diesen Rekord."
+    ],
+    "ende": "Wie viele hattest du? Morgen fragt Professor Clever: Was ist älter, Adventskranz oder Coca-Cola?"
+  },
+  "fragen": [
+    {
+      "frage": "Wo muss der letzte Pfeil eines Legs landen?",
+      "visual": {
+        "typ": "bild",
+        "suche": "dartboard close up",
+        "ersatz": "Letzter Pfeil?"
+      },
+      "antwort": "Im Doppel",
+      "zusatz": "Double Out",
+      "fakt": "Darum heißt die Regel Double Out."
+    },
+    {
+      "frage": "Wie viele Spieler starten bei dieser WM?",
+      "visual": {
+        "typ": "text",
+        "text": "? Spieler"
+      },
+      "antwort": "128",
+      "zusatz": "vorher 96",
+      "fakt": "Bis vor einem Jahr waren es nur sechsundneunzig.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "WM 2025",
+            96
+          ],
+          [
+            "WM 2027",
+            128
+          ]
+        ],
+        "einheit": "Spieler"
+      }
+    },
+    {
+      "frage": "Wie viel Geld bekommt der Weltmeister?",
+      "visual": {
+        "typ": "bild",
+        "suche": "british pound coins",
+        "ersatz": "£ ?"
+      },
+      "antwort": "1 Mio. £",
+      "zusatz": "2025 nur 500.000 £",
+      "fakt": "Doppelt so viel wie noch zweitausendfünfundzwanzig."
+    },
+    {
+      "frage": "Wie alt war Luke Littler beim ersten WM-Titel?",
+      "visual": {
+        "typ": "text",
+        "text": "Alter?"
+      },
+      "antwort": "17",
+      "zusatz": "WM 2025, jüngster Weltmeister",
+      "fakt": "Kein Weltmeister war je jünger."
+    },
+    {
+      "frage": "Wie viele WM-Titel hat Rekordmann Phil Taylor?",
+      "visual": {
+        "typ": "text",
+        "text": "Titel?"
+      },
+      "antwort": "16",
+      "zusatz": "Rekord",
+      "fakt": "Littler hat schon zwei und jagt diesen Rekord."
+    }
+  ],
+  "slot": "2026-12-19T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und wer wird Weltmeister: Littler oder jemand anderes? 🎯",
+  "youtube": {
+    "titel": "Darts-WM Teil 2: Stufe 5 schafft fast keiner 🎯 #darts #quiz",
+    "beschreibung": "Darts-WM, Teil 2: Stufe 5 schafft fast keiner! Professor Clever stellt dir fünf Fragen zur WM im Ally Pally, von leicht bis fast unmöglich. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever!\n\nQuellen: PDC-Regeln (Double Out); WorldinSport, 02.12.2026: WM 11.12.2026–03.01.2027 im Alexandra Palace, 128 Spieler, 1 Mio. £ für den Sieger, 5 Mio. £ gesamt, 2024/25 noch 96 Spieler und 500.000 £, Titelverteidiger Luke Littler (Weltmeister 2025 und 2026) https://worldinsport.com/pdc-world-darts-championship-2027-prize-money/ ; Flashscore: Preisgeld WM 2026/27 https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2026-27-prize-money-how-much-does-the-winner-get/ldeAhfi3/ ; ITV, 04.01.2025: Littler mit 17 jüngster Weltmeister, Rekord Phil Taylor 16 WM-Titel https://www.itv.com/news/2025-01-03/luke-littler-becomes-youngest-ever-player-to-win-world-darts-championships\n\n#quiz #darts #dartswm #allgemeinwissen",
+    "tags": [
+      "darts",
+      "darts wm",
+      "darts wm 2027",
+      "quiz",
+      "luke littler",
+      "professor clever"
+    ]
+  }
+}
