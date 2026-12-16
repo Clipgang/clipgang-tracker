@@ -66,5 +66,12 @@
   "dauer_s": 47.2,
   "lufs": -14.0,
   "probleme": []
+ },
+ "auftraege/quizgang/2026-51_12b_darts_wm_teil2.json": {
+  "dauer_s": 55.9,
+  "lufs": -14.0,
+  "probleme": [
+   "zu lang (56 s, Ziel max. 50 s)"
+  ]
  }
 }
