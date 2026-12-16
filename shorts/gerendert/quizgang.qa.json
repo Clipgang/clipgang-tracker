@@ -38,17 +38,17 @@
   "probleme": []
  },
  "auftraege/quizgang/2026-51_09_serien_emoji.json": {
-  "dauer_s": 53.0,
+  "dauer_s": 52.7,
   "lufs": -14.0,
   "probleme": [
    "zu lang (53 s, Ziel max. 50 s)"
   ]
  },
  "auftraege/quizgang/2026-51_10_winter_wahr_falsch.json": {
-  "dauer_s": 52.5,
-  "lufs": -14.0,
+  "dauer_s": 52.9,
+  "lufs": -14.1,
   "probleme": [
-   "zu lang (52 s, Ziel max. 50 s)"
+   "zu lang (53 s, Ziel max. 50 s)"
   ]
  },
  "auftraege/quizgang/2026-51_11_gta6_florida.json": {
@@ -62,10 +62,10 @@
   "probleme": []
  },
  "auftraege/quizgang/2026-51_13_was_ist_aelter.json": {
-  "dauer_s": 51.9,
-  "lufs": -14.1,
+  "dauer_s": 53.3,
+  "lufs": -14.0,
   "probleme": [
-   "zu lang (52 s, Ziel max. 50 s)"
+   "zu lang (53 s, Ziel max. 50 s)"
   ]
  },
  "auftraege/quizgang/2026-51_14_wale_timmy.json": {
