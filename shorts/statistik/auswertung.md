@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 16.12.2026 01:29 UTC)
+# Auswertung für die Agenten (Stand 16.12.2026 07:22 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -58,7 +58,46 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 Noch keine Daten.
 
-## FITWISE (gymfakten), 0 Shorts
+## FITWISE (gymfakten), 2 Shorts
 
-Noch keine Daten.
+**Reihe**
+
+| Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
+|---|---|---|---|---|
+| Alltags-Hack | 1 | 602 | 8.3 | 0.0 |
+
+**Format**
+
+| Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
+|---|---|---|---|---|
+| erklaert | 1 | 602 | 8.3 | 0.0 |
+| zahl | 1 | 12 | 0.0 | 0.0 |
+
+**Titelmuster**
+
+| Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
+|---|---|---|---|---|
+| in_x_minuten | 1 | 602 | 8.3 | 0.0 |
+| Aussage | 1 | 12 | 0.0 | 0.0 |
+
+**Hook-Art**
+
+| Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
+|---|---|---|---|---|
+| situation | 1 | 602 | 8.3 | 0.0 |
+
+**Uhrzeit (UTC+1)**
+
+| Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
+|---|---|---|---|---|
+| 7:00 | 2 | 307 | 8.1 | 0.0 |
+
+**Länge**
+
+| Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
+|---|---|---|---|---|
+| unter 40 s | 2 | 307 | 8.1 | 0.0 |
+
+**Top 3:** 602 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 12 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness
+**Flop 3:** 602 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 12 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness
 

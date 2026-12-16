@@ -674,7 +674,7 @@
  {
   "datum": "2026-12-16",
   "abos": 1,
-  "aufrufe": 6410,
+  "aufrufe": 6942,
   "videos": [
    {
     "video": "rJTG88YUkTQ",
@@ -691,7 +691,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 128.0,
+    "alter_h": 133.9,
     "aufrufe": 11,
     "likes": 0,
     "kommentare": 0
@@ -711,7 +711,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 110.0,
+    "alter_h": 115.9,
     "aufrufe": 527,
     "likes": 3,
     "kommentare": 0
@@ -731,7 +731,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 104.0,
+    "alter_h": 109.9,
     "aufrufe": 366,
     "likes": 1,
     "kommentare": 0
@@ -751,7 +751,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 86.0,
+    "alter_h": 91.9,
     "aufrufe": 1037,
     "likes": 13,
     "kommentare": 0
@@ -771,7 +771,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 80.0,
+    "alter_h": 85.9,
     "aufrufe": 1010,
     "likes": 3,
     "kommentare": 1
@@ -791,7 +791,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 62.0,
+    "alter_h": 67.9,
     "aufrufe": 1008,
     "likes": 11,
     "kommentare": 0
@@ -811,7 +811,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 56.0,
+    "alter_h": 61.9,
     "aufrufe": 1031,
     "likes": 5,
     "kommentare": 1
@@ -831,8 +831,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T13:00:00+01:00",
     "status": "public",
-    "alter_h": 37.5,
-    "aufrufe": 971,
+    "alter_h": 43.4,
+    "aufrufe": 1003,
     "likes": 12,
     "kommentare": 0
    },
@@ -851,8 +851,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:00:00+01:00",
     "status": "public",
-    "alter_h": 31.5,
-    "aufrufe": 481,
+    "alter_h": 37.4,
+    "aufrufe": 482,
     "likes": 2,
     "kommentare": 0
    },
@@ -871,8 +871,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T13:00:00+01:00",
     "status": "public",
-    "alter_h": 13.5,
-    "aufrufe": 507,
+    "alter_h": 19.4,
+    "aufrufe": 511,
     "likes": 1,
     "kommentare": 0
    },
@@ -891,7 +891,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:00:00+01:00",
     "status": "public",
-    "alter_h": 7.5,
+    "alter_h": 13.4,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -911,7 +911,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T13:00:00+01:00",
     "status": "private",
-    "alter_h": -10.5,
+    "alter_h": -4.6,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -931,7 +931,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:00:00+01:00",
     "status": "private",
-    "alter_h": -16.5,
+    "alter_h": -10.6,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

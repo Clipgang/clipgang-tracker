@@ -301,7 +301,7 @@
  {
   "datum": "2026-12-16",
   "abos": 1,
-  "aufrufe": 665,
+  "aufrufe": 814,
   "videos": [
    {
     "video": "m_Tl-pBzO2c",
@@ -318,7 +318,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 43.0,
+    "alter_h": 48.9,
     "aufrufe": 12,
     "likes": 0,
     "kommentare": 0
@@ -338,7 +338,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 31.0,
+    "alter_h": 36.9,
     "aufrufe": 7,
     "likes": 0,
     "kommentare": 0
@@ -358,8 +358,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 43.0,
-    "aufrufe": 600,
+    "alter_h": 48.9,
+    "aufrufe": 602,
     "likes": 5,
     "kommentare": 0
    },
@@ -378,8 +378,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 19.0,
-    "aufrufe": 222,
+    "alter_h": 24.9,
+    "aufrufe": 232,
     "likes": 1,
     "kommentare": 0
    },
@@ -398,8 +398,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
     "status": "public",
-    "alter_h": 7.0,
-    "aufrufe": 11,
+    "alter_h": 12.9,
+    "aufrufe": 12,
     "likes": 0,
     "kommentare": 0
    },
@@ -417,8 +417,8 @@
     "dauer_s": 34.1,
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
-    "status": "private",
-    "alter_h": -5.0,
+    "status": "public",
+    "alter_h": 0.9,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -438,8 +438,28 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:30:00+01:00",
     "status": "private",
-    "alter_h": -17.0,
+    "alter_h": -11.1,
     "aufrufe": 1,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "IOpgu3bVmuI",
+    "auftrag": "auftraege/gymfakten/2026-51_r05_eltern_bewegungsminuten.json",
+    "format": "erklaert",
+    "titel": "Eltern ohne Zeit? 3 x 1 Minute reicht 🏃 #eltern #fitness",
+    "reihe": "Mach mit",
+    "titel_muster": "keine_zeit",
+    "hook_art": "situation",
+    "loop_art": "",
+    "test": "",
+    "stunde": 7,
+    "dauer_s": 36.9,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-17T07:30:00+01:00",
+    "status": "private",
+    "alter_h": -23.1,
+    "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
    }
