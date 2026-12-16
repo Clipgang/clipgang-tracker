@@ -33,6 +33,11 @@ Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shor
   Übung (Checks, Wiederholungen/Timer, falsch→richtig), Statistik (Balken, Ring, Vergleich), Punkt-Karten mit Icon/Foto,
   Teaser-Karte, Open-Loop-Chip, Tag-Zähler, Konfetti/Funken, Shake, Blitz, Lichtstaub. Untertitel y 905 (über dem Coach).
   Neue Übungen = neue Animation in `branding/fitwise3d/fw_coach.html` + `node fw_render.js fw_coach.html <ordner> alle 32 <name>`.
+- 16.12.2026 Professor Clever: Zeitbudget max. 44 s (Wissenssatz fällt von Stufe 1 an weg), Countdown 0,7-s-Takt mit
+  Kreide-Ring, Kreidestaub bei der Auflösung, Schatten, sichtbarer Open Loop (`loops.chip`). Offene KW-51-Quiz neu gerendert.
+- 16.12.2026 Lohn LOGIK: Münzregen + Wackler + Münz-Sound bei jeder Zahl-Auflösung, Open-Loop-Chip, Teaser-Schild.
+- 16.12.2026 Kochen für LAU: Open-Loop-Chip, Teaser-Sticker, Konfetti + Wackler bei Preisen, Stimme mit natürlichen Einstellungen.
+- 16.12.2026 Bre: Schrift darf sich nie überdecken. FITWISE begrenzt Bildtext auf y ≤ 880 (Untertitel ab 890).
 
 ## Offen (Reihenfolge = Priorität)
 3. Professor Clever Teil 2: größerer Professor mit Schatten, Timer-Ring, "Frage x/5" in Kreide, Punkte-Kreise.

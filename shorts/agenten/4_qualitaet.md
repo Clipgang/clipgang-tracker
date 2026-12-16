@@ -60,3 +60,8 @@ Außerdem prüfen: Intro "Ich bin Professor Clever, …" ist drin (setzt der Ren
 Prüfen: echter Mehrwert (nicht nur zusammengeschnittene Shorts), Fakten und Quellen, Kapitel-Zeitmarken stimmen,
 Thumbnail lesbar auf dem Handy, Lautheit und Stimme gleichmäßig über die ganze Länge.
 
+
+## Überdeckung prüfen (Bre, 16.12.2026)
+Bei jedem neuen oder geänderten Baustein 3–5 Standbilder ansehen (ffmpeg -ss <s> -i video -frames:v 1): Kein Text darf
+anderen Text, die Untertitel oder wichtige Bildteile überdecken. Gefunden -> im Renderer Platz/Schriftgröße begrenzen,
+nicht nur im einen Auftrag.
