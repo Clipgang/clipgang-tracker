@@ -67,7 +67,7 @@ KULISSE_WOERTER = [
 ]
 ICON_WOERTER = [
     ("haferflocken", ("hafer", "müsli", "porridge", "frühstück", "vollkorn")), ("apfel", ("apfel", "obst", "beere")),
-    ("banane", ("banane",)), ("shake", ("protein", "eiweiß", "shake")), ("ei", ("ei ", "eier")),
+    ("banane", ("banane",)), ("shake", ("protein", "eiweiß", "shake")), ("ei", ("ei ", "eier ")),
     ("wasser", ("wasser", "trink", "durst", "glas")), ("joghurt", ("joghurt", "milch", "quark")),
     ("kaffee", ("kaffee", "koffein", "espresso")), ("zucker", ("zucker", "süß")), ("nuesse", ("nüsse", "nuss", "mandel")),
     ("brokkoli", ("gemüse", "brokkoli", "salat")), ("karotte", ("karotte", "möhre")),
@@ -180,27 +180,37 @@ def _hintergrund(name, t, dauer, dunkel=False):
     return k.crop((dx, dy, dx + B, dy + H))
 
 
+def _treffer(text, woerter):
+    """Zählt Wortanfänge (\bstamm), damit z. B. 'Weihnachtsmarkt' nicht als 'nacht' zählt."""
+    return sum(len(re.findall(r"(?<![a-zäöüß])" + re.escape(w), text)) for w in woerter)
+
+
 def _thema_kulisse(a):
     if a.get("kulisse"):
         return a["kulisse"]
-    text = " ".join([str(a.get(k, "")) for k in ("frage", "behauptung", "hook", "reihe")] + list(a.get("punkte", [])))
-    text = text.lower()
     if a.get("uebung"):
         return "gym"
+    text = " ".join([str(a.get(k, "")) for k in ("frage", "behauptung", "hook", "reihe")] + list(a.get("punkte", [])))
+    z = a.get("zahl") or {}
+    text = (text + " " + str(z.get("label", "")) + " " + str(z.get("einheit", ""))).lower()
+    beste, punkte = "studio", 0
     for name, woerter in KULISSE_WOERTER:
-        if any(w in text for w in woerter):
-            return name
-    return "studio"
+        n = _treffer(text, woerter)
+        if n > punkte:
+            beste, punkte = name, n
+    return beste
 
 
 def _icon_fuer(text, ausser=()):
     t = " " + text.lower() + " "
+    beste, punkte = None, 0
     for name, woerter in ICON_WOERTER:
         if name in ausser:
             continue
-        if any(w in t for w in woerter):
-            return name
-    return None
+        n = _treffer(t, woerter)
+        if n > punkte:
+            beste, punkte = name, n
+    return beste
 
 
 # ---------------------------------------------------------------------------------------------- Effekte
