@@ -41,7 +41,7 @@ TAFEL = (52, 290, 1028, 990)          # Innenfläche der Tafel
 PROF_X, PROF_FUSS, PROF_S = 872, 1500, 1.2
 T_TIMER = 2.1
 TICK = 0.7            # Countdown 3-2-1 im 0,7-s-Takt (schneller, hält die Spannung)
-ZIEL_DAUER = 44.0     # Bre: Professor Clever max. 45 s
+ZIEL_DAUER = 40.0     # Bre: max. 45 s; Messung liegt ca. 5 s über der Planung
 EMOJI_START, EMOJI_TAKT = 0.35, 0.3
 
 
@@ -568,7 +568,7 @@ def render(auftrag, ausgabe, variante=None):
     plan, dauer = _zeitplan(dauern)
     # Zeitbudget: zu lang -> Wissenssatz ("fakt") von vorne nach hinten weglassen, Stufe 5 behält ihn am längsten
     if not auftrag.get("sprechen", {}).get("antworten"):
-        for i in [0, 1, 2, 3, 4][:n5]:
+        for i in [0, 1, 2, 3, 4][:n5]:  # notfalls auch Stufe 5
             if dauer <= ZIEL_DAUER:
                 break
             if not fr[i].get("fakt"):
