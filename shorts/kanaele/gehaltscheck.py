@@ -231,6 +231,35 @@ def muenzturm(img, x, basis_y, n_ziel, p, gruen=False, breite=150):
     return basis_y - mh - max(0, voll) * schritt     # Oberkante
 
 
+_MZ = {}
+
+
+def _muenz_sound(spur, zeit):
+    try:
+        k = audio.sfx("muenzen")
+        if k:
+            spur.setze(max(0.0, zeit - k[1]), k[0], 0.55)
+    except Exception:
+        pass
+
+
+def _muenzregen(img, dt, x0, y0, seed):
+    """Goldmünzen platzen aus dem Wert heraus und fallen (Dopamin-Moment bei der Auflösung)."""
+    if dt < 0 or dt > 1.6:
+        return
+    if "m" not in _MZ:
+        mg = _bild("muenze_gold.png")
+        _MZ["m"] = [mg.resize((g, int(g * mg.height / mg.width)), Image.BILINEAR) for g in (54, 70, 86)]
+    import random
+    r = random.Random(seed)
+    for _ in range(18):                           # Münzregen an den Seiten, verdeckt keine Zahlen
+        x = r.uniform(30, 250) if r.random() < 0.5 else r.uniform(830, 1050)
+        y = -100 - r.uniform(0, 500) + r.uniform(1300, 1800) * dt + 600 * dt * dt
+        m = _MZ["m"][r.randrange(3)]
+        if -150 < y < H:
+            img.alpha_composite(m, (int(x - m.width / 2), int(y - m.height / 2)))
+
+
 def render_neu(auftrag, ausgabe, variante=None):
     from shorts.engine import stimme
     szenen = auftrag["szenen"]
@@ -248,6 +277,7 @@ def render_neu(auftrag, ausgabe, variante=None):
     # ---- Audio planen ----
     spur = audio.Spur(dauer)
     starts, t0 = [], 0.0
+    knall = []                                   # (zeit, x, y): Münz-Explosion + kurzer Wackler
     for s, dd, st, txt in zip(szenen, dauern, stimmen, anzeige):
         starts.append(t0)
         typ = s["typ"]
@@ -259,11 +289,16 @@ def render_neu(auftrag, ausgabe, variante=None):
             spur.setze(t0 + 0.03, audio.pop(), 0.8)
             spur.setze(t0 + 0.5, audio.zaehlen(1.2), 0.8)
             spur.setze(t0 + 1.7, audio.kaching(), 0.9)
+            _muenz_sound(spur, t0 + 1.75)
+            knall.append((t0 + 1.7, B / 2 + 40, 655))
         elif typ == "balken":
             for i in range(len(s["werte"])):
                 tb = t0 + 0.4 + i * s.get("abstand", 2.4)
                 spur.setze(tb, audio.zaehlen(1.0, 400 + i * 200, 1200 + i * 300), 0.7)
                 spur.setze(tb + 1.0, audio.kaching(), 0.75)
+                if i == len(s["werte"]) - 1:
+                    _muenz_sound(spur, tb + 1.05)
+                    knall.append((tb + 1.0, B / 2, 700))
         if t0 > 0:
             spur.setze(t0 - 0.28, audio.whoosh(), 0.7)
         t0 += dd
@@ -274,6 +309,17 @@ def render_neu(auftrag, ausgabe, variante=None):
     marke = schild("LOHN LOGIK", font("black", 40), fill=GRUEN, pad=(30, 14))
     q_schild = schild(quelle, font("bold", 26), max_b=900, fill=(110, 95, 80), pad=(22, 10)) if quelle else None
     bg_cache = {}
+    lo = auftrag.get("loops") or {}
+    chip_s = schild(lo["chip"], font("black", 34), max_b=860, fill=(60, 40, 10), rand_farbe=(200, 150, 30),
+                    grund=(255, 214, 90), glanz=(255, 236, 160), pad=(26, 12)) if lo.get("chip") else None
+    bis = lo.get("chip_bis")
+    if isinstance(bis, int) and 0 <= bis < len(starts):
+        chip_bis = starts[bis]
+    else:
+        letzte = [i for i, sz in enumerate(szenen) if sz["typ"] in ("zahl", "balken")]
+        chip_bis = starts[letzte[-1]] + 1.7 if letzte else dauer - 3
+    teaser_s = schild(auftrag["teaser"], font("black", 36), max_b=880, fill=(60, 40, 10), rand_farbe=(200, 150, 30),
+                      grund=(255, 214, 90), glanz=(255, 236, 160), pad=(26, 12)) if auftrag.get("teaser") else None
     for fi in range(int(dauer * FPS)):
         t = fi / FPS
         idx = max(i for i, st in enumerate(starts) if st <= t)
@@ -368,6 +414,18 @@ def render_neu(auftrag, ausgabe, variante=None):
 
         if q_schild is not None:
             einsetzen(img, q_schild, B / 2, 1575, 0.85)
+        # Sichtbarer Open Loop oben (bis zur Auflösung) und Teaser aufs nächste Video am Ende
+        if chip_s is not None and 0.9 <= t < chip_bis:
+            einsetzen(img, chip_s, B / 2, 268, plopp(t - 0.9)[0] * (1 + 0.03 * math.sin(t * 6)))
+        if teaser_s is not None and typ == "ende" and lt > 0.8:
+            einsetzen(img, teaser_s, B / 2, 330, *plopp(lt - 0.8))
+        for tk, kx, ky in knall:
+            _muenzregen(img, t - tk, kx, ky, int(tk * 10))
+        wack = max((t - tk for tk, _, _ in knall if 0 <= t - tk < 0.3), default=None)
+        if wack is not None:
+            k = math.exp(-wack * 12)
+            img = img.transform(img.size, Image.AFFINE, (1, 0, -14 * k * math.sin(wack * 70), 0, 1,
+                                                         -9 * k * math.cos(wack * 55)), Image.BILINEAR)
         r.frame(img)
 
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as w:

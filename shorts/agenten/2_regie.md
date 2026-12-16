@@ -126,6 +126,12 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
   fehlt es, bildet der Renderer den Text aus den Szenen. Optional `"umgebung": "stadt|land|kueste|berge|industrie"` passend zum Beruf,
   sonst wird sie aus dem Thema erraten. Lohn-Leiter = Münztürme in `balken`, grüne Münzen für Werte mit grüner `farbe`.
   Mit Stimme wird ein Video etwa doppelt so lang wie die Summe der `dauer`: Sprechtexte kurz halten, Ziel 35–45 s.)
+  (Bau 16.12.2026, Pflicht ab jetzt: `loops` {chip: sichtbarer Open Loop oben, z. B. "Gleich: der Unterschied pro Jahr",
+  chip_bis: Szenen-Index der Auflösung, sonst bis zur letzten Zahl} und `teaser` (gelbes Schild am Ende, "Morgen: Was
+  verdient ein Pilot?"). Bei jeder Zahl-Auflösung regnet es Münzen mit Sound und das Bild wackelt kurz.)
+- quizgang (Bau 16.12.2026): Renderer kürzt automatisch auf max. 44 s (Wissenssatz `fakt` fällt von Stufe 1 an weg, Stufe 5
+  behält ihn). Trotzdem kurz schreiben: Frage max. 10 Wörter, `fakt` max. 10 Wörter. `loops.chip` ersetzt die Zeile
+  "5 Stufen · 3 Sekunden" unter dem Hook (z. B. "Stufe 5 schafft fast keiner"). Countdown 3-2-1 im 0,7-s-Takt mit Kreide-Ring.
 - gymfakten (`mythos_fakt`): behauptung, urteil (Mythos|Fakt), punkte (2–4), studie {quelle, aussage}, ende
   (Bau 16.12.2026, FITWISE 3D: Formate `mythos_fakt`, `erklaert` (frage), `zahl`, `rechnung` wie bisher. Dazu optional – und
   pro Video mindestens ZWEI davon, damit kein Video gleich aussieht:
