@@ -1,0 +1,170 @@
+{
+ "skala_render": 1.4,
+ "anims": {
+  "atmen": {
+   "frames": 32,
+   "anker": [
+    375.4,
+    1389.5
+   ],
+   "groesse": [
+    1095,
+    1105
+   ]
+  },
+  "ausfallschritt": {
+   "frames": 32,
+   "anker": [
+    80.4,
+    1312.5
+   ],
+   "groesse": [
+    669,
+    1044
+   ]
+  },
+  "dehnen": {
+   "frames": 32,
+   "anker": [
+    390.4,
+    1432.5
+   ],
+   "groesse": [
+    1084,
+    1148
+   ]
+  },
+  "gehen": {
+   "frames": 32,
+   "anker": [
+    68.4,
+    1317.5
+   ],
+   "groesse": [
+    606,
+    1065
+   ]
+  },
+  "hampelmann": {
+   "frames": 32,
+   "anker": [
+    373.4,
+    1407.5
+   ],
+   "groesse": [
+    1077,
+    1127
+   ]
+  },
+  "idle": {
+   "frames": 32,
+   "anker": [
+    114.4,
+    1316.5
+   ],
+   "groesse": [
+    572,
+    1036
+   ]
+  },
+  "jubeln": {
+   "frames": 32,
+   "anker": [
+    280.4,
+    1451.5
+   ],
+   "groesse": [
+    857,
+    1169
+   ]
+  },
+  "kniebeuge": {
+   "frames": 32,
+   "anker": [
+    75.4,
+    1313.5
+   ],
+   "groesse": [
+    697,
+    1039
+   ]
+  },
+  "kniebeuge_falsch": {
+   "frames": 32,
+   "anker": [
+    75.4,
+    1313.5
+   ],
+   "groesse": [
+    701,
+    1045
+   ]
+  },
+  "liegestuetz": {
+   "frames": 32,
+   "anker": [
+    272.4,
+    821.5
+   ],
+   "groesse": [
+    995,
+    567
+   ]
+  },
+  "nachdenken": {
+   "frames": 32,
+   "anker": [
+    107.4,
+    1312.5
+   ],
+   "groesse": [
+    579,
+    1032
+   ]
+  },
+  "plank": {
+   "frames": 32,
+   "anker": [
+    253.4,
+    731.5
+   ],
+   "groesse": [
+    963,
+    471
+   ]
+  },
+  "vorbeugen": {
+   "frames": 32,
+   "anker": [
+    74.4,
+    1308.5
+   ],
+   "groesse": [
+    713,
+    1030
+   ]
+  },
+  "winken": {
+   "frames": 32,
+   "anker": [
+    92.4,
+    1373.5
+   ],
+   "groesse": [
+    749,
+    1092
+   ]
+  },
+  "zeigen": {
+   "frames": 32,
+   "anker": [
+    100.4,
+    1370.5
+   ],
+   "groesse": [
+    504,
+    1091
+   ]
+  }
+ }
+}

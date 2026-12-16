@@ -127,6 +127,20 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
   sonst wird sie aus dem Thema erraten. Lohn-Leiter = Münztürme in `balken`, grüne Münzen für Werte mit grüner `farbe`.
   Mit Stimme wird ein Video etwa doppelt so lang wie die Summe der `dauer`: Sprechtexte kurz halten, Ziel 35–45 s.)
 - gymfakten (`mythos_fakt`): behauptung, urteil (Mythos|Fakt), punkte (2–4), studie {quelle, aussage}, ende
+  (Bau 16.12.2026, FITWISE 3D: Formate `mythos_fakt`, `erklaert` (frage), `zahl`, `rechnung` wie bisher. Dazu optional – und
+  pro Video mindestens ZWEI davon, damit kein Video gleich aussieht:
+  `uebung` {animation, titel, checks (max. 3, je max. 4 Wörter), wdh ODER sekunden, optional falsch: "kniebeuge_falsch" + fehler},
+  `statistik` {art: balken|ring|vergleich, titel, werte [{label, wert, einheit}], quelle, nach_punkt},
+  `bilder` (je Punkt ein Icon-Name oder "foto:<englischer Suchbegriff>" für echte Fotos, v. a. Essen),
+  `loops` {chip: sichtbarer Open Loop oben, z. B. "Gleich: der Fehler, den fast alle machen", chip_bis: "punkt:2"},
+  `teaser` (gelbe Karte am Ende, z. B. "Morgen: Tag 5 – Liegestütz"), `tag` (30-Tage-Challenge, zeigt TAG x/30),
+  `kulisse` (studio|gym|park|schlafzimmer|kueche, sonst nach Thema), `coach` {szenentyp: animation}.
+  Sprechtext für die neuen Szenen in `sprechen.uebung` und `sprechen.statistik` (ohne Ziffern). Coach-Animationen:
+  idle, winken, zeigen, nachdenken, jubeln, kniebeuge, kniebeuge_falsch, liegestuetz, plank, ausfallschritt, hampelmann,
+  dehnen, vorbeugen, gehen, atmen. Andere Übung nötig: die ähnlichste nehmen und unter "Für den Bau" melden.
+  Icons: haferflocken, apfel, banane, ei, wasser, shake, joghurt, kaffee, zucker, nuesse, brokkoli, karotte, steak, dose,
+  mond, bett, handy, uhr, waage, schuh, treppe, herz, gehirn, flamme, blitz, thermometer, stuhl, hantel, kettlebell.
+  Ohne `bilder` sucht der Renderer passende Icons selbst. Ziel 30–45 s.)
 - jura (`ist_das_legal`): szene_typ, frage, szene_text, urteil (Legal|Illegal|Kommt drauf an), norm, punkte, ende
 - kochen (`unter2`): szenen [hook, zutaten, schritt…, summe, ende] mit sprechen, bild (englische Suchbegriffe),
   Preisen mit Quelle und Datum
@@ -172,6 +186,11 @@ Vier Reihen, im Wechsel (pro Woche jede Reihe mindestens zweimal, nie dieselbe R
 Schluss jedes Videos: Frage an die Zuschauer ("Was tut dir am meisten weh? Dazu mache ich die nächste Übung") und
 Vorschläge aus Kommentaren als eigene Folgen umsetzen. Gesundheits-Hinweis in jede Beschreibung
 ("keine medizinische Beratung, bei Beschwerden ärztlich abklären").
+Umsetzung im Auftrag (ab 16.12.2026): "Mach mit" = `uebung` mit `sekunden` oder `wdh`, Coach macht vor, Stimme zählt mit;
+"Gym-Basics richtig" = `uebung` mit `falsch` + `fehler` (erst rot "SO NICHT", dann richtig mit Checks); "Alltags-Hack" =
+`statistik` mit der offiziellen Empfehlung/Studie + `bilder`; "30-Tage-Challenge" = `tag` + `uebung` + `teaser` auf den
+nächsten Tag. Jedes Video hat `loops.chip` (sichtbarer Open Loop) und `teaser` (Closed Loop + neuer Open Loop) und den
+gesprochenen Re-Hook in der Mitte ("Und Punkt drei ist der, den fast alle falsch machen.").
 
 ## LOHN LOGIK: Konzept "Dein Kompass durch die Arbeitswelt" (Bre, 14.12.2026, ersetzt den reinen Steuer-/Mindestlohn-Mix)
 Zielgruppe: Schüler, Azubis, Studierende, Berufstätige, die wissen wollen, was Jobs wirklich bringen. Jede Zahl mit Quelle

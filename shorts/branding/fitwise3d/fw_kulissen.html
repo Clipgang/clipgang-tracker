@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// FITWISE 3D-Kulissen, gleiche Kamera wie der Coach (Boden y=0, Coach bei x=0,z=0). Mitte bleibt frei.
+import * as THREE from 'three';
+const W = 1080, H = 1920;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.1; r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const cam = new THREE.PerspectiveCamera(34, W / H, .1, 200);
+cam.position.set(0.5, 1.75, 8.6); cam.lookAt(0, 1.15, 0);
+const F = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, flatShading: true, roughness: .6, metalness: .05, ...o });
+const G = (c, i = 1) => new THREE.MeshBasicMaterial({ color: c });
+let rng = 1; const rnd = () => (rng = (rng * 16807) % 2147483647) / 2147483647;
+function verlauf(stops) { const c = document.createElement('canvas'); c.width = 2; c.height = 512; const g = c.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+  stops.forEach(([p, col]) => gr.addColorStop(p, col)); g.fillStyle = gr; g.fillRect(0, 0, 2, 512); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
+function M(s, g, m, x = 0, y = 0, z = 0, sh = true) { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = sh; o.receiveShadow = true; s.add(o); return o; }
+function licht(s, hemi = [0xb9a8ff, 0x1a1030, .9], keyI = 2.0, keyC = 0xffffff) {
+  s.add(new THREE.HemisphereLight(hemi[0], hemi[1], hemi[2]));
+  const k = new THREE.DirectionalLight(keyC, keyI); k.position.set(3, 8, 6); k.castShadow = true; k.shadow.mapSize.set(2048, 2048);
+  Object.assign(k.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10 }); k.shadow.radius = 5; s.add(k); }
+function boden(s, farbe, radius = 30, seg = 9) { const f = M(s, new THREE.CircleGeometry(radius, seg), F(farbe), 0, 0, 0, false); f.rotation.x = -Math.PI / 2; return f; }
+function kristalle(s, n, farben, zmin = -3, zmax = -7) { rng = 9; for (let i = 0; i < n; i++) { const m = M(s, new THREE.OctahedronGeometry(.06 + rnd() * .12), G(farben[i % farben.length]), (rnd() - .5) * 9, .8 + rnd() * 5, zmin - rnd() * (zmax - zmin) * -1, false); m.rotation.set(rnd(), rnd(), 0); } }
+function ringBoden(s, col) { const m = M(s, new THREE.RingGeometry(1.15, 1.25, 7), G(col), 0, .012, 0, false); m.rotation.x = -Math.PI / 2; const l = new THREE.PointLight(col, 4, 4, 2); l.position.set(0, .3, .4); s.add(l); }
+function baum(s, x, z, h = 2.4, farbe = 0x2f9e44) { M(s, new THREE.CylinderGeometry(.1, .14, h * .4, 5), F(0x6b4226), x, h * .2, z); M(s, new THREE.IcosahedronGeometry(h * .32, 0), F(farbe), x, h * .55, z); M(s, new THREE.IcosahedronGeometry(h * .24, 0), F(farbe), x + h * .12, h * .78, z - .1); }
+function tanne(s, x, z, h = 3, farbe = 0x23804a) { M(s, new THREE.CylinderGeometry(.08, .1, h * .2, 5), F(0x6b4226), x, h * .1, z); for (let i = 0; i < 3; i++) M(s, new THREE.ConeGeometry(h * (.32 - i * .07), h * .38, 6), F(farbe), x, h * (.3 + i * .22), z); }
+
+const K = {
+  studio() { const s = new THREE.Scene(); s.background = verlauf([[0, '#120c2a'], [.55, '#2a1d5c'], [1, '#0d0a1e']]); licht(s);
+    const rl = new THREE.DirectionalLight(0xff4d6d, 2.2); rl.position.set(-6, 3, -4); s.add(rl); const rr = new THREE.DirectionalLight(0x22e3ff, 2.4); rr.position.set(6, 3, -4); s.add(rr);
+    boden(s, 0x1c1440, 14); ringBoden(s, 0x22e3ff); kristalle(s, 18, [0x22e3ff, 0x7b5cff]); return s; },
+  gym() { const s = new THREE.Scene(); s.background = verlauf([[0, '#0b1020'], [1, '#18203a']]); licht(s, [0x9fb4ff, 0x10131f, .8], 1.6);
+    const f = boden(s, 0x1a1f30, 30, 4); f.rotation.z = Math.PI / 4;
+    for (let i = -6; i <= 6; i++) { M(s, new THREE.BoxGeometry(.02, .002, 20), G(0x262d45), i * 1.2, .005, -4, false); }
+    M(s, new THREE.BoxGeometry(30, 8, .3), F(0x1e2540), 0, 4, -6.5, false);
+    for (const x of [-5, -1.5, 2, 5.5]) { M(s, new THREE.BoxGeometry(2.6, .08, .12), G(0x22e3ff), x, 4.6, -6.3, false); const l = new THREE.PointLight(0x22e3ff, 6, 6, 2); l.position.set(x, 4.2, -5.6); s.add(l); }
+    // Hantelablage links, Bank rechts, Kettlebells
+    M(s, new THREE.BoxGeometry(2.6, .1, .6), F(0x3a4160), -3.4, .9, -3.2); for (const yy of [.45, .9]) for (let i = 0; i < 5; i++) { const x = -4.5 + i * .55; const h = M(s, new THREE.CylinderGeometry(.13, .13, .5, 6), F(0x2b2f45), x, yy + .14, -3.2); h.rotation.x = Math.PI / 2; }
+    for (const x of [-4.7, -2.1]) M(s, new THREE.BoxGeometry(.08, 1, .5), F(0x3a4160), x, .5, -3.2);
+    M(s, new THREE.BoxGeometry(.5, .14, 2), F(0xff3d8b), 3.4, .55, -2.6); M(s, new THREE.BoxGeometry(.12, .5, .12), F(0x3a4160), 3.4, .25, -1.9); M(s, new THREE.BoxGeometry(.12, .5, .12), F(0x3a4160), 3.4, .25, -3.3);
+    for (const [x, z] of [[2.6, -1.2], [3.1, -.8]]) { M(s, new THREE.IcosahedronGeometry(.22, 1), F(0x5a5f80), x, .22, z); }
+    const matte = M(s, new THREE.BoxGeometry(2.4, .03, 1.2), F(0x2fd8f0, { emissive: 0x0a4a55, emissiveIntensity: .5 }), 0, .015, 0, false); return s; },
+  park() { const s = new THREE.Scene(); s.background = verlauf([[0, '#5aa8ff'], [.45, '#ffc18a'], [.62, '#ffd9a8'], [1, '#ffe7c4']]); s.fog = new THREE.Fog(0xffd9b0, 14, 40);
+    licht(s, [0xfff0d8, 0x4a6a3a, 1.1], 2.4, 0xfff0d8); boden(s, 0x6cc551, 60, 12);
+    for (const [x, z, h] of [[-12, -22, 6], [10, -25, 7], [0, -30, 5]]) { const b = M(s, new THREE.IcosahedronGeometry(h, 0), F(0x8fd16a), x, -h * .55, z, false); b.scale.set(2, 1, 1); }
+    const weg = M(s, new THREE.PlaneGeometry(2.2, 40), F(0xe8c99a), 0, .01, -15, false); weg.rotation.x = -Math.PI / 2;
+    rng = 4; for (const [x, z] of [[-3.6, -2.5], [-5.2, -5.5], [3.8, -3], [5.5, -6.5], [-2.8, -9], [2.6, -11], [-7, -12], [7.5, -10]]) (rnd() > .4 ? baum : tanne)(s, x, z, 2.2 + rnd() * 1.4, rnd() > .5 ? 0x3fbf4a : 0x2f9e44);
+    M(s, new THREE.IcosahedronGeometry(1.6, 1), G(0xfff3c4), 6, 9, -35, false);
+    for (const [x, y] of [[-4, 7], [3, 8.2], [-1, 9.4]]) { const w = M(s, new THREE.IcosahedronGeometry(.8, 0), G(0xffffff), x, y, -20, false); w.scale.set(2.2, .7, 1); }
+    for (const [x, z] of [[-1.8, -1], [1.9, -1.6], [-2.4, 1.2]]) M(s, new THREE.IcosahedronGeometry(.25, 0), F(0x9a9a9a), x, .1, z); return s; },
+  schlafzimmer() { const s = new THREE.Scene(); s.background = verlauf([[0, '#0a0f2a'], [1, '#161b40']]); licht(s, [0x7080ff, 0x101030, .7], 1.0, 0xaab8ff);
+    boden(s, 0x2a2550, 30, 4).rotation.z = Math.PI / 4; M(s, new THREE.BoxGeometry(30, 10, .3), F(0x1d2150), 0, 5, -5.5, false);
+    M(s, new THREE.BoxGeometry(2.4, 3, .1), G(0x0b1a40), -2.6, 4.2, -5.3, false); M(s, new THREE.BoxGeometry(2.6, .12, .2), F(0x3a3a70), -2.6, 2.65, -5.2, false);
+    const mond = M(s, new THREE.IcosahedronGeometry(.45, 1), G(0xfff2b0), -2.2, 4.8, -5.2, false);
+    rng = 2; for (let i = 0; i < 14; i++) M(s, new THREE.OctahedronGeometry(.03 + rnd() * .03), G(0xffffff), -3.6 + rnd() * 2, 3 + rnd() * 2.6, -5.2, false);
+    const ml = new THREE.PointLight(0x9fb4ff, 8, 10, 2); ml.position.set(-2.4, 4, -4.5); s.add(ml);
+    // Bett rechts hinten
+    M(s, new THREE.BoxGeometry(2.6, .45, 3.4), F(0x5a4a8a), 3.8, .25, -3.6); M(s, new THREE.BoxGeometry(2.5, .3, 3.3), F(0xe8e6ff), 3.8, .6, -3.6); M(s, new THREE.BoxGeometry(2.52, .32, 2), F(0x2fd8f0), 3.8, .64, -3.0);
+    M(s, new THREE.BoxGeometry(1.2, .25, .7), F(0xffffff), 3.8, .85, -4.8); M(s, new THREE.BoxGeometry(2.6, 1.4, .2), F(0x5a4a8a), 3.8, .9, -5.3);
+    // Nachttischlampe
+    M(s, new THREE.BoxGeometry(.7, .7, .7), F(0x4a3a7a), 1.9, .35, -4.6); M(s, new THREE.ConeGeometry(.3, .4, 7, 1, true), G(0xffd28a), 1.9, 1.05, -4.6, false);
+    const lampe = new THREE.PointLight(0xffb060, 6, 5, 2); lampe.position.set(1.9, 1.0, -4.3); s.add(lampe);
+    M(s, new THREE.CircleGeometry(1.6, 9), F(0x4b3f8a), 0, .01, .2, false).rotation.x = -Math.PI / 2; return s; },
+  kueche() { const s = new THREE.Scene(); s.background = verlauf([[0, '#ffe9d6'], [1, '#ffd6b8']]); licht(s, [0xfff4e8, 0x6a5040, 1.2], 2.2, 0xfff4e8);
+    boden(s, 0xd9c2a8, 30, 4).rotation.z = Math.PI / 4; M(s, new THREE.BoxGeometry(30, 10, .3), F(0xfff4ea), 0, 5, -4.6, false);
+    for (let i = 0; i < 14; i++) for (let j = 0; j < 4; j++) M(s, new THREE.BoxGeometry(.48, .28, .02), F((i + j) % 2 ? 0x9fe8f5 : 0xd8f6fb), -6 + i * .5 + (j % 2) * .25, 1.35 + j * .3, -4.44, false);
+    // Arbeitsplatte links + rechts
+    for (const [x, w] of [[-4.3, 4.2], [4.3, 4.2]]) { M(s, new THREE.BoxGeometry(w, 1.1, 1.3), F(0x2fa8c0), x, .55, -3.7); M(s, new THREE.BoxGeometry(w + .1, .1, 1.4), F(0xf4efe8), x, 1.15, -3.7);
+      for (let i = 0; i < 3; i++) M(s, new THREE.BoxGeometry(.5, .05, .04), F(0xffffff), x - w / 3 + i * w / 3, .95, -3.03, false); }
+    M(s, new THREE.BoxGeometry(1.4, 3.2, 1.3), F(0xf8f8fb), -6.8, 1.6, -3.6); M(s, new THREE.BoxGeometry(.06, .9, .06), F(0xc9cbd6), -6.2, 2.2, -2.9);
+    // Regal mit Gläsern, Obstschale, Pflanze
+    M(s, new THREE.BoxGeometry(3, .08, .5), F(0x8a5a3a), 3.4, 3.2, -4.25, false);
+    for (let i = 0; i < 5; i++) M(s, new THREE.CylinderGeometry(.16, .16, .45, 7), F([0xffd23f, 0xf3e9d8, 0xb07a45, 0xff8a1f, 0x9fe8ff][i]), 2.2 + i * .6, 3.46, -4.2);
+    M(s, new THREE.CylinderGeometry(.45, .3, .2, 8), F(0xffffff), -3.6, 1.32, -3.6); for (const [dx, c] of [[-.15, 0xe0283f], [.15, 0xffd23f], [0, 0x3fbf4a]]) M(s, new THREE.IcosahedronGeometry(.17, 0), F(c), -3.6 + dx, 1.5, -3.6 + (c === 0x3fbf4a ? .15 : 0));
+    M(s, new THREE.CylinderGeometry(.22, .18, .35, 6), F(0xff8a5a), 5.2, 1.38, -3.6); M(s, new THREE.IcosahedronGeometry(.4, 0), F(0x3fbf4a), 5.2, 1.85, -3.6);
+    M(s, new THREE.BoxGeometry(2.2, 1.6, .1), G(0xbfe8ff), -1.2, 3.4, -4.4, false); M(s, new THREE.BoxGeometry(2.4, .1, .2), F(0xffffff), -1.2, 2.55, -4.35, false);
+    M(s, new THREE.CircleGeometry(1.5, 9), F(0xf2a65a), 0, .01, .2, false).rotation.x = -Math.PI / 2; return s; },
+};
+window.NAMEN = Object.keys(K);
+let akt = null;
+window.zeige = (n) => { akt = K[n](); r.render(akt, cam); };
+window.bild = () => r.domElement.toDataURL('image/png');
+window.FERTIG = true;
+</script></body></html>

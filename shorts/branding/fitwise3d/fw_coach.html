@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// FITWISE 3D-Coach: Low-Poly-Figur mit Gelenken, Posen je Übung, 2-Gelenk-IK für Füße/Hände am Boden.
+// window.posiere(anim, phase) stellt die Pose ein, window.bild() gibt das PNG (transparent) zurück.
+import * as THREE from 'three';
+const W = 1080, H = 1920;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true });
+r.setSize(W, H); r.setPixelRatio(1.4); r.setClearColor(0x000000, 0);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.1;
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(34, W / H, .1, 100);
+cam.position.set(0.5, 1.75, 8.6); cam.lookAt(0, 1.15, 0);
+window.CAM = cam;
+
+scene.add(new THREE.HemisphereLight(0xb9a8ff, 0x1a1030, 1.0));
+const key = new THREE.DirectionalLight(0xffffff, 2.3); key.position.set(3, 8, 6); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4 }); key.shadow.radius = 6;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xfff2e6, .9); fill.position.set(.5, 2, 8); scene.add(fill);
+const rimL = new THREE.DirectionalLight(0xff4d9d, 2.0); rimL.position.set(-6, 3, -4); scene.add(rimL);
+const rimR = new THREE.DirectionalLight(0x22e3ff, 2.4); rimR.position.set(6, 3, -4); scene.add(rimR);
+
+const boden = new THREE.Mesh(new THREE.PlaneGeometry(12, 12), new THREE.ShadowMaterial({ opacity: .42 }));
+boden.rotation.x = -Math.PI / 2; boden.receiveShadow = true; scene.add(boden);
+
+const flat = (col, o = {}) => new THREE.MeshStandardMaterial({ color: col, flatShading: true, roughness: .55, metalness: .05, ...o });
+const M = {
+  shirt: flat(0x2fd8f0, { emissive: 0x0a4a55, emissiveIntensity: .55 }),
+  shirtRot: flat(0xff5a72, { emissive: 0x55101e, emissiveIntensity: .55 }),
+  hose: flat(0x2b2550), haut: flat(0xf0c09a), haar: flat(0x2a1d1a), schuh: flat(0xffffff),
+  sohle: flat(0xff3d8b), auge: flat(0x14101e, { roughness: .2 }),
+};
+function limb(len, r1, r2, mat, seg = 6) {
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, len, seg), mat);
+  m.geometry.translate(0, -len / 2, 0); m.castShadow = true; return m;
+}
+function kugel(rad, mat, det = 0) { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(rad, det), mat); m.castShadow = true; return m; }
+const grp = (p, x = 0, y = 0, z = 0) => { const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.order = 'ZXY'; p.add(g); return g; };
+
+const L1 = .46, L2 = .45, A1 = .3, A2 = .29;
+const root = new THREE.Group(); scene.add(root);
+const becken = grp(root, 0, 1, 0); becken.rotation.order = 'YXZ';
+const beckenM = new THREE.Mesh(new THREE.CylinderGeometry(.17, .15, .2, 7), M.hose); beckenM.scale.z = .75; beckenM.castShadow = true; becken.add(beckenM);
+const bein = {}, arm = {};
+for (const s of [-1, 1]) {
+  const hip = grp(becken, s * .1, -.06, 0);
+  hip.add(limb(L1, .085, .065, M.hose));
+  const knie = grp(hip, 0, -L1, 0); knie.add(kugel(.065, M.hose)); knie.add(limb(L2, .06, .045, M.haut));
+  const fg = grp(knie, 0, -L2, 0);
+  const fuss = new THREE.Mesh(new THREE.BoxGeometry(.12, .08, .27), M.schuh); fuss.position.set(0, -.035, .06); fuss.castShadow = true; fg.add(fuss);
+  const sohle = new THREE.Mesh(new THREE.BoxGeometry(.125, .025, .28), M.sohle); sohle.position.set(0, -.075, .06); fg.add(sohle);
+  const zeh = new THREE.Object3D(); zeh.position.set(0, -.08, .19); fg.add(zeh);
+  const ferse = new THREE.Object3D(); ferse.position.set(0, -.08, -.07); fg.add(ferse);
+  bein[s] = { hip, knie, fg, zeh, ferse };
+}
+const wirbel = grp(becken, 0, .05, 0); wirbel.rotation.order = 'YXZ';
+const rumpf = new THREE.Mesh(new THREE.CylinderGeometry(.2, .16, .52, 7), M.shirt); rumpf.geometry.translate(0, .26, 0); rumpf.scale.set(1.25, 1, .78); rumpf.castShadow = true; wirbel.add(rumpf);
+const brust = grp(wirbel, 0, .5, 0);
+const kragen = kugel(.12, M.shirt); kragen.scale.set(1.9, .5, 1.2); brust.add(kragen);
+const kopfG = grp(brust, 0, .1, 0);
+const hals = limb(.08, .05, .055, M.haut); hals.geometry.translate(0, .08, 0); kopfG.add(hals);
+const kopf = kugel(.13, M.haut, 1); kopf.position.y = .17; kopf.scale.set(.95, 1.08, 1); kopfG.add(kopf);
+const haar = new THREE.Mesh(new THREE.SphereGeometry(.137, 8, 5, 0, Math.PI * 2, 0, Math.PI * .45), M.haar); haar.position.y = .185; haar.rotation.x = -.35; haar.castShadow = true; kopfG.add(haar);
+const band = new THREE.Mesh(new THREE.CylinderGeometry(.138, .138, .04, 10), M.shirt); band.position.y = .22; band.rotation.x = -.15; kopfG.add(band);
+for (const s of [-1, 1]) { const a = kugel(.016, M.auge); a.position.set(s * .045, .175, .12); kopfG.add(a); }
+for (const s of [-1, 1]) {
+  const sch = grp(brust, s * .22, -.04, 0);
+  sch.add(kugel(.075, M.shirt));
+  sch.add(limb(A1, .058, .048, M.shirt));
+  const ell = grp(sch, 0, -A1, 0); ell.add(limb(A2, .045, .038, M.haut));
+  const hand = kugel(.05, M.haut); hand.position.y = -A2 - .02; ell.add(hand);
+  const hp = new THREE.Object3D(); hp.position.y = -A2 - .06; ell.add(hp);
+  arm[s] = { sch, ell, hp };
+}
+function shirtFarbe(rot) { const m = rot ? M.shirtRot : M.shirt; rumpf.material = m; kragen.material = m; band.material = m; for (const s of [-1, 1]) { arm[s].sch.children[0].material = m; arm[s].sch.children[1].material = m; } }
+
+// 2-Gelenk-IK: Gelenk g (Euler ZXY) zeigt mit Kette (a, b) auf Weltpunkt ziel. knieVor: Knick nach vorn (Bein) / hinten (Arm).
+const _v = new THREE.Vector3();
+function ik(g, mitte, a, b, ziel, knieVor) {
+  root.updateMatrixWorld(true);
+  _v.copy(ziel); g.parent.worldToLocal(_v); _v.sub(g.position);
+  const rz = Math.atan2(_v.x, -_v.y);
+  const y1 = -Math.hypot(_v.x, _v.y), z1 = _v.z;
+  let d = Math.hypot(y1, z1); d = Math.min(d, a + b - 1e-4); d = Math.max(d, Math.abs(a - b) + 1e-3);
+  const phi = Math.atan2(z1, -y1);
+  const beta = Math.acos(Math.min(1, Math.max(-1, (a * a + d * d - b * b) / (2 * a * d))));
+  const gamma = Math.acos(Math.min(1, Math.max(-1, (a * a + b * b - d * d) / (2 * a * b))));
+  g.rotation.set(knieVor ? -(phi + beta) : -(phi - beta), 0, rz);
+  mitte.rotation.set(knieVor ? (Math.PI - gamma) : -(Math.PI - gamma), 0, 0);
+}
+const welt = (o) => { root.updateMatrixWorld(true); return o.getWorldPosition(new THREE.Vector3()); };
+function fussFlach(s, neigung = 0) {   // Fuß parallel zum Boden (+ Neigung, positiv = Ferse hoch)
+  root.updateMatrixWorld(true);
+  const q = new THREE.Quaternion(); bein[s].knie.getWorldQuaternion(q);
+  const e = new THREE.Euler().setFromQuaternion(q.invert().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(neigung, root.rotation.y, 0, 'YXZ'))), 'ZXY');
+  bein[s].fg.rotation.copy(e);
+}
+function stehen(s, x, z, hoch = 0, neigung = 0) {   // Fuß auf Boden (Knöchel-Zielpunkt im root-Raum)
+  const ziel = root.localToWorld(new THREE.Vector3(x, .085 + hoch, z));
+  ik(bein[s].hip, bein[s].knie, L1, L2, ziel, true); fussFlach(s, neigung);
+}
+function nullen() {
+  root.position.set(0, 0, 0); becken.position.set(0, 1, 0); becken.rotation.set(0, 0, 0);
+  wirbel.rotation.set(0, 0, 0); brust.rotation.set(0, 0, 0); brust.scale.set(1, 1, 1); kopfG.rotation.set(0, 0, 0);
+  for (const s of [-1, 1]) {
+    arm[s].sch.rotation.set(0, 0, s * .12); arm[s].ell.rotation.set(-.15, 0, 0);
+    bein[s].hip.rotation.set(0, 0, 0); bein[s].knie.rotation.set(0, 0, 0); bein[s].fg.rotation.set(0, 0, 0);
+  }
+  shirtFarbe(false);
+}
+const S = Math.sin, C = Math.cos, TAU = Math.PI * 2;
+const sw = (p) => .5 - .5 * C(p * TAU);           // 0..1..0
+const glatt = (x) => x * x * (3 - 2 * x);
+function aufBoden() {  // tiefsten Kontaktpunkt auf y=0 setzen
+  let m = 1e9; for (const s of [-1, 1]) for (const o of [bein[s].zeh, bein[s].ferse, arm[s].hp]) m = Math.min(m, welt(o).y);
+  root.position.y -= m;
+}
+
+const ANIM = {
+  idle(p) { root.rotation.y = .45;
+    const a = S(p * TAU); becken.position.set(.03 * a, .985 + .008 * S(p * TAU * 2), 0); brust.scale.set(1 + .02 * sw(p), 1, 1 + .02 * sw(p));
+    kopfG.rotation.set(-.05, .1 * a, 0);
+    for (const s of [-1, 1]) { arm[s].sch.rotation.set(.05, 0, s * (.14 + .03 * sw(p))); arm[s].ell.rotation.set(-.25, 0, 0); stehen(s, s * .15, 0); } },
+  winken(p) { root.rotation.y = .4; becken.position.set(0, .985, 0); kopfG.rotation.set(-.08, .15, .08);
+    stehen(-1, -.15, 0); stehen(1, .15, 0);
+    arm[-1].sch.rotation.set(0, 0, -.14); arm[-1].ell.rotation.set(-.2, 0, 0);
+    arm[1].sch.rotation.set(-.2, 0, 2.5 + .1 * S(p * TAU)); arm[1].ell.rotation.set(0, 0, .45 * S(p * TAU)); wirbel.rotation.z = -.05; },
+  zeigen(p) { root.rotation.y = .5; becken.position.set(0, .985, 0); kopfG.rotation.set(-.3, .2, 0);
+    stehen(-1, -.15, 0); stehen(1, .15, 0); brust.scale.set(1 + .02 * sw(p), 1, 1);
+    arm[-1].sch.rotation.set(.05, 0, -.14); arm[-1].ell.rotation.set(-.25, 0, 0);
+    arm[1].sch.rotation.set(-2.55 + .08 * S(p * TAU), 0, .35); arm[1].ell.rotation.set(-.15, 0, 0); },
+  nachdenken(p) { root.rotation.y = .45; becken.position.set(.02 * S(p * TAU), .985, 0); kopfG.rotation.set(-.12, -.1, .16 + .06 * S(p * TAU));
+    stehen(-1, -.15, 0); stehen(1, .15, 0);
+    arm[1].sch.rotation.set(-1.35, 0, .5); arm[1].ell.rotation.set(-2.5, 0, 0); kopfG.rotation.x = .05;
+    arm[-1].sch.rotation.set(.05, 0, -.14); arm[-1].ell.rotation.set(-.25, 0, 0); },
+  jubeln(p) { root.rotation.y = .3; const h = Math.abs(S(p * Math.PI));
+    becken.position.set(0, .985, 0); kopfG.rotation.set(-.25, 0, 0);
+    for (const s of [-1, 1]) { arm[s].sch.rotation.set(-.1, 0, s * (2.55 + .15 * h)); arm[s].ell.rotation.set(-.3, 0, 0); stehen(s, s * .16, 0); }
+    root.position.y = .14 * h; },
+  kniebeuge(p) { root.rotation.y = 1.15; const t = glatt(sw(p));
+    becken.position.set(0, .985 - .42 * t, -.24 * t); wirbel.rotation.x = .62 * t; kopfG.rotation.x = -.45 * t;
+    for (const s of [-1, 1]) { stehen(s, s * .17, .04); arm[s].sch.rotation.set(-.35 - 1.05 * t - .62 * t, 0, s * .1); arm[s].ell.rotation.set(-.1, 0, 0); } },
+  kniebeuge_falsch(p) { root.rotation.y = 1.15; const t = glatt(sw(p)); shirtFarbe(true);
+    becken.position.set(0, .985 - .36 * t, -.08 * t); wirbel.rotation.x = 1.0 * t; brust.rotation.x = .5 * t; kopfG.rotation.x = .1 * t;
+    for (const s of [-1, 1]) { stehen(s, s * .17, .04, .06 * t, .45 * t); arm[s].sch.rotation.set(-.4 - .6 * t, 0, s * .1); arm[s].ell.rotation.set(-.6 * t, 0, 0); } },
+  liegestuetz(p) { root.rotation.y = 1.25; const t = glatt(sw(p));
+    becken.position.set(0, 1, 0); becken.rotation.x = 1.17 + .29 * t; kopfG.rotation.x = -.5;
+    for (const s of [-1, 1]) { bein[s].hip.rotation.set(0, 0, -s * .03); bein[s].knie.rotation.set(0, 0, 0); bein[s].fg.rotation.set(-1.05, 0, 0); }
+    root.updateMatrixWorld(true); let m = Math.min(welt(bein[1].zeh).y, welt(bein[-1].zeh).y); becken.position.y -= m;
+    for (const s of [-1, 1]) { const sp = welt(arm[s].sch); const ziel = new THREE.Vector3(sp.x, .05, sp.z); ziel.add(new THREE.Vector3(Math.sin(root.rotation.y) * .06, 0, Math.cos(root.rotation.y) * .06));
+      const seit = new THREE.Vector3(Math.cos(root.rotation.y), 0, -Math.sin(root.rotation.y)).multiplyScalar(s * .08); ziel.add(seit);
+      ik(arm[s].sch, arm[s].ell, A1, A2 + .06, ziel, false); } },
+  plank(p) { root.rotation.y = 1.25; const t = sw(p);
+    becken.position.set(0, 1, 0); becken.rotation.x = 1.3 - .015 * t; kopfG.rotation.x = -.45; brust.scale.set(1 + .03 * t, 1, 1 + .03 * t);
+    for (const s of [-1, 1]) { bein[s].hip.rotation.set(0, 0, -s * .03); bein[s].fg.rotation.set(-1.05, 0, 0); }
+    root.updateMatrixWorld(true); let m = Math.min(welt(bein[1].zeh).y, welt(bein[-1].zeh).y); becken.position.y -= m;
+    for (const s of [-1, 1]) { const sp = welt(arm[s].sch); const ziel = new THREE.Vector3(sp.x, .05, sp.z);
+      ziel.add(new THREE.Vector3(Math.cos(root.rotation.y), 0, -Math.sin(root.rotation.y)).multiplyScalar(s * .08));
+      ik(arm[s].sch, arm[s].ell, A1, A2 + .06, ziel, false); } },
+  ausfallschritt(p) { root.rotation.y = 1.2; const t = glatt(sw(p));
+    becken.position.set(0, .985 - .38 * t, -.02); wirbel.rotation.x = .05; kopfG.rotation.x = -.05;
+    stehen(1, .13, .42 - .02 * t); stehen(-1, -.13, -.5 + .02 * t, .03 + .02 * t, .55 + .55 * t);
+    for (const s of [-1, 1]) { arm[s].sch.rotation.set(.1, 0, s * .2); arm[s].ell.rotation.set(-1.9, 0, 0); } },
+  hampelmann(p) { root.rotation.y = .2; const t = glatt(sw(p)); const h = Math.abs(S(p * TAU));
+    becken.position.set(0, .985 - .05 * t, 0); kopfG.rotation.x = -.05;
+    for (const s of [-1, 1]) { stehen(s, s * (.14 + .3 * t), 0); arm[s].sch.rotation.set(-.05, 0, s * (.25 + 2.7 * t)); arm[s].ell.rotation.set(-.15, 0, 0); }
+    root.position.y = .1 * h; },
+  dehnen(p) { root.rotation.y = .15; const a = S(p * TAU);
+    becken.position.set(-.06 * a, .975, 0); wirbel.rotation.z = .32 * a; brust.rotation.z = .12 * a; kopfG.rotation.z = .1 * a;
+    stehen(-1, -.22, 0); stehen(1, .22, 0);
+    arm[1].sch.rotation.set(0, 0, 2.85); arm[1].ell.rotation.set(0, 0, .35 * Math.max(0, a));
+    arm[-1].sch.rotation.set(0, 0, -2.85); arm[-1].ell.rotation.set(0, 0, .35 * Math.min(0, a)); },
+  vorbeugen(p) { root.rotation.y = 1.2; const t = glatt(sw(p));
+    becken.position.set(0, .975, -.12 * t); wirbel.rotation.x = 1.25 * t; brust.rotation.x = .2 * t; kopfG.rotation.x = .2 * t;
+    stehen(-1, -.13, .05); stehen(1, .13, .05);
+    for (const s of [-1, 1]) { arm[s].sch.rotation.set(-1.45 * t, 0, s * .08); arm[s].ell.rotation.set(-.1, 0, 0); } },
+  gehen(p) { root.rotation.y = 1.25;
+    becken.position.set(0, .97 + .025 * Math.abs(C(p * TAU)), 0); wirbel.rotation.x = .06; kopfG.rotation.x = -.05;
+    for (const s of [-1, 1]) { const q = (p + (s > 0 ? 0 : .5)) % 1;
+      let z, y, n = 0;
+      if (q < .6) { const u = q / .6; z = .32 - .64 * u; y = 0; n = u > .75 ? (u - .75) * 2.4 : 0; }
+      else { const u = (q - .6) / .4; z = -.32 + .64 * glatt(u); y = .13 * S(u * Math.PI); n = -.25 * S(u * Math.PI); }
+      stehen(s, s * .1, z, y, n);
+      arm[s].sch.rotation.set(.55 * S((q) * TAU - Math.PI / 2) * -1, 0, s * .1); arm[s].ell.rotation.set(-.45, 0, 0); } },
+  atmen(p) { root.rotation.y = .2; const t = glatt(p < .45 ? p / .45 : p < .55 ? 1 : 1 - (p - .55) / .45);
+    becken.position.set(0, .985, 0); brust.scale.set(1 + .06 * t, 1 + .02 * t, 1 + .06 * t); kopfG.rotation.x = -.2 * t;
+    for (const s of [-1, 1]) { stehen(s, s * .16, 0); arm[s].sch.rotation.set(-.15, 0, s * (.2 + 2.55 * t)); arm[s].ell.rotation.set(-.2, 0, 0); } },
+};
+const ANIMS = Object.keys(ANIM);
+window.ANIMS = ANIMS;
+window.posiere = (name, p) => { nullen(); ANIM[name](p); root.updateMatrixWorld(true); r.render(scene, cam); return true; };
+window.bild = () => r.domElement.toDataURL('image/png');
+window.anker = () => { const v = new THREE.Vector3(0, 0, 0).project(cam); return [(v.x + 1) / 2 * W * 1.4, (1 - v.y) / 2 * H * 1.4]; };
+window.FERTIG = true;
+</script></body></html>

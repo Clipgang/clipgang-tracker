@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// FITWISE 3D-Icons (Low-Poly, eigene Modelle): window.zeige(name) baut das Icon, window.bild() liefert PNG mit Transparenz.
+import * as THREE from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+const W = 640, H = 640;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true });
+r.setSize(W, H); r.setPixelRatio(1); r.setClearColor(0, 0);
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.15; r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(28, 1, .1, 50); cam.position.set(0, 2.6, 6.2); cam.lookAt(0, 0, 0);
+scene.add(new THREE.HemisphereLight(0xd8ccff, 0x3a2a60, 1.3));
+const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3, 6, 5); scene.add(key);
+const rim = new THREE.DirectionalLight(0x22e3ff, 1.6); rim.position.set(-5, 2, -4); scene.add(rim);
+const rim2 = new THREE.DirectionalLight(0xff4d9d, 1.2); rim2.position.set(5, 1, -4); scene.add(rim2);
+const F = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, flatShading: true, roughness: .5, metalness: .05, ...o });
+const mesh = (g, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); return o; };
+let rng = 1; const rnd = () => (rng = (rng * 16807) % 2147483647) / 2147483647;
+function extr(pts, tiefe, m, bevel = .08) {
+  const s = new THREE.Shape(); pts.forEach((p, i) => i ? s.lineTo(p[0], p[1]) : s.moveTo(p[0], p[1]));
+  const g = new THREE.ExtrudeGeometry(s, { depth: tiefe, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel, bevelSegments: 1, curveSegments: 4 });
+  g.center(); return new THREE.Mesh(g, m);
+}
+function schale(farbe, inhalt) {
+  const g = new THREE.Group();
+  const pts = []; for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pts.push(new THREE.Vector2(.05 + 1.05 * Math.sin(a), -.75 * Math.cos(a))); }
+  pts.push(new THREE.Vector2(1.0, 0)); pts.push(new THREE.Vector2(.95, -.05));
+  g.add(mesh(new THREE.LatheGeometry(pts, 9), F(farbe, { side: THREE.DoubleSide })));
+  g.add(mesh(new THREE.CylinderGeometry(.97, .97, .04, 9), F(inhalt), 0, -.12, 0));
+  return g;
+}
+const I = {
+  haferflocken() { const g = schale(0xf4f1ea, 0xf3e9d8); rng = 7;
+    for (let i = 0; i < 34; i++) { const a = rnd() * 6.28, d = Math.sqrt(rnd()) * .8; const o = mesh(new THREE.IcosahedronGeometry(.13, 0), F(0xd9b47c), Math.cos(a) * d, -.06 + rnd() * .08, Math.sin(a) * d); o.scale.set(1, .35, .8); o.rotation.set(rnd(), rnd() * 3, 0); g.add(o); }
+    for (const [x, z, c] of [[.25, .1, 0x5a4cff], [-.2, .3, 0x5a4cff], [.05, -.3, 0xd0213a], [-.4, -.1, 0x5a4cff]]) g.add(mesh(new THREE.IcosahedronGeometry(.11, 0), F(c), x, .03, z));
+    return g; },
+  apfel() { const g = new THREE.Group(); const a = mesh(new THREE.IcosahedronGeometry(.95, 1), F(0xe0283f)); a.scale.set(1, .9, 1); g.add(a);
+    g.add(mesh(new THREE.CylinderGeometry(.04, .05, .4, 5), F(0x6b4226), 0, .95, 0));
+    const b = mesh(new THREE.OctahedronGeometry(.3), F(0x3fbf4a), .25, 1.0, 0); b.scale.set(1.2, .25, .6); b.rotation.z = .4; g.add(b); return g; },
+  banane() { const g = new THREE.Group(); const kurve = new THREE.QuadraticBezierCurve3(new THREE.Vector3(-1.2, .5, 0), new THREE.Vector3(0, -.9, 0), new THREE.Vector3(1.2, .5, 0));
+    const t = new THREE.TubeGeometry(kurve, 8, .27, 6); g.add(mesh(t, F(0xffd23f))); g.add(mesh(new THREE.CylinderGeometry(.06, .09, .25, 5), F(0x5a3d1e), 1.25, .62, 0)); g.rotation.z = .15; return g; },
+  ei() { const g = new THREE.Group(); const e = mesh(new THREE.IcosahedronGeometry(.75, 1), F(0xf6e6cf)); e.scale.set(1, 1.3, 1); g.add(e);
+    const e2 = mesh(new THREE.IcosahedronGeometry(.55, 1), F(0xc98f5a), .85, -.35, .3); e2.scale.set(1, 1.3, 1); g.add(e2); return g; },
+  wasser() { const g = new THREE.Group();
+    g.add(mesh(new THREE.CylinderGeometry(.72, .58, 1.9, 9, 1, true), F(0xbfefff, { transparent: true, opacity: .35, side: THREE.DoubleSide })));
+    g.add(mesh(new THREE.CylinderGeometry(.66, .58, 1.25, 9), F(0x2aa8ff, { transparent: true, opacity: .85 }), 0, -.3, 0));
+    g.add(mesh(new THREE.CylinderGeometry(.58, .58, .08, 9), F(0xbfefff), 0, -.93, 0));
+    const w = mesh(new THREE.BoxGeometry(.38, .38, .38), F(0xe8fbff, { transparent: true, opacity: .8 }), .15, .3, .1); w.rotation.set(.5, .6, .2); g.add(w); return g; },
+  shake() { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(.62, .55, 1.7, 9), F(0x2b2550)));
+    g.add(mesh(new THREE.CylinderGeometry(.64, .64, .32, 9), F(0x2fd8f0), 0, 1.0, 0)); g.add(mesh(new THREE.CylinderGeometry(.16, .2, .3, 6), F(0x2fd8f0), 0, 1.3, 0));
+    g.add(mesh(new THREE.CylinderGeometry(.635, .635, .5, 9), F(0xffffff), 0, .05, 0)); return g; },
+  hantel() { const g = new THREE.Group(); const st = mesh(new THREE.CylinderGeometry(.09, .09, 2.6, 6), F(0xc9cbd6, { metalness: .5 })); st.rotation.z = Math.PI / 2; g.add(st);
+    for (const s of [-1, 1]) for (const [x, rr] of [[.75, .62], [1.0, .5]]) { const p = mesh(new THREE.CylinderGeometry(rr, rr, .2, 6), F(0x2b2550)); p.rotation.z = Math.PI / 2; p.position.x = s * x; g.add(p); }
+    g.rotation.set(.1, .5, .25); return g; },
+  kettlebell() { const g = new THREE.Group(); const k = mesh(new THREE.IcosahedronGeometry(.85, 1), F(0x5a5f80, { metalness: .3 })); k.scale.y = .9; g.add(k);
+    const h = mesh(new THREE.TorusGeometry(.45, .13, 5, 10, Math.PI), F(0x5a5f80, { metalness: .3 }), 0, .65, 0); g.add(h); g.add(mesh(new THREE.CylinderGeometry(.3, .3, .05, 8), F(0x2fd8f0), 0, .08, .78)).rotation.x = Math.PI / 2; return g; },
+  schuh() { const g = new THREE.Group(); g.add(mesh(new THREE.BoxGeometry(2.2, .25, .85), F(0xffffff), 0, -.45, 0)); g.add(mesh(new THREE.BoxGeometry(2.25, .08, .88), F(0xff3d8b), 0, -.6, 0));
+    const k = extr([[-1.05, 0], [.2, 0], [1.05, -.1], [1.05, .15], [.4, .45], [-.3, .85], [-1.05, .9]], .7, F(0x2fd8f0)); k.position.y = -.05; g.add(k);
+    for (let i = 0; i < 3; i++) { const l = mesh(new THREE.BoxGeometry(.06, .04, .6), F(0xffffff), -.1 + i * .22, .48 - i * .12, 0); l.rotation.z = -.5; g.add(l); }
+    g.rotation.y = -.5; return g; },
+  herz() { const pts = []; for (let i = 0; i <= 16; i++) { const t = i / 16 * Math.PI * 2; pts.push([16 * Math.sin(t) ** 3 / 16, (13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) / 16]); }
+    const h = extr(pts, .5, F(0xff2d55, { emissive: 0x550010, emissiveIntensity: .5 }), .15); h.scale.setScalar(1.05); return h; },
+  gehirn() { const g = new THREE.Group(); rng = 3;
+    for (const s of [-1, 1]) { const geo = new THREE.IcosahedronGeometry(.7, 2); const p = geo.attributes.position;
+      for (let i = 0; i < p.count; i++) { const v = new THREE.Vector3().fromBufferAttribute(p, i); const n = 1 + .09 * Math.sin(v.x * 9 + v.y * 7) * Math.cos(v.z * 8 - v.y * 5); v.multiplyScalar(n); p.setXYZ(i, v.x, v.y, v.z); }
+      geo.computeVertexNormals(); const m = mesh(geo, F(0xff9ec4), s * .38, 0, 0); m.scale.set(.75, .85, 1.25); g.add(m); }
+    g.add(mesh(new THREE.CylinderGeometry(.15, .1, .5, 6), F(0xf07aa8), 0, -.7, -.3)); g.rotation.y = -.5; return g; },
+  mond() { const g = new THREE.Group(); const pts = []; for (let i = 0; i <= 14; i++) { const a = -Math.PI / 2 + i / 14 * Math.PI; pts.push([Math.cos(a), Math.sin(a)]); }
+    for (let i = 14; i >= 0; i--) { const a = -Math.PI / 2 + i / 14 * Math.PI; pts.push([.45 * Math.cos(a) + .1, .82 * Math.sin(a)]); }
+    const m = extr(pts, .35, F(0xffe27a, { emissive: 0x665000, emissiveIntensity: .5 })); m.rotation.z = .35; g.add(m);
+    for (const [x, y, s] of [[-.9, .7, .14], [-1.1, -.3, .1], [.95, .9, .09]]) g.add(mesh(new THREE.OctahedronGeometry(s), F(0xfff2b0, { emissive: 0x777040 }), x, y, .2)); return g; },
+  bett() { const g = new THREE.Group(); g.add(mesh(new THREE.BoxGeometry(2.4, .35, 1.4), F(0x6b4a8a), 0, -.4, 0)); g.add(mesh(new THREE.BoxGeometry(2.3, .3, 1.35), F(0xf6f2ff), 0, -.1, 0));
+    g.add(mesh(new THREE.BoxGeometry(1.5, .32, 1.4), F(0x2fd8f0), .35, -.03, 0)); g.add(mesh(new THREE.BoxGeometry(.6, .22, .9), F(0xffffff), -.8, .14, 0)); g.add(mesh(new THREE.BoxGeometry(.18, 1.2, 1.45), F(0x6b4a8a), -1.25, 0, 0));
+    for (const x of [-1.1, 1.1]) for (const z of [-.6, .6]) g.add(mesh(new THREE.BoxGeometry(.1, .3, .1), F(0x4a3366), x, -.7, z)); g.rotation.y = -.45; return g; },
+  uhr() { const g = new THREE.Group(); const k = mesh(new THREE.CylinderGeometry(.9, .9, .4, 12), F(0xff4d6d)); k.rotation.x = Math.PI / 2; g.add(k);
+    const z = mesh(new THREE.CylinderGeometry(.75, .75, .05, 12), F(0xffffff)); z.rotation.x = Math.PI / 2; z.position.z = .2; g.add(z);
+    const h1 = mesh(new THREE.BoxGeometry(.06, .5, .04), F(0x14101e), 0, .2, .26); g.add(h1); const h2 = mesh(new THREE.BoxGeometry(.06, .38, .04), F(0x14101e), .15, -.05, .26); h2.rotation.z = -1.1; g.add(h2);
+    for (const s of [-1, 1]) { const b = mesh(new THREE.SphereGeometry(.3, 7, 4, 0, 6.3, 0, 1.6), F(0xffc93f), s * .55, .85, 0); b.rotation.z = -s * .5; g.add(b); }
+    for (const s of [-1, 1]) g.add(mesh(new THREE.CylinderGeometry(.06, .06, .35, 5), F(0x2b2550), s * .55, -1.0, 0)); return g; },
+  waage() { const g = new THREE.Group(); g.add(mesh(new THREE.BoxGeometry(2, .25, 2), F(0xe8e9f2), 0, -.3, 0)); g.add(mesh(new THREE.BoxGeometry(1.9, .04, 1.9), F(0x2b2550, { roughness: .2 }), 0, -.15, 0));
+    g.add(mesh(new THREE.BoxGeometry(.7, .05, .3), F(0x22e3ff, { emissive: 0x22e3ff, emissiveIntensity: .7 }), 0, -.12, -.6)); g.rotation.set(.25, .5, 0); return g; },
+  steak() { const g = new THREE.Group(); const pts = [[-1, -.2], [-.7, -.65], [.2, -.7], [.9, -.4], [1.05, .15], [.7, .6], [-.2, .7], [-.9, .45]];
+    g.add(extr(pts, .35, F(0xb4413a))); const f = extr(pts.map(([x, y]) => [x * 1.06, y * 1.06]), .2, F(0xf2e0cf)); f.position.z = -.12; g.add(f); g.rotation.x = -.35; g.rotation.z = .2; return g; },
+  brokkoli() { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(.22, .3, 1, 6), F(0x8fd16a), 0, -.6, 0)); rng = 5;
+    for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28; const d = i ? .5 : 0; g.add(mesh(new THREE.IcosahedronGeometry(.42 + rnd() * .12, 0), F(i % 2 ? 0x2f9e44 : 0x3fbf4a), Math.cos(a) * d, .2 + rnd() * .15, Math.sin(a) * d)); } return g; },
+  nuesse() { const g = new THREE.Group(); rng = 11;
+    for (let i = 0; i < 7; i++) { const n = mesh(new THREE.IcosahedronGeometry(.36, 0), F(i % 3 ? 0xb07a45 : 0xd9a066), (rnd() - .5) * 1.8, (rnd() - .5) * .6, (rnd() - .5) * 1.2); n.scale.set(1.3, .8, .9); n.rotation.set(rnd() * 3, rnd() * 3, 0); g.add(n); } return g; },
+  joghurt() { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(.8, .6, 1.4, 10), F(0xffffff))); g.add(mesh(new THREE.CylinderGeometry(.82, .82, .1, 10), F(0x2fd8f0), 0, .74, 0));
+    g.add(mesh(new THREE.CylinderGeometry(.79, .68, .5, 10), F(0x9fe8ff), 0, .05, 0)); return g; },
+  zucker() { const g = new THREE.Group(); for (const [x, y, z, ry] of [[-.5, -.45, 0, .2], [.45, -.45, .1, -.3], [0, -.45, -.6, .5], [0, .35, -.1, .8]]) { const w = mesh(new THREE.BoxGeometry(.75, .75, .75), F(0xffffff, { roughness: .9 }), x, y, z); w.rotation.y = ry; g.add(w); } return g; },
+  kaffee() { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(.75, .65, 1.3, 10), F(0xffffff))); g.add(mesh(new THREE.CylinderGeometry(.68, .68, .05, 10), F(0x5a3420), 0, .6, 0));
+    const h = mesh(new THREE.TorusGeometry(.38, .1, 5, 8), F(0xffffff), .85, 0, 0); g.add(h); g.add(mesh(new THREE.CylinderGeometry(1.1, 1.1, .1, 10), F(0x2fd8f0), 0, -.7, 0)); return g; },
+  handy() { const g = new THREE.Group(); g.add(mesh(new THREE.BoxGeometry(1.1, 2.1, .15), F(0x14101e))); g.add(mesh(new THREE.BoxGeometry(.98, 1.9, .02), F(0x22e3ff, { emissive: 0x22a8ff, emissiveIntensity: .8 }), 0, 0, .08));
+    for (let i = 0; i < 3; i++) g.add(mesh(new THREE.BoxGeometry(.7, .14, .02), F(0xffffff, { emissive: 0xffffff, emissiveIntensity: .5 }), 0, .5 - i * .35, .1)); g.rotation.set(-.2, .4, .1); return g; },
+  stuhl() { const g = new THREE.Group(); g.add(mesh(new THREE.BoxGeometry(1.2, .2, 1.1), F(0x2b2550), 0, 0, 0)); const l = mesh(new THREE.BoxGeometry(1.15, 1.2, .18), F(0x2b2550), 0, .7, -.5); l.rotation.x = -.12; g.add(l);
+    g.add(mesh(new THREE.CylinderGeometry(.08, .08, .6, 6), F(0xc9cbd6), 0, -.4, 0)); for (let i = 0; i < 5; i++) { const a = i / 5 * 6.28; const b = mesh(new THREE.BoxGeometry(.08, .08, .6), F(0xc9cbd6), Math.sin(a) * .3, -.72, Math.cos(a) * .3); b.rotation.y = a; g.add(b); }
+    g.rotation.y = .6; return g; },
+  dose() { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(.75, .75, 1.6, 10), F(0xffffff))); g.add(mesh(new THREE.CylinderGeometry(.78, .78, .35, 10), F(0x2fd8f0), 0, .95, 0));
+    g.add(mesh(new THREE.CylinderGeometry(.765, .765, .6, 10), F(0x2b2550), 0, -.05, 0)); return g; },
+  flamme() { const g = new THREE.Group(); const f = (s, c, z) => { const pts = []; for (let i = 0; i <= 12; i++) { const t = i / 12 * Math.PI * 2; pts.push([s * .8 * Math.sin(t) * (1 - .3 * Math.cos(t)), s * (Math.cos(t) < 0 ? -.8 * -Math.cos(t) : 1.3 * Math.cos(t) ** 1.5) * -1 + s * .2]); } const m = extr(pts, .25, F(c, { emissive: c, emissiveIntensity: .6 })); m.position.z = z; m.rotation.z = Math.PI; return m; };
+    g.add(f(1, 0xff6a1a, 0)); const k = f(.6, 0xffd23f, .25); k.position.y = -.25; g.add(k); return g; },
+  blitz() { return extr([[.2, 1.2], [-.7, -.1], [-.05, -.1], [-.35, -1.2], [.7, .2], [.05, .2], [.4, 1.2]], .3, F(0xffd23f, { emissive: 0x806000, emissiveIntensity: .6 })); },
+  treppe() { const g = new THREE.Group(); for (let i = 0; i < 4; i++) g.add(mesh(new THREE.BoxGeometry(.5, .4 * (i + 1), 1.2), F(i % 2 ? 0x7b5cff : 0x9a85ff), -.75 + i * .5, -.8 + .2 * (i + 1), 0));
+    g.add(mesh(new THREE.ConeGeometry(.22, .4, 4), F(0x2fd8f0), .9, 1.0, 0)); g.rotation.y = -.5; return g; },
+  karotte() { const g = new THREE.Group(); const k = mesh(new THREE.ConeGeometry(.42, 2, 7), F(0xff8a1f)); k.rotation.z = Math.PI; g.add(k);
+    for (const z of [-.25, 0, .25]) { const b = mesh(new THREE.ConeGeometry(.1, .7, 4), F(0x3fbf4a), z * .5, 1.25, z); b.rotation.z = z * 1.5; g.add(b); } g.rotation.z = -.5; return g; },
+  thermometer() { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(.2, .2, 2, 8), F(0xffffff, { transparent: true, opacity: .6 }))); g.add(mesh(new THREE.CylinderGeometry(.11, .11, 1.3, 6), F(0xff2d55), 0, -.3, 0));
+    g.add(mesh(new THREE.IcosahedronGeometry(.36, 1), F(0xff2d55), 0, -1.05, 0)); return g; },
+};
+const NAMEN = Object.keys(I); window.NAMEN = NAMEN;
+let aktiv = null;
+window.zeige = (n) => { if (aktiv) scene.remove(aktiv); aktiv = new THREE.Group(); aktiv.add(I[n]()); aktiv.rotation.y += -.25;
+  const box = new THREE.Box3().setFromObject(aktiv); const c = box.getCenter(new THREE.Vector3()); const s = box.getSize(new THREE.Vector3());
+  aktiv.position.sub(c); const k = 2.2 / Math.max(s.x, s.y, s.z); aktiv.scale.setScalar(k); aktiv.position.multiplyScalar(k); scene.add(aktiv); r.render(scene, cam); };
+window.bild = () => r.domElement.toDataURL('image/png');
+window.FERTIG = true;
+</script></body></html>

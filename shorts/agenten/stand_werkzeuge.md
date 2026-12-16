@@ -26,10 +26,15 @@ Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shor
   driftet 1 px/s hinter allen Außenszenen, Wolken schneller), strasse() mit gerastertem Himmel. Wald-Szene ohne Skyline.
   Testrender Böller + Schnee-Sturz ok (24,6 s, je ~35 s Renderzeit lokal). Offene KW-Videos zum Neu-Render eingetragen.
 
+- 16.12.2026 Du hast RECHT: offene KW-51-Videos mit Open/Closed Loops neu getextet. 3D-Spielzeug-A/B gestrichen (Bre: "passt so").
+- 16.12.2026 FITWISE 3D: neuer Renderer `kanaele/gymfakten.py` (alter als `gymfakten_alt.py`, springt bei Fehlern ein).
+  Vorgerendert mit three.js (Quellen `branding/fitwise3d/`, Assets `assets/fitwise/`): Low-Poly-Coach mit IK, 15 Animationen
+  à 32 Frames; 5 Kulissen (studio, gym, park, schlafzimmer, kueche) mit gleicher Kamera; 29 eigene 3D-Icons. Neue Szenen:
+  Übung (Checks, Wiederholungen/Timer, falsch→richtig), Statistik (Balken, Ring, Vergleich), Punkt-Karten mit Icon/Foto,
+  Teaser-Karte, Open-Loop-Chip, Tag-Zähler, Konfetti/Funken, Shake, Blitz, Lichtstaub. Untertitel y 905 (über dem Coach).
+  Neue Übungen = neue Animation in `branding/fitwise3d/fw_coach.html` + `node fw_render.js fw_coach.html <ordner> alle 32 <name>`.
+
 ## Offen (Reihenfolge = Priorität)
-1. Du hast RECHT: 3D-Spielzeug-Look als A/B-Test – Bre entscheidet, ob er überhaupt kommt (braucht eigene 3D-Szene pro
-   Szenentyp, großer Aufwand); bis dahin ist Du hast RECHT fertig (HD-Pixel ist Standard).
-2. FITWISE (nächster Kandidat, Bre entscheidet die Reihenfolge): 3D-Low-Poly-Coach, der Übungen vormacht (fitwise3d.html, three.js pro Szene), Timer, "Tag X von 30".
 3. Professor Clever Teil 2: größerer Professor mit Schatten, Timer-Ring, "Frage x/5" in Kreide, Punkte-Kreise.
 4. Kamera-Hilfsfunktion `engine/kamera.py` mit den Werten aus 3_bau.md (Smootherstep-Fahrten, Punch-in auf Pointe-Wörter, Shake).
 5. Untertitel-Position nach Recherche testen (y ≈ 1150–1300 statt 1385), Loop-Schnitt ohne Musik-Fade-out.
