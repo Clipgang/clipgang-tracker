@@ -1,0 +1,32 @@
+[0;93m2026-12-16 00:37:20.607094748 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2672.81it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Stimme quizgang_b: neu entworfen und festgelegt -> /home/runner/work/clipgang-tracker/clipgang-tracker/shorts/engine/../assets/stimmen/quizgang_b.wav
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  3.55it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.10it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.10it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Professor Clever: 46.9 s
+Beat-Sync: {'bpm': 116, 'phase_s': 0.155, 'reveals_auf_beat': 0.5}
+Dopamin: {'punch_ins': 11, 'max_stillstand_s': 4.133333333333334, 'drift_frames': 437}
+OK   vorschau/quiz_stimme_b_qwen.mp4  Länge 46.8 s, Renderzeit 843 s, Verständlichkeit 74 %
+     gehört: Professor Clever hier.  Fünf Fragen.  Schaffst du alle?  Stufe eins, ganz leicht.  Woher kommt dieses Kennzeichen?  Richtig ist Berlin.  Stufe zwei, Mittel.  Die Lösung.  Bremen.  Stufe drei, jetzt wird es schwer.  Gesucht war konstant.  Stufe vier, nur für Experten.  Die Antwort lautet Bad Oldeslow.  Respekt, wenn du das wusstest.  Und jetzt Stufe fünf, fast unmöglich.  Bad Neustadt.  Wer das wusste, ist richtig clever.  Na, wie viele hattest du?  Schreib es in die Kommentare.
