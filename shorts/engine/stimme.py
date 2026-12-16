@@ -31,10 +31,10 @@ STIMMEN = {
               "conversational like talking to a good friend in the kitchen. Natural standard German, "
               "lively but not rushed.",
     # Gym: ruhiger als die erste Version (07.12.2026: "etwas überdreht, gefühlt schreit er")
-    "gymfakten": "A German man in his late twenties with a calm, grounded and friendly voice, like an experienced "
-                 "personal trainer explaining something one-on-one. Relaxed moderate pace, warm and confident, "
-                 "soft-spoken, never shouting or hyped, natural standard German without accent.",
-    # Jura: Stimme B aus dem Vergleich vom 07.12.2026 (von Bre ausgewählt)
+    # FITWISE: feste Stimme = Variante A aus dem Vergleich vom 16.12.2026 (ruhiger Trainer, natürliche Einstellungen)
+    "gymfakten": "A German man in his late twenties with a calm, grounded and warm voice, like an experienced personal "
+                 "trainer talking to one client. Relaxed natural pace, small smile in the voice, soft natural pauses, "
+                 "never hyped or shouting, natural standard German without accent.",
     # FITWISE: Stimmvergleich 16.12.2026 (Bre wählt A, B oder C)
     "gymfakten_a": "A German man in his late twenties with a calm, grounded and warm voice, like an experienced personal "
                    "trainer talking to one client. Relaxed natural pace, small smile in the voice, soft natural pauses, "
@@ -102,6 +102,7 @@ MODUS = {
     "gehaltscheck": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gehaltscheck_b": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gehaltscheck_c": {"base": "0.6B", "am_stueck": True, "raum": True},
+    "gymfakten": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gymfakten_a": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gymfakten_b": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gymfakten_c": {"base": "0.6B", "am_stueck": True, "raum": True},
