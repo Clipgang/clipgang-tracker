@@ -28,59 +28,49 @@
   ]
  },
  "auftraege/quizgang/2026-51_07_harry_potter.json": {
-  "dauer_s": 62.7,
-  "lufs": -14.1,
-  "probleme": [
-   "zu lang (63 s, Ziel max. 50 s)"
-  ]
+  "dauer_s": 46.5,
+  "lufs": -14.0,
+  "probleme": []
  },
  "auftraege/quizgang/2026-51_08_warum_fragen.json": {
-  "dauer_s": 61.9,
+  "dauer_s": 46.1,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (62 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-51_09_serien_emoji.json": {
-  "dauer_s": 70.4,
+  "dauer_s": 53.0,
   "lufs": -14.0,
   "probleme": [
-   "zu lang (70 s, Ziel max. 50 s)"
+   "zu lang (53 s, Ziel max. 50 s)"
   ]
  },
  "auftraege/quizgang/2026-51_10_winter_wahr_falsch.json": {
-  "dauer_s": 70.0,
+  "dauer_s": 52.5,
   "lufs": -14.0,
   "probleme": [
-   "zu lang (70 s, Ziel max. 50 s)"
+   "zu lang (52 s, Ziel max. 50 s)"
   ]
  },
  "auftraege/quizgang/2026-51_11_gta6_florida.json": {
-  "dauer_s": 67.2,
+  "dauer_s": 48.4,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (67 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-51_12_wm_2026_rueckblick.json": {
-  "dauer_s": 62.0,
+  "dauer_s": 45.7,
   "lufs": -14.1,
-  "probleme": [
-   "zu lang (62 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-51_13_was_ist_aelter.json": {
-  "dauer_s": 73.1,
-  "lufs": -14.0,
+  "dauer_s": 51.9,
+  "lufs": -14.1,
   "probleme": [
-   "zu lang (73 s, Ziel max. 50 s)"
+   "zu lang (52 s, Ziel max. 50 s)"
   ]
  },
  "auftraege/quizgang/2026-51_14_wale_timmy.json": {
-  "dauer_s": 61.8,
+  "dauer_s": 47.2,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (62 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  }
 }
