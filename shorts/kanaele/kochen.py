@@ -14,6 +14,7 @@ import zlib
 from PIL import Image, ImageDraw, ImageFilter
 
 from shorts.engine import audio
+from shorts.kanaele.gymfakten import Partikel
 from shorts.engine.video import (B, FPS, H, Render, clamp, ease_out_back, ease_out_cubic, font,
                                  skaliert_einfuegen, text_mitte)
 
@@ -236,6 +237,7 @@ def render(a, ausgabe, variante=None):
     # 3) Audio
     spur = audio.Spur(dauer)
     starts, t0 = [], 0.0
+    knall = []                                   # Konfetti bei Preis-Auflösungen (Dopamin-Moment)
     for i, s in enumerate(szenen):
         starts.append(t0)
         if stimmen[i] is not None:
@@ -253,6 +255,9 @@ def render(a, ausgabe, variante=None):
         if s["typ"] == "summe":
             spur.setze(t0 + 0.4, audio.zaehlen(1.1), 0.7)
             spur.setze(t0 + 1.5, audio.kaching(), 0.8)
+            knall.append(Partikel("konfetti", t0 + 1.5, i * 13 + 5, cy=700))
+        if s["typ"] == "vergleich":
+            knall.append(Partikel("konfetti", t0 + 2.4, i * 13 + 7, cy=900))
         t0 += dauern[i]
 
     # 4) Bild
@@ -330,9 +335,26 @@ def render(a, ausgabe, variante=None):
             de = ImageDraw.Draw(eb)
             yb = text_mitte(de, 20, s["text"], font("black", 100), stroke=7)
             text_mitte(de, yb + 30, "Schreib's in die Kommentare", font("bold", 54), fill=GELB)
-            skaliert_einfuegen(img, eb, B / 2, 700, max(0.01, p))
+            skaliert_einfuegen(img, eb, B / 2, 780 if a.get("teaser") else 700, max(0.01, p))
 
         d = ImageDraw.Draw(img, "RGBA")
+        # Sichtbarer Open Loop unter dem Kopf, Teaser aufs nächste Rezept am Ende
+        lo = a.get("loops") or {}
+        if lo.get("chip") and 0.9 <= t < starts[-2] if len(starts) > 1 else False:
+            fc = font("bold", 34)
+            tw = d.textlength(lo["chip"], font=fc)
+            d.rounded_rectangle((B / 2 - tw / 2 - 26, 214, B / 2 + tw / 2 + 26, 266), radius=26, fill=(255, 255, 255, 235))
+            d.text((B / 2 - tw / 2, 220), lo["chip"], font=fc, fill=DUNKEL)
+        if a.get("teaser") and typ == "ende" and lt > 0.7:
+            skaliert_einfuegen(img, _sticker(a["teaser"], 46, 3), B / 2, 330, ease_out_back(clamp((lt - 0.7) / 0.35)))
+            d = ImageDraw.Draw(img, "RGBA")
+        for pa in knall:
+            pa.zeichne(d, t)
+        wack = max((t - pa.t0 for pa in knall if 0 <= t - pa.t0 < 0.3), default=None)
+        if wack is not None:
+            from shorts.kanaele.gymfakten import _shake
+            img = _shake(img, wack, 12)
+            d = ImageDraw.Draw(img, "RGBA")
         if stimmen[i] is not None:
             _untertitel(d, s["sprechen"], lt - 0.15, len(stimmen[i]) / audio.SR)
         r.frame(img)

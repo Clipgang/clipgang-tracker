@@ -105,6 +105,8 @@ MODUS = {
     "gymfakten_a": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gymfakten_b": {"base": "0.6B", "am_stueck": True, "raum": True},
     "gymfakten_c": {"base": "0.6B", "am_stueck": True, "raum": True},
+    # Kochen für LAU: natürlicher (16.12.2026), gleiche Einstellungen wie Du hast RECHT
+    "kochen": {"base": "0.6B", "am_stueck": True, "raum": True},
     "quizgang_b": {"ref": REF_LEBHAFT, "base": "1.7B"},
     "quizgang_c": {"ref": REF_LEBHAFT, "base": "1.7B"},
 }

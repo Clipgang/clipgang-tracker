@@ -150,6 +150,8 @@ Vorlagen sind die Dateien `001_*.json` in `shorts/auftraege/<kanal>/`. Kurz:
 - jura (`ist_das_legal`): szene_typ, frage, szene_text, urteil (Legal|Illegal|Kommt drauf an), norm, punkte, ende
 - kochen (`unter2`): szenen [hook, zutaten, schritt…, summe, ende] mit sprechen, bild (englische Suchbegriffe),
   Preisen mit Quelle und Datum
+  (Bau 16.12.2026, Pflicht: `loops.chip` (z. B. "Gleich: der Preis pro Portion", sichtbar bis zur Summe) und `teaser`
+  ("Morgen: Pastinakensuppe"); Konfetti + Wackler bei Summe und Vergleich. Stimme jetzt mit natürlichen Einstellungen.)
 
 Fehlt ein Baustein (z. B. ein neuer jura `szene_typ` oder ein neuer Quiz-`visual`-Typ), schreib ihn trotzdem in
 den Auftrag und liste ihn in `regie.md` unter "Für den Bau" mit genauer Beschreibung (was zu sehen ist,
