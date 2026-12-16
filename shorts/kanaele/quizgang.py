@@ -39,7 +39,9 @@ ENDE_STANDARD = "Na, wie viele hattest du? Schreib es in die Kommentare!"
 
 TAFEL = (52, 290, 1028, 990)          # Innenfläche der Tafel
 PROF_X, PROF_FUSS, PROF_S = 872, 1500, 1.2
-T_TIMER = 2.5
+T_TIMER = 2.1
+TICK = 0.7            # Countdown 3-2-1 im 0,7-s-Takt (schneller, hält die Spannung)
+ZIEL_DAUER = 44.0     # Bre: Professor Clever max. 45 s
 EMOJI_START, EMOJI_TAKT = 0.35, 0.3
 
 
@@ -564,6 +566,23 @@ def render(auftrag, ausgabe, variante=None):
               "antworten": [_dauer(1 + n5 + i, reihe[1 + n5 + i]) for i in range(n5)],
               "ende": _dauer(len(reihe) - 1, reihe[-1])}
     plan, dauer = _zeitplan(dauern)
+    # Zeitbudget: zu lang -> Wissenssatz ("fakt") von vorne nach hinten weglassen, Stufe 5 behält ihn am längsten
+    if not auftrag.get("sprechen", {}).get("antworten"):
+        for i in [0, 1, 2, 3, 4][:n5]:
+            if dauer <= ZIEL_DAUER:
+                break
+            if not fr[i].get("fakt"):
+                continue
+            k = 1 + n5 + i
+            kurz = AUFLOESUNG_FAKT[i].format(a=_sprech_antwort(fr[i]["antwort"]))
+            kurz = kurz[:1].upper() + kurz[1:]
+            reihe[k] = kurz
+            if stimmen[k] is not None:
+                from shorts.engine import stimme
+                stimmen[k] = stimme.fuer_szenen([kurz], variante, auftrag.get("stimm_design", "quizgang"))[0]
+            dauern["antworten"][i] = _dauer(k, kurz)
+            plan, dauer = _zeitplan(dauern)
+        print(f"Professor Clever: {dauer:.1f} s")
 
     # Wann spricht der Professor was? (start, dauer, text, stimm-index)
     reden = [(0.35, dauern["hook"], reihe[0], 0)]
@@ -591,7 +610,7 @@ def render(auftrag, ausgabe, variante=None):
             if v["typ"] == "entweder_oder":
                 spur.setze(aufl + 0.3, audio.kreide(0.4, 40 + i), 0.8)
             for k in range(3):
-                spur.setze(timer + k, audio.klopf(), 0.9)
+                spur.setze(timer + k * TICK, audio.klopf(), 0.9)
             spur.setze(aufl, audio.richtig(), 0.75)
             spur.setze(aufl + 0.05, audio.kreide(0.55, 20 + i), 0.8)
             spur.setze(ende - 0.25, audio.whoosh(), 0.5)
@@ -626,7 +645,8 @@ def render(auftrag, ausgabe, variante=None):
     tmitte = (tx0 + tx1) / 2
     logo = kreide("QUIZ DES TAGES", 44, (253, 224, 71), art="marker")
     hook_k = kreide(auftrag["hook"], 96, max_b=860)
-    unter_k = kreide("5 Stufen · 3 Sekunden", 58, (253, 224, 71))
+    unter_k = kreide((auftrag.get("loops") or {}).get("chip") or "5 Stufen · 3 Sekunden", 58, (253, 224, 71),
+                     max_b=880)
     stufe_k = [kreide(f"Stufe {i + 1} · {STUFEN[i][0]}", 56, STUFEN[i][1], art="marker") for i in range(n5)]
     antw_k = [_antwort_kreide(q["antwort"]) for q in fr]
     zus_k = [kreide(q.get("zusatz", ""), 42, (200, 230, 210), max_b=640) if q.get("zusatz") else None for q in fr]
@@ -687,8 +707,12 @@ def render(auftrag, ausgabe, variante=None):
             elif t < aufl:
                 pose = "denken"
                 tt = t - timer
-                k = min(2, int(tt))
-                puls = 1 + 0.22 * (1 - ease_out_cubic(clamp((tt % 1) / 0.3)))
+                k = min(2, int(tt / TICK))
+                puls = 1 + 0.22 * (1 - ease_out_cubic(clamp((tt % TICK) / 0.25)))
+                # Kreide-Ring läuft um die Zahl ab
+                rest_r = 1 - clamp(tt / (3 * TICK))
+                d.arc((tmitte - 90 - 105, 890 - 105, tmitte - 90 + 105, 890 + 105), -90, -90 + 360 * rest_r,
+                      fill=STUFEN[i][1] + (230,), width=10)
                 skaliert_einfuegen(img, zahlen_k[k], tmitte - 90, 890, puls)
                 d = ImageDraw.Draw(img, "RGBA")
                 rest = 1 - tt / T_TIMER
@@ -698,6 +722,15 @@ def render(auftrag, ausgabe, variante=None):
                 rt = t - aufl
                 pose = "jubel" if rt < 0.9 else "reden"
                 _einblenden(img, antw_k[i], tmitte - 90, 890, rt / 0.45)
+                if rt < 0.7:                                     # Kreidestaub-Explosion bei der Auflösung
+                    rr = np.random.default_rng(i * 7 + 1)
+                    for _ in range(26):
+                        w_ = rr.uniform(0, 2 * math.pi)
+                        v_ = rr.uniform(220, 620)
+                        px = tmitte - 90 + math.cos(w_) * v_ * rt
+                        py = 890 + math.sin(w_) * v_ * rt + 300 * rt * rt
+                        gr = rr.uniform(4, 10) * (1 - rt / 0.7)
+                        d.ellipse((px - gr, py - gr, px + gr, py + gr), fill=STUFEN[i][1] + (int(230 * (1 - rt / 0.7)),))
                 if zus_k[i] is not None:
                     _einblenden(img, zus_k[i], tmitte - 90, 964, (rt - 0.4) / 0.4)
                 # Kreide-Haken neben der Antwort
@@ -724,6 +757,8 @@ def render(auftrag, ausgabe, variante=None):
                 spricht = (t0, dd, txt)
         if stimmen[0] is None and spricht and t < spricht[0] + spricht[1]:
             mund = 0.5 + 0.5 * math.sin(t * 26)
+        ImageDraw.Draw(img, "RGBA").ellipse((PROF_X - 120, PROF_FUSS - 14, PROF_X + 120, PROF_FUSS + 18),
+                                            fill=(0, 0, 0, 70))      # weicher Schatten unter dem Professor
         kopf = professor(img, PROF_X, PROF_FUSS, PROF_S, t, pose, mund, fi, zeiger)
         if spricht:
             ein = clamp((t - spricht[0]) / 0.2)
