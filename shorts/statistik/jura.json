@@ -981,7 +981,7 @@
  {
   "datum": "2026-12-17",
   "abos": 1,
-  "aufrufe": 8372,
+  "aufrufe": 8391,
   "videos": [
    {
     "video": "rJTG88YUkTQ",
@@ -998,7 +998,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 163.8,
+    "alter_h": 169.6,
     "aufrufe": 13,
     "likes": 0,
     "kommentare": 0
@@ -1018,7 +1018,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 145.8,
+    "alter_h": 151.6,
     "aufrufe": 527,
     "likes": 3,
     "kommentare": 0
@@ -1038,7 +1038,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 139.8,
+    "alter_h": 145.6,
     "aufrufe": 366,
     "likes": 1,
     "kommentare": 0
@@ -1058,7 +1058,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 121.8,
+    "alter_h": 127.6,
     "aufrufe": 1038,
     "likes": 13,
     "kommentare": 0
@@ -1078,7 +1078,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 115.8,
+    "alter_h": 121.6,
     "aufrufe": 1011,
     "likes": 3,
     "kommentare": 1
@@ -1098,7 +1098,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 97.8,
+    "alter_h": 103.6,
     "aufrufe": 1011,
     "likes": 11,
     "kommentare": 0
@@ -1118,8 +1118,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 91.8,
-    "aufrufe": 1033,
+    "alter_h": 97.6,
+    "aufrufe": 1037,
     "likes": 5,
     "kommentare": 1
    },
@@ -1138,7 +1138,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T13:00:00+01:00",
     "status": "public",
-    "alter_h": 73.3,
+    "alter_h": 79.1,
     "aufrufe": 1011,
     "likes": 12,
     "kommentare": 0
@@ -1158,8 +1158,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:00:00+01:00",
     "status": "public",
-    "alter_h": 67.3,
-    "aufrufe": 482,
+    "alter_h": 73.1,
+    "aufrufe": 486,
     "likes": 2,
     "kommentare": 0
    },
@@ -1178,8 +1178,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T13:00:00+01:00",
     "status": "public",
-    "alter_h": 49.3,
-    "aufrufe": 922,
+    "alter_h": 55.1,
+    "aufrufe": 925,
     "likes": 2,
     "kommentare": 0
    },
@@ -1198,8 +1198,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:00:00+01:00",
     "status": "public",
-    "alter_h": 43.3,
-    "aufrufe": 0,
+    "alter_h": 49.1,
+    "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
    },
@@ -1218,8 +1218,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T13:00:00+01:00",
     "status": "public",
-    "alter_h": 25.3,
-    "aufrufe": 26,
+    "alter_h": 31.1,
+    "aufrufe": 28,
     "likes": 0,
     "kommentare": 0
    },
@@ -1238,8 +1238,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:00:00+01:00",
     "status": "public",
-    "alter_h": 19.3,
-    "aufrufe": 952,
+    "alter_h": 25.1,
+    "aufrufe": 950,
     "likes": 2,
     "kommentare": 0
    },
@@ -1258,10 +1258,10 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T13:00:00+01:00",
     "status": "public",
-    "alter_h": 1.3,
-    "aufrufe": 158,
-    "likes": 0,
-    "kommentare": 1
+    "alter_h": 7.1,
+    "aufrufe": 854,
+    "likes": 9,
+    "kommentare": 2
    },
    {
     "video": "1h7K_FPJp0U",
@@ -1277,8 +1277,8 @@
     "dauer_s": 31.3,
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:00:00+01:00",
-    "status": "private",
-    "alter_h": -4.7,
+    "status": "public",
+    "alter_h": 1.1,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -1298,7 +1298,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T13:00:00+01:00",
     "status": "private",
-    "alter_h": -22.7,
+    "alter_h": -16.9,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "pBDF0Gbc54o",
+    "auftrag": "auftraege/jura/2026-51_10_krank_im_urlaub.json",
+    "format": "mythos_wahrheit",
+    "titel": "Im Urlaub krank: Bekommst du die Tage zurück? 🤒 #arbeitsrecht #recht",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "frage",
+    "loop_art": "ein_schritt",
+    "test": "",
+    "stunde": 19,
+    "dauer_s": 37.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-18T19:00:00+01:00",
+    "status": "private",
+    "alter_h": -22.9,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
