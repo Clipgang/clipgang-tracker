@@ -54,3 +54,4 @@
 | 16.12. 08:02 | 16.12. 16:30 | Torro fliegt in GTA 6 mit dem Jeep 😳 #gta6 #shorts | https://youtube.com/shorts/imx7O1YpzFo | private, uploaded |
 | 16.12. 08:04 | 16.12. 19:30 | Kedos nimmt in GTA 6 die Abkürzung 💀 #gta6 #shorts | https://youtube.com/shorts/T87slBqDXBo | private, uploaded |
 | 17.12. 07:58 | 17.12. 12:30 | Lucia rastet an der Ampel komplett aus 😭 #gta6 #shorts | https://youtube.com/shorts/FhsgvMEiAT0 | private, uploaded |
+| 17.12. 08:00 | 17.12. 16:30 | Erste Flugstunde: so parkt man ein Flugzeug 😂 #gta6 #shorts | https://youtube.com/shorts/oa_d2SgeoBQ | private, uploaded |
