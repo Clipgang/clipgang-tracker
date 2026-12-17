@@ -1,69 +1,69 @@
-# Clipgang Report – 17.12.2026 16:46 Uhr
+# Clipgang Report – 17.12.2026 19:51 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Tanklaster challange ERFOLGREICH 🤣](https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg) | 1.147 | 18s |
-| 2 | BauPenner | [Will nur ein bisschen Schaden machen !!](https://www.twitch.tv/baupenner/clip/SpunkyDepressedPartridgePeoplesChamp-5kbogMRg6x5npS_v) | 805 | 18s |
-| 3 | Sebo | [Clean??? aber sowas von!!!](https://www.twitch.tv/sebo/clip/AmericanSleepyCaribouBrainSlug-Yp8RQgQA0TE33rGR) | 72 | 30s |
-| 4 | V1nKub | [nicht Clippen](https://www.twitch.tv/v1nkub/clip/NeighborlyWonderfulDragonCoolStoryBro-Ztlc4QEDWD27DjzY) | 61 | 12s |
-| 5 | MasterTay | [🎄ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻 !hitech / 📦 !Grover / 🥤 !Holy](https://www.twitch.tv/mastertay/clip/EasyCarelessSquirrelPoooound-mX8F2JuFMQaHsXYc) | 53 | 30s |
-| 6 | Yankeeunit91 | [GTA 6 ohne Story nur Spaß!](https://www.twitch.tv/yankeeunit91/clip/FunDirtyGarlicYee-EInLnLVkFOrMLf4C) | 40 | 30s |
-| 7 | ErkanUndStefan | [Erkan synchronisiert GTA VI - all day](https://www.twitch.tv/erkanundstefan/clip/IgnorantElegantSmoothieMrDestructoid-biaXjT_7x455dz1p) | 37 | 60s |
-| 8 | DanielSchueler | [Gut zu wissen - rein ins Haus. 🤣](https://www.twitch.tv/danielschueler/clip/HyperInspiringBulgogiMingLee-GSFqrzE0FBbcN_ot) | 37 | 6s |
-| 9 | DizzzleTV | [Patrick?](https://www.twitch.tv/dizzzletv/clip/OpenSingleHeronCurseLit-uGJgTHchrzxt3K6w) | 33 | 30s |
-| 10 | KDRkitten | [kk](https://www.twitch.tv/kdrkitten/clip/BlightedDirtyBaboonPeanutButterJellyTime-VKRWoj7ZO3up2JVf) | 33 | 36s |
-| 11 | Powie | [MRT Termin Bei Dr. Hasenbein](https://www.twitch.tv/powie/clip/PleasantOpenNarwhalLitFam-RceQUFrphdbZZkNL) | 32 | 20s |
-| 12 | gerBrowny | [Typisch *KW Fahrer - sinnvoll - NICHT](https://www.twitch.tv/gerbrowny/clip/FlaccidObliqueHerdRlyTho-fyCQLudDIyQFluTK) | 32 | 39s |
-| 13 | Syrio96 | [hoppala UNFALL](https://www.twitch.tv/syrio96/clip/NimbleAcceptableJayKAPOW-z_yHEqdlgw5X6fMy) | 28 | 13s |
-| 14 | Kedos | [VAR](https://www.twitch.tv/kedos/clip/PreciousDeliciousBeanDuDudu-SY-Nk8aQcNuQixcQ) | 28 | 30s |
-| 15 | WhiteyDude | [Lucia??? :D](https://www.twitch.tv/whiteydude/clip/TallCarefulLocustVoteNay-bmx1iIuB-c6JvUEb) | 28 | 15s |
+| 1 | BauPenner | [Tanklaster challange ERFOLGREICH 🤣](https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg) | 1.203 | 18s |
+| 2 | BauPenner | [Will nur ein bisschen Schaden machen !!](https://www.twitch.tv/baupenner/clip/SpunkyDepressedPartridgePeoplesChamp-5kbogMRg6x5npS_v) | 877 | 18s |
+| 3 | Sebo | [Clean??? aber sowas von!!!](https://www.twitch.tv/sebo/clip/AmericanSleepyCaribouBrainSlug-Yp8RQgQA0TE33rGR) | 96 | 30s |
+| 4 | MasterTay | [🎄ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻 !hitech / 📦 !Grover / 🥤 !Holy](https://www.twitch.tv/mastertay/clip/EasyCarelessSquirrelPoooound-mX8F2JuFMQaHsXYc) | 64 | 30s |
+| 5 | Yankeeunit91 | [GTA 6 ohne Story nur Spaß!](https://www.twitch.tv/yankeeunit91/clip/FunDirtyGarlicYee-EInLnLVkFOrMLf4C) | 52 | 30s |
+| 6 | Meloonie | [How to get out of the car](https://www.twitch.tv/meloonie/clip/MuddyReliableOrangeResidentSleeper-YIXgEwFaceDszcjq) | 42 | 39s |
+| 7 | gerBrowny | [Typisch *KW Fahrer - sinnvoll - NICHT](https://www.twitch.tv/gerbrowny/clip/FlaccidObliqueHerdRlyTho-fyCQLudDIyQFluTK) | 41 | 39s |
+| 8 | ErkanUndStefan | [Erkan synchronisiert GTA VI - all day](https://www.twitch.tv/erkanundstefan/clip/IgnorantElegantSmoothieMrDestructoid-biaXjT_7x455dz1p) | 38 | 60s |
+| 9 | SelfmadeTV | [Clive](https://www.twitch.tv/selfmadetv/clip/AbrasiveCrowdedTeaBCouch-usyLzNQ7YkilwNUq) | 36 | 60s |
+| 10 | stufex | [Eine Dame mit Geschmack](https://www.twitch.tv/stufex/clip/ExquisiteBoldOtterCharlieBitMe-9-GTDhFcHTLzAV6a) | 35 | 27s |
+| 11 | DizzzleTV | [Patrick?](https://www.twitch.tv/dizzzletv/clip/OpenSingleHeronCurseLit-uGJgTHchrzxt3K6w) | 34 | 30s |
+| 12 | WhiteyDude | [Lucia??? :D](https://www.twitch.tv/whiteydude/clip/TallCarefulLocustVoteNay-bmx1iIuB-c6JvUEb) | 34 | 15s |
+| 13 | Syrio96 | [hoppala UNFALL](https://www.twitch.tv/syrio96/clip/NimbleAcceptableJayKAPOW-z_yHEqdlgw5X6fMy) | 32 | 13s |
+| 14 | Kedos | [VAR](https://www.twitch.tv/kedos/clip/PreciousDeliciousBeanDuDudu-SY-Nk8aQcNuQixcQ) | 30 | 30s |
+| 15 | xNikGo | [xNikGo - Das Perfekte GTA 6 Auto](https://www.twitch.tv/xnikgo/clip/BloodyClumsyCheesecakeYouDontSay-Lbad_2cpS7-ou4oy) | 29 | 19s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| AustriansHope | 786 | [PS5] 100 % RUN (heutiger Start: 80,5 %) - !hopes !tophopes !amazon !d |
-| DonFreez | 286 | [!Timer]❄️Story 100% - Platin Run & EasterEggs - Später RP❄️!Goals▫️!G |
-| Aimbrot | 212 | [80%] Die Besten Autos TUNEN in GTA 6 🌴🦩🐊 !Tipps Guten Morgen Vice Cit |
-| STENGERT | 183 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (53%) #026 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
-| ginaumbelina | 116 | (80%)⭐️ Letzter Stream vor Brasilien (warscheinlich) 🌴5 subs = glücksr |
-| MrsSparkk | 107 | GTA VI Interaktiv, IHR könnt mir !MISSIONEN geben!🦩🌴🔥!merch !idealo !h |
-| WhiteyDude | 97 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
-| Kowinjo | 95 | 🦜 Kap. 4 / Der Plan: endlich mal Story-Fortschritt / GTA VI #25 |
-| ShuKzNorris | 81 | [✅DROPS] 100% / Platin GRIND🔥/ #1 CoD DE Player / !scuf !Discord / #We |
-| Paddyeve | 76 | Ich habe das seltenste AUTO gefunden! / GTA VI (75%) 130 Std. Easter 🎅 |
-| Moyanka | 70 | 🩵VIZE-Freitag🩵Raum dekorieren (zumindest versuchen lol) /🌴GTA VI Story |
-| Kedos | 65 | GTA VI 🌴 Kapitel 4 - Über 80% |
-| Myrina | 63 | ✿ GTA into RUST ✿ !umfrage ✿ !finanzinformatik ✿ !minecraft ✿ !umfrage |
-| NoahZett28 | 61 | GTA 6 / ROAD TO PLATIN / CHAPTER 4 / 34/55 ➜ 35/55 🏆 (62%) / !more !ig |
-| weisswurstyt_ | 59 | 🦩🌴GTA VI🌴🦩Easter Eggs & Story😍 !YT |
+| mertabimula | 1.374 | [74%] PLATIN JAGEN 🔥 / !sidejeans !elusa !more !sucuk !insta !yt !tikt |
+| Zombey | 1.115 | GTA 6 - Tag 12 - Kapitel 3 gegen Ende (Chillig durchspielen, PS5 PRO) |
+| fustler | 926 | IRL größte Videospiel-Sammlung fertig, jetzt GTA 6 auf 100% zocken !ho |
+| Timgioh | 394 | Gute Laune ist Pflicht, Skill ist optional! |
+| LillyTheChilly | 347 | Hier gibt es gaaanz vieel Quatsch! Famose Abenteuer in GTA 6 YIPPIEEEE |
+| Sebo | 262 | ✅ PLATIN RUN GTA6 - 98%! ALLES  #31 ✅ /!zugut / !GPORTAL / !holy / #We |
+| WhiteyDude | 257 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
+| AustriansHope | 189 | [PS5] 100 % RUN (heutiger Start: 80,5 %) - !hopes !tophopes !amazon !d |
+| STENGERT | 155 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (53%) #026 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
+| MrsSparkk | 150 | GTA VI Interaktiv, IHR könnt mir !MISSIONEN geben!🦩🌴🔥!merch !idealo !h |
+| ipanema__ | 141 | Fast Weihnachten / GTA VI Kapitel 3 54% [Tag 20/ PS5Pro] |
+| Lory | 134 | LORYTHON TAG 4 / 🦋 GTA 6 [54%] Der Fluch muss noch vor Weihnachten geb |
+| Hasi | 133 | 🎀 Ikea & Einkaufen 🎀 |
+| die_prototypen | 117 | (DROPS)(22.12. Weihnachtsstream!) Der große Coup steht bevor! ★ Grand  |
+| Kedos | 110 | GTA VI 🌴 Kapitel 4 - Über 80% |
 
 ## Story-Fortschritt laut Stream-Titel
 
 | Streamer | Fortschritt | Zuschauer |
 |---|---|---|
-| AustriansHope | 80 % | 786 |
+| mertabimula | 74 % | 1.374 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 1.952 | 2 | – | – |
-| Sebo | 88 | 5 | – | – |
-| Kedos | 73 | 6 | 65 | 1,12 |
-| V1nKub | 61 | 1 | – | – |
-| DanielSchueler | 61 | 2 | – | – |
-| Moyanka | 55 | 4 | 70 | 0,79 |
-| MasterTay | 53 | 1 | – | – |
-| Yankeeunit91 | 43 | 4 | – | – |
-| ErkanUndStefan | 37 | 1 | – | – |
+| BauPenner | 2.080 | 2 | – | – |
+| Sebo | 138 | 5 | 262 | 0,53 |
+| Timgioh | 120 | 14 | 394 | 0,3 |
+| MasterTay | 64 | 1 | – | – |
+| Kedos | 59 | 4 | 110 | 0,54 |
+| Yankeeunit91 | 55 | 4 | – | – |
+| Meloonie | 46 | 4 | – | – |
+| gerBrowny | 41 | 1 | – | – |
+| SelfmadeTV | 39 | 2 | – | – |
+| ErkanUndStefan | 38 | 1 | – | – |
+| stufex | 35 | 1 | – | – |
 | Parzival | 35 | 16 | – | – |
-| CheezusFriies | 34 | 31 | – | – |
-| DizzzleTV | 33 | 1 | – | – |
-| KDRkitten | 33 | 1 | – | – |
-| Powie | 32 | 1 | – | – |
-| gerBrowny | 32 | 1 | – | – |
+| DizzzleTV | 34 | 1 | – | – |
+| WhiteyDude | 34 | 1 | 257 | 0,13 |
+| CheezusFriies | 33 | 30 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
