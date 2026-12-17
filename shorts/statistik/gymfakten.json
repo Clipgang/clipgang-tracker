@@ -485,7 +485,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 72.9,
+    "alter_h": 78.8,
     "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
@@ -505,7 +505,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 60.9,
+    "alter_h": 66.8,
     "aufrufe": 7,
     "likes": 0,
     "kommentare": 0
@@ -525,7 +525,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 72.9,
+    "alter_h": 78.8,
     "aufrufe": 603,
     "likes": 5,
     "kommentare": 0
@@ -545,7 +545,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 48.9,
+    "alter_h": 54.8,
     "aufrufe": 243,
     "likes": 1,
     "kommentare": 0
@@ -565,7 +565,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
     "status": "public",
-    "alter_h": 36.9,
+    "alter_h": 42.8,
     "aufrufe": 20,
     "likes": 0,
     "kommentare": 0
@@ -585,8 +585,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
     "status": "public",
-    "alter_h": 24.9,
-    "aufrufe": 460,
+    "alter_h": 30.8,
+    "aufrufe": 482,
     "likes": 1,
     "kommentare": 1
    },
@@ -605,9 +605,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:30:00+01:00",
     "status": "public",
-    "alter_h": 12.9,
-    "aufrufe": 120,
-    "likes": 4,
+    "alter_h": 18.8,
+    "aufrufe": 148,
+    "likes": 3,
     "kommentare": 0
    },
    {
@@ -625,8 +625,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T07:30:00+01:00",
     "status": "public",
-    "alter_h": 0.9,
-    "aufrufe": 0,
+    "alter_h": 6.8,
+    "aufrufe": 81,
     "likes": 0,
     "kommentare": 0
    },
@@ -645,7 +645,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:30:00+01:00",
     "status": "private",
-    "alter_h": -11.1,
+    "alter_h": -5.2,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "yiesv4RBfBU",
+    "auftrag": "auftraege/gymfakten/2026-51_09_schritte_7000.json",
+    "format": "zahl",
+    "titel": "10.000 Schritte? 7.000 reichen schon fast 👟 #fitness #gesundheit",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 7,
+    "dauer_s": 36.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-18T07:30:00+01:00",
+    "status": "private",
+    "alter_h": -17.2,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
