@@ -1,63 +1,63 @@
-# Clipgang Report – 17.12.2026 10:54 Uhr
+# Clipgang Report – 17.12.2026 13:57 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [Tanklaster challange ERFOLGREICH 🤣](https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg) | 827 | 18s |
-| 2 | BauPenner | [Will nur ein bisschen Schaden machen !!](https://www.twitch.tv/baupenner/clip/SpunkyDepressedPartridgePeoplesChamp-5kbogMRg6x5npS_v) | 624 | 18s |
-| 3 | LadyOnlyFails | [schnell schnell Lu ins Auto wir wollen los!!!! ehm ops](https://www.twitch.tv/ladyonlyfails/clip/MoistDifferentBulgogiVoHiYo--gwSEDad6MsAWB7R) | 175 | 19s |
-| 4 | Emmo | [??](https://www.twitch.tv/emmo/clip/AmazingInnocentJellyfishPipeHype-ORHP2McTonLODgET) | 84 | 14s |
-| 5 | Dili | [Jason verteidigt Lucia sogar wenn Dili es grade nicht kann](https://www.twitch.tv/dili/clip/RockySpeedySoybeanSquadGoals-H-1QluHemf79Hx_E) | 55 | 29s |
-| 6 | LadyOnlyFails | [Heftiger Jagdausflug](https://www.twitch.tv/ladyonlyfails/clip/ArtsyImpartialArugulaTheThing-BlpRxKnI-eHLuwoU) | 51 | 22s |
-| 7 | elton_zockt | [PauloriYT raidet Legend Elton](https://www.twitch.tv/elton_zockt/clip/KnottyMistyGorillaPicoMause-AUbJzc4NWq1rGwQl) | 46 | 60s |
-| 8 | V1nKub | [nicht Clippen](https://www.twitch.tv/v1nkub/clip/NeighborlyWonderfulDragonCoolStoryBro-Ztlc4QEDWD27DjzY) | 42 | 12s |
-| 9 | Skuuii | [Dem Feuergott huldigen](https://www.twitch.tv/skuuii/clip/AlluringBreakableBisonSmoocherZ-J-f_5xHK7D1LQ6qi) | 38 | 47s |
-| 10 | DanielSchueler | [Gut zu wissen - rein ins Haus. 🤣](https://www.twitch.tv/danielschueler/clip/HyperInspiringBulgogiMingLee-GSFqrzE0FBbcN_ot) | 35 | 6s |
-| 11 | Sebo | [Clean??? aber sowas von!!!](https://www.twitch.tv/sebo/clip/AmericanSleepyCaribouBrainSlug-Yp8RQgQA0TE33rGR) | 34 | 30s |
-| 12 | Moyanka | [GTA VI: Was ein Übergang <3](https://www.twitch.tv/moyanka/clip/CovertUnsightlySnoodTooSpicy-sPiy3v4jtyfh0But) | 31 | 32s |
-| 13 | DizzzleTV | [Patrick?](https://www.twitch.tv/dizzzletv/clip/OpenSingleHeronCurseLit-uGJgTHchrzxt3K6w) | 30 | 30s |
-| 14 | Dili | [Selbst ein Stern ist wenn man AFK ist auch schon ein Problem](https://www.twitch.tv/dili/clip/DependableTrustworthyCodCmonBruh-JXsHqUpH97M0XQHi) | 30 | 24s |
-| 15 | MasterTay | [🎄ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻 !hitech / 📦 !Grover / 🥤 !Holy](https://www.twitch.tv/mastertay/clip/EasyCarelessSquirrelPoooound-mX8F2JuFMQaHsXYc) | 28 | 30s |
+| 1 | BauPenner | [Tanklaster challange ERFOLGREICH 🤣](https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg) | 844 | 18s |
+| 2 | BauPenner | [Will nur ein bisschen Schaden machen !!](https://www.twitch.tv/baupenner/clip/SpunkyDepressedPartridgePeoplesChamp-5kbogMRg6x5npS_v) | 638 | 18s |
+| 3 | LadyOnlyFails | [schnell schnell Lu ins Auto wir wollen los!!!! ehm ops](https://www.twitch.tv/ladyonlyfails/clip/MoistDifferentBulgogiVoHiYo--gwSEDad6MsAWB7R) | 193 | 19s |
+| 4 | Sebo | [Clean??? aber sowas von!!!](https://www.twitch.tv/sebo/clip/AmericanSleepyCaribouBrainSlug-Yp8RQgQA0TE33rGR) | 55 | 30s |
+| 5 | LadyOnlyFails | [Heftiger Jagdausflug](https://www.twitch.tv/ladyonlyfails/clip/ArtsyImpartialArugulaTheThing-BlpRxKnI-eHLuwoU) | 53 | 22s |
+| 6 | elton_zockt | [PauloriYT raidet Legend Elton](https://www.twitch.tv/elton_zockt/clip/KnottyMistyGorillaPicoMause-AUbJzc4NWq1rGwQl) | 48 | 60s |
+| 7 | V1nKub | [nicht Clippen](https://www.twitch.tv/v1nkub/clip/NeighborlyWonderfulDragonCoolStoryBro-Ztlc4QEDWD27DjzY) | 47 | 12s |
+| 8 | MasterTay | [🎄ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻 !hitech / 📦 !Grover / 🥤 !Holy](https://www.twitch.tv/mastertay/clip/EasyCarelessSquirrelPoooound-mX8F2JuFMQaHsXYc) | 38 | 30s |
+| 9 | DanielSchueler | [Gut zu wissen - rein ins Haus. 🤣](https://www.twitch.tv/danielschueler/clip/HyperInspiringBulgogiMingLee-GSFqrzE0FBbcN_ot) | 36 | 6s |
+| 10 | Moyanka | [GTA VI: Was ein Übergang <3](https://www.twitch.tv/moyanka/clip/CovertUnsightlySnoodTooSpicy-sPiy3v4jtyfh0But) | 33 | 32s |
+| 11 | DizzzleTV | [Patrick?](https://www.twitch.tv/dizzzletv/clip/OpenSingleHeronCurseLit-uGJgTHchrzxt3K6w) | 32 | 30s |
+| 12 | ErkanUndStefan | [Erkan synchronisiert GTA VI - all day](https://www.twitch.tv/erkanundstefan/clip/IgnorantElegantSmoothieMrDestructoid-biaXjT_7x455dz1p) | 30 | 60s |
+| 13 | Powie | [MRT Termin Bei Dr. Hasenbein](https://www.twitch.tv/powie/clip/PleasantOpenNarwhalLitFam-RceQUFrphdbZZkNL) | 30 | 20s |
+| 14 | Yankeeunit91 | [GTA 6 ohne Story nur Spaß!](https://www.twitch.tv/yankeeunit91/clip/FunDirtyGarlicYee-EInLnLVkFOrMLf4C) | 28 | 30s |
+| 15 | malinskaa | [Flugstunde mit Malinskas 😂 1. Lektion Parken](https://www.twitch.tv/malinskaa/clip/AuspiciousBrightHawkMingLee-alKp7e_wTqJV6J4L) | 28 | 15s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| lenimaria | 338 | 🤍 GTA VI süchtig HYPERS 🤍 !insta !s !holy !scuf !vilgain !eneba 🖤 |
-| xNikGo | 326 | 🚨Geheime Grass Farm Ausrauben🚨 !holy |
-| Meloonie | 262 | Melcia fährt Autos zu Schrott / !instick !bluebrixx |
-| Larsi | 257 | GTA 6 - Banküberfälle üben ➡️ !spiel / 5% PrepMyMeal !pmm / Instant-Ga |
-| schiddii | 253 | ✨🩷 GTA VI / Heute packe ich meine Skills aus 🩷✨ / !socials !clipawards |
-| FloydSchov | 208 | [92%] 🔥 VERRÜCKTE EASTER EGGS JAGEN 🔥 / !VPN !holy !prep !aim #werbung |
-| STENGERT | 151 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (53%) #026 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
-| Hasi | 145 | 🎀 Guten Morgen 🎀 |
-| guirlyyy | 141 | 🌴+ 410 Spielstunden / ROAD TO PLATIN / 47/55 Trophys / NO TWITCHWERBUN |
-| F3nixStream | 119 | Good Morning - Panzer und Heli registrieren/ !Holy ! |
-| Skuuii | 96 | GOLDENE Waffen suchen !controlplay ON / !prepmymeal !holy ᵂᴱᴿᴮᵁᴺᴳ |
-| DJ_E_Style | 74 | 🟥[2K/90 FPS]🟥🌴🦩Kapitel 4 - No Rush🦩🌴 |
-| AchAnnie | 71 | 🚩Ich mach keine Fehler, ich mach Content! / Slow-Progress-Gameplay / 5 |
-| mediumskillz | 61 | [GTA 6] EOWA Action! 2800 SUBS = 12 STD STREAM |
-| Kowinjo | 58 | 🦜 Kap. 4 / Der Plan: endlich mal Story-Fortschritt / GTA VI #25 |
+| Meloonie | 334 | Melcia fährt Autos zu Schrott / !instick !bluebrixx |
+| FloydSchov | 286 | [92%] 🔥 VERRÜCKTE EASTER EGGS JAGEN 🔥 / !VPN !holy !prep !aim #werbung |
+| DerHardi | 206 | ✨ Letzte Chillung vor Weihnachten ✨/ !KoRo !prep #Werbung |
+| STENGERT | 168 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (53%) #026 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
+| Aimbrot | 138 | [80%] Die Besten Autos TUNEN in GTA 6 🌴🦩🐊 !Tipps Guten Morgen Vice Cit |
+| Hasi | 135 | 🎀 14 / 55 Trophäen - PS5 PRO 🎀 |
+| guirlyyy | 134 | 🌴+ 430 Spielstunden / ROAD TO PLATIN / 48/55 Trophys / NO TWITCHWERBUN |
+| ginaumbelina | 85 | (80%)⭐️ Letzter Stream vor Brasilien (warscheinlich) 🌴5 subs = glücksr |
+| DJ_E_Style | 82 | 🟥[2K/90 FPS]🟥🌴🦩Kapitel 4 - No Rush🦩🌴 |
+| Kowinjo | 77 | 🦜 Kap. 4 / Der Plan: endlich mal Story-Fortschritt / GTA VI #25 |
+| Parzival | 61 | Vice City wir kommen & Türle Nr. 17💥!snocks💥!shop💥!social💥!dc |
+| ShuKzNorris | 60 | [✅DROPS] 100% / Platin GRIND🔥/ #1 CoD DE Player / !scuf !Discord / #We |
+| MatzesWorld | 48 | 🔴 GTA 6 / VOD – Gemeinsam zurück nach Vice City 🌴 / Danke an alle Lurk |
+| AeriStrife | 44 | [BLIND] VICE CITY - 026 - Wir spielen Entspannt - KAPITEL 3 (61%) /  ( |
+| mamaxsamedi | 42 | Bonnie & Clyde bis zum bitteren Ende.👑!anfassen #PS5 #killermain #Swit |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 1.451 | 2 | – | – |
-| LadyOnlyFails | 226 | 2 | – | – |
-| Dili | 96 | 6 | – | – |
-| Emmo | 84 | 1 | – | – |
-| Moyanka | 79 | 3 | – | – |
-| Sebo | 50 | 5 | – | – |
-| Skuuii | 49 | 3 | 96 | 0,51 |
-| elton_zockt | 46 | 1 | – | – |
-| Parzival | 46 | 13 | – | – |
-| V1nKub | 42 | 1 | – | – |
-| CheezusFriies | 40 | 28 | 18 | 2,22 |
-| LostDuke | 37 | 3 | 28 | 1,32 |
-| taylor_tdf | 36 | 23 | – | – |
-| DanielSchueler | 35 | 1 | – | – |
-| malinskaa | 35 | 2 | – | – |
+| BauPenner | 1.482 | 2 | – | – |
+| LadyOnlyFails | 246 | 2 | – | – |
+| Moyanka | 82 | 3 | – | – |
+| Sebo | 71 | 5 | – | – |
+| DanielSchueler | 60 | 2 | – | – |
+| elton_zockt | 48 | 1 | – | – |
+| V1nKub | 47 | 1 | – | – |
+| MasterTay | 38 | 1 | – | – |
+| malinskaa | 37 | 2 | – | – |
+| Kedos | 36 | 4 | – | – |
+| Parzival | 35 | 16 | 61 | 0,57 |
+| CheezusFriies | 34 | 31 | 22 | 1,55 |
+| DizzzleTV | 32 | 1 | – | – |
+| Yankeeunit91 | 31 | 4 | – | – |
+| ErkanUndStefan | 30 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
