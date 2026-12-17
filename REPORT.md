@@ -1,63 +1,63 @@
-# Clipgang Report – 16.12.2026 22:46 Uhr
+# Clipgang Report – 17.12.2026 02:03 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | SCHRADIN | [elusa](https://www.twitch.tv/schradin/clip/VictoriousIncredulousPigeonCclamChamp-ZB_DtW9fNldGwzgX) | 859 | 60s |
-| 2 | BauPenner | [Tanklaster challange ERFOLGREICH 🤣](https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg) | 733 | 18s |
-| 3 | BauPenner | [Will nur ein bisschen Schaden machen !!](https://www.twitch.tv/baupenner/clip/SpunkyDepressedPartridgePeoplesChamp-5kbogMRg6x5npS_v) | 556 | 18s |
-| 4 | gerBrowny | [Was macht Ico da? ( Browny hat mich angestiftet und er wird es abstreiten) Kappa](https://www.twitch.tv/gerbrowny/clip/AstuteSplendidPandaTakeNRG-Q41l2ZwPyHcZQkL7) | 266 | 33s |
-| 5 | Dekii | [Die VERRÜCKTESTEN Raubüberfälle in GTA 6! /  !vpn !operagx !tipsy !4owls !prepmy](https://www.twitch.tv/dekii/clip/ScrumptiousCuteStingrayBrainSlug-3pEusKzWYZTTf7Pg) | 220 | 30s |
-| 6 | Sebo | [Auto Schubsen](https://www.twitch.tv/sebo/clip/SpotlessBumblingOctopusCclamChamp-mXWWIqxdEQa0GB4m) | 118 | 32s |
-| 7 | lenimaria | [🤍 GTA VI süchtig HYPERS 🤍 !insta !s !holy !scuf !vilgain !eneba 🖤](https://www.twitch.tv/lenimaria/clip/JoyousSpookyElkSMOrc-qIvMEJ-4mSbHU6fM) | 70 | 30s |
-| 8 | DerKC | [Auf jason platzen](https://www.twitch.tv/derkc/clip/UgliestDreamySpindleOSsloth-irKhUHtq2sX3AgY1) | 68 | 30s |
-| 9 | LadyOnlyFails | [schnell schnell Lu ins Auto wir wollen los!!!! ehm ops](https://www.twitch.tv/ladyonlyfails/clip/MoistDifferentBulgogiVoHiYo--gwSEDad6MsAWB7R) | 66 | 19s |
-| 10 | Emmo | [??](https://www.twitch.tv/emmo/clip/AmazingInnocentJellyfishPipeHype-ORHP2McTonLODgET) | 65 | 14s |
-| 11 | Fibii | [🔴ENDLICH in einer BEZIEHUNG😩🔴GTA 6 LUCIA WIRD MUSCLE MOMMY🔴 !gameon !juuz !domin](https://www.twitch.tv/fibii/clip/TransparentTangibleLyrebirdYouWHY-aDLrBIa2ldLvAsAi) | 55 | 38s |
-| 12 | Dekii | [patrick pornhub](https://www.twitch.tv/dekii/clip/SpoopyBrainyFungusEleGiggle-ObENfrlrxeo9SM5Z) | 51 | 17s |
-| 13 | anaaja | [[92/100%] 🔴 VICE CITY EASTEREGG 🔴 GTA VI PSYCHO Platin Run 🔴 / !Weihnachtspost !](https://www.twitch.tv/anaaja/clip/DirtyHungryShingleDxCat-lLWfUcafdoi7SQXh) | 48 | 60s |
-| 14 | fisHC0p | [Ich bin richtig wütend](https://www.twitch.tv/fishc0p/clip/ObliquePowerfulPassionfruitJonCarnage-dQY-mOL3ZzYe_rBi) | 46 | 11s |
-| 15 | Zombey | [Chat-Reaktion](https://www.twitch.tv/zombey/clip/SeductiveHelpfulBillNerfRedBlaster-MFauUxAlGL29t1WB) | 42 | 45s |
+| 1 | BauPenner | [Tanklaster challange ERFOLGREICH 🤣](https://www.twitch.tv/baupenner/clip/WonderfulStylishGarbageGivePLZ-C3nn9RZfrx-HcFLg) | 765 | 18s |
+| 2 | BauPenner | [Will nur ein bisschen Schaden machen !!](https://www.twitch.tv/baupenner/clip/SpunkyDepressedPartridgePeoplesChamp-5kbogMRg6x5npS_v) | 585 | 18s |
+| 3 | LadyOnlyFails | [schnell schnell Lu ins Auto wir wollen los!!!! ehm ops](https://www.twitch.tv/ladyonlyfails/clip/MoistDifferentBulgogiVoHiYo--gwSEDad6MsAWB7R) | 94 | 19s |
+| 4 | lenimaria | [🤍 GTA VI süchtig HYPERS 🤍 !insta !s !holy !scuf !vilgain !eneba 🖤](https://www.twitch.tv/lenimaria/clip/JoyousSpookyElkSMOrc-qIvMEJ-4mSbHU6fM) | 75 | 30s |
+| 5 | Emmo | [??](https://www.twitch.tv/emmo/clip/AmazingInnocentJellyfishPipeHype-ORHP2McTonLODgET) | 72 | 14s |
+| 6 | fisHC0p | [Ich bin richtig wütend](https://www.twitch.tv/fishc0p/clip/ObliquePowerfulPassionfruitJonCarnage-dQY-mOL3ZzYe_rBi) | 48 | 11s |
+| 7 | Dili | [Jason verteidigt Lucia sogar wenn Dili es grade nicht kann](https://www.twitch.tv/dili/clip/RockySpeedySoybeanSquadGoals-H-1QluHemf79Hx_E) | 40 | 29s |
+| 8 | FloydSchov | [[92%] 🔥 WIR SUCHEN DIE BESTEN EINZIGARTIGEN AUTOS 🔥 / !VPN !holy !prep !aim #wer](https://www.twitch.tv/floydschov/clip/DarkAmazingBaboonStinkyCheese-q6KSUsZs2TbC0zsN) | 39 | 30s |
+| 9 | elton_zockt | [PauloriYT raidet Legend Elton](https://www.twitch.tv/elton_zockt/clip/KnottyMistyGorillaPicoMause-AUbJzc4NWq1rGwQl) | 35 | 60s |
+| 10 | Larsi | [Fliegende Saukarre....](https://www.twitch.tv/larsi/clip/VastEndearingPangolinBIRB--RM8wjbX6LcMdY3P) | 31 | 23s |
+| 11 | LadyOnlyFails | [Heftiger Jagdausflug](https://www.twitch.tv/ladyonlyfails/clip/ArtsyImpartialArugulaTheThing-BlpRxKnI-eHLuwoU) | 30 | 22s |
+| 12 | Skuuii | [Dem Feuergott huldigen](https://www.twitch.tv/skuuii/clip/AlluringBreakableBisonSmoocherZ-J-f_5xHK7D1LQ6qi) | 30 | 47s |
+| 13 | lenimaria | [🤍 GTA VI süchtig HYPERS 🤍 !insta !s !holy !scuf !vilgain !eneba 🖤](https://www.twitch.tv/lenimaria/clip/ClearCharmingFiddleheadsTwitchRPG-5khaNWyeLF68MOzE) | 28 | 30s |
+| 14 | V1nKub | [nicht Clippen](https://www.twitch.tv/v1nkub/clip/NeighborlyWonderfulDragonCoolStoryBro-Ztlc4QEDWD27DjzY) | 27 | 12s |
+| 15 | zarbex | [Zarbex Zach](https://www.twitch.tv/zarbex/clip/UglyAlluringInternKeepo-BTSOTwgZUqwAzpjA) | 26 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| RuethTV | 574 | 🔴LIVE - GTA VI // !socials // !247 // !vod // !insta // !tiktok // !dc |
-| Timgioh | 406 | Gute Laune ist Pflicht, Skill ist optional! |
-| Visky | 396 | / ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 11 / Raid Ready machen!!! !c |
-| Sebo | 365 | ✅ PLATIN RUN GTA6 - 98%! ALLES  #30 ✅ /!zugut / !GPORTAL / !holy / #We |
-| gerBrowny | 364 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 27. Tag / 2809/9000 / !zas |
-| RealMrMovement | 346 | 🎄 TÜRCHEN NR. 16🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
-| WhiteyDude | 312 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
-| DonFreez | 296 | [!Goals]❄️Story 100% - Platin Run & EasterEggs❄️!GtaRP▫️!Grover▫️!Levl |
-| der_cyberpunk | 247 | ツ [Submarathon Vol.2 Tag 107] Hey Papi, wanna hang? !Goals / #ads !Pro |
-| Herr_Currywurst | 221 | 🔥 Bergfest loading 🔥 GTA6 Releasathon Fortsetzung ab Vize-Freitag 🥳 🍴  |
-| minimoli | 168 | BIG NEWS & Die New Leaf Insel wird heute fertig!!! |
-| MrsSparkk | 166 | GTA VI Interaktiv, IHR könnt mir !MISSIONEN geben!🦩🌴🔥!merch !idealo !h |
-| ipanema__ | 165 | Fast Weihnachten / GTA VI Kapitel 3 50% [Tag 20/ PS5Pro] |
-| Wolverous | 130 | Endlich !DARTSWM / 78,9% GTA 6 / Road To 100% / TAG 22 / 2 Wochen lang |
-| celiciious | 121 | quatschi mit euch & später GTA VI weiter? 💕 - 2nd acc von @celi !socia |
+| MasterTay | 999 | 🎄ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻 !hitech / 📦 !Grover |
+| RuethTV | 720 | 🔴LIVE - GTA VI // !socials // !247 // !vod // !insta // !tiktok // !dc |
+| gerBrowny | 363 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 27. Tag / 2809/9000 / !zas |
+| der_cyberpunk | 322 | ツ [Submarathon Vol.2 Tag 107] Hey Papi, wanna hang? !Goals / #ads !Pro |
+| SelfmadeTV | 247 | [DROPS/60FPS] GTA VI Bruch Challenge - Jason und Luu  ❤️ !kalender |
+| marvincalifornia | 216 | 🔴 TANZVERBOT Ansage an JAY RIDDLE / KUCHENTV Vs. JAY RIDDLE Mods / KON |
+| ch7nti | 90 | Umzug nach Vice City💜 // !alerts !dc !socials !scream !lost !peeplost  |
+| kingleeto33 | 79 | LATENIGHT SESSION AUF ALL HEADS  & SR HASHBURGER / !insta !tiktok !dc  |
+| amsterdam81 | 75 | Vice City bei Nacht |
+| VolkanEsmer | 64 | [2K] [!120FPS]🍿NEUE GRAFIK SETTINGS🌴EASTEREGG HUNTER🌴!AIM !ASUS |
+| rayydc | 61 | Reactions und GTA am Abend / 5 Subs = Glücksrad / !socials |
+| JustDanyu | 55 | 🔴 [Drops] Hier wirst du dich wohlfühlen - Gemeinsame Nächte in Vice Ci |
+| Mitchmellow33 | 49 | Mal weiter in der Story |
+| MatzesWorld | 48 | 🔴 GTA 6 / VOD – Gemeinsam zurück nach Vice City 🌴 / Danke an alle Lurk |
+| kingmorteezy | 43 | GTA 6 unsicher machen / Talk mit Jeje über unsere Beziehung |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 1.289 | 2 | – | – |
-| SCHRADIN | 898 | 3 | – | – |
-| Dekii | 352 | 11 | – | – |
-| gerBrowny | 266 | 1 | 364 | 0,73 |
-| Sebo | 134 | 5 | 365 | 0,37 |
-| Dizzl | 101 | 15 | 48 | 2,1 |
-| lenimaria | 97 | 2 | – | – |
-| LadyOnlyFails | 93 | 2 | – | – |
-| DerKC | 85 | 8 | – | – |
-| fisHC0p | 81 | 2 | – | – |
-| anaaja | 80 | 2 | – | – |
-| Emmo | 65 | 1 | – | – |
-| der_cyberpunk | 62 | 13 | 247 | 0,25 |
-| Herr_Currywurst | 61 | 12 | 221 | 0,28 |
-| Fibii | 55 | 1 | – | – |
+| BauPenner | 1.350 | 2 | – | – |
+| LadyOnlyFails | 124 | 2 | – | – |
+| lenimaria | 103 | 2 | – | – |
+| fisHC0p | 100 | 3 | – | – |
+| Dili | 76 | 6 | – | – |
+| Emmo | 72 | 1 | – | – |
+| Parzival | 53 | 16 | – | – |
+| XxGrinchixX | 48 | 29 | – | – |
+| FloydSchov | 45 | 2 | – | – |
+| taylor_tdf | 36 | 23 | 20 | 1,8 |
+| elton_zockt | 35 | 1 | – | – |
+| Larsi | 31 | 1 | – | – |
+| Skuuii | 30 | 1 | – | – |
+| kingmorteezy | 28 | 11 | 43 | 0,65 |
+| V1nKub | 27 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
