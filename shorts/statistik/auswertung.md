@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 16.12.2026 19:01 UTC)
+# Auswertung für die Agenten (Stand 17.12.2026 01:22 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -23,11 +23,11 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 7:00 | 1 | 315 | 9.5 | 0.0 |
-| 18:00 | 7 | 202 | 6.2 | 0.6 |
+| 18:00 | 7 | 203 | 6.2 | 0.6 |
 | 15:00 | 1 | 73 | 13.7 | 0.0 |
 | 12:00 | 6 | 63 | 3.9 | 0.0 |
 
-**Top 3:** 671 – Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz | 610 – Wissenschafts-Quiz: Das schafft fast keiner! 🧪 #quiz | 315 – Deutschland-Quiz: Wie gut kennst du dein Land? 🇩🇪 #quiz
+**Top 3:** 675 – Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz | 610 – Wissenschafts-Quiz: Das schafft fast keiner! 🧪 #quiz | 315 – Deutschland-Quiz: Wie gut kennst du dein Land? 🇩🇪 #quiz
 **Flop 3:** 19 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 10 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 4 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
 
 ## DuhastRECHT (jura), 9 Shorts
@@ -36,21 +36,21 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| ist_das_legal | 8 | 1008 | 8.0 | 0.3 |
+| ist_das_legal | 8 | 1010 | 8.0 | 0.3 |
 | mythos_wahrheit | 1 | 482 | 4.1 | 0.0 |
 
 **Titelmuster**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Frage im Titel | 9 | 1006 | 7.7 | 0.3 |
+| Frage im Titel | 9 | 1009 | 7.7 | 0.3 |
 
 **Uhrzeit (UTC+1)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 12:00 | 3 | 1010 | 10.5 | 0.0 |
-| 13:00 | 1 | 1006 | 11.9 | 0.0 |
+| 12:00 | 3 | 1011 | 10.5 | 0.0 |
+| 13:00 | 1 | 1009 | 11.9 | 0.0 |
 | 18:00 | 4 | 688 | 3.7 | 0.8 |
 | 19:00 | 1 | 482 | 4.1 | 0.0 |
 
@@ -95,7 +95,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | erklaert | 1 | 603 | 8.3 | 0.0 |
-| zahl | 1 | 12 | 0.0 | 0.0 |
+| zahl | 1 | 13 | 0.0 | 0.0 |
 | mythos_fakt | 1 | 7 | 0.0 | 0.0 |
 
 **Titelmuster**
@@ -103,7 +103,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | in_x_minuten | 1 | 603 | 8.3 | 0.0 |
-| Aussage | 1 | 12 | 0.0 | 0.0 |
+| Aussage | 1 | 13 | 0.0 | 0.0 |
 | Frage im Titel | 1 | 7 | 0.0 | 0.0 |
 
 **Hook-Art**
@@ -123,8 +123,8 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| unter 40 s | 3 | 12 | 8.0 | 0.0 |
+| unter 40 s | 3 | 13 | 8.0 | 0.0 |
 
-**Top 3:** 603 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 12 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 7 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
-**Flop 3:** 603 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 12 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 7 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
+**Top 3:** 603 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 13 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 7 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
+**Flop 3:** 603 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 13 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 7 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
 
