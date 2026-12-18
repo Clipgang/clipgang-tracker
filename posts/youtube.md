@@ -58,3 +58,4 @@
 | 17.12. 08:02 | 17.12. 19:30 | Schnell ins Auto… und dann das 😳 #gta6 #shorts | https://youtube.com/shorts/XYzruhrEW1I | private, uploaded |
 | 18.12. 08:02 | 18.12. 12:30 | Zombey lobt die GTA-6-Polizei… dann das 😂 #gta6 #shorts | https://youtube.com/shorts/FuaPlTvGKN4 | private, uploaded |
 | 18.12. 08:05 | 18.12. 16:30 | Lucia kämpft, Jason guckt nur zu 💀 #gta6 #shorts | https://youtube.com/shorts/UDQHpnOv5SA | private, uploaded |
+| 18.12. 08:08 | 18.12. 19:30 | Er überfährt einfach seinen eigenen Kumpel 😭 #gta6 #shorts | https://youtube.com/shorts/34NZF4TXnCo | private, uploaded |
