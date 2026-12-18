@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 18.12.2026 01:20 UTC)
+# Auswertung für die Agenten (Stand 18.12.2026 07:25 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -59,7 +59,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 12:00 | 3 | 1011 | 10.5 | 0.0 |
-| 13:00 | 2 | 969 | 7.2 | 0.0 |
+| 13:00 | 2 | 970 | 7.2 | 0.0 |
 | 18:00 | 4 | 688 | 3.7 | 0.8 |
 | 19:00 | 2 | 246 | 4.1 | 0.0 |
 
@@ -70,7 +70,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | unter 40 s | 1 | 926 | 2.2 | 0.0 |
 | 40–55 s | 1 | 2 | 0.0 | 0.0 |
 
-**Top 3:** 1038 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1037 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket | 1012 – Streusalz vor dem Haus: Ist das überhaupt legal? 🧂 #recht #winter
+**Top 3:** 1038 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1037 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket | 1013 – Streusalz vor dem Haus: Ist das überhaupt legal? 🧂 #recht #winter
 **Flop 3:** 366 – Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten | 14 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 2 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
 
 ## Lohn LOGIK (gehaltscheck), 4 Shorts
@@ -107,7 +107,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 **Top 3:** 152 – Minijob 2027: So viele Stunden darfst du arbeiten ⏱️ #minijob #gehalt | 120 – Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt | 9 – Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn
 **Flop 3:** 120 – Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt | 9 – Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn | 1 – Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn
 
-## FITWISE (gymfakten), 5 Shorts
+## FITWISE (gymfakten), 6 Shorts
 
 **Reihe**
 
@@ -120,19 +120,19 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
+| mythos_fakt | 2 | 250 | 2.0 | 2.0 |
 | erklaert | 3 | 243 | 6.9 | 0.0 |
 | zahl | 1 | 14 | 0.0 | 0.0 |
-| mythos_fakt | 1 | 9 | 0.0 | 0.0 |
 
 **Titelmuster**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | in_x_minuten | 1 | 603 | 8.3 | 0.0 |
+| Frage im Titel | 2 | 250 | 2.0 | 2.0 |
 | mach_mit_minuten | 1 | 243 | 4.1 | 0.0 |
 | studie_trick | 1 | 20 | 0.0 | 0.0 |
 | Aussage | 1 | 14 | 0.0 | 0.0 |
-| Frage im Titel | 1 | 9 | 0.0 | 0.0 |
 
 **Hook-Art**
 
@@ -144,7 +144,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 7:00 | 3 | 243 | 7.0 | 0.0 |
+| 7:00 | 4 | 366 | 5.2 | 0.7 |
 | 19:00 | 2 | 14 | 0.0 | 0.0 |
 
 **Länge**
@@ -152,8 +152,8 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 40–55 s | 1 | 243 | 4.1 | 0.0 |
-| unter 40 s | 4 | 17 | 7.7 | 0.0 |
+| unter 40 s | 5 | 20 | 5.3 | 0.9 |
 
-**Top 3:** 603 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 243 – Rücken steif vom Sitzen? 3 Min. mitmachen 🧘 #rücken | 20 – Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf
+**Top 3:** 603 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 490 – Crunches gegen Bauchfett: Mythos oder Fakt? 🔥 #gym #fitness | 243 – Rücken steif vom Sitzen? 3 Min. mitmachen 🧘 #rücken
 **Flop 3:** 20 – Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf | 14 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 9 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
 

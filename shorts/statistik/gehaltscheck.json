@@ -590,7 +590,7 @@
  {
   "datum": "2026-12-18",
   "abos": 1,
-  "aufrufe": 718,
+  "aufrufe": 865,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -607,7 +607,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 86.8,
+    "alter_h": 92.9,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -627,7 +627,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 80.8,
+    "alter_h": 86.9,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -647,7 +647,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 62.8,
+    "alter_h": 68.9,
     "aufrufe": 152,
     "likes": 1,
     "kommentare": 0
@@ -667,7 +667,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 56.8,
+    "alter_h": 62.9,
     "aufrufe": 120,
     "likes": 0,
     "kommentare": 0
@@ -687,7 +687,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 38.8,
+    "alter_h": 44.9,
     "aufrufe": 112,
     "likes": 0,
     "kommentare": 0
@@ -707,7 +707,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 32.8,
+    "alter_h": 38.9,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -727,7 +727,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 14.8,
+    "alter_h": 20.9,
     "aufrufe": 135,
     "likes": 1,
     "kommentare": 0
@@ -747,7 +747,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 8.8,
+    "alter_h": 14.9,
     "aufrufe": 8,
     "likes": 0,
     "kommentare": 0
@@ -767,7 +767,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "private",
-    "alter_h": -9.2,
+    "alter_h": -3.1,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -787,7 +787,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "private",
-    "alter_h": -15.2,
+    "alter_h": -9.1,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
