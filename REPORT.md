@@ -1,63 +1,63 @@
-# Clipgang Report – 18.12.2026 16:44 Uhr
+# Clipgang Report – 18.12.2026 19:53 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | BauPenner | [OMG voll Normal 🤣🤣](https://www.twitch.tv/baupenner/clip/StupidFriendlyMosquitoNinjaGrumpy-iElm-oyNna0QysaZ) | 900 | 14s |
-| 2 | BauPenner | [SOS Affenalarm 🤣](https://www.twitch.tv/baupenner/clip/ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3) | 701 | 19s |
-| 3 | mertabimula | [LANDUNG MLO MERT](https://www.twitch.tv/mertabimula/clip/CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU) | 225 | 30s |
-| 4 | Zombey | [Traumauto](https://www.twitch.tv/zombey/clip/ResoluteSmellyCrowOSkomodo-CqhoURpadLpgAsqg) | 188 | 30s |
-| 5 | mertabimula | [MERT AIRLINES GEHT SCHIEF](https://www.twitch.tv/mertabimula/clip/RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k) | 186 | 35s |
-| 6 | EdenNymph | [carcrash](https://www.twitch.tv/edennymph/clip/CrypticTriumphantSrirachaNotATK-s3ka-8XKiHr2Hid3) | 123 | 6s |
-| 7 | Zombey | [Polizei in GTA VI ist soo gut! Auch die Polizei:](https://www.twitch.tv/zombey/clip/OriginalPiliableKaleSquadGoals-N_nnmGjvcGkdtC6z) | 70 | 8s |
-| 8 | heloelqalban | [heloelqalban voicecrack #tahauii](https://www.twitch.tv/heloelqalban/clip/CourageousAlluringPassionfruitEagleEye-aXL1BVfdytS_xVBN) | 41 | 8s |
-| 9 | Zombey | [sie haben den Flamingo 🦩 gesprengt](https://www.twitch.tv/zombey/clip/PowerfulGlamorousWeaselFloof-FM2pIYuLBMtuEH7i) | 40 | 30s |
-| 10 | der_cyberpunk | [ツ [Submarathon Vol.2 Tag 108] Letzter Stream des Jahres! !Goals / #ads !Prozis !](https://www.twitch.tv/der_cyberpunk/clip/CrunchySoftBisonPogChamp-6PxdyZ_d9V5P19Uk) | 37 | 30s |
-| 11 | jejelopes | [niklas sommer meine damen und herren](https://www.twitch.tv/jejelopes/clip/StrangePreciousCroissantFloof-YIREpk_3lFbzUzmK) | 35 | 30s |
-| 12 | EchterAlphaKevin | [Der arme Vogel](https://www.twitch.tv/echteralphakevin/clip/HonestOptimisticPlumageDxCat-4uPfsYl8DM1K1ShM) | 34 | 46s |
-| 13 | lenimaria | [CTA4 Eneba](https://www.twitch.tv/lenimaria/clip/CoyEnchantingSandwichDBstyle-vv8fZXEXlEP5QegI) | 33 | 34s |
-| 14 | Dizzl | [Aufgabenverteilung: Lucia schlägt zurück, Jason tut nichts](https://www.twitch.tv/dizzl/clip/InterestingRudeBatOSkomodo-YX_cziMicSj3tWPI) | 32 | 35s |
-| 15 | mertabimula | [mert stirbt in gta wegen cam](https://www.twitch.tv/mertabimula/clip/ExquisiteAbstemiousAdminWOOP-oyAfiCtsLxQb5O34) | 32 | 58s |
+| 1 | BauPenner | [SOS Affenalarm 🤣](https://www.twitch.tv/baupenner/clip/ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3) | 722 | 19s |
+| 2 | mertabimula | [LANDUNG MLO MERT](https://www.twitch.tv/mertabimula/clip/CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU) | 267 | 30s |
+| 3 | mertabimula | [MERT AIRLINES GEHT SCHIEF](https://www.twitch.tv/mertabimula/clip/RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k) | 257 | 35s |
+| 4 | Zombey | [Traumauto](https://www.twitch.tv/zombey/clip/ResoluteSmellyCrowOSkomodo-CqhoURpadLpgAsqg) | 245 | 30s |
+| 5 | EdenNymph | [carcrash](https://www.twitch.tv/edennymph/clip/CrypticTriumphantSrirachaNotATK-s3ka-8XKiHr2Hid3) | 165 | 6s |
+| 6 | Zombey | [Polizei in GTA VI ist soo gut! Auch die Polizei:](https://www.twitch.tv/zombey/clip/OriginalPiliableKaleSquadGoals-N_nnmGjvcGkdtC6z) | 99 | 8s |
+| 7 | Zombey | [sie haben den Flamingo 🦩 gesprengt](https://www.twitch.tv/zombey/clip/PowerfulGlamorousWeaselFloof-FM2pIYuLBMtuEH7i) | 50 | 30s |
+| 8 | heloelqalban | [heloelqalban voicecrack #tahauii](https://www.twitch.tv/heloelqalban/clip/CourageousAlluringPassionfruitEagleEye-aXL1BVfdytS_xVBN) | 42 | 8s |
+| 9 | der_cyberpunk | [ツ [Submarathon Vol.2 Tag 108] Letzter Stream des Jahres! !Goals / #ads !Prozis !](https://www.twitch.tv/der_cyberpunk/clip/CrunchySoftBisonPogChamp-6PxdyZ_d9V5P19Uk) | 41 | 30s |
+| 10 | EchterAlphaKevin | [Der arme Vogel](https://www.twitch.tv/echteralphakevin/clip/HonestOptimisticPlumageDxCat-4uPfsYl8DM1K1ShM) | 39 | 46s |
+| 11 | Zombey | [Hilarious moment · StreamPulse Alert](https://www.twitch.tv/zombey/clip/FragileOddTapirTheRinger-Ta9wT6-B_T00q44i) | 39 | 60s |
+| 12 | lenimaria | [CTA4 Eneba](https://www.twitch.tv/lenimaria/clip/CoyEnchantingSandwichDBstyle-vv8fZXEXlEP5QegI) | 37 | 34s |
+| 13 | iNoiizY | [🏝️ GTA 6 Grind / Story done 🏝️  // !scuf !AMD !yt !tiktok !insta !dc](https://www.twitch.tv/inoiizy/clip/CleverSoftMelonVoHiYo-V2oBuQaHDD0e-b8m) | 36 | 30s |
+| 14 | jejelopes | [niklas sommer meine damen und herren](https://www.twitch.tv/jejelopes/clip/StrangePreciousCroissantFloof-YIREpk_3lFbzUzmK) | 36 | 30s |
+| 15 | lenimaria | [Als Scooter-Bro hat mans nicht leicht](https://www.twitch.tv/lenimaria/clip/SnappySuperDuckMingLee-s5yZaEHlPKH-FhgI) | 35 | 44s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| mertabimula | 2.171 | PLATIN JAGEN - 17 UHR 20.000€ FN CUP 🔥 / !sidejeans !elusa !more !sucu |
-| DonFreez | 294 | [!Timer]❄️Win !Challenge + mind. 12H Stream!❄️!Goals▫️!GtaRP▫️!Grover▫ |
-| Aimbrot | 221 | [82%] Die BESTEN VERSTECKE finden in GTA 6 !Tipps 🌴🦩🐊 #1 Rennfahrer sa |
-| LadyOnlyFails | 213 | ✨Was für ein wundervoller Tag um Chaos zu stiften XD / Chapter 4 72% ✨ |
-| STENGERT | 171 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (54%) #027 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
-| malinskaa | 167 | 🔥🌴GTA 6 VICE CITY - (69%) 🌴🔥 /❗️dc ❗️insta ❗️tiktok |
-| TAURIN_TAURIN | 143 | Huch da issa ja (Werbung) |
-| Hasi | 121 | 🎀 Guten Morgen 🎀 |
-| Okisebi | 118 | 🔴 Präsidenten Villa stürmen in GTA6! |
-| DJ_E_Style | 110 | 🟥[2K/90 FPS]🟥🌴🦩Kapitel 5 - No Rush🦩🌴 |
-| Bumblebee_38 | 106 | 12H Event Stream ♥️Bumbleflix & Chill ♥️Danke für 5000 Follower  🫶♥️ l |
-| CmdKrieger | 95 | Ho ho ho, der Weihnachtskrieger - ⛳ - !Motocaddy - !holy !gewicht !sub |
-| ShugaKitty | 80 | 60% und 60FPS wow wow wow 💫 //  !motorrad !rocketgames !gta |
-| Moyanka | 70 | 🩵FREITACHHH🩵Neuer Hintergrund hihi /🌴GTA VI Story🌴Kapitel 3 / !blog |
-| EasyStretcher | 65 | GTA 6: es geht auf die Jagd! |
+| mienah | 618 | gta 6 people pleaser run |
+| WhiteyDude | 289 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
+| Sebo | 254 | ✅ PLATIN RUN GTA6 - 99%! STUNTS & HERAUSFODERUNGEN!  #32✅ /!zugut / !G |
+| gerBrowny | 243 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 28. Tag / 2810/9000 / !zas |
+| STENGERT | 195 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (54%) #027 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
+| Slag | 179 | GTA 6: Ich mache ALLES - Der 100% Grind !holy !controller !instantgami |
+| die_prototypen | 144 | (DROPS)(22.12. Weihnachtsstream!) Die letzten Tage in VICE CITY ★ Gran |
+| Hannahxlea | 116 | Streamer Jubiläum mit Jason und Lucia <3 Kuschel dich dazu! / !build ! |
+| DJ_E_Style | 108 | 🟥[2K/90 FPS]🟥🌴🦩Kapitel 5 - No Rush🦩🌴 |
+| NoobskillerTV | 93 | 🎁GTA6 Giveaway🎁 - 24h Stream Story & Trophies / !instantgaming / Socia |
+| CouchCrewTV | 80 | 🌴🎬 Kapitel für Kapitel Richtung Chaos – die Geschichte geht weiter!🌴 ! |
+| Ranzratte | 75 | 🤧Hallo? / !musik / !studio / #Werbung |
+| Benston | 69 | Der Ritt ins Wochenende! 🚂 • !KUGEL 🎄 • !EVENT |
+| AustriansHope | 65 | [PS5] 100 % RUN (heutiger Start: 82,2 %) - !hopes !tophopes !amazon !d |
+| Commander__Keule | 62 | Tag19🔴100% Profi - John Wick Style🔥Die Elite Streamt🎶[18+]❗merch ❗Brix |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| BauPenner | 1.601 | 2 | – | – |
-| mertabimula | 443 | 3 | 2.171 | 0,2 |
-| Zombey | 334 | 8 | – | – |
-| EdenNymph | 123 | 1 | – | – |
-| Dizzl | 85 | 15 | – | – |
-| MasterTay | 74 | 7 | – | – |
-| jejelopes | 72 | 7 | – | – |
-| lenimaria | 71 | 6 | – | – |
-| LillyTheChilly | 60 | 5 | – | – |
-| iNoiizY | 47 | 7 | – | – |
+| BauPenner | 722 | 1 | – | – |
+| mertabimula | 550 | 3 | – | – |
+| Zombey | 435 | 6 | – | – |
+| Dizzl | 227 | 30 | 43 | 5,28 |
+| EdenNymph | 165 | 1 | – | – |
+| MasterTay | 85 | 7 | – | – |
+| lenimaria | 80 | 6 | – | – |
+| jejelopes | 75 | 7 | – | – |
+| Tynektic | 61 | 57 | 12 | 5,08 |
+| iNoiizY | 52 | 7 | – | – |
+| der_cyberpunk | 47 | 5 | – | – |
 | SpaceCapeHero | 45 | 45 | – | – |
-| der_cyberpunk | 43 | 5 | – | – |
-| heloelqalban | 41 | 1 | – | – |
+| heloelqalban | 42 | 1 | – | – |
 | PaddelbootTV | 41 | 41 | – | – |
-| notnyrro | 38 | 14 | – | – |
+| EchterAlphaKevin | 39 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
