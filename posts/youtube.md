@@ -56,3 +56,4 @@
 | 17.12. 07:58 | 17.12. 12:30 | Lucia rastet an der Ampel komplett aus 😭 #gta6 #shorts | https://youtube.com/shorts/FhsgvMEiAT0 | private, uploaded |
 | 17.12. 08:00 | 17.12. 16:30 | Erste Flugstunde: so parkt man ein Flugzeug 😂 #gta6 #shorts | https://youtube.com/shorts/oa_d2SgeoBQ | private, uploaded |
 | 17.12. 08:02 | 17.12. 19:30 | Schnell ins Auto… und dann das 😳 #gta6 #shorts | https://youtube.com/shorts/XYzruhrEW1I | private, uploaded |
+| 18.12. 08:02 | 18.12. 12:30 | Zombey lobt die GTA-6-Polizei… dann das 😂 #gta6 #shorts | https://youtube.com/shorts/FuaPlTvGKN4 | private, uploaded |
