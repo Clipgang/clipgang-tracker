@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 17.12.2026 19:03 UTC)
+# Auswertung für die Agenten (Stand 18.12.2026 01:20 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -9,7 +9,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 5stufen | 17 | 76 | 6.7 | 0.4 |
+| 5stufen | 17 | 77 | 6.7 | 0.4 |
 
 **Titelmuster**
 
@@ -31,7 +31,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| über 55 s | 2 | 87 | 11.5 | 0.0 |
+| über 55 s | 2 | 88 | 11.4 | 0.0 |
 
 **Top 3:** 677 – Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz | 610 – Wissenschafts-Quiz: Das schafft fast keiner! 🧪 #quiz | 315 – Deutschland-Quiz: Wie gut kennst du dein Land? 🇩🇪 #quiz
 **Flop 3:** 19 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 10 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 4 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
@@ -43,15 +43,15 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | ist_das_legal | 8 | 1011 | 8.0 | 0.3 |
-| neu_ab_2027 | 1 | 925 | 2.2 | 0.0 |
-| mythos_wahrheit | 1 | 486 | 4.1 | 0.0 |
+| neu_ab_2027 | 1 | 926 | 2.2 | 0.0 |
+| mythos_wahrheit | 1 | 489 | 4.1 | 0.0 |
 | was_wuerdest_du_tun | 1 | 2 | 0.0 | 0.0 |
 
 **Titelmuster**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Aussage | 1 | 925 | 2.2 | 0.0 |
+| Aussage | 1 | 926 | 2.2 | 0.0 |
 | Frage im Titel | 10 | 769 | 7.7 | 0.3 |
 
 **Uhrzeit (UTC+1)**
@@ -59,19 +59,19 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 12:00 | 3 | 1011 | 10.5 | 0.0 |
-| 13:00 | 2 | 968 | 7.2 | 0.0 |
+| 13:00 | 2 | 969 | 7.2 | 0.0 |
 | 18:00 | 4 | 688 | 3.7 | 0.8 |
-| 19:00 | 2 | 244 | 4.1 | 0.0 |
+| 19:00 | 2 | 246 | 4.1 | 0.0 |
 
 **Länge**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| unter 40 s | 1 | 925 | 2.2 | 0.0 |
+| unter 40 s | 1 | 926 | 2.2 | 0.0 |
 | 40–55 s | 1 | 2 | 0.0 | 0.0 |
 
-**Top 3:** 1038 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1037 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket | 1011 – Krankgeschrieben auf den Weihnachtsmarkt: Legal? 🤒 #recht #arbeit
-**Flop 3:** 366 – Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten | 13 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 2 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
+**Top 3:** 1038 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1037 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket | 1012 – Streusalz vor dem Haus: Ist das überhaupt legal? 🧂 #recht #winter
+**Flop 3:** 366 – Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten | 14 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 2 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
 
 ## Lohn LOGIK (gehaltscheck), 4 Shorts
 
@@ -122,7 +122,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | erklaert | 3 | 243 | 6.9 | 0.0 |
 | zahl | 1 | 14 | 0.0 | 0.0 |
-| mythos_fakt | 1 | 7 | 0.0 | 0.0 |
+| mythos_fakt | 1 | 9 | 0.0 | 0.0 |
 
 **Titelmuster**
 
@@ -132,7 +132,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | mach_mit_minuten | 1 | 243 | 4.1 | 0.0 |
 | studie_trick | 1 | 20 | 0.0 | 0.0 |
 | Aussage | 1 | 14 | 0.0 | 0.0 |
-| Frage im Titel | 1 | 7 | 0.0 | 0.0 |
+| Frage im Titel | 1 | 9 | 0.0 | 0.0 |
 
 **Hook-Art**
 
@@ -152,8 +152,8 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 40–55 s | 1 | 243 | 4.1 | 0.0 |
-| unter 40 s | 4 | 17 | 7.8 | 0.0 |
+| unter 40 s | 4 | 17 | 7.7 | 0.0 |
 
 **Top 3:** 603 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund | 243 – Rücken steif vom Sitzen? 3 Min. mitmachen 🧘 #rücken | 20 – Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf
-**Flop 3:** 20 – Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf | 14 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 7 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
+**Flop 3:** 20 – Schneller einschlafen mit diesem Zettel-Trick 😴 #schlaf | 14 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 9 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
 
