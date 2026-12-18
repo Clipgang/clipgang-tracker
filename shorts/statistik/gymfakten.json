@@ -692,7 +692,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 96.9,
+    "alter_h": 102.7,
     "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
@@ -712,7 +712,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 84.9,
+    "alter_h": 90.7,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -732,7 +732,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 96.9,
+    "alter_h": 102.7,
     "aufrufe": 603,
     "likes": 5,
     "kommentare": 0
@@ -752,7 +752,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 72.9,
+    "alter_h": 78.7,
     "aufrufe": 243,
     "likes": 1,
     "kommentare": 0
@@ -772,7 +772,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
     "status": "public",
-    "alter_h": 60.9,
+    "alter_h": 66.7,
     "aufrufe": 20,
     "likes": 0,
     "kommentare": 0
@@ -792,7 +792,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
     "status": "public",
-    "alter_h": 48.9,
+    "alter_h": 54.7,
     "aufrufe": 490,
     "likes": 1,
     "kommentare": 1
@@ -812,7 +812,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:30:00+01:00",
     "status": "public",
-    "alter_h": 36.9,
+    "alter_h": 42.7,
     "aufrufe": 151,
     "likes": 3,
     "kommentare": 0
@@ -832,7 +832,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T07:30:00+01:00",
     "status": "public",
-    "alter_h": 24.9,
+    "alter_h": 30.7,
     "aufrufe": 77,
     "likes": 0,
     "kommentare": 0
@@ -852,8 +852,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:30:00+01:00",
     "status": "public",
-    "alter_h": 12.9,
-    "aufrufe": 4,
+    "alter_h": 18.7,
+    "aufrufe": 5,
     "likes": 0,
     "kommentare": 0
    },
@@ -872,8 +872,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T07:30:00+01:00",
     "status": "public",
-    "alter_h": 0.9,
-    "aufrufe": 0,
+    "alter_h": 6.7,
+    "aufrufe": 220,
     "likes": 0,
     "kommentare": 0
    },
@@ -892,7 +892,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:30:00+01:00",
     "status": "private",
-    "alter_h": -11.1,
+    "alter_h": -5.3,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "WMpgAb0gwHI",
+    "auftrag": "auftraege/gymfakten/2026-51_r08_fruehstueck_teil3_herzhaft.json",
+    "format": "erklaert",
+    "titel": "Herzhaft frühstücken in 2 Minuten: Teil 3 🥪 #frühstück #gesund",
+    "reihe": "Alltags-Hack",
+    "titel_muster": "in_x_minuten",
+    "hook_art": "situation",
+    "loop_art": "zutat_reveal",
+    "test": "",
+    "stunde": 7,
+    "dauer_s": 50.1,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-19T07:30:00+01:00",
+    "status": "private",
+    "alter_h": -17.3,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

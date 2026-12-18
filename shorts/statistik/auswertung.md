@@ -1,21 +1,21 @@
-# Auswertung für die Agenten (Stand 18.12.2026 07:25 UTC)
+# Auswertung für die Agenten (Stand 18.12.2026 13:14 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
-## Prof. Clever (quizgang), 17 Shorts
+## Prof. Clever (quizgang), 18 Shorts
 
 **Format**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 5stufen | 17 | 77 | 6.7 | 0.4 |
+| 5stufen | 18 | 75 | 6.9 | 0.3 |
 
 **Titelmuster**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Aussage | 3 | 610 | 5.6 | 0.7 |
+| Aussage | 4 | 374 | 6.2 | 0.7 |
 | Frage im Titel | 14 | 72 | 7.7 | 0.0 |
 
 **Uhrzeit (UTC+1)**
@@ -25,25 +25,25 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | 7:00 | 1 | 315 | 9.5 | 0.0 |
 | 18:00 | 8 | 140 | 6.5 | 0.5 |
 | 15:00 | 1 | 73 | 13.7 | 0.0 |
-| 12:00 | 7 | 72 | 4.8 | 0.0 |
+| 12:00 | 8 | 66 | 6.1 | 0.0 |
 
 **Länge**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| über 55 s | 2 | 88 | 11.4 | 0.0 |
+| über 55 s | 3 | 77 | 14.2 | 0.0 |
 
 **Top 3:** 677 – Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz | 610 – Wissenschafts-Quiz: Das schafft fast keiner! 🧪 #quiz | 315 – Deutschland-Quiz: Wie gut kennst du dein Land? 🇩🇪 #quiz
 **Flop 3:** 19 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 10 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 4 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
 
-## DuhastRECHT (jura), 11 Shorts
+## DuhastRECHT (jura), 12 Shorts
 
 **Format**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| ist_das_legal | 8 | 1011 | 8.0 | 0.3 |
-| neu_ab_2027 | 1 | 926 | 2.2 | 0.0 |
+| ist_das_legal | 9 | 1011 | 7.9 | 0.3 |
+| neu_ab_2027 | 1 | 927 | 2.2 | 0.0 |
 | mythos_wahrheit | 1 | 489 | 4.1 | 0.0 |
 | was_wuerdest_du_tun | 1 | 2 | 0.0 | 0.0 |
 
@@ -51,15 +51,15 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Aussage | 1 | 926 | 2.2 | 0.0 |
-| Frage im Titel | 10 | 769 | 7.7 | 0.3 |
+| Aussage | 1 | 927 | 2.2 | 0.0 |
+| Frage im Titel | 11 | 527 | 7.6 | 0.3 |
 
 **Uhrzeit (UTC+1)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 12:00 | 3 | 1011 | 10.5 | 0.0 |
-| 13:00 | 2 | 970 | 7.2 | 0.0 |
+| 13:00 | 3 | 927 | 7.1 | 0.0 |
 | 18:00 | 4 | 688 | 3.7 | 0.8 |
 | 19:00 | 2 | 246 | 4.1 | 0.0 |
 
@@ -67,13 +67,13 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| unter 40 s | 1 | 926 | 2.2 | 0.0 |
+| unter 40 s | 2 | 478 | 2.1 | 0.0 |
 | 40–55 s | 1 | 2 | 0.0 | 0.0 |
 
 **Top 3:** 1038 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1037 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket | 1013 – Streusalz vor dem Haus: Ist das überhaupt legal? 🧂 #recht #winter
-**Flop 3:** 366 – Laden verweigert den Umtausch: Ist das legal? 🎁 #recht #weihnachten | 14 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 2 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
+**Flop 3:** 29 – Burger beim Autofahren: Erlaubt oder Bußgeld? 🍔 #recht #auto | 14 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 2 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
 
-## Lohn LOGIK (gehaltscheck), 4 Shorts
+## Lohn LOGIK (gehaltscheck), 5 Shorts
 
 **Format**
 
@@ -81,6 +81,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | rechnung | 1 | 152 | 6.6 | 0.0 |
 | schaetz_mal | 1 | 120 | 0.0 | 0.0 |
+| ranking | 1 | 112 | 0.0 | 0.0 |
 | brutto_netto | 1 | 9 | 0.0 | 0.0 |
 | vergleich | 1 | 1 | 0.0 | 0.0 |
 
@@ -88,24 +89,24 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Aussage | 4 | 64 | 3.5 | 0.0 |
+| Aussage | 5 | 112 | 2.5 | 0.0 |
 
 **Uhrzeit (UTC+1)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 11:00 | 2 | 80 | 6.2 | 0.0 |
+| 11:00 | 3 | 112 | 3.7 | 0.0 |
 | 17:00 | 2 | 60 | 0.0 | 0.0 |
 
 **Länge**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| unter 40 s | 1 | 152 | 6.6 | 0.0 |
+| unter 40 s | 2 | 132 | 3.8 | 0.0 |
 | 40–55 s | 1 | 120 | 0.0 | 0.0 |
 
-**Top 3:** 152 – Minijob 2027: So viele Stunden darfst du arbeiten ⏱️ #minijob #gehalt | 120 – Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt | 9 – Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn
-**Flop 3:** 120 – Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt | 9 – Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn | 1 – Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn
+**Top 3:** 152 – Minijob 2027: So viele Stunden darfst du arbeiten ⏱️ #minijob #gehalt | 120 – Azubi-Mindestlohn 2027: So viel steht dir zu 🧰 #ausbildung #gehalt | 112 – Tarifrunde 2027: Diese Branche bekommt am meisten 📊 #gehalt #tarif
+**Flop 3:** 112 – Tarifrunde 2027: Diese Branche bekommt am meisten 📊 #gehalt #tarif | 9 – Mindestlohn 2027: So viel bleibt dir netto 💸 #gehalt #mindestlohn | 1 – Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn
 
 ## FITWISE (gymfakten), 6 Shorts
 
