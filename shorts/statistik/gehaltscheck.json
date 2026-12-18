@@ -590,7 +590,7 @@
  {
   "datum": "2026-12-18",
   "abos": 1,
-  "aufrufe": 865,
+  "aufrufe": 867,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -607,7 +607,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 98.7,
+    "alter_h": 104.6,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -627,7 +627,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 92.7,
+    "alter_h": 98.6,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -647,7 +647,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 74.7,
+    "alter_h": 80.6,
     "aufrufe": 152,
     "likes": 1,
     "kommentare": 0
@@ -667,7 +667,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 68.7,
+    "alter_h": 74.6,
     "aufrufe": 120,
     "likes": 0,
     "kommentare": 0
@@ -687,8 +687,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 50.7,
-    "aufrufe": 112,
+    "alter_h": 56.6,
+    "aufrufe": 114,
     "likes": 0,
     "kommentare": 0
    },
@@ -707,7 +707,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 44.7,
+    "alter_h": 50.6,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -727,7 +727,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 26.7,
+    "alter_h": 32.6,
     "aufrufe": 135,
     "likes": 1,
     "kommentare": 0
@@ -747,7 +747,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 20.7,
+    "alter_h": 26.6,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -767,9 +767,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 2.7,
-    "aufrufe": 132,
-    "likes": 0,
+    "alter_h": 8.6,
+    "aufrufe": 304,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -786,10 +786,10 @@
     "dauer_s": 37.0,
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
-    "status": "private",
-    "alter_h": -3.3,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 2.6,
+    "aufrufe": 28,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -807,7 +807,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
     "status": "private",
-    "alter_h": -21.3,
+    "alter_h": -15.4,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "wTqjFbWv4Is",
+    "auftrag": "auftraege/gehaltscheck/2026-51_12_rente_bbg.json",
+    "format": "rechnung",
+    "titel": "Ab diesem Gehalt steigt dein Rentenbeitrag nicht mehr 🤔 #rente #gehalt",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 17,
+    "dauer_s": 42.1,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-19T17:30:00+01:00",
+    "status": "private",
+    "alter_h": -21.4,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
