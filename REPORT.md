@@ -1,63 +1,69 @@
-# Clipgang Report – 19.12.2026 15:57 Uhr
+# Clipgang Report – 19.12.2026 20:05 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | mertabimula | [WILDSCHWEIN GREIFT MERT AN](https://www.twitch.tv/mertabimula/clip/HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ) | 205 | 30s |
-| 2 | Ranzratte | [Plomp.](https://www.twitch.tv/ranzratte/clip/TenuousJoyousStorkGingerPower-313eBwvzgSEC8vP-) | 136 | 13s |
-| 3 | Heideltraut | [💛🌴 LUCKYV.de -> Drehen nun alle durch?](https://www.twitch.tv/heideltraut/clip/ModernExcitedShallotTBCheesePull-co-CmhaloZZZ-7Dw) | 126 | 30s |
-| 4 | Neskanell | [Super Typ](https://www.twitch.tv/neskanell/clip/ConsiderateCovertFiddleheadsKAPOW-EbBbYbUWWOW2dxsX) | 80 | 52s |
-| 5 | Sebo | [Fliegen kann er](https://www.twitch.tv/sebo/clip/OptimisticDeterminedRabbitPogChamp-TfOva8zNt_tKhg7R) | 73 | 30s |
-| 6 | Ranzratte | [geil baum](https://www.twitch.tv/ranzratte/clip/ThoughtfulEnergeticTofuPermaSmug-QDLkiTHmRyOdK1-b) | 66 | 10s |
-| 7 | mienah | [Falco <3](https://www.twitch.tv/mienah/clip/ConfidentFaithfulPepperBatChest-ZUu9Crg_aDqBF32z) | 59 | 53s |
-| 8 | Sebo | [ARROWFROGG](https://www.twitch.tv/sebo/clip/PricklySingleTigerChefFrank--4V4qXIh4K6x0f4S) | 51 | 42s |
-| 9 | Ranzratte | [🤧Hallo? / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/ThoughtfulVainBulgogiNerfRedBlaster-o5LkUmvVkMx4xLNN) | 50 | 30s |
-| 10 | mienah | [o7 Mahzad](https://www.twitch.tv/mienah/clip/CulturedBombasticRhinocerosRitzMitz-G2u9AgMBXXL8VDh8) | 50 | 34s |
-| 11 | Ranzratte | [🤧Hallo? / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/WittyBlightedMangoTF2John-QxyseMaoCk5VzzhD) | 43 | 30s |
-| 12 | hasaschaedel | [Ein Tipp für leute wo GTA VI neu angefangen haben !](https://www.twitch.tv/hasaschaedel/clip/BlindingDifficultMarjoramCoolStoryBob-ShqXXquea-JTrQ-y) | 43 | 50s |
-| 13 | Sebo | [Zaunkönig.....](https://www.twitch.tv/sebo/clip/RamshackleRudeDootSoonerLater-gJvpiOu8Jo7VzIjf) | 40 | 17s |
-| 14 | STENGERT | [Luft ist optional XD](https://www.twitch.tv/stengert/clip/EnjoyableRespectfulClipsmomMingLee-F6RvBEULuNtLthIS) | 37 | 30s |
-| 15 | Ranzratte | [🤧Hallo? / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/SingleAmazonianMangetoutPicoMause-KQNPViXBMWn7I-lL) | 37 | 30s |
+| 1 | Ranzratte | [Plomp.](https://www.twitch.tv/ranzratte/clip/TenuousJoyousStorkGingerPower-313eBwvzgSEC8vP-) | 223 | 13s |
+| 2 | Neskanell | [Super Typ](https://www.twitch.tv/neskanell/clip/ConsiderateCovertFiddleheadsKAPOW-EbBbYbUWWOW2dxsX) | 128 | 52s |
+| 3 | Ranzratte | [geil baum](https://www.twitch.tv/ranzratte/clip/ThoughtfulEnergeticTofuPermaSmug-QDLkiTHmRyOdK1-b) | 112 | 10s |
+| 4 | Ranzratte | [🤧Hallo? / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/ThoughtfulVainBulgogiNerfRedBlaster-o5LkUmvVkMx4xLNN) | 89 | 30s |
+| 5 | Sebo | [Kopfüber geht das auch!](https://www.twitch.tv/sebo/clip/OptimisticDeterminedRabbitPogChamp-TfOva8zNt_tKhg7R) | 87 | 24s |
+| 6 | mienah | [Falco <3](https://www.twitch.tv/mienah/clip/ConfidentFaithfulPepperBatChest-ZUu9Crg_aDqBF32z) | 84 | 53s |
+| 7 | Ranzratte | [🤧Hallo? / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/WittyBlightedMangoTF2John-QxyseMaoCk5VzzhD) | 70 | 30s |
+| 8 | Sebo | [ARROWFROGG](https://www.twitch.tv/sebo/clip/PricklySingleTigerChefFrank--4V4qXIh4K6x0f4S) | 68 | 42s |
+| 9 | Ranzratte | [🤧Hallo? / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/SingleAmazonianMangetoutPicoMause-KQNPViXBMWn7I-lL) | 60 | 30s |
+| 10 | mienah | [o7 Mahzad](https://www.twitch.tv/mienah/clip/CulturedBombasticRhinocerosRitzMitz-G2u9AgMBXXL8VDh8) | 53 | 34s |
+| 11 | Sebo | [Zaunkönig.....](https://www.twitch.tv/sebo/clip/RamshackleRudeDootSoonerLater-gJvpiOu8Jo7VzIjf) | 51 | 17s |
+| 12 | Ranzratte | [Bitttte links abiegen](https://www.twitch.tv/ranzratte/clip/ShakingSilkyWaspThunBeast-TEPFdkrjiiFOG-Bq) | 44 | 30s |
+| 13 | Neskanell | [LOS jetzt Jason](https://www.twitch.tv/neskanell/clip/EndearingSuperNikudonDerp-Q7aiOJ7as5i2q67k) | 35 | 34s |
+| 14 | Ranzratte | [was solls stuntman](https://www.twitch.tv/ranzratte/clip/ObliqueImportantFalconEleGiggle-VQdOyUIuW86Hh6Wn) | 34 | 30s |
+| 15 | WhiteyDude | [der neu timmy](https://www.twitch.tv/whiteydude/clip/SmellyTransparentRavenLeeroyJenkins-6N6enn2UP0vrMGbD) | 32 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Cengo | 344 | [DROPS ✅] Jede Basis Heimlich Auslöschen! / !prime / !sub / !verlosung |
-| TORRO | 279 | 🏝️🦩🏝️ 𝐃𝐋𝐒𝐒𝟓 𝐦𝐢𝐭 𝐕𝐄𝐘𝐑𝐀  - Kapitel 4 Sein Vater🏝️🦩🏝️ |
-| Aimbrot | 263 | [86%] BESTEN LEGENDÄREN ITEMS finden in GTA 6 !Tipps 🌴🦩🐊 Guten Morgen  |
-| Panikfee | 187 | MACH MAL SEBASTIAN! |
-| Dili | 175 | Nur Rentner stehen so früh auf !badge |
-| Lory | 170 | LORYTHON TAG 6 / 🎁 !giveaway 🎁 / 🦋 GTA 6 [58%] Alles unter fünf Sterne |
-| ScarFace_onfire | 110 | 🏛️ Die Mansion erobert Vice City – Geld, Gangster & Chaos! / GTA 6 🔥 |
-| NoobskillerTV | 100 | 🎁GTA6 Giveaway🎁 - 24h Stream Story & Trophies / !instantgaming / Socia |
-| RealRequzaa | 90 | Watchparty Bundesliga aus ViceCity |
-| katebionic | 74 | Mein erster böser Run: HELP! Lost Robohand goes EVIL in GTA VI |
-| Karagorni | 71 | Weiter gehts mit GTA 6 !rog !socials !pc !rocketgames |
-| SpaceGoatOne | 59 | 🌴 Alltag aus. Vice City an! 🌴☕ Samstag. Kaffee. Gute Gesellschaft. ❤️ |
-| DEKE64 | 59 | Stealy Wheely Automobile-y 6! - Tag 13 |
-| Longmaron | 57 | 🌴 [15] 100% bis Sommer 27 💗 PS5 PRO mit GTA 6 - GOTY 26❗dc❗armbeuge |
-| repaz247 | 55 | 🔴 24/7 Rerun / GTA 6 – Folge 120/138 / Repaz |
+| mertabimula | 1.841 | GTA 6 PLATIN JAGEN [76%] 🔥 / !sidejeans !elusa !more !sucuk !insta !yt |
+| Neskanell | 338 | GOTY 2026 WIRD GEZOCKT🏆  🔴73% STORY - Kapitel 4🔴 🔴TAG 19 🔴 !dc !ig !tt |
+| Inzaynia | 322 | ✨ STREAMZEMBER Tag 19/27 - T-5 Tage. - Och nö ✨ !partner |
+| Sebo | 273 | ✅ PLATIN RUN GTA6 - 99,2%! HERAUSFODERUNGEN!  #33✅ /!zugut / !GPORTAL  |
+| LesleyBunny | 270 | 🐰GTA 6 Story weiterspielen (74%)🐰!HOLY !Nyfter !elusa #werbung🐰 |
+| WhiteyDude | 167 | Vice City Zerberstung, oida!!/ !7tv / !pc / !tts / !insta |
+| malinskaa | 154 | 🔥🌴GTA 6 VICE CITY - (69%) 🌴🔥 /❗️dc ❗️insta ❗️tiktok |
+| NotHuman | 148 | 12 STUNDEN STREAM / 7 JAHRE TWITCH JUBILÄUM / !kofi / #werbung !holy ! |
+| sarahley | 133 | [62% Story]🎄Vice City unsicher machen / !wishlist !donation ᵂᴱᴿᴮᵁᴺᴳ !n |
+| LENA_MARA | 75 | 🤘🏻F I N D _ T H E _ B E S T _ P A R K B A N K 🤘🏻 |
+| DerCutty | 65 | 🔴 KAPITEL 4 - EASTER EGG SUCHE / WER DAS LIEST MUSS FOLGEN 🔴 |
+| Longmaron | 65 | 🌴 [15] 100% bis Sommer 27 💗 PS5 PRO mit GTA 6 - GOTY 26❗dc❗armbeuge |
+| Cengo | 63 | [DROPS ✅] Jede Basis Heimlich Auslöschen! / !prime / !sub / !verlosung |
+| Baeumchen | 57 | [HS]🎄RAGEBAIT??🎄!socials !kofi #ᴡᴇʀʙᴜɴɢ #ѕpoɴѕored [18+] |
+| MatzesWorld | 45 | 🔴 GTA 6 / VOD – Gemeinsam zurück nach Vice City 🌴 / Danke an alle Lurk |
+
+## Story-Fortschritt laut Stream-Titel
+
+| Streamer | Fortschritt | Zuschauer |
+|---|---|---|
+| mertabimula | 76 % | 1.841 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Ranzratte | 383 | 12 | – | – |
-| mertabimula | 205 | 1 | – | – |
-| Sebo | 179 | 7 | – | – |
-| mienah | 142 | 3 | – | – |
-| Heideltraut | 126 | 1 | – | – |
-| Neskanell | 104 | 2 | – | – |
-| LostDuke | 54 | 15 | 38 | 1,42 |
-| Aimbrot | 45 | 4 | 263 | 0,17 |
-| hasaschaedel | 43 | 1 | – | – |
-| STENGERT | 37 | 1 | – | – |
-| anubisbeer | 32 | 10 | 6 | 5,33 |
-| AladdinTV | 31 | 4 | – | – |
-| frau_nappy | 31 | 4 | – | – |
+| Ranzratte | 636 | 11 | – | – |
+| Sebo | 206 | 3 | 273 | 0,75 |
+| Neskanell | 163 | 2 | 338 | 0,48 |
+| mienah | 137 | 2 | – | – |
+| Tynektic | 96 | 55 | 8 | 12,0 |
+| Timgioh | 68 | 10 | – | – |
+| frau_nappy | 62 | 5 | – | – |
+| AladdinTV | 58 | 4 | – | – |
+| LostDuke | 44 | 12 | 39 | 1,13 |
+| fabiovamoz | 35 | 2 | – | – |
+| WhiteyDude | 32 | 1 | 167 | 0,19 |
+| Wolverous | 31 | 2 | – | – |
 | EgoAmun | 30 | 3 | – | – |
-| LadyOnlyFails | 29 | 1 | – | – |
+| marie_stfu | 27 | 3 | – | – |
+| RennQ2000 | 26 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
