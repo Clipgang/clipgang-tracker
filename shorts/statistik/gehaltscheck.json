@@ -837,7 +837,7 @@
  {
   "datum": "2026-12-19",
   "abos": 1,
-  "aufrufe": 867,
+  "aufrufe": 1199,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -854,7 +854,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 110.8,
+    "alter_h": 122.0,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -874,7 +874,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 104.8,
+    "alter_h": 116.0,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -894,8 +894,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 86.8,
-    "aufrufe": 152,
+    "alter_h": 98.0,
+    "aufrufe": 153,
     "likes": 1,
     "kommentare": 0
    },
@@ -914,7 +914,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 80.8,
+    "alter_h": 92.0,
     "aufrufe": 120,
     "likes": 0,
     "kommentare": 0
@@ -934,7 +934,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 62.8,
+    "alter_h": 74.0,
     "aufrufe": 114,
     "likes": 0,
     "kommentare": 0
@@ -954,7 +954,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 56.8,
+    "alter_h": 68.0,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -974,7 +974,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 38.8,
+    "alter_h": 50.0,
     "aufrufe": 135,
     "likes": 1,
     "kommentare": 0
@@ -994,7 +994,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 32.8,
+    "alter_h": 44.0,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -1014,8 +1014,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 14.8,
-    "aufrufe": 334,
+    "alter_h": 26.0,
+    "aufrufe": 375,
     "likes": 1,
     "kommentare": 0
    },
@@ -1034,8 +1034,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "public",
-    "alter_h": 8.8,
-    "aufrufe": 80,
+    "alter_h": 20.0,
+    "aufrufe": 108,
     "likes": 1,
     "kommentare": 0
    },
@@ -1053,9 +1053,9 @@
     "dauer_s": 36.6,
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
-    "status": "private",
-    "alter_h": -9.2,
-    "aufrufe": 0,
+    "status": "public",
+    "alter_h": 2.0,
+    "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
    },
@@ -1074,7 +1074,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T17:30:00+01:00",
     "status": "private",
-    "alter_h": -15.2,
+    "alter_h": -4.0,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "arjwhTA6TOU",
+    "auftrag": "auftraege/gehaltscheck/2026-51_13_stundenlohn_rechnen.json",
+    "format": "schaetz_mal",
+    "titel": "3.000 € brutto: So hoch ist dein Stundenlohn wirklich ⏰ #gehalt #geld",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 11,
+    "dauer_s": 38.5,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-20T11:30:00+01:00",
+    "status": "private",
+    "alter_h": -22.0,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
