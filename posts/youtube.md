@@ -61,3 +61,4 @@
 | 18.12. 08:08 | 18.12. 19:30 | Er überfährt einfach seinen eigenen Kumpel 😭 #gta6 #shorts | https://youtube.com/shorts/34NZF4TXnCo | private, uploaded |
 | 19.12. 08:02 | 19.12. 12:30 | Sebo fliegt einfach unter der Brücke durch ✈️ #gta6 #shorts | https://youtube.com/shorts/aiHBE2-I6cU | private, uploaded |
 | 19.12. 08:04 | 19.12. 16:30 | Als Scooter-Bro hat man's in GTA 6 nicht leicht 😭 #gta6 #shorts | https://youtube.com/shorts/uC-yGysHCIk | private, uploaded |
+| 19.12. 08:06 | 19.12. 19:30 | Floyd erschreckt sich beim Tauchen zu Tode 😱 #gta6 #shorts | https://youtube.com/shorts/DeXtAZSiLjg | private, uploaded |
