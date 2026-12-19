@@ -922,7 +922,7 @@
  {
   "datum": "2026-12-19",
   "abos": 3,
-  "aufrufe": 2492,
+  "aufrufe": 2936,
   "videos": [
    {
     "video": "m_Tl-pBzO2c",
@@ -939,7 +939,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 126.0,
+    "alter_h": 135.0,
     "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
@@ -959,7 +959,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 114.0,
+    "alter_h": 123.0,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -979,7 +979,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 126.0,
+    "alter_h": 135.0,
     "aufrufe": 604,
     "likes": 5,
     "kommentare": 0
@@ -999,7 +999,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 102.0,
+    "alter_h": 111.0,
     "aufrufe": 243,
     "likes": 1,
     "kommentare": 0
@@ -1019,7 +1019,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
     "status": "public",
-    "alter_h": 90.0,
+    "alter_h": 99.0,
     "aufrufe": 20,
     "likes": 0,
     "kommentare": 0
@@ -1039,7 +1039,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
     "status": "public",
-    "alter_h": 78.0,
+    "alter_h": 87.0,
     "aufrufe": 489,
     "likes": 1,
     "kommentare": 1
@@ -1059,7 +1059,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:30:00+01:00",
     "status": "public",
-    "alter_h": 66.0,
+    "alter_h": 75.0,
     "aufrufe": 151,
     "likes": 3,
     "kommentare": 0
@@ -1079,7 +1079,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T07:30:00+01:00",
     "status": "public",
-    "alter_h": 54.0,
+    "alter_h": 63.0,
     "aufrufe": 77,
     "likes": 0,
     "kommentare": 0
@@ -1099,7 +1099,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:30:00+01:00",
     "status": "public",
-    "alter_h": 42.0,
+    "alter_h": 51.0,
     "aufrufe": 11,
     "likes": 0,
     "kommentare": 0
@@ -1119,8 +1119,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T07:30:00+01:00",
     "status": "public",
-    "alter_h": 30.0,
-    "aufrufe": 879,
+    "alter_h": 39.0,
+    "aufrufe": 878,
     "likes": 6,
     "kommentare": 0
    },
@@ -1139,8 +1139,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:30:00+01:00",
     "status": "public",
-    "alter_h": 18.0,
-    "aufrufe": 226,
+    "alter_h": 27.0,
+    "aufrufe": 220,
     "likes": 0,
     "kommentare": 0
    },
@@ -1159,8 +1159,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T07:30:00+01:00",
     "status": "public",
-    "alter_h": 6.0,
-    "aufrufe": 222,
+    "alter_h": 15.0,
+    "aufrufe": 296,
     "likes": 2,
     "kommentare": 0
    },
@@ -1178,9 +1178,9 @@
     "dauer_s": 36.7,
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T19:30:00+01:00",
-    "status": "private",
-    "alter_h": -6.0,
-    "aufrufe": 0,
+    "status": "public",
+    "alter_h": 3.0,
+    "aufrufe": 128,
     "likes": 0,
     "kommentare": 0
    },
@@ -1199,7 +1199,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T07:30:00+01:00",
     "status": "private",
-    "alter_h": -18.0,
+    "alter_h": -9.0,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "5FosgIxWoWM",
+    "auftrag": "auftraege/gymfakten/2026-51_14_neujahrsvorsatz_55.json",
+    "format": "zahl",
+    "titel": "Neujahrsvorsätze: 55 % schaffen es – so klappt's 🎯 #neujahr #gym",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 19,
+    "dauer_s": 38.2,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-20T19:30:00+01:00",
+    "status": "private",
+    "alter_h": -21.0,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

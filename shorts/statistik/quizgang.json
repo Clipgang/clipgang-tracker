@@ -2429,7 +2429,7 @@
  {
   "datum": "2026-12-19",
   "abos": 1,
-  "aufrufe": 4883,
+  "aufrufe": 5055,
   "videos": [
    {
     "video": "WBajq-LTLB4",
@@ -2446,7 +2446,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T07:30:00+01:00",
     "status": "public",
-    "alter_h": 270.0,
+    "alter_h": 279.0,
     "aufrufe": 315,
     "likes": 3,
     "kommentare": 0
@@ -2466,7 +2466,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T18:30:00+01:00",
     "status": "public",
-    "alter_h": 259.0,
+    "alter_h": 268.0,
     "aufrufe": 204,
     "likes": 1,
     "kommentare": 0
@@ -2486,7 +2486,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T12:30:00+01:00",
     "status": "public",
-    "alter_h": 241.0,
+    "alter_h": 250.0,
     "aufrufe": 60,
     "likes": 0,
     "kommentare": 0
@@ -2506,7 +2506,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-08T15:30:00+01:00",
     "status": "public",
-    "alter_h": 262.0,
+    "alter_h": 271.0,
     "aufrufe": 73,
     "likes": 1,
     "kommentare": 0
@@ -2526,7 +2526,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-09T18:30:00+01:00",
     "status": "public",
-    "alter_h": 235.0,
+    "alter_h": 244.0,
     "aufrufe": 4,
     "likes": 0,
     "kommentare": 0
@@ -2546,7 +2546,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T12:30:00+01:00",
     "status": "public",
-    "alter_h": 217.0,
+    "alter_h": 226.0,
     "aufrufe": 186,
     "likes": 2,
     "kommentare": 0
@@ -2566,7 +2566,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 211.0,
+    "alter_h": 220.0,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -2586,7 +2586,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 193.0,
+    "alter_h": 202.0,
     "aufrufe": 19,
     "likes": 0,
     "kommentare": 0
@@ -2606,7 +2606,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 187.0,
+    "alter_h": 196.0,
     "aufrufe": 58,
     "likes": 1,
     "kommentare": 0
@@ -2626,7 +2626,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 169.0,
+    "alter_h": 178.0,
     "aufrufe": 72,
     "likes": 0,
     "kommentare": 0
@@ -2646,7 +2646,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 163.0,
+    "alter_h": 172.0,
     "aufrufe": 207,
     "likes": 1,
     "kommentare": 0
@@ -2666,7 +2666,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 145.0,
+    "alter_h": 154.0,
     "aufrufe": 138,
     "likes": 0,
     "kommentare": 0
@@ -2686,8 +2686,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 139.0,
-    "aufrufe": 612,
+    "alter_h": 148.0,
+    "aufrufe": 614,
     "likes": 3,
     "kommentare": 0
    },
@@ -2706,7 +2706,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T12:30:00+01:00",
     "status": "public",
-    "alter_h": 121.0,
+    "alter_h": 130.0,
     "aufrufe": 48,
     "likes": 0,
     "kommentare": 0
@@ -2726,7 +2726,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T18:30:00+01:00",
     "status": "public",
-    "alter_h": 115.0,
+    "alter_h": 124.0,
     "aufrufe": 677,
     "likes": 5,
     "kommentare": 1
@@ -2746,7 +2746,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T12:30:00+01:00",
     "status": "public",
-    "alter_h": 97.0,
+    "alter_h": 106.0,
     "aufrufe": 99,
     "likes": 1,
     "kommentare": 0
@@ -2766,8 +2766,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T18:30:00+01:00",
     "status": "public",
-    "alter_h": 91.0,
-    "aufrufe": 80,
+    "alter_h": 100.0,
+    "aufrufe": 82,
     "likes": 2,
     "kommentare": 0
    },
@@ -2786,7 +2786,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T12:30:00+01:00",
     "status": "public",
-    "alter_h": 73.0,
+    "alter_h": 82.0,
     "aufrufe": 37,
     "likes": 1,
     "kommentare": 0
@@ -2806,7 +2806,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T18:30:00+01:00",
     "status": "public",
-    "alter_h": 67.0,
+    "alter_h": 76.0,
     "aufrufe": 145,
     "likes": 0,
     "kommentare": 0
@@ -2826,7 +2826,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T12:30:00+01:00",
     "status": "public",
-    "alter_h": 49.0,
+    "alter_h": 58.0,
     "aufrufe": 1001,
     "likes": 15,
     "kommentare": 0
@@ -2846,8 +2846,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T18:30:00+01:00",
     "status": "public",
-    "alter_h": 43.0,
-    "aufrufe": 395,
+    "alter_h": 52.0,
+    "aufrufe": 409,
     "likes": 2,
     "kommentare": 0
    },
@@ -2866,9 +2866,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T12:30:00+01:00",
     "status": "public",
-    "alter_h": 25.0,
-    "aufrufe": 598,
-    "likes": 4,
+    "alter_h": 34.0,
+    "aufrufe": 639,
+    "likes": 5,
     "kommentare": 0
    },
    {
@@ -2886,8 +2886,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T18:30:00+01:00",
     "status": "public",
-    "alter_h": 19.0,
-    "aufrufe": 23,
+    "alter_h": 28.0,
+    "aufrufe": 41,
     "likes": 0,
     "kommentare": 0
    },
@@ -2906,8 +2906,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T12:30:00+01:00",
     "status": "public",
-    "alter_h": 1.0,
-    "aufrufe": 1,
+    "alter_h": 10.0,
+    "aufrufe": 33,
     "likes": 0,
     "kommentare": 0
    },
@@ -2925,8 +2925,48 @@
     "dauer_s": 55.9,
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T18:30:00+01:00",
+    "status": "public",
+    "alter_h": 4.0,
+    "aufrufe": 9,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "8FqMiV1x5YA",
+    "auftrag": "auftraege/quizgang/2026-51_13_was_ist_aelter.json",
+    "format": "5stufen",
+    "titel": "Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 12,
+    "dauer_s": 48.2,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-20T12:30:00+01:00",
     "status": "private",
-    "alter_h": -5.0,
+    "alter_h": -14.0,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "VAz8GiJvmrA",
+    "auftrag": "auftraege/quizgang/2026-51_14_wale_timmy.json",
+    "format": "5stufen",
+    "titel": "Erinnerst du dich an Wal Timmy? 5 Fragen zu Walen 🐋 #wale #quiz",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 18,
+    "dauer_s": 47.2,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-20T18:30:00+01:00",
+    "status": "private",
+    "alter_h": -20.0,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

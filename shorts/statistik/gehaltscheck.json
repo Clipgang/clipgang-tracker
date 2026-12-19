@@ -837,7 +837,7 @@
  {
   "datum": "2026-12-19",
   "abos": 1,
-  "aufrufe": 1199,
+  "aufrufe": 1349,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -854,7 +854,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 122.0,
+    "alter_h": 131.0,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -874,7 +874,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 116.0,
+    "alter_h": 125.0,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -894,8 +894,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 98.0,
-    "aufrufe": 153,
+    "alter_h": 107.0,
+    "aufrufe": 154,
     "likes": 1,
     "kommentare": 0
    },
@@ -914,7 +914,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 92.0,
+    "alter_h": 101.0,
     "aufrufe": 120,
     "likes": 0,
     "kommentare": 0
@@ -934,7 +934,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 74.0,
+    "alter_h": 83.0,
     "aufrufe": 114,
     "likes": 0,
     "kommentare": 0
@@ -954,7 +954,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 68.0,
+    "alter_h": 77.0,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -974,7 +974,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 50.0,
+    "alter_h": 59.0,
     "aufrufe": 135,
     "likes": 1,
     "kommentare": 0
@@ -994,7 +994,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 44.0,
+    "alter_h": 53.0,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -1014,8 +1014,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 26.0,
-    "aufrufe": 375,
+    "alter_h": 35.0,
+    "aufrufe": 393,
     "likes": 1,
     "kommentare": 0
    },
@@ -1034,8 +1034,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "public",
-    "alter_h": 20.0,
-    "aufrufe": 108,
+    "alter_h": 29.0,
+    "aufrufe": 115,
     "likes": 1,
     "kommentare": 0
    },
@@ -1054,7 +1054,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
     "status": "public",
-    "alter_h": 2.0,
+    "alter_h": 11.0,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -1073,11 +1073,11 @@
     "dauer_s": 42.1,
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T17:30:00+01:00",
-    "status": "private",
-    "alter_h": -4.0,
-    "aufrufe": 0,
-    "likes": 0,
-    "kommentare": 0
+    "status": "public",
+    "alter_h": 5.0,
+    "aufrufe": 381,
+    "likes": 1,
+    "kommentare": 1
    },
    {
     "video": "arjwhTA6TOU",
@@ -1094,7 +1094,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T11:30:00+01:00",
     "status": "private",
-    "alter_h": -22.0,
+    "alter_h": -13.0,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "nkts6x290L4",
+    "auftrag": "auftraege/gehaltscheck/2026-51_14_zwei_prozent_euro.json",
+    "format": "ranking",
+    "titel": "2 % Gehaltserhöhung: So wenig ist das in Euro 🙃 #gehalt #tarif",
+    "reihe": "",
+    "titel_muster": "",
+    "hook_art": "",
+    "loop_art": "",
+    "test": "",
+    "stunde": 17,
+    "dauer_s": 37.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-20T17:30:00+01:00",
+    "status": "private",
+    "alter_h": -19.0,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
