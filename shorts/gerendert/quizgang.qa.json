@@ -75,101 +75,73 @@
   ]
  },
  "auftraege/quizgang/2026-52_01_wintersonnenwende.json": {
-  "dauer_s": 55.7,
+  "dauer_s": 46.7,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (56 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_02_darts_wm_teil3.json": {
-  "dauer_s": 60.3,
+  "dauer_s": 46.2,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (60 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_03_avengers_doomsday.json": {
-  "dauer_s": 58.5,
+  "dauer_s": 47.8,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (58 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_04_harry_potter_teil2.json": {
-  "dauer_s": 52.1,
-  "lufs": -14.0,
-  "probleme": [
-   "zu lang (52 s, Ziel max. 50 s)"
-  ]
+  "dauer_s": 44.2,
+  "lufs": -14.1,
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_05_youtube_2026.json": {
-  "dauer_s": 58.7,
-  "lufs": -14.1,
-  "probleme": [
-   "zu lang (59 s, Ziel max. 50 s)"
-  ]
+  "dauer_s": 45.5,
+  "lufs": -14.0,
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_06_emoji_weihnachtslieder.json": {
-  "dauer_s": 53.6,
+  "dauer_s": 40.6,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (54 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_07_weihnachtsessen_preise.json": {
-  "dauer_s": 64.8,
+  "dauer_s": 49.9,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (65 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_08_weihnachten_weltweit.json": {
-  "dauer_s": 57.9,
+  "dauer_s": 48.4,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (58 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_09_tiere_winter.json": {
-  "dauer_s": 59.2,
+  "dauer_s": 46.2,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (59 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_10_weihnachtserfindungen.json": {
-  "dauer_s": 58.0,
+  "dauer_s": 44.7,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (58 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_11_geld_2027.json": {
-  "dauer_s": 63.1,
+  "dauer_s": 49.4,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (63 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_12_wintersport_2027.json": {
-  "dauer_s": 56.1,
+  "dauer_s": 43.6,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (56 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_13_silvester_weltweit.json": {
-  "dauer_s": 61.9,
-  "lufs": -14.0,
-  "probleme": [
-   "zu lang (62 s, Ziel max. 50 s)"
-  ]
+  "dauer_s": 47.5,
+  "lufs": -14.1,
+  "probleme": []
  },
  "auftraege/quizgang/2026-52_14_kopfrechnen.json": {
-  "dauer_s": 58.3,
+  "dauer_s": 48.6,
   "lufs": -14.0,
-  "probleme": [
-   "zu lang (58 s, Ziel max. 50 s)"
-  ]
+  "probleme": []
  }
 }
