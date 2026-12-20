@@ -36,13 +36,13 @@
       "Stufe fünf! Wenn nicht der Abstand: Was macht dann den Winter?"
     ],
     "antworten": [
-      "Wintersonnenwende! Ab jetzt werden die Tage wieder länger.",
-      "Rund siebeneinhalb Stunden! Im Süden ist der Tag fast eine Stunde länger.",
-      "Nördlich des Polarkreises! Dort herrscht gerade Polarnacht.",
-      "Näher! Am nächsten ist sie Anfang Januar.",
+      "Wintersonnenwende!",
+      "Rund siebeneinhalb Stunden!",
+      "Nördlich des Polarkreises!",
+      "Näher!",
       "Die geneigte Erdachse! Ohne die Neigung gäbe es keine Jahreszeiten."
     ],
-    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Darts-WM, Teil drei."
+    "ende": "Wie viele hattest du? Heute Abend: Darts-WM, Teil drei."
   },
   "fragen": [
     {
@@ -128,7 +128,7 @@
   },
   "youtube": {
     "titel": "Längste Nacht: Stufe 5 erklärt den Winter ☀️ #wissen #quiz",
-    "beschreibung": "Längste Nacht des Jahres: Weißt du, warum? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Tageslänge 21.12. (Sonnenauf-/-untergang Hamburg ca. 08:33–16:01, München ca. 08:02–16:23): timeanddate.de / Sonnenstand-Rechner; Perihel Anfang Januar und Achsneigung rund 23,4 Grad: NASA Science \"Seasons\" (https://science.nasa.gov/earth/); Polarnacht nördlich des Polarkreises: Deutscher Wetterdienst, Lexikon.\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Längste Nacht des Jahres: Weißt du, warum? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Tageslänge 21.12. (Sonnenauf-/-untergang Hamburg ca. 08:33–16:01, München ca. 08:02–16:23): timeanddate.de / Sonnenstand-Rechner; Hamburg knapp 7 h 28 min: newstime/Joyn https://newstime.joyn.de/themen/panorama/wintersonnenwende-die-laengste-nacht-des-jahres-steht-bevor-232047 ; Perihel 03.01.2027: EarthSky https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/ ; Perihel Anfang Januar und Achsneigung rund 23,4 Grad: NASA Science \"Seasons\" (https://science.nasa.gov/earth/); Polarnacht nördlich des Polarkreises: Deutscher Wetterdienst, Lexikon.\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "wintersonnenwende",
       "längste nacht",

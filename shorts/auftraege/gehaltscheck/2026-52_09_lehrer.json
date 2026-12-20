@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "land",
-  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit, angestellt)",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit, angestellt, Bezugsjahr 2025)",
   "folge": 4,
   "test": {
     "name": "loop_teaser_vs_nahtlos",
@@ -22,7 +22,7 @@
     "chip": "Gleich: der Unterschied pro Monat",
     "chip_bis": 2,
     "offen": "Was verdient eigentlich ein Lehrer? Und wie groß ist der Unterschied zwischen Grundschule und Gymnasium?",
-    "rehook": "Das sind achthundertsiebenundsechzig Euro Unterschied im Monat.",
+    "rehook": "Das sind fünfhundertzwölf Euro Unterschied im Monat.",
     "zu": "der Unterschied pro Monat",
     "ende": "Heute Abend: 5 Ausbildungsberufe im Gehalts-Check"
   },
@@ -42,25 +42,25 @@
       "werte": [
         {
           "name": "Grundschule",
-          "wert": 4016,
+          "wert": 5190,
           "farbe": "#3b82f6"
         },
         {
           "name": "Gymnasium",
-          "wert": 4883,
+          "wert": 5702,
           "farbe": "#22c55e"
         }
       ],
       "fuss": "Vollzeit, angestellt",
-      "sprechen": "An der Grundschule liegt der Median bei viertausendsechzehn Euro, am Gymnasium bei viertausendachthundertdreiundachtzig."
+      "sprechen": "An der Grundschule liegt der Median bei fünftausendeinhundertneunzig Euro, an weiterführenden Schulen wie dem Gymnasium bei fünftausendsiebenhundertzwei."
     },
     {
       "typ": "text",
       "dauer": 3.4,
-      "text": "867 €",
+      "text": "512 €",
       "groesse": 130,
       "unter": "Unterschied pro Monat",
-      "sprechen": "Das sind achthundertsiebenundsechzig Euro Unterschied im Monat.",
+      "sprechen": "Das sind fünfhundertzwölf Euro Unterschied im Monat.",
       "hervor": "Gymnasium vorn"
     },
     {
@@ -85,7 +85,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr? 🍎 #gehalt",
-    "beschreibung": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Lehrer/-in Grundschule 4.016 €, Gymnasium 4.883 € (sozialversicherungspflichtig Beschäftigte, keine Beamten). Besoldung verbeamteter Lehrkräfte je Bundesland unterschiedlich.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Lehrkräfte Primarstufe (Grundschule) 5.190 €, Lehrkräfte Sekundarstufe (u. a. Gymnasium; der Entgeltatlas trennt Gymnasium nicht von anderen weiterführenden Schulen) 5.702 €; 5.702 − 5.190 = 512 €. Nur sozialversicherungspflichtig Beschäftigte, keine Beamten. Besoldung verbeamteter Lehrkräfte je Bundesland unterschiedlich; Grundschule A 13 statt A 12 in vielen Ländern umgesetzt oder im Stufenplan (GEW-Übersicht) https://www.gew.de/ja13/a13-stand-der-dinge\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "lehrer gehalt",
       "grundschullehrer",

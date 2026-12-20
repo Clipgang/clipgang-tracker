@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "stadt",
-  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit)",
+  "quelle": "Quelle: get in IT, Einstiegsgehalt Informatik 2026 (Durchschnitt)",
   "folge": 5,
   "test": {
     "name": "loop_teaser_vs_nahtlos",
@@ -22,7 +22,7 @@
     "chip": "Gleich: der Unterschied pro Monat",
     "chip_bis": 2,
     "offen": "Programmierer: Lohnt sich der Master? Gleich siehst du den Unterschied pro Monat.",
-    "rehook": "Das sind vierhundertneunundzwanzig Euro mehr im Monat.",
+    "rehook": "Das sind rund vierhundertvierunddreißig Euro mehr im Monat.",
     "zu": "der Unterschied pro Monat",
     "ende": "nahtlos zum Anfang: Und jetzt die Frage aller Fragen:"
   },
@@ -37,30 +37,30 @@
     {
       "typ": "balken",
       "dauer": 6.6000000000000005,
-      "titel": "Median brutto im Monat",
+      "titel": "Einstieg brutto im Monat",
       "abstand": 2.2,
       "werte": [
         {
-          "name": "Programmierer/-in",
-          "wert": 4294,
+          "name": "Bachelor Informatik",
+          "wert": 3858,
           "farbe": "#3b82f6"
         },
         {
-          "name": "Softwareingenieur/-in (Master)",
-          "wert": 4723,
+          "name": "Master Informatik",
+          "wert": 4292,
           "farbe": "#22c55e"
         }
       ],
-      "fuss": "Vollzeit, Entgeltatlas",
-      "sprechen": "Programmierer liegen bei viertausendzweihundertvierundneunzig Euro, Softwareingenieure mit Master bei viertausendsiebenhundertdreiundzwanzig."
+      "fuss": "Einstiegsgehalt, Durchschnitt",
+      "sprechen": "Mit Bachelor steigen Informatiker im Schnitt mit rund dreitausendachthundertachtundfünfzig Euro im Monat ein, mit Master mit rund viertausendzweihundertzweiundneunzig."
     },
     {
       "typ": "text",
       "dauer": 3.4,
-      "text": "429 €",
+      "text": "434 €",
       "groesse": 130,
       "unter": "mehr pro Monat",
-      "sprechen": "Das sind vierhundertneunundzwanzig Euro mehr im Monat.",
+      "sprechen": "Das sind rund vierhundertvierunddreißig Euro mehr im Monat.",
       "hervor": "mit Master"
     },
     {
@@ -84,7 +84,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Programmierer: Lohnt sich der Master? 🎓 #gehalt #studium",
-    "beschreibung": "Programmierer: Lohnt sich der Master?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Programmierer/-in 4.294 €, Softwareingenieur/-in (Master) 4.723 €. Regelstudienzeit Master meist 4 Semester.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Programmierer: Lohnt sich der Master?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: get in IT, Einstiegsgehalt für Informatiker 2026 (Meta-Analyse u. a. Stepstone, gehalt.de, kununu; Durchschnitt): Bachelor 46.300 €/Jahr, Master 51.500 €/Jahr https://www.get-in-it.de/magazin/gehalt/statistik ; ÷ 12 = 3.858 € bzw. 4.292 € im Monat, Differenz rund 434 € (5.200 €/Jahr). Ähnlich ingenieur.de (Stand 14.10.2026): Bachelor ca. 46.000 €, Master ca. 51.500 €, Abstand wächst meist mit Erfahrung https://www.ingenieur.de/karriere/gehalt/was-informatiker-und-it-fachkraefte-wirklich-verdienen/ . Regelstudienzeit Master meist 4 Semester.\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "programmierer gehalt",
       "master lohnt sich",

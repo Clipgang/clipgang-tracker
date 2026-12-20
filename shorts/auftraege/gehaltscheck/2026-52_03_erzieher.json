@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "stadt",
-  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit)",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit, Bezugsjahr 2025)",
   "folge": 2,
   "test": {
     "name": "loop_teaser_vs_nahtlos",
@@ -21,8 +21,8 @@
     "art": "vergleich_pflege",
     "chip": "Gleich: der Vergleich mit der Pflege",
     "chip_bis": 2,
-    "offen": "Was verdient eigentlich ein Erzieher? Und wer verdient mehr, Kita oder Pflege?",
-    "rehook": "Im Vergleich: Altenpflege zweitausendsechshunderteinundzwanzig, Krankenpflege dreitausendzweihundertneununddreißig Euro",
+    "offen": "Was verdient eigentlich ein Erzieher? Und wer verdient mehr, Kindergarten oder Pflege?",
+    "rehook": "Im Vergleich: Altenpflege viertausendvierhundertachtunddreißig, Krankenpflege viertausendfünfhundertsiebenundachtzig Euro",
     "zu": "der Vergleich mit der Pflege",
     "ende": "nahtlos zum Anfang: Und jetzt die Frage, die alle stellen:"
   },
@@ -32,16 +32,16 @@
       "dauer": 2.4,
       "text": "Was verdient eigentlich ein Erzieher?",
       "groesse": 92,
-      "sprechen": "Was verdient eigentlich ein Erzieher? Und wer verdient mehr, Kita oder Pflege?"
+      "sprechen": "Was verdient eigentlich ein Erzieher? Und wer verdient mehr, Kindergarten oder Pflege?"
     },
     {
       "typ": "zahl",
       "dauer": 3.6,
       "label": "ERZIEHER/-IN",
       "frage": "Median brutto im Monat:",
-      "wert": 3139,
+      "wert": 4314,
       "unter": "Vollzeit, Entgeltatlas",
-      "sprechen": "Laut Arbeitsagentur liegt der Median bei dreitausendeinhundertneununddreißig Euro brutto. Die Hälfte verdient mehr, die Hälfte weniger."
+      "sprechen": "Laut Arbeitsagentur liegt der Median bei viertausenddreihundertvierzehn Euro brutto. Die Hälfte verdient mehr, die Hälfte weniger."
     },
     {
       "typ": "balken",
@@ -50,23 +50,23 @@
       "abstand": 2.2,
       "werte": [
         {
-          "name": "Altenpflege",
-          "wert": 2621,
-          "farbe": "#64748b"
-        },
-        {
           "name": "Erzieher/-in",
-          "wert": 3139,
+          "wert": 4314,
           "farbe": "#22c55e"
         },
         {
+          "name": "Altenpflege",
+          "wert": 4438,
+          "farbe": "#64748b"
+        },
+        {
           "name": "Krankenpflege",
-          "wert": 3239,
+          "wert": 4587,
           "farbe": "#3b82f6"
         }
       ],
       "fuss": "Median brutto im Monat",
-      "sprechen": "Im Vergleich: Altenpflege zweitausendsechshunderteinundzwanzig, Krankenpflege dreitausendzweihundertneununddreißig Euro. Erzieher liegen dazwischen."
+      "sprechen": "Im Vergleich: Altenpflege viertausendvierhundertachtunddreißig, Krankenpflege viertausendfünfhundertsiebenundachtzig Euro. Erzieher liegen knapp dahinter."
     },
     {
       "typ": "text",
@@ -89,7 +89,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Was verdient eigentlich ein Erzieher? 🧸 #gehalt #erzieher",
-    "beschreibung": "Was verdient eigentlich ein Erzieher?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Erzieher/-in 3.139 €, Krankenschwester/-pfleger 3.239 €, Altenpfleger/-in 2.621 €.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Was verdient eigentlich ein Erzieher?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Erzieher/-in 4.314 €, Altenpflege (Fachkraft) 4.438 €, Gesundheits- und Krankenpflege (Fachkraft) 4.587 €. Gegencheck amtlich, Bezugsjahr 2024: Fachkräfte Kinderbetreuung 4.100 € https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/Online-KV/Erzieher.html ; Fachkräfte Altenpflege 4.153 €, Krankenpflege 4.329 € (IAB) https://doku.iab.de/arbeitsmarktdaten/Entgelte_von_Pflegekraeften_2024.pdf . Tarif zum Vergleich: TVöD SuE S 8a ab 01.05.2026: 3.509 € bis 4.669 € https://www.kommunalforum.de/s_8_a_tvoed_sue.php\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "erzieher gehalt",
       "was verdient ein erzieher",

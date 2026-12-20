@@ -21,7 +21,7 @@
     "chip": "Gleich: der Preis pro Portion",
     "offen": "Die Auflösung kommt ganz am Ende.",
     "rehook": "Und jetzt der Preis:",
-    "zu": "1,23 € pro Portion",
+    "zu": "1,56 € pro Portion",
     "ende": "nahtlos zum Anfang: Und jetzt rate nochmal:"
   },
   "szenen": [
@@ -43,7 +43,7 @@
         },
         {
           "name": "500 g Hackfleisch gemischt",
-          "preis": 2.99
+          "preis": 4.99
         },
         {
           "name": "2 Dosen gehackte Tomaten",
@@ -69,7 +69,7 @@
       "nr": 1,
       "bild": "bolognese sauce pan",
       "titel": "Ragout",
-      "sprechen": "Zwiebel und Möhre klein würfeln, mit dem Hack anbraten, Tomaten dazu und zehn Minuten köcheln."
+      "sprechen": "Zwiebel und Möhre klein würfeln und mit dem Hack krümelig anbraten, bis nichts mehr rosa ist. Tomaten dazu und zehn Minuten köcheln."
     },
     {
       "typ": "schritt",
@@ -88,10 +88,10 @@
     {
       "typ": "summe",
       "bild": "lasagna in baking dish",
-      "gesamt": 7.38,
-      "pro_portion": 1.23,
+      "gesamt": 9.38,
+      "pro_portion": 1.56,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
-      "sprechen": "Und jetzt der Preis: Alles zusammen kostet sieben Euro achtunddreißig. Das sind ein Euro dreiundzwanzig pro Portion."
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet neun Euro achtunddreißig. Das sind ein Euro sechsundfünfzig pro Portion."
     },
     {
       "typ": "ende",
@@ -104,8 +104,8 @@
   "erster_kommentar": "Was war dein Tipp für eine Portion? 🍝👇",
   "thumbnail_sekunde": 1.2,
   "youtube": {
-    "titel": "Lasagne für 6: 1,23 € pro Portion 🍝 #kochen #familie",
-    "beschreibung": "Lasagne für 6: Rate den Preis pro Portion\n\nLasagne für 6: 7,38 € für 6 Portionen, 1,23 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "titel": "Lasagne für 6: 1,56 € pro Portion 🍝 #kochen #familie",
+    "beschreibung": "Lasagne für 6: Rate den Preis pro Portion\n\nLasagne für 6: 9,38 € für 6 Portionen, 1,56 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi, seit 07.12.2026): https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/; Hackfleisch gemischt 500 g 4,99 € (Aldi, seit 20.08.2026): https://www.giga.de/tech/aldi-macht-fleisch-billiger--01KZX8PWZTQJQHBF8BNZ4T4C2P; Butter 250 g 0,99 € (Aldi/Lidl, seit 25.11.2026): https://ms-aktuell.de/welt/butterpreise-discounter-01-12-2026/.\n\n#kochen #günstigkochen #kochenfürlau",
     "tags": [
       "lasagne",
       "günstig kochen",

@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "stadt",
-  "quelle": "Quelle: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026)",
+  "quelle": "Quelle: SV-Rechengrößenverordnung 2027 (DRV, 20.11.2026)",
   "test": {
     "name": "loop_teaser_vs_nahtlos",
     "variante": "B"
@@ -71,7 +71,7 @@
       "typ": "zahl",
       "dauer": 3.6,
       "label": "PLATZ 1: RENTE",
-      "frage": "Darüber kein Rentenbeitrag:",
+      "frage": "Rentenbeitrag gedeckelt ab:",
       "wert": 8850,
       "unter": "brutto im Monat",
       "sprechen": "Platz eins: Ab achttausendachthundertfünfzig Euro im Monat steigt dein Rentenbeitrag nicht mehr."
@@ -89,7 +89,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Gehaltsgrenzen 2027: Platz 1 hättest du nie erraten 📊 #gehalt #2027",
-    "beschreibung": "Die 5 wichtigsten Gehaltsgrenzen 2027\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): Minijob 633 €, Mindestlohn 14,60 €, Beitragsbemessungsgrenze KV/PV 6.375 €/Monat, RV/AV 8.850 €/Monat, Versicherungspflichtgrenze 84.150 €/Jahr https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 . Mindestlohn Vollzeit = 14,60 € × 173,33 h = 2.530,62 €; 84.150 € ÷ 12 = 7.012,50 €.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Die 5 wichtigsten Gehaltsgrenzen 2027\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Sozialversicherungs-Rechengrößenverordnung 2027 (Bundesrat-Zustimmung 20.11.2026): Beitragsbemessungsgrenze KV/PV 6.375 €/Monat, RV/AV 8.850 €/Monat, Versicherungspflichtgrenze 84.150 €/Jahr – Deutsche Rentenversicherung https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261120-sv-rechengroessen-vo-2027.html ; Mindestlohn 14,60 € ab 01.01.2027 (MiLoV 5) https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html ; Minijob-Grenze 633 € https://web.de/magazine/ratgeber/job-gehalt/aendert-2027-minijob-42855940 . Mindestlohn Vollzeit = 14,60 € × 173,33 h = 2.530,62 €; 84.150 € ÷ 12 = 7.012,50 €. Über den Beitragsbemessungsgrenzen wird auf den Mehrverdienst kein Beitrag fällig.\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "beitragsbemessungsgrenze 2027",
       "versicherungspflichtgrenze",

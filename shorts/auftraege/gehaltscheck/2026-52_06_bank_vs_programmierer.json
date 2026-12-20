@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "stadt",
-  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit)",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit, Bezugsjahr 2025)",
   "folge": 3,
   "test": {
     "name": "loop_teaser_vs_nahtlos",
@@ -22,7 +22,7 @@
     "chip": "Gleich: der Gewinner",
     "chip_bis": 2,
     "offen": "Bankkaufmann oder Programmierer: Wer verdient mehr? Der Gewinner überrascht fast alle.",
-    "rehook": "Programmierer liegen bei viertausendzweihundertvierundneunzig Euro",
+    "rehook": "Programmierer mit Ausbildung liegen bei viertausendsechshundertzwölf Euro",
     "zu": "der Gewinner",
     "ende": "nahtlos zum Anfang: Und jetzt nochmal von vorn:"
   },
@@ -50,17 +50,17 @@
       "werte": [
         {
           "name": "Programmierer/-in",
-          "wert": 4294,
+          "wert": 4612,
           "farbe": "#3b82f6"
         },
         {
           "name": "Bankkaufmann/-frau",
-          "wert": 4564,
+          "wert": 5980,
           "farbe": "#22c55e"
         }
       ],
       "fuss": "Vollzeit, Entgeltatlas",
-      "sprechen": "Programmierer liegen bei viertausendzweihundertvierundneunzig Euro. Bankkaufleute bei viertausendfünfhundertvierundsechzig. Die Bank gewinnt."
+      "sprechen": "Programmierer mit Ausbildung liegen bei viertausendsechshundertzwölf Euro. Bankkaufleute bei fünftausendneunhundertachtzig. Die Bank gewinnt."
     },
     {
       "typ": "text",
@@ -83,7 +83,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Bankkaufmann oder Programmierer: Wer verdient mehr? 💻 #gehalt",
-    "beschreibung": "Bankkaufmann oder Programmierer: Wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Bankkaufmann/-frau 4.564 €, Programmierer/-in 4.294 €.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Bankkaufmann oder Programmierer: Wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Bankkaufleute 5.980 € (Fachkraft), Softwareentwicklung auf Fachkraft-Niveau (Ausbildung, z. B. Fachinformatiker) 4.612 €. Softwareentwickler mit Studium (Experten-Niveau) liegen bei 6.301 €.\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "bankkaufmann gehalt",
       "programmierer gehalt",

@@ -8,14 +8,14 @@
   "hook_varianten": [
     "Balkonkraftwerk ohne Erlaubnis aufhängen: Legal?",
     "Dein Vermieter sagt Nein zum Balkonkraftwerk. Darf er das?",
-    "Ein neues BGH-Urteil ändert alles für Mieter"
+    "Ein neues BGH-Urteil stärkt Mieter"
   ],
   "frage": "Balkonkraftwerk aufhängen, Vermieter sagt Nein: Legal? Das Urteil ist ganz neu.",
   "szene_text": "\"Strom vom Balkon!\"",
   "urteil": "Kommt drauf an",
   "norm": "§ 554 BGB, BGH VIII ZR 248/25",
   "punkte": [
-    "Mieter haben Anspruch auf Erlaubnis für ein Balkonkraftwerk.",
+    "Mieter haben meist Anspruch auf Erlaubnis für ein Balkonkraftwerk.",
     "Andere Optik allein reicht dem Vermieter nicht als Grund (BGH, 25.11.2026).",
     "Aber: erst fragen, dann montieren. Ohne Erlaubnis droht Ärger."
   ],
@@ -26,7 +26,7 @@
     "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
     "urteil": "Die Antwort: Kommt drauf an! Und der Bundesgerichtshof hat gerade entschieden.",
     "punkte": [
-      "Seit zweitausendvierundzwanzig hast du als Mieter einen Anspruch darauf, dass dein Vermieter ein Balkonkraftwerk erlaubt.",
+      "Seit zweitausendvierundzwanzig hast du als Mieter in der Regel einen Anspruch darauf, dass dein Vermieter ein Balkonkraftwerk erlaubt. Nein sagen darf er nur, wenn es ihm wirklich nicht zuzumuten ist.",
       "Im November hat der Bundesgerichtshof klargestellt: Dass der Balkon dann anders aussieht, reicht als Grund für ein Nein nicht.",
       "Aber Vorsicht: Erst um Erlaubnis fragen, dann montieren. Wer einfach loslegt, riskiert Ärger."
     ],
@@ -57,7 +57,7 @@
   "thumbnail_sekunde": 1.6,
   "youtube": {
     "titel": "Balkonkraftwerk: Darf der Vermieter Nein sagen? ☀️ #mietrecht #recht",
-    "beschreibung": "Balkonkraftwerk aufhängen, Vermieter sagt Nein: Legal? Das Urteil ist ganz neu.\n\n§ 554 Abs. 1 BGB (Anspruch auf Erlaubnis für Steckersolargeräte seit 17.10.2024); BGH, Urteil vom 25.11.2026, VIII ZR 248/25 (Pressemitteilung 226/2026): Optik-Änderung allein macht die Anlage nicht unzumutbar, Vermieter konnte Entfernung nicht verlangen. Quelle: Mietervereinigung Berlin, 26.11.2026 https://www.mietervereinigung-berlin.de/news/bgh-balkonkraftwerk-urteil-mieter-2026.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "beschreibung": "Balkonkraftwerk aufhängen, Vermieter sagt Nein: Legal? Das Urteil ist ganz neu.\n\n§ 554 Abs. 1 BGB (Anspruch auf Erlaubnis für Steckersolargeräte seit 17.10.2024); BGH, Urteil vom 25.11.2026, VIII ZR 248/25 (Pressemitteilung 226/2026): Optik-Änderung allein macht die Anlage nicht unzumutbar, Vermieter konnte Entfernung nicht verlangen; Erlaubnis muss trotzdem vorher eingeholt werden, Zumutbarkeit wird im Einzelfall abgewogen. Quellen: https://www.gesetze-im-internet.de/bgb/__554.html und https://vdiv.de/news-details/bgh-optische-veraenderungen-allein-rechtfertigen-keine-ablehnung-von-balkonkraftwerken\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
     "tags": [
       "balkonkraftwerk",
       "mietrecht",

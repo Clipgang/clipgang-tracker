@@ -6,7 +6,7 @@
   "hook_art": "situation",
   "hook_varianten": [
     "Nacken verspannt vom Handy? 2 Min. mitmachen",
-    "Diese 3 Übungen lösen deinen Nacken",
+    "Diese 3 Übungen tun deinem Nacken gut",
     "Übung 3 spürst du sofort"
   ],
   "bausteine": [
@@ -39,7 +39,7 @@
   },
   "studie": {
     "quelle": "WHO 2020",
-    "aussage": "Lange Sitzzeit begrenzen, jede Bewegung zählt."
+    "aussage": "Sitzzeit begrenzen und unterbrechen, jede Bewegung zählt."
   },
   "test": {
     "name": "loop_teaser_vs_nahtlos",
@@ -51,7 +51,7 @@
     "chip_bis": "punkt:3",
     "offen": "Nacken verspannt vom Handy und vom Schreibtisch? Mach diese drei Übungen mit, das dauert zwei Minuten.",
     "rehook": "Und Übung drei, die spürst du sofort",
-    "zu": "Schulterkreisen löst sofort",
+    "zu": "Schulterkreisen lockert",
     "ende": "nahtlos zum Anfang: Und wenn der Nacken morgen wieder zieht:"
   },
   "ende": "Wo zwickt es bei dir?",
@@ -72,7 +72,7 @@
   "slot": "2026-12-22T07:30",
   "youtube": {
     "titel": "Nacken verspannt vom Handy? 2 Min. mitmachen 🧘 #nacken #büro",
-    "beschreibung": "Nacken verspannt vom Handy? 2 Min. mitmachen\n\nNacken verspannt? 2 Minuten mitmachen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "beschreibung": "Nacken verspannt vom Handy? 2 Min. mitmachen\n\nNacken verspannt? 2 Minuten mitmachen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen Sitzzeit begrenzen und durch Bewegung unterbrechen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bewegungen langsam und schmerzfrei ausführen. Bei Schmerzen, Schwindel, Kribbeln oder Taubheit in den Armen aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
     "tags": [
       "nacken verspannt",
       "nacken übungen",

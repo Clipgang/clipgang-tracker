@@ -29,20 +29,20 @@
   "sprechen": {
     "hook": "Heute: YouTube-Jahr!",
     "ansagen": [
-      "Stufe eins. Welches Thema lag zweitausendsechsundzwanzig auf YouTube in Deutschland vorn?",
+      "Stufe eins. Welches Thema lag auf YouTube in Deutschland vorn?",
       "Welches Spiel schaffte es in die Top fünf, GTA sechs oder Minecraft?",
-      "Welcher Creator war zweitausendsechsundzwanzig die Nummer eins in Deutschland?",
+      "Welcher Creator war dieses Jahr die Nummer eins in Deutschland?",
       "Jetzt wird es schwer. Welche Girlgroup steht bei den Trends auf Platz drei?",
       "Stufe fünf! Welcher Trend steht auf Platz vier?"
     ],
     "antworten": [
-      "Die Fußball-WM! Michael Jackson folgt auf Platz zwei.",
-      "GTA sechs! Es landete auf Platz fünf.",
-      "Arda Saatçi! Er lief über sechshundert Kilometer durch Kalifornien.",
-      "KATSEYE! Ihr Tanz wurde zum Shorts-Trend.",
+      "Die Fußball-WM!",
+      "GTA sechs!",
+      "Arda Saatçi!",
+      "KATSEYE!",
       "Squishy! Weiche Figuren zum Drücken."
     ],
-    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Weihnachtslieder als Emojis."
+    "ende": "Wie viele hattest du? Heute Abend: Weihnachtslieder als Emojis."
   },
   "fragen": [
     {

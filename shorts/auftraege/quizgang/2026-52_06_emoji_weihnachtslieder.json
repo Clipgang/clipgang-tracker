@@ -24,7 +24,7 @@
     "offen": "Lied 5 erkennt fast keiner!",
     "rehook": "Jetzt wird es schwer.",
     "zu": "Last Christmas",
-    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+    "ende": "Punktzahl in die Kommentare!"
   },
   "sprechen": {
     "hook": "Heute: Lieder-Emojis!",
@@ -36,13 +36,13 @@
       "Stufe fünf! Welcher Hit steckt hier drin?"
     ],
     "antworten": [
-      "Jingle Bells! Das lief sogar schon im Weltall.",
-      "O Tannenbaum! Die Melodie ist ein altes Volkslied.",
-      "Stille Nacht! Uraufgeführt achtzehnhundertachtzehn bei Salzburg.",
-      "Rudolph mit der roten Nase! Er wurde für ein Kaufhaus erfunden.",
+      "Jingle Bells!",
+      "O Tannenbaum!",
+      "Stille Nacht!",
+      "Rudolph mit der roten Nase!",
       "Last Christmas! Erst zweitausendeinundzwanzig wurde es Platz eins in England."
     ],
-    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+    "ende": "Wie viele hattest du? Schreib es in die Kommentare!"
   },
   "fragen": [
     {

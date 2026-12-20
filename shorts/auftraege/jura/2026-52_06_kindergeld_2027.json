@@ -7,7 +7,7 @@
   "hook_art": "frage",
   "hook_varianten": [
     "Ab Januar: Neues beim Kindergeld",
-    "Kindergeld 2027: So viel gibt es jetzt",
+    "Kindergeld 2027: Was wirklich feststeht",
     "Die dritte Änderung kennt fast niemand"
   ],
   "frage": "Neu ab 2027: Kindergeld, Antrag und Startgeld fürs Kind",
@@ -32,18 +32,18 @@
   "urteil": "Neu ab 2027",
   "norm": "BKGG, EStG",
   "punkte": [
-    "Kindergeld: 267 € pro Kind und Monat.",
+    "Kindergeld: 267 € geplant, noch nicht beschlossen. Vorerst 259 €.",
     "Ab Frühjahr für neue Geschwister ohne Antrag.",
-    "Frühstart-Rente: 10 € im Monat für Schulkinder."
+    "Frühstart-Rente: 10 € im Monat ins Depot, ab 6 Jahren."
   ],
   "ende": "Wusstest du von der Frühstart-Rente?",
   "sprechen": {
-    "hook": "Ab Januar ändert sich beim Kindergeld etwas. Und die dritte Änderung kennt fast niemand.",
+    "hook": "Ab Januar ändert sich rund ums Kindergeld etwas. Und die dritte Änderung kennt fast niemand.",
     "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
     "punkte": [
-      "Erstens: Das Kindergeld steigt auf zweihundertsiebenundsechzig Euro pro Kind und Monat.",
+      "Erstens: Das Kindergeld soll auf zweihundertsiebenundsechzig Euro steigen. Beschlossen ist das aber noch nicht. Bis dahin bleibt es bei zweihundertneunundfünfzig Euro.",
       "Zweitens: Ab dem Frühjahr gibt es Kindergeld für ein neues Geschwisterkind ohne Antrag.",
-      "Und drittens, das kennt kaum jemand: Für Kinder im Schulalter gibt es die Frühstart-Rente, zehn Euro im Monat."
+      "Und drittens, das kennt kaum jemand: die Frühstart-Rente. Für Kinder ab sechs zahlt der Staat zehn Euro im Monat in ein Vorsorgedepot. Los geht es mit den jüngsten Schulkindern, jedes Jahr kommt ein Jahrgang dazu."
     ],
     "ende": "Wusstest du von der Frühstart-Rente? Schreib es in die Kommentare. Und das ist nur der Anfang. Denn"
   },
@@ -71,8 +71,8 @@
   "erster_kommentar": "Welche Änderung bringt deiner Familie am meisten? 👶👇",
   "thumbnail_sekunde": 1.6,
   "youtube": {
-    "titel": "Kindergeld 2027: Diese 3 Änderungen kommen ab Januar 👶 #recht #2027",
-    "beschreibung": "Neu ab 2027: Kindergeld, Antrag und Startgeld fürs Kind\n\nVerbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): Kindergeld 267 € pro Kind (+8 €); Kindergeld ohne Antrag ab Frühjahr 2027 für Neugeborene mit Geschwisterkind im Bezug, Ende 2027 auch für Erstgeborene; Frühstart-Rente 10 € pro Monat für Kinder im Schulalter ab 01.01.2027. https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "titel": "Kindergeld 2027: Was sich ab Januar wirklich ändert 👶 #recht #2027",
+    "beschreibung": "Neu ab 2027: Kindergeld, Antrag und Startgeld fürs Kind\n\nKindergeld: Die Erhöhung auf 267 € pro Kind (2028: 272 €) steht im Entwurf des Einkommensteuerreformgesetzes 2027 (Kabinett 02.09.2026). Bundestag und Bundesrat haben noch nicht zugestimmt (Stand 20.12.2026), ab Januar gilt vorerst weiter 259 € (§ 66 EStG); eine rückwirkende Nachzahlung ist geplant, aber nicht zugesagt. https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192 und https://www.buerger-geld.org/news/familie/kindergeld-267-euro-kommen-nicht-puenktlich-zum-1-januar-2027/\nKindergeld ohne Antrag: beschlossen (Bundestag 09.07.2026, Bundesrat 25.09.2026), ab März 2027 bei Geburt eines Geschwisterkinds, wenn schon Kindergeld fließt; Erstgeborene frühestens ab November 2027. https://www.gegen-hartz.de/news/kindergeld-2027-weitreichende-aenderungen-und-erhoehung-beschlossen\nFrühstart-Rente: beschlossen (Bundestag 16.10.2026, Bundesrat 20.11.2026), 10 € pro Monat vom 6. bis 18. Lebensjahr in ein Vorsorgedepot, Start 2027 mit dem jüngsten Schuljahrgang, danach jedes Jahr ein weiterer Jahrgang. https://www.cash-online.de/a/bundesrat-billigt-fruehstartrente-zehn-euro-staatszuschuss-ab-2027-731120/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
     "tags": [
       "kindergeld 2027",
       "frühstart rente",

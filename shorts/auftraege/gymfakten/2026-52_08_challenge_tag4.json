@@ -21,7 +21,7 @@
   "punkte": [
     "Großer Schritt nach vorn",
     "Hinteres Knie Richtung Boden",
-    "Vorderes Knie bleibt über der Ferse"
+    "Vorderes Knie zeigt Richtung Zehen"
   ],
   "bilder": [
     "schuh",
@@ -33,7 +33,7 @@
     "titel": "Ausfallschritt",
     "checks": [
       "großer Schritt",
-      "Knie über Ferse",
+      "Knie Richtung Zehen",
       "Oberkörper aufrecht"
     ],
     "wdh": 6
@@ -63,9 +63,9 @@
   "sprechen": {
     "hook": "Tag vier von dreißig. Auch an Heiligabend: eine Minute für deine Beine.",
     "punkte": [
-      "Mach einen großen Schritt nach vorn.",
+      "Mach einen großen Schritt nach vorn. Wackelig? Halt dich an einer Stuhllehne fest.",
       "Das hintere Knie sinkt Richtung Boden.",
-      "Und der Fehler, den fast alle machen: Das vordere Knie schiebt über die Zehen. Es bleibt über der Ferse."
+      "Und der Fehler, den fast alle machen: Das vordere Knie knickt nach innen. Es zeigt in Richtung Zehen."
     ],
     "uebung": "Sechs pro Seite. Eins, zwei, drei, vier, fünf, sechs. Und jetzt das andere Bein. Eins, zwei, drei, vier, fünf, sechs. Geschafft!",
     "studie": "Eine große Auswertung von über hundertdreißig Studien sagt: Am wichtigsten ist, dass du überhaupt regelmäßig trainierst.",
@@ -77,7 +77,7 @@
   "slot": "2026-12-24T19:30",
   "youtube": {
     "titel": "Tag 4 von 30: Ausfallschritt in 1 Minute 💪 #fitness #challenge",
-    "beschreibung": "Tag 4 von 30: Ausfallschritt\n\nTag 4 von 30: Ausfallschritt. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Wichtigstes ist, überhaupt regelmäßig zu trainieren; zwei Einheiten pro Woche, Eigengewicht reicht, nicht bis zum Muskelversagen nötig. Zusammenfassung: Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "beschreibung": "Tag 4 von 30: Ausfallschritt\n\nTag 4 von 30: Ausfallschritt. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
     "tags": [
       "30 tage challenge",
       "workout zuhause",

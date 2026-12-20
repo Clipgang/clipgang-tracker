@@ -36,13 +36,13 @@
       "Stufe fünf! In welcher Stadt steigt das Finale der Handball-WM?"
     ],
     "antworten": [
-      "In Oberstdorf! Die Männer springen am neunundzwanzigsten Dezember.",
-      "Zum ersten Mal springen auch die Frauen! Es ist die fünfundsiebzigste Tournee.",
-      "In Bischofshofen! Am sechsten Januar ist alles entschieden.",
-      "In München! Erster Gegner ist Tunesien am dreizehnten Januar.",
+      "In Oberstdorf!",
+      "Zum ersten Mal springen auch die Frauen!",
+      "In Bischofshofen!",
+      "In München!",
       "In Köln, am einunddreißigsten Januar!"
     ],
-    "ende": "Wie viele hattest du? Morgen fragt Professor Clever: Silvester weltweit."
+    "ende": "Wie viele hattest du? Morgen: Silvester weltweit."
   },
   "fragen": [
     {
@@ -88,7 +88,7 @@
       },
       "antwort": "Bischofshofen",
       "zusatz": "6. Januar",
-      "fakt": "Am sechsten Januar ist alles entschieden."
+      "fakt": "Bei den Männern fällt sie am sechsten Januar."
     },
     {
       "frage": "Wo spielt Deutschland die Vorrunde?",

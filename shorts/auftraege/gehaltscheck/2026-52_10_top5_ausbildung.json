@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "industrie",
-  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit)",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit, Bezugsjahr 2025)",
   "test": {
     "name": "loop_teaser_vs_nahtlos",
     "variante": "B"
@@ -40,41 +40,41 @@
       "abstand": 2.2,
       "werte": [
         {
-          "name": "Elektroinstallateur/-in",
-          "wert": 2833,
+          "name": "Kfz-Mechatroniker/-in",
+          "wert": 3755,
           "farbe": "#64748b"
         },
         {
-          "name": "Mechatroniker/-in",
-          "wert": 3007,
+          "name": "Elektroinstallateur/-in",
+          "wert": 3935,
           "farbe": "#3b82f6"
         },
         {
-          "name": "Krankenpfleger/-in",
-          "wert": 3239,
+          "name": "Mechatroniker/-in",
+          "wert": 4105,
           "farbe": "#3b82f6"
         }
       ],
       "fuss": "Median brutto im Monat",
-      "sprechen": "Platz fünf: Elektroinstallateur, zweitausendachthundertdreiunddreißig Euro. Platz vier: Mechatroniker, dreitausendsieben. Platz drei: Krankenpflege, dreitausendzweihundertneununddreißig."
+      "sprechen": "Platz fünf: Kraftfahrzeug-Mechatroniker, dreitausendsiebenhundertfünfundfünfzig Euro. Platz vier: Elektroinstallateur, dreitausendneunhundertfünfunddreißig. Platz drei: Mechatroniker, viertausendeinhundertfünf."
     },
     {
       "typ": "zahl",
       "dauer": 3.6,
-      "label": "PLATZ 2: ELEKTROMECHANIKER/-IN",
+      "label": "PLATZ 2: ELEKTRONIKER/-IN IT",
       "frage": "Median:",
-      "wert": 3245,
+      "wert": 4568,
       "unter": "brutto im Monat",
-      "sprechen": "Jetzt wird es knapp. Platz zwei: Elektromechaniker, dreitausendzweihundertfünfundvierzig Euro."
+      "sprechen": "Jetzt wird es knapp. Platz zwei: Elektroniker für Informationstechnik, viertausendfünfhundertachtundsechzig Euro."
     },
     {
       "typ": "zahl",
       "dauer": 3.6,
-      "label": "PLATZ 1: ELEKTRONIKER/-IN IT",
+      "label": "PLATZ 1: PFLEGEFACHKRAFT",
       "frage": "Median:",
-      "wert": 3473,
+      "wert": 4587,
       "unter": "brutto im Monat",
-      "sprechen": "Platz eins: Elektroniker für Informationstechnik, dreitausendvierhundertdreiundsiebzig Euro."
+      "sprechen": "Platz eins: Pflegefachkraft in der Krankenpflege, viertausendfünfhundertsiebenundachtzig Euro. Nur neunzehn Euro mehr."
     },
     {
       "typ": "ende",
@@ -89,7 +89,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "5 Ausbildungsberufe im Gehalts-Check: Platz 1? ⚡ #ausbildung #gehalt",
-    "beschreibung": "5 Ausbildungsberufe im Check: Platz 1 hättest du nie erraten\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Elektroinstallateur/-in 2.833 €, Mechatroniker/-in 3.007 €, Krankenschwester/-pfleger 3.239 €, Elektromechaniker/-in 3.245 €, Elektroniker/-in IT 3.473 €. Auswahl aus dieser Liste, keine Rangliste aller Berufe.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "5 Ausbildungsberufe im Check: Platz 1 hättest du nie erraten\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte (Fachkraft-Niveau): Kfz-Mechatroniker/-in 3.755 €, Elektroinstallateur/-in (Bauelektrik) 3.935 €, Mechatroniker/-in 4.105 €, Elektroniker/-in Informationstechnik 4.568 €, Pflegefachkraft Gesundheits- und Krankenpflege 4.587 €. Gegencheck amtlich 2024: Fachkräfte Krankenpflege 4.329 € (IAB) https://doku.iab.de/arbeitsmarktdaten/Entgelte_von_Pflegekraeften_2024.pdf . Auswahl von 5 Berufen, keine Rangliste aller Ausbildungsberufe.\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "ausbildung gehalt",
       "elektroniker gehalt",

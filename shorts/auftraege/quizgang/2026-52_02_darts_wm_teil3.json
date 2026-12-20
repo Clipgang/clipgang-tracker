@@ -24,7 +24,7 @@
     "offen": "Stufe 5 schafft fast keiner!",
     "rehook": "Jetzt wird es schwer.",
     "zu": "Sieben Sätze braucht man im Finale",
-    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+    "ende": "Punktzahl in die Kommentare!"
   },
   "sprechen": {
     "hook": "Darts, Teil drei!",
@@ -36,13 +36,13 @@
       "Stufe fünf! Wie viele Sätze braucht man im Finale zum Sieg?"
     ],
     "antworten": [
-      "Im Alexandra Palace in London! Die Fans sagen einfach Ally Pally.",
-      "Vom vierundzwanzigsten bis zum sechsundzwanzigsten Dezember! Danach geht es mit Runde drei weiter.",
-      "Gerwyn Price! Er verlor knapp mit zwei zu drei Sätzen.",
-      "Beau Greaves! Sie gewann ohne einen einzigen Satz abzugeben.",
+      "Im Alexandra Palace in London!",
+      "Vom vierundzwanzigsten bis zum sechsundzwanzigsten Dezember!",
+      "Gerwyn Price!",
+      "Beau Greaves!",
       "Sieben! In Runde eins reichten noch drei."
     ],
-    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+    "ende": "Wie viele hattest du? Schreib es in die Kommentare!"
   },
   "fragen": [
     {
@@ -130,7 +130,7 @@
   },
   "youtube": {
     "titel": "Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz",
-    "beschreibung": "Darts-WM, Teil 3: Die Favoriten-Killer Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: SPOX, Spielplan und Ergebnisse Darts-WM 2027 (Stand 19.12.2026) https://www.spox.com/darts/news/darts-wm-2027-kompletter-spielplan-und-turnierbaum-alle-paarungen-ergebnisse-sowie-termine-bei-der-weltmeisterschaft-im-ueberblick/bltaf6cbe0d1225cd44 ; darts-wm.org, Ergebnisse (Stand 18.12.2026): Price 2:3 Smith (17.12.), Greaves 3:0 Wade (12.12.), Weihnachtspause 24.–26.12., Finale 03.01.2027 Best of 13 https://darts-wm.org/nachrichten/darts-wm-ergebnisse/ ; ran.de Spielplan https://ran.joyn.de/sports/darts/darts-wm/spielplan\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Darts-WM, Teil 3: Die Favoriten-Killer Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: SPOX, Spielplan und Ergebnisse Darts-WM 2027 (Stand 19.12.2026) https://www.spox.com/darts/news/darts-wm-2027-kompletter-spielplan-und-turnierbaum-alle-paarungen-ergebnisse-sowie-termine-bei-der-weltmeisterschaft-im-ueberblick/bltaf6cbe0d1225cd44 ; darts-wm.org, Ergebnisse (Stand 18.12.2026): Price (Setzplatz 3) 2:3 Smith, Greaves 3:0 Wade (12.12.), Weihnachtspause 24.–26.12., Finale 03.01.2027 Best of 13 https://darts-wm.org/nachrichten/darts-wm-ergebnisse/ ; ran.de Spielplan https://ran.joyn.de/sports/darts/darts-wm/spielplan ; Sporting Life https://www.sportinglife.com/darts/news/gerwyn-price-suffers-shock-first-round-exit-to-raymond-smith-at-world-darts-championship/236108 ; Irish Times https://www.irishtimes.com/sport/2026/12/12/beau-greaves-stuns-eighth-seed-james-wade-at-world-darts-championship/ ; Formate/Pause: wettfreunde.net https://www.wettfreunde.net/sportwetten-news/darts-wm-2027-spielplan/\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "darts",
       "darts wm",

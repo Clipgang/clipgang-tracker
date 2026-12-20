@@ -32,17 +32,17 @@
       "Stufe eins. Wo feiern viele Weihnachten am Strand?",
       "Was essen viele Menschen in Japan an Weihnachten?",
       "Wer bringt in Italien am sechsten Januar Geschenke?",
-      "Jetzt wird es schwer. In welchem Land wird ein riesiger Stroh-Bock immer wieder angezündet?",
+      "Jetzt wird es schwer. Wo wird ein riesiger Stroh-Bock immer wieder angezündet?",
       "Stufe fünf! Wann feiern viele orthodoxe Christen Weihnachten?"
     ],
     "antworten": [
-      "In Australien! Dort ist im Dezember Hochsommer.",
-      "Brathähnchen von KFC! Das begann mit einer Werbung.",
-      "La Befana, eine gute Hexe! Freche Kinder bekommen Kohle.",
-      "In Schweden, der Gävle-Bock! Seit neunzehnhundertsechsundsechzig brannte er schon oft.",
+      "In Australien!",
+      "Brathähnchen von KFC!",
+      "La Befana, eine gute Hexe!",
+      "In Schweden, der Gävle-Bock!",
       "Am siebten Januar! Sie folgen dem alten julianischen Kalender."
     ],
-    "ende": "Wie viele hattest du? Morgen fragt Professor Clever: Tiere im Winter."
+    "ende": "Wie viele hattest du? Morgen: Tiere im Winter."
   },
   "fragen": [
     {
@@ -60,7 +60,7 @@
         "werte": [
           [
             "Sydney",
-            26
+            25
           ],
           [
             "Berlin",
@@ -127,7 +127,7 @@
   },
   "youtube": {
     "titel": "Weihnachten weltweit: Stufe 5 kennt kaum einer 🌍 #weihnachten #quiz",
-    "beschreibung": "Weihnachten weltweit: Stufe 5 kennt kaum einer Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Japan/KFC-Kampagne 1974: BBC, \"Why Japan celebrates Christmas with KFC\"; La Befana: Enciclopedia Treccani; Gävle-Bock seit 1966: Stadt Gävle (visitgavle.se); orthodoxes Weihnachten 7. Januar (julianischer Kalender): Deutsche Welle; Klimawerte Dezember (Tagesmaximum gerundet) Sydney und Berlin: Bureau of Meteorology / DWD-Klimamittel.\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Weihnachten weltweit: Stufe 5 kennt kaum einer Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Japan/KFC-Kampagne 1974: BBC, \"Why Japan celebrates Christmas with KFC\"; La Befana: Enciclopedia Treccani; Gävle-Bock seit 1966: Stadt Gävle (visitgavle.se); orthodoxes Weihnachten 7. Januar (julianischer Kalender): Deutsche Welle; Klimawerte Dezember (Tagesmaximum gerundet) Sydney und Berlin: Sydney (Observatory Hill) mittleres Dezember-Maximum 25,3 °C: Bureau of Meteorology https://www.bom.gov.au/climate/averages/tables/cw_066062.shtml ; Berlin rund 4 °C: wetter.de https://www.wetter.de/klima/europa/deutschland/berlin-s99000032/dezember.html\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "weihnachten weltweit",
       "bräuche",

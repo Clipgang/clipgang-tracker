@@ -1,0 +1,10 @@
+auftraege/jura/2026-52_01_balkonkraftwerk.json
+auftraege/jura/2026-52_02_chef_urlaub.json
+auftraege/jura/2026-52_03_heiligabend_arbeiten.json
+auftraege/jura/2026-52_06_kindergeld_2027.json
+auftraege/jura/2026-52_07_geschenk_trennung.json
+auftraege/jura/2026-52_09_online_rueckgabe.json
+auftraege/jura/2026-52_11_boeller_fachwerk.json
+auftraege/jura/2026-52_12_weihnachtsbaum_strasse.json
+auftraege/jura/2026-52_13_rente_2027.json
+auftraege/jura/2026-52_L1_8_alltagsfaelle.json

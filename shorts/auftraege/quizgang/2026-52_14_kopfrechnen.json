@@ -24,7 +24,7 @@
     "offen": "Stufe 4 ist eine Falle!",
     "rehook": "Jetzt wird es schwer.",
     "zu": "Der Ball kostet fünf Cent, nicht zehn",
-    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+    "ende": "Punktzahl in die Kommentare!"
   },
   "sprechen": {
     "hook": "Heute: Kopfrechnen!",
@@ -36,13 +36,13 @@
       "Stufe fünf! Was ist neunzehn mal einundzwanzig?"
     ],
     "antworten": [
-      "Sechzig! Einfach zweimal verdoppeln.",
-      "Zwanzig! Fünfundzwanzig Prozent sind ein Viertel.",
+      "Sechzig!",
+      "Zwanzig!",
       "Eins Komma sieben fünf!",
-      "Fünf Cent! Zehn Cent tippen die meisten, aber dann wäre der Schläger nur neunzig Cent teurer.",
+      "Fünf Cent!",
       "Dreihundertneunundneunzig! Trick: zwanzig mal zwanzig, minus eins."
     ],
-    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+    "ende": "Wie viele hattest du? Schreib es in die Kommentare!"
   },
   "fragen": [
     {

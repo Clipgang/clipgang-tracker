@@ -24,7 +24,7 @@
     "offen": "Stufe 5 überrascht sogar Fans!",
     "rehook": "Jetzt wird es schwer.",
     "zu": "Deutschland sah Doomsday zwei Tage vor den USA",
-    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+    "ende": "Punktzahl in die Kommentare!"
   },
   "sprechen": {
     "hook": "Heute: Avengers!",
@@ -32,17 +32,17 @@
       "Stufe eins. Wer spielt im neuen Film den Schurken Doctor Doom?",
       "Wie viele Infinity-Steine gibt es?",
       "Welche Brüder führen bei Doomsday Regie?",
-      "Jetzt wird es schwer. Welcher Riesenfilm kam einen Tag nach Doomsday ins Kino?",
+      "Jetzt wird es schwer. Welcher Riesenfilm kam in Deutschland einen Tag nach Doomsday ins Kino?",
       "Stufe fünf! Wo lief Doomsday zuerst im Kino, in den USA oder in Deutschland?"
     ],
     "antworten": [
-      "Robert Downey Junior! Früher war er Iron Man.",
-      "Sechs! Thanos sammelte alle im Handschuh.",
-      "Anthony und Joe Russo! Sie haben auch Endgame gedreht.",
-      "Dune Teil drei! Die Fans nennen das Doppel Dunesday.",
+      "Robert Downey Junior!",
+      "Sechs!",
+      "Anthony und Joe Russo!",
+      "Dune Teil drei!",
       "In Deutschland! Hier lief er zwei Tage vor den USA."
     ],
-    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+    "ende": "Wie viele hattest du? Schreib es in die Kommentare!"
   },
   "fragen": [
     {
@@ -91,7 +91,7 @@
       }
     },
     {
-      "frage": "Welcher Film startete einen Tag später?",
+      "frage": "Welcher Film startete hierzulande einen Tag später?",
       "visual": {
         "typ": "entweder_oder",
         "links": "Dune: Teil 3",
@@ -99,8 +99,8 @@
         "text": "Am Tag danach?"
       },
       "antwort": "Dune: Teil 3",
-      "zusatz": "17. Dezember",
-      "fakt": "Fans nennen das Doppel Dunesday."
+      "zusatz": "17. Dezember in Deutschland",
+      "fakt": "In den USA starteten beide am selben Tag."
     },
     {
       "frage": "Wo lief Doomsday zuerst: USA oder Deutschland?",
@@ -129,7 +129,7 @@
   },
   "youtube": {
     "titel": "Avengers: Doomsday – nur echte Fans schaffen Stufe 5 🍿 #marvel #quiz",
-    "beschreibung": "Avengers: Doomsday – nur echte Fans schaffen 5 Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Serienjunkies, 17.12.2026: Avengers: Doomsday Kinostart Deutschland 16.12.2026 (zwei Tage vor den USA), Regie Anthony und Joe Russo, Robert Downey Jr. als Doctor Doom; Dune: Teil 3 Kinostart 17.12.2026 https://www.serienjunkies.de/buzz/kino-doctor-doom-greift-paul-128602.html ; \"Dunesday\": moviepilot https://www.moviepilot.de/news/dunesday-4-wochen-countdown-1165571 ; Laufzeiten Infinity War 149 Min., Endgame 181 Min.: Marvel/FSK-Angaben.\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Avengers: Doomsday – nur echte Fans schaffen 5 Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Serienjunkies, 17.12.2026: Avengers: Doomsday Kinostart Deutschland 16.12.2026 (zwei Tage vor den USA), Regie Anthony und Joe Russo, Robert Downey Jr. als Doctor Doom; Dune: Teil 3 Kinostart 17.12.2026 https://www.serienjunkies.de/buzz/kino-doctor-doom-greift-paul-128602.html ; \"Dunesday\" (USA: beide Filme am 18.12.2026): moviepilot https://www.moviepilot.de/news/dunesday-4-wochen-countdown-1165571 ; Laufzeiten Infinity War 149 Min., Endgame 181 Min.: Marvel/FSK-Angaben.\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "avengers doomsday",
       "marvel",

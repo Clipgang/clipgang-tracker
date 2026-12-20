@@ -1,0 +1,1322 @@
+{
+  "woche": "2026-52",
+  "erstellt": "2026-12-20 Agent 4 (Qualität)",
+  "hinweis": "Nur Videos in 'videos' werden hochgeladen. Entfernen per 'raus <kanal> <nr>'. kochen: Kanal noch nicht verbunden.",
+  "videos": [
+    {
+      "kanal": "gymfakten",
+      "nr": "01",
+      "auftrag": "auftraege/gymfakten/2026-52_01_fruehstueck_teil4.json",
+      "slot": "2026-12-21T07:30",
+      "titel": "Rührei aus der Tasse: warm frühstücken in 2 Min. 🥚 #frühstück #schnell",
+      "beschreibung": "Warm frühstücken in 2 Minuten: Teil 4\n\nWarmes Frühstück in 2 Minuten: Rührei aus der Tasse. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nWichtig: Rührei so lange garen, bis nichts mehr flüssig ist (Schutz vor Salmonellen). Speisen sollten überall mindestens zwei Minuten lang 70 °C erreichen; in der Mikrowelle zwischendurch umrühren. Mikrowellenzeiten je nach Gerät (600–800 Watt) anpassen, nur mikrowellenfeste Tassen verwenden.\n\nQuellen: Bundesinstitut für Risikobewertung (BfR), Lebensmittelinfektionen im Privathaushalt https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/ · BfR, Küchenhygiene bei Eiern https://www.bfr.bund.de/presseinformation/kuechenhygiene-bei-eiern-nicht-nur-zu-ostern-relevant/\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "rührei tasse",
+        "schnelles frühstück",
+        "mikrowelle",
+        "frühstück",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "01",
+      "auftrag": "auftraege/kochen/2026-52_01_pasta_butter.json",
+      "slot": "2026-12-21T11:00",
+      "titel": "Nudeln mit Butter für 46 Cent pro Portion 🍝 #kochen #günstig",
+      "beschreibung": "Butter kostet 99 Cent – also mach DAS\n\nPasta mit Butter und Käse: 1,83 € für 4 Portionen, 0,46 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi, seit 07.12.2026): https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/; Butter 250 g 0,99 € (Aldi/Lidl, seit 25.11.2026): https://ms-aktuell.de/welt/butterpreise-discounter-01-12-2026/.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "pasta butter",
+        "günstig kochen",
+        "schnelles essen",
+        "nudeln",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "01",
+      "auftrag": "auftraege/gehaltscheck/2026-52_01_pilot_vs_fluglotse.json",
+      "slot": "2026-12-21T11:30",
+      "titel": "Pilot oder Fluglotse: Wer verdient mehr? ✈️ #gehalt #beruf",
+      "beschreibung": "Pilot oder Fluglotse: Wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Karrierebibel, Bestbezahlte Berufe (aktualisiert 30.11.2026): Pilot 129.500 €/Jahr, Fluglotse 108.000 €/Jahr – Durchschnittswerte (laut Karrierebibel aus Gehaltsstudien, Karriereportalen und tariflichen Orientierungswerten, keine amtliche Statistik) https://karrierebibel.de/bestbezahlte-berufe/ . Unterschied: 129.500 − 108.000 = 21.500 €. Im Entgeltatlas der Arbeitsagentur liegen beide Berufe über der Erfassungsgrenze von 8.050 €/Monat, ein genauer Median wird dort nicht ausgewiesen. Andere Quellen nennen für Fluglotsen auch über 120.000 € (stellenmarkt.de, 09.02.2026 https://www.stellenmarkt.de/karrieremagazin/10-berufe-mit-dem-hoechsten-gehalt-in-deutschland ). Werte schwanken stark nach Airline, Erfahrung, Standort und Tarif.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "pilot gehalt",
+        "fluglotse gehalt",
+        "was verdient",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "01",
+      "auftrag": "auftraege/quizgang/2026-52_01_wintersonnenwende.json",
+      "slot": "2026-12-21T12:30",
+      "titel": "Längste Nacht: Stufe 5 erklärt den Winter ☀️ #wissen #quiz",
+      "beschreibung": "Längste Nacht des Jahres: Weißt du, warum? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Tageslänge 21.12. (Sonnenauf-/-untergang Hamburg ca. 08:33–16:01, München ca. 08:02–16:23): timeanddate.de / Sonnenstand-Rechner; Hamburg knapp 7 h 28 min: newstime/Joyn https://newstime.joyn.de/themen/panorama/wintersonnenwende-die-laengste-nacht-des-jahres-steht-bevor-232047 ; Perihel 03.01.2027: EarthSky https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/ ; Perihel Anfang Januar und Achsneigung rund 23,4 Grad: NASA Science \"Seasons\" (https://science.nasa.gov/earth/); Polarnacht nördlich des Polarkreises: Deutscher Wetterdienst, Lexikon.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "wintersonnenwende",
+        "längste nacht",
+        "wissen",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "01",
+      "auftrag": "auftraege/jura/2026-52_01_balkonkraftwerk.json",
+      "slot": "2026-12-21T13:00",
+      "titel": "Balkonkraftwerk: Darf der Vermieter Nein sagen? ☀️ #mietrecht #recht",
+      "beschreibung": "Balkonkraftwerk aufhängen, Vermieter sagt Nein: Legal? Das Urteil ist ganz neu.\n\n§ 554 Abs. 1 BGB (Anspruch auf Erlaubnis für Steckersolargeräte seit 17.10.2024); BGH, Urteil vom 25.11.2026, VIII ZR 248/25 (Pressemitteilung 226/2026): Optik-Änderung allein macht die Anlage nicht unzumutbar, Vermieter konnte Entfernung nicht verlangen; Erlaubnis muss trotzdem vorher eingeholt werden, Zumutbarkeit wird im Einzelfall abgewogen. Quellen: https://www.gesetze-im-internet.de/bgb/__554.html und https://vdiv.de/news-details/bgh-optische-veraenderungen-allein-rechtfertigen-keine-ablehnung-von-balkonkraftwerken\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "balkonkraftwerk",
+        "mietrecht",
+        "bgh urteil",
+        "vermieter",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "02",
+      "auftrag": "auftraege/kochen/2026-52_02_kartoffelsalat_vergleich.json",
+      "slot": "2026-12-21T17:00",
+      "titel": "Kartoffelsalat selbst vs. fertig: nur 13 Cent Unterschied 🥔 #kochen",
+      "beschreibung": "Kartoffelsalat selbst oder fertig: Was ist billiger?\n\nWürstchen mit Kartoffelsalat: 5,05 € für 4 Portionen, 1,26 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Kartoffeln 1,16 €/kg (AMI, Anfang Dezember 2026): https://monrose.de/2026/12/18/weihnachtsessen-2026-so-viel-kosten-gans-karpfen-wuerstchen-und-lebkuchen-in-deutschland/; Wiener Würstchen 400 g 2,89 € (Aldi/Lidl, seit 07.10.2026): https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/marke-und-produkte/2026/aldi-senkt-die-preise-fuer-zahlreiche-wurstwaren-um-bis-zu-50-cent; Eigenmarken-Set 400 g Wiener + 1 kg Kartoffelsalat 5,18 € (MarkenDetektive, Dezember 2026): https://monrose.de/2026/12/18/weihnachtsessen-2026-so-viel-kosten-gans-karpfen-wuerstchen-und-lebkuchen-in-deutschland/.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "kartoffelsalat",
+        "würstchen",
+        "heiligabend essen",
+        "günstig kochen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "02",
+      "auftrag": "auftraege/gehaltscheck/2026-52_02_gehaltsgrenzen_2027.json",
+      "slot": "2026-12-21T17:30",
+      "titel": "Gehaltsgrenzen 2027: Platz 1 hättest du nie erraten 📊 #gehalt #2027",
+      "beschreibung": "Die 5 wichtigsten Gehaltsgrenzen 2027\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Sozialversicherungs-Rechengrößenverordnung 2027 (Bundesrat-Zustimmung 20.11.2026): Beitragsbemessungsgrenze KV/PV 6.375 €/Monat, RV/AV 8.850 €/Monat, Versicherungspflichtgrenze 84.150 €/Jahr – Deutsche Rentenversicherung https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261120-sv-rechengroessen-vo-2027.html ; Mindestlohn 14,60 € ab 01.01.2027 (MiLoV 5) https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html ; Minijob-Grenze 633 € https://web.de/magazine/ratgeber/job-gehalt/aendert-2027-minijob-42855940 . Mindestlohn Vollzeit = 14,60 € × 173,33 h = 2.530,62 €; 84.150 € ÷ 12 = 7.012,50 €. Über den Beitragsbemessungsgrenzen wird auf den Mehrverdienst kein Beitrag fällig.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "beitragsbemessungsgrenze 2027",
+        "versicherungspflichtgrenze",
+        "minijob 2027",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "02",
+      "auftrag": "auftraege/quizgang/2026-52_02_darts_wm_teil3.json",
+      "slot": "2026-12-21T18:30",
+      "titel": "Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz",
+      "beschreibung": "Darts-WM, Teil 3: Die Favoriten-Killer Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: SPOX, Spielplan und Ergebnisse Darts-WM 2027 (Stand 19.12.2026) https://www.spox.com/darts/news/darts-wm-2027-kompletter-spielplan-und-turnierbaum-alle-paarungen-ergebnisse-sowie-termine-bei-der-weltmeisterschaft-im-ueberblick/bltaf6cbe0d1225cd44 ; darts-wm.org, Ergebnisse (Stand 18.12.2026): Price (Setzplatz 3) 2:3 Smith, Greaves 3:0 Wade (12.12.), Weihnachtspause 24.–26.12., Finale 03.01.2027 Best of 13 https://darts-wm.org/nachrichten/darts-wm-ergebnisse/ ; ran.de Spielplan https://ran.joyn.de/sports/darts/darts-wm/spielplan ; Sporting Life https://www.sportinglife.com/darts/news/gerwyn-price-suffers-shock-first-round-exit-to-raymond-smith-at-world-darts-championship/236108 ; Irish Times https://www.irishtimes.com/sport/2026/12/12/beau-greaves-stuns-eighth-seed-james-wade-at-world-darts-championship/ ; Formate/Pause: wettfreunde.net https://www.wettfreunde.net/sportwetten-news/darts-wm-2027-spielplan/\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "darts",
+        "darts wm",
+        "darts wm 2027",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "02",
+      "auftrag": "auftraege/jura/2026-52_02_chef_urlaub.json",
+      "slot": "2026-12-21T19:00",
+      "titel": "3 Dinge, die dein Chef im Urlaub nicht darf 🏖️ #arbeitsrecht #recht",
+      "beschreibung": "3 Dinge, die dein Chef im Urlaub nicht darf. Nummer drei kennt fast keiner.\n\n§ 1 BUrlG (Urlaub dient der Erholung); BAG, Urteil vom 20.06.2000, 9 AZR 405/99 (keine Pflicht, im Urlaub erreichbar zu sein, Rückrufvereinbarung unwirksam); genehmigter Urlaub kann grundsätzlich nicht einseitig widerrufen werden (§ 7 BUrlG, Rechtsprechung); § 9 BUrlG (durch Attest nachgewiesene Krankheitstage werden nicht angerechnet). Ob in echten, unvorhersehbaren Notfällen etwas anderes gilt, hat das BAG offengelassen. Quellen: https://lexetius.com/2000,4417 und https://www.gesetze-im-internet.de/burlg/__9.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "arbeitsrecht",
+        "urlaub",
+        "chef",
+        "erreichbarkeit",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "02",
+      "auftrag": "auftraege/gymfakten/2026-52_02_challenge_tag1.json",
+      "slot": "2026-12-21T19:30",
+      "titel": "Tag 1 von 30: Kniebeuge in 1 Minute 💪 #fitness #challenge",
+      "beschreibung": "Tag 1 von 30: Kniebeuge\n\nTag 1 von 30: Kniebeuge. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "kniebeuge",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "03",
+      "auftrag": "auftraege/gymfakten/2026-52_03_nacken_schreibtisch.json",
+      "slot": "2026-12-22T07:30",
+      "titel": "Nacken verspannt vom Handy? 2 Min. mitmachen 🧘 #nacken #büro",
+      "beschreibung": "Nacken verspannt vom Handy? 2 Min. mitmachen\n\nNacken verspannt? 2 Minuten mitmachen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen Sitzzeit begrenzen und durch Bewegung unterbrechen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bewegungen langsam und schmerzfrei ausführen. Bei Schmerzen, Schwindel, Kribbeln oder Taubheit in den Armen aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "nacken verspannt",
+        "nacken übungen",
+        "büro",
+        "mobility",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "03",
+      "auftrag": "auftraege/kochen/2026-52_03_lasagne.json",
+      "slot": "2026-12-22T11:00",
+      "titel": "Lasagne für 6: 1,56 € pro Portion 🍝 #kochen #familie",
+      "beschreibung": "Lasagne für 6: Rate den Preis pro Portion\n\nLasagne für 6: 9,38 € für 6 Portionen, 1,56 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi, seit 07.12.2026): https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/; Hackfleisch gemischt 500 g 4,99 € (Aldi, seit 20.08.2026): https://www.giga.de/tech/aldi-macht-fleisch-billiger--01KZX8PWZTQJQHBF8BNZ4T4C2P; Butter 250 g 0,99 € (Aldi/Lidl, seit 25.11.2026): https://ms-aktuell.de/welt/butterpreise-discounter-01-12-2026/.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "lasagne",
+        "günstig kochen",
+        "familienessen",
+        "lasagne rezept",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "03",
+      "auftrag": "auftraege/gehaltscheck/2026-52_03_erzieher.json",
+      "slot": "2026-12-22T11:30",
+      "titel": "Was verdient eigentlich ein Erzieher? 🧸 #gehalt #erzieher",
+      "beschreibung": "Was verdient eigentlich ein Erzieher?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Erzieher/-in 4.314 €, Altenpflege (Fachkraft) 4.438 €, Gesundheits- und Krankenpflege (Fachkraft) 4.587 €. Gegencheck amtlich, Bezugsjahr 2024: Fachkräfte Kinderbetreuung 4.100 € https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/Online-KV/Erzieher.html ; Fachkräfte Altenpflege 4.153 €, Krankenpflege 4.329 € (IAB) https://doku.iab.de/arbeitsmarktdaten/Entgelte_von_Pflegekraeften_2024.pdf . Tarif zum Vergleich: TVöD SuE S 8a ab 01.05.2026: 3.509 € bis 4.669 € https://www.kommunalforum.de/s_8_a_tvoed_sue.php\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "erzieher gehalt",
+        "was verdient ein erzieher",
+        "pflege gehalt",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "03",
+      "auftrag": "auftraege/quizgang/2026-52_03_avengers_doomsday.json",
+      "slot": "2026-12-22T12:30",
+      "titel": "Avengers: Doomsday – nur echte Fans schaffen Stufe 5 🍿 #marvel #quiz",
+      "beschreibung": "Avengers: Doomsday – nur echte Fans schaffen 5 Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Serienjunkies, 17.12.2026: Avengers: Doomsday Kinostart Deutschland 16.12.2026 (zwei Tage vor den USA), Regie Anthony und Joe Russo, Robert Downey Jr. als Doctor Doom; Dune: Teil 3 Kinostart 17.12.2026 https://www.serienjunkies.de/buzz/kino-doctor-doom-greift-paul-128602.html ; \"Dunesday\" (USA: beide Filme am 18.12.2026): moviepilot https://www.moviepilot.de/news/dunesday-4-wochen-countdown-1165571 ; Laufzeiten Infinity War 149 Min., Endgame 181 Min.: Marvel/FSK-Angaben.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "avengers doomsday",
+        "marvel",
+        "doctor doom",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "03",
+      "auftrag": "auftraege/jura/2026-52_03_heiligabend_arbeiten.json",
+      "slot": "2026-12-22T13:00",
+      "titel": "Musst du an Heiligabend arbeiten? 🎄 #arbeitsrecht #recht",
+      "beschreibung": "Heiligabend: Musst du arbeiten? Die Antwort überrascht fast alle.\n\nGesetzliche Feiertage regeln die Feiertagsgesetze der Länder; der 24.12. und der 31.12. gehören nicht dazu (es gelten nur Einschränkungen, z. B. Ladenschluss am 24.12. um 14 Uhr). Freistellung nur über Arbeitsvertrag, Tarifvertrag oder Betriebsvereinbarung. § 3b EStG: Zuschläge am 24.12. ab 14 Uhr bis 150 % steuerfrei, ein Anspruch auf Zuschläge ergibt sich nur aus Vertrag/Tarif. Quelle: https://www.gesetze-im-internet.de/estg/__3b.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "heiligabend",
+        "arbeiten",
+        "feiertag",
+        "arbeitsrecht",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "04",
+      "auftrag": "auftraege/kochen/2026-52_04_kartoffelpuffer.json",
+      "slot": "2026-12-22T17:00",
+      "titel": "Kartoffelpuffer für 78 Cent wie vom Weihnachtsmarkt 🥔 #kochen",
+      "beschreibung": "Kartoffeln sind teurer – Puffer trotzdem unter 1 €\n\nKartoffelpuffer mit Apfelmus: 3,13 € für 4 Portionen, 0,78 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Kartoffeln 1,16 €/kg (AMI, Anfang Dezember 2026): https://monrose.de/2026/12/18/weihnachtsessen-2026-so-viel-kosten-gans-karpfen-wuerstchen-und-lebkuchen-in-deutschland/.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "kartoffelpuffer",
+        "reibekuchen",
+        "günstig kochen",
+        "weihnachtsmarkt",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "04",
+      "auftrag": "auftraege/gehaltscheck/2026-52_04_mindestlohn_jahr.json",
+      "slot": "2026-12-22T17:30",
+      "titel": "Schätz mal: Was bringt Mindestlohn im Jahr? 💶 #mindestlohn #gehalt",
+      "beschreibung": "Schätz mal: Was bringt Mindestlohn im Jahr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Mindestlohn 14,60 € ab 01.01.2027 (Fünfte Mindestlohnanpassungsverordnung) https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html . Rechnung: 14,60 € × 40 h × 52 Wochen = 30.368 €; pro Monat 14,60 € × 173,33 h = 2.530,62 €.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "mindestlohn 2027",
+        "mindestlohn jahr",
+        "schätz mal",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "04",
+      "auftrag": "auftraege/quizgang/2026-52_04_harry_potter_teil2.json",
+      "slot": "2026-12-22T18:30",
+      "titel": "Harry Potter Teil 2: Stufe 5 ist richtig gemein ⚡ #harrypotter #quiz",
+      "beschreibung": "Harry Potter, Teil 2: Stufe 5 ist gemein Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: J. K. Rowling, Harry Potter Bd. 1–7 (Carlsen); Filmreihe Warner Bros. (8 Filme, Teil 7 zweigeteilt). Horkruxe: Bd. 6/7 (sechs absichtlich, Harry als ungewollter Horkrux).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "harry potter",
+        "harry potter quiz",
+        "hogwarts",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "04",
+      "auftrag": "auftraege/jura/2026-52_04_paket_weg.json",
+      "slot": "2026-12-22T19:00",
+      "titel": "Paket weg: Händler sagt Pech gehabt? Stimmt nicht! 📦 #recht #paket",
+      "beschreibung": "Weihnachtspaket ist weg. Der Händler sagt: Dein Pech. Mythos oder Wahrheit?\n\n§ 475 Abs. 2 BGB: Beim Verbrauchsgüterkauf geht die Gefahr erst mit Übergabe an den Käufer über (§ 447 BGB gilt nur eingeschränkt). Geht das Paket verloren, bleibt der Händler zur Lieferung verpflichtet bzw. muss den Kaufpreis erstatten. Gilt nicht bei Käufen von Privatleuten und nicht, wenn du selbst den Transporteur beauftragt hast. Quelle: https://www.gesetze-im-internet.de/bgb/__475.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "paket verloren",
+        "händler",
+        "verbraucherrecht",
+        "recht",
+        "weihnachten"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "04",
+      "auftrag": "auftraege/gymfakten/2026-52_04_challenge_tag2.json",
+      "slot": "2026-12-22T19:30",
+      "titel": "Tag 2 von 30: Plank in 1 Minute 💪 #fitness #challenge",
+      "beschreibung": "Tag 2 von 30: Plank\n\nTag 2 von 30: Plank. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "plank",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "05",
+      "auftrag": "auftraege/gymfakten/2026-52_05_kniebeuge_falsch.json",
+      "slot": "2026-12-23T07:30",
+      "titel": "Kniebeuge: Diesen Fehler machen fast alle 🦵 #gym #technik",
+      "beschreibung": "Kniebeuge: Diesen Fehler machen fast alle\n\nKniebeuge: So nicht!. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "kniebeuge richtig",
+        "squat fehler",
+        "gym anfänger",
+        "technik",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "05",
+      "auftrag": "auftraege/kochen/2026-52_05_milchreis.json",
+      "slot": "2026-12-23T11:00",
+      "titel": "Milchreis mit Zimt für 47 Cent pro Portion 🍚 #kochen #günstig",
+      "beschreibung": "Milchreis mit Zimt für 47 Cent\n\nMilchreis mit Zimt: 1,89 € für 4 Portionen, 0,47 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Für die übrigen Zutaten gibt es noch keinen geprüften Beleg.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "milchreis",
+        "günstig kochen",
+        "dessert",
+        "winter",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "05",
+      "auftrag": "auftraege/gehaltscheck/2026-52_05_resturlaub.json",
+      "slot": "2026-12-23T11:30",
+      "titel": "Resturlaub weg am 31.12.? So viel Geld steckt drin 🏖️ #urlaub #gehalt",
+      "beschreibung": "Resturlaub verfällt am 31.12.? Nicht unbedingt!\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: BAG, Urteil vom 19.02.2019, 9 AZR 423/16: Urlaub verfällt nur, wenn der Arbeitgeber rechtzeitig und klar auf den Verfall hingewiesen hat https://www.bundesarbeitsgericht.de/entscheidung/9-azr-423-16/ ; § 7 Abs. 3 BUrlG: Übertragung bis 31.03. nur aus dringenden betrieblichen oder in der Person liegenden Gründen https://www.gesetze-im-internet.de/burlg/__7.html ; Urlaubsentgelt nach § 11 BUrlG (Durchschnitt der letzten 13 Wochen), Näherung bei 5-Tage-Woche: 3 Monatsgehälter ÷ 65 Arbeitstage = 3.000 × 3 ÷ 65 = 138,46 €. Tarifverträge können abweichen. Keine Rechtsberatung.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "resturlaub",
+        "urlaub verfällt",
+        "urlaubstag wert",
+        "job hack",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "05",
+      "auftrag": "auftraege/quizgang/2026-52_05_youtube_2026.json",
+      "slot": "2026-12-23T12:30",
+      "titel": "YouTube 2026: Platz 4 der Trends errätst du nie 📱 #youtube #quiz",
+      "beschreibung": "YouTube 2026: Stufe 5 kennt fast keiner Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: YouTube Blog Deutschland, Jahresrückblick 2026 (02.12.2026): Top-Trends 1 Fußball-WM, 2 Michael Jackson, 3 KATSEYE, 4 Squishy, 5 Grand Theft Auto VI; Top-Creator 1 Arda Saatçi (über 600 km von Death Valley bis Santa Monica in über 123 Stunden) https://blog.youtube/intl/de-de/creator-and-artist-stories/youtube-recap-deutschland-2026/\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "youtube 2026",
+        "jahresrückblick",
+        "arda saatci",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "05",
+      "auftrag": "auftraege/jura/2026-52_05_treppenhaus_deko.json",
+      "slot": "2026-12-23T13:00",
+      "titel": "Weihnachtsdeko im Treppenhaus: Ist das legal? 🎄 #mietrecht #recht",
+      "beschreibung": "Weihnachtsdeko im Treppenhaus: Ist das legal? Ein Detail entscheidet.\n\nDas Treppenhaus ist Gemeinschaftsfläche und Rettungsweg (Landesbauordnungen, Brandschutz): Gegenstände, die den Weg versperren oder leicht brennen, sind unzulässig. Dezente Deko an der eigenen Wohnungstür (Türkranz) gilt nach überwiegender Rechtsprechung als sozialadäquat; maßgeblich ist zusätzlich die Hausordnung. Quelle: Deutscher Mieterbund, 23.11.2026, https://mieterbund.de/aktuelles/meldungen/weihnachtsdekoration-in-der-mietwohnung/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "treppenhaus",
+        "weihnachtsdeko",
+        "mietrecht",
+        "nachbarn",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "06",
+      "auftrag": "auftraege/kochen/2026-52_06_rote_bete_ofen.json",
+      "slot": "2026-12-23T17:00",
+      "titel": "Rote Bete aus dem Ofen: 90 Cent pro Portion 🟣 #kochen #saison",
+      "beschreibung": "Rote Bete aus dem Ofen: Das unterschätzte Wintergemüse\n\nOfen-Rote-Bete mit Feta: 3,61 € für 4 Portionen, 0,90 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Kartoffeln 1,16 €/kg (AMI, Anfang Dezember 2026): https://monrose.de/2026/12/18/weihnachtsessen-2026-so-viel-kosten-gans-karpfen-wuerstchen-und-lebkuchen-in-deutschland/.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "rote bete",
+        "ofengemüse",
+        "saisonal kochen",
+        "vegetarisch",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "06",
+      "auftrag": "auftraege/gehaltscheck/2026-52_06_bank_vs_programmierer.json",
+      "slot": "2026-12-23T17:30",
+      "titel": "Bankkaufmann oder Programmierer: Wer verdient mehr? 💻 #gehalt",
+      "beschreibung": "Bankkaufmann oder Programmierer: Wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Bankkaufleute 5.980 € (Fachkraft), Softwareentwicklung auf Fachkraft-Niveau (Ausbildung, z. B. Fachinformatiker) 4.612 €. Softwareentwickler mit Studium (Experten-Niveau) liegen bei 6.301 €.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "bankkaufmann gehalt",
+        "programmierer gehalt",
+        "was verdient",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "06",
+      "auftrag": "auftraege/quizgang/2026-52_06_emoji_weihnachtslieder.json",
+      "slot": "2026-12-23T18:30",
+      "titel": "Erkennst du alle 5 Weihnachtslieder an den Emojis? 🎶 #quiz",
+      "beschreibung": "🔔🎄🤫 Erkennst du alle 5 Weihnachtslieder? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Jingle Bells im All: Gemini 6, Dezember 1965 (Smithsonian National Air and Space Museum); Stille Nacht: Uraufführung 24.12.1818 Oberndorf bei Salzburg (Stille Nacht Gesellschaft); Rudolph: 1939 von Robert L. May für Montgomery Ward (Library of Congress); Last Christmas: erstmals UK-Platz 1 am 01.01.2021 (Official Charts Company). Alter Stand 2026.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "weihnachtslieder",
+        "emoji quiz",
+        "weihnachten",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "06",
+      "auftrag": "auftraege/jura/2026-52_06_kindergeld_2027.json",
+      "slot": "2026-12-23T19:00",
+      "titel": "Kindergeld 2027: Was sich ab Januar wirklich ändert 👶 #recht #2027",
+      "beschreibung": "Neu ab 2027: Kindergeld, Antrag und Startgeld fürs Kind\n\nKindergeld: Die Erhöhung auf 267 € pro Kind (2028: 272 €) steht im Entwurf des Einkommensteuerreformgesetzes 2027 (Kabinett 02.09.2026). Bundestag und Bundesrat haben noch nicht zugestimmt (Stand 20.12.2026), ab Januar gilt vorerst weiter 259 € (§ 66 EStG); eine rückwirkende Nachzahlung ist geplant, aber nicht zugesagt. https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192 und https://www.buerger-geld.org/news/familie/kindergeld-267-euro-kommen-nicht-puenktlich-zum-1-januar-2027/\nKindergeld ohne Antrag: beschlossen (Bundestag 09.07.2026, Bundesrat 25.09.2026), ab März 2027 bei Geburt eines Geschwisterkinds, wenn schon Kindergeld fließt; Erstgeborene frühestens ab November 2027. https://www.gegen-hartz.de/news/kindergeld-2027-weitreichende-aenderungen-und-erhoehung-beschlossen\nFrühstart-Rente: beschlossen (Bundestag 16.10.2026, Bundesrat 20.11.2026), 10 € pro Monat vom 6. bis 18. Lebensjahr in ein Vorsorgedepot, Start 2027 mit dem jüngsten Schuljahrgang, danach jedes Jahr ein weiterer Jahrgang. https://www.cash-online.de/a/bundesrat-billigt-fruehstartrente-zehn-euro-staatszuschuss-ab-2027-731120/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "kindergeld 2027",
+        "frühstart rente",
+        "neu ab 2027",
+        "familie",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "06",
+      "auftrag": "auftraege/gymfakten/2026-52_06_challenge_tag3.json",
+      "slot": "2026-12-23T19:30",
+      "titel": "Tag 3 von 30: Hampelmann in 1 Minute 💪 #fitness #challenge",
+      "beschreibung": "Tag 3 von 30: Hampelmann\n\nTag 3 von 30: Hampelmann. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "hampelmann",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "07",
+      "auftrag": "auftraege/gymfakten/2026-52_07_gehen_nach_festessen.json",
+      "slot": "2026-12-24T07:30",
+      "titel": "Nach dem Festessen: ein paar Minuten gehen 🚶 #gesund #weihnachten",
+      "beschreibung": "Nach dem Festessen: Geh diese Minuten mit mir\n\nNach dem Festessen: kurz gehen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Buffey AJ et al.: The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Medicine 2022;52:1765–1787 https://pubmed.ncbi.nlm.nih.gov/35147898/ (7 Kurzzeitstudien an einem Tag, meist Übergewichtige: Gehpausen von z. B. 2 Minuten alle 20 Minuten oder 5 Minuten alle 30 Minuten senkten Blutzucker und Insulin nach dem Essen im Vergleich zu durchgehendem Sitzen) · WHO Guidelines on physical activity and sedentary behaviour (2020): Sitzzeit begrenzen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "verdauungsspaziergang",
+        "nach dem essen gehen",
+        "blutzucker",
+        "weihnachten",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "07",
+      "auftrag": "auftraege/kochen/2026-52_07_arme_ritter.json",
+      "slot": "2026-12-24T11:00",
+      "titel": "Altes Brot? Arme Ritter für 67 Cent 🍞 #kochen #restekochen",
+      "beschreibung": "Altes Brot? Mach Arme Ritter für 67 Cent\n\nArme Ritter: 1,33 € für 2 Portionen, 0,67 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Butter 250 g 0,99 € (Aldi/Lidl, seit 25.11.2026): https://ms-aktuell.de/welt/butterpreise-discounter-01-12-2026/.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "arme ritter",
+        "reste verwerten",
+        "altes brot",
+        "frühstück",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "07",
+      "auftrag": "auftraege/gehaltscheck/2026-52_07_minijob_ausnahme.json",
+      "slot": "2026-12-24T11:30",
+      "titel": "Minijob 2027: Diese Ausnahme kennt kaum einer ⏱️ #minijob #gehalt",
+      "beschreibung": "Minijob 2027: Diese Ausnahme kennt kaum einer\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Minijob-Grenze 633 €/Monat ab 01.01.2027 (bisher 603 €), Jahresgrenze 7.596 € (633 × 12); gelegentliches unvorhersehbares Überschreiten in bis zu zwei Kalendermonaten bis 1.266 € je Monat (doppelte Grenze): web.de, 20.10.2026 https://web.de/magazine/ratgeber/job-gehalt/aendert-2027-minijob-42855940 ; Grundlage Mindestlohn 14,60 € (14,60 × 130 ÷ 3 = 632,67 €, aufgerundet 633 €) https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "minijob 2027",
+        "minijob grenze",
+        "633 euro",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "07",
+      "auftrag": "auftraege/quizgang/2026-52_07_weihnachtsessen_preise.json",
+      "slot": "2026-12-24T12:30",
+      "titel": "Weihnachtsessen 2026: Stufe 5 tippen fast alle falsch 🦆 #quiz",
+      "beschreibung": "Weihnachtsessen 2026: Was kostet das wirklich? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Butter 250 g 0,99 € (vorher 1,15 €) bei Aldi/Lidl ab 25.11.2026: ms-aktuell.de, 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/ (auch https://ms-aktuell.de/?p=186272) ; Kartoffeln Anfang Dezember 1,16 €/kg, fast +23 % (AMI), Ernte laut Schätzung rund ein Viertel kleiner, Aldi Gänsebrustfilet 400 g 8,99 € (+0,50 €), Gans beim Erzeuger 18–22 €/kg, Eigenmarken-Set 400 g Wiener + 1 kg Kartoffelsalat 5,18 € (0,50 € weniger als 2025): klamm.de/Eulerpool, 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html ; dieselben Zahlen: Lebensmittel Praxis https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50737-lebensmittelpreise-kartoffeln-verteuern-das-weihnachtsessen-wuerstchen-werden-billiger.html\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "weihnachtsessen",
+        "preise",
+        "butter",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "07",
+      "auftrag": "auftraege/jura/2026-52_07_geschenk_trennung.json",
+      "slot": "2026-12-24T13:00",
+      "titel": "Nach der Trennung: Geschenk zurückgeben? 💔 #recht #beziehung",
+      "beschreibung": "Trennung nach Weihnachten: Darf dein Ex das Geschenk zurückfordern? Es gibt eine Ausnahme.\n\n§ 516 BGB (Schenkung), § 530 BGB (Widerruf nur bei grobem Undank), § 1301 BGB (Rückgabe von Verlobungsgeschenken bei Auflösung des Verlöbnisses). Ausnahme bei ungewöhnlich wertvollen Zuwendungen in Erwartung einer dauerhaften Beziehung: Wegfall der Geschäftsgrundlage (§ 313 BGB), z. B. BGH, 18.06.2019, X ZR 107/16. Quellen: https://lexetius.com/BGB/1301 und https://www.iww.de/erbbstg/zivilrecht-aktuell/pressemitteilung-bundesgerichtshof-bgh-zum-wegfall-der-geschaeftsgrundlage-einer-schenkung-bei-scheitern-einer-lebensgemeinschaft-f121961\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "geschenk zurückfordern",
+        "trennung",
+        "verlobung",
+        "schenkung",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "08",
+      "auftrag": "auftraege/kochen/2026-52_08_tomatensuppe.json",
+      "slot": "2026-12-24T17:00",
+      "titel": "Tomatensuppe in 15 Min. für 48 Cent 🍅 #kochen #schnell",
+      "beschreibung": "Tomatensuppe in 15 Minuten für 48 Cent\n\nTomatensuppe: 1,91 € für 4 Portionen, 0,48 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Für die übrigen Zutaten gibt es noch keinen geprüften Beleg.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "tomatensuppe",
+        "schnelles essen",
+        "heiligabend",
+        "suppe",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "08",
+      "auftrag": "auftraege/gehaltscheck/2026-52_08_azubi_leiter.json",
+      "slot": "2026-12-24T17:30",
+      "titel": "Schätz mal: Was bekommt ein Azubi im 4. Jahr? 🧰 #azubi #gehalt",
+      "beschreibung": "Schätz mal: Was bekommt ein Azubi im 4. Jahr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Mindestausbildungsvergütung für Ausbildungsbeginn 2027: 764 € im 1. Jahr, 902 € im 2. (+18 %), 1.031 € im 3. (+35 %), 1.070 € im 4. Jahr (+40 %) – § 17 BBiG; BIBB-Pressemitteilung 31/2026 vom 07.10.2026 https://www.bibb.de/de/pressemitteilung_229684.php ; Bekanntmachung: https://www.gesetze-im-internet.de/bbimindvergfbek_2027/BJNR11F0A0026.html . Tarifverträge können abweichen (meist mehr).\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "azubi gehalt 2027",
+        "mindestausbildungsvergütung",
+        "ausbildung",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "08",
+      "auftrag": "auftraege/quizgang/2026-52_08_weihnachten_weltweit.json",
+      "slot": "2026-12-24T18:30",
+      "titel": "Weihnachten weltweit: Stufe 5 kennt kaum einer 🌍 #weihnachten #quiz",
+      "beschreibung": "Weihnachten weltweit: Stufe 5 kennt kaum einer Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Japan/KFC-Kampagne 1974: BBC, \"Why Japan celebrates Christmas with KFC\"; La Befana: Enciclopedia Treccani; Gävle-Bock seit 1966: Stadt Gävle (visitgavle.se); orthodoxes Weihnachten 7. Januar (julianischer Kalender): Deutsche Welle; Klimawerte Dezember (Tagesmaximum gerundet) Sydney und Berlin: Sydney (Observatory Hill) mittleres Dezember-Maximum 25,3 °C: Bureau of Meteorology https://www.bom.gov.au/climate/averages/tables/cw_066062.shtml ; Berlin rund 4 °C: wetter.de https://www.wetter.de/klima/europa/deutschland/berlin-s99000032/dezember.html\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "weihnachten weltweit",
+        "bräuche",
+        "weihnachten",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "08",
+      "auftrag": "auftraege/jura/2026-52_08_kassenbon.json",
+      "slot": "2026-12-24T19:00",
+      "titel": "Ohne Kassenbon keine Reklamation? Stimmt nicht! 🧾 #recht #reklamation",
+      "beschreibung": "Ohne Kassenbon keine Reklamation: Mythos oder Wahrheit?\n\n§ 437 BGB (Rechte bei Mängeln, Gewährleistung). Der Kaufnachweis kann auch durch Kontoauszug, Kartenbeleg oder Zeugen erbracht werden; der Kassenbon ist keine Voraussetzung. Umtausch ohne Mangel ist freiwillige Kulanz des Händlers, der dafür auch den Bon verlangen darf. Quelle: https://www.ergo.de/de/rechtsportal/rechtsirrtum/rechtsirrtum-reklamation-ohne-bon\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "kassenbon",
+        "reklamation",
+        "gewährleistung",
+        "verbraucherrecht",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "08",
+      "auftrag": "auftraege/gymfakten/2026-52_08_challenge_tag4.json",
+      "slot": "2026-12-24T19:30",
+      "titel": "Tag 4 von 30: Ausfallschritt in 1 Minute 💪 #fitness #challenge",
+      "beschreibung": "Tag 4 von 30: Ausfallschritt\n\nTag 4 von 30: Ausfallschritt. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "ausfallschritt",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "09",
+      "auftrag": "auftraege/gymfakten/2026-52_09_treppen_trick.json",
+      "slot": "2026-12-25T07:30",
+      "titel": "Kurz zügig Treppe steigen: Neue Studie zum Gehirn 🧠 #gesund #alltag",
+      "beschreibung": "15 Sekunden Treppe: Neue Studie zum Gehirn\n\nDer Treppen-Trick: kurz und zügig. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Hong C et al., British Journal of Sports Medicine 2026, doi 10.1136/bjsports-2026-111776 https://bjsm.bmj.com/lookup/doi/10.1136/bjsports-2026-111776 (UK Biobank, 31.733 Erwachsene ohne Sport, Bewegung 7 Tage per Tracker gemessen, im Schnitt 7,4 Jahre beobachtet, 280 Demenzfälle; Einheiten von bis zu 1 Minute: 7 pro Tag −26 %, 18 pro Tag −48 % relatives Risiko; Beobachtungsstudie, zeigt keinen Ursache-Wirkungs-Zusammenhang; laut Autoren kein Ersatz für Training). Pressemitteilung BMJ, 08.12.2026 https://bmjgroup.com/1-2-min-bursts-of-incidental-vigorous-physical-activity-may-substantially-lower-dementia-risk/ · Zahlen (Hazard Ratios): Healio, 16.12.2026 https://www.healio.com/news/primary-care/20261216/vigorous-exercise-just-2-minutes-daily-may-lower-dementia-risk\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "treppe steigen",
+        "demenz studie",
+        "alltagsbewegung",
+        "gehirn",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "09",
+      "auftrag": "auftraege/kochen/2026-52_09_bratkartoffeln_reste.json",
+      "slot": "2026-12-25T11:00",
+      "titel": "Bratkartoffeln aus Resten für 87 Cent 🍳 #kochen #restekochen",
+      "beschreibung": "Kartoffeln von gestern? Bratkartoffeln mit Ei\n\nBratkartoffeln mit Spiegelei: 3,46 € für 4 Portionen, 0,87 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Kartoffeln 1,16 €/kg (AMI, Anfang Dezember 2026): https://monrose.de/2026/12/18/weihnachtsessen-2026-so-viel-kosten-gans-karpfen-wuerstchen-und-lebkuchen-in-deutschland/.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "bratkartoffeln",
+        "reste verwerten",
+        "kartoffeln",
+        "günstig kochen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "09",
+      "auftrag": "auftraege/gehaltscheck/2026-52_09_lehrer.json",
+      "slot": "2026-12-25T11:30",
+      "titel": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr? 🍎 #gehalt",
+      "beschreibung": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Lehrkräfte Primarstufe (Grundschule) 5.190 €, Lehrkräfte Sekundarstufe (u. a. Gymnasium; der Entgeltatlas trennt Gymnasium nicht von anderen weiterführenden Schulen) 5.702 €; 5.702 − 5.190 = 512 €. Nur sozialversicherungspflichtig Beschäftigte, keine Beamten. Besoldung verbeamteter Lehrkräfte je Bundesland unterschiedlich; Grundschule A 13 statt A 12 in vielen Ländern umgesetzt oder im Stufenplan (GEW-Übersicht) https://www.gew.de/ja13/a13-stand-der-dinge\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "lehrer gehalt",
+        "grundschullehrer",
+        "gymnasiallehrer",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "09",
+      "auftrag": "auftraege/quizgang/2026-52_09_tiere_winter.json",
+      "slot": "2026-12-25T12:30",
+      "titel": "Dieses Tier friert ein und lebt weiter 🐸 #tiere #quiz",
+      "beschreibung": "Tiere im Winter: Stufe 5 ist unglaublich Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Rentiere (beide Geschlechter mit Geweih) und Waldfrosch (Gefriertoleranz): National Geographic; Igel Winterschlaf, Körpertemperatur rund 5 °C: NABU \"Igel im Winter\"; Eichhörnchen Winterruhe: Deutsche Wildtier Stiftung; Kaiserpinguine Huddle: Alfred-Wegener-Institut.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "tiere",
+        "winterschlaf",
+        "tierquiz",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "09",
+      "auftrag": "auftraege/jura/2026-52_09_online_rueckgabe.json",
+      "slot": "2026-12-25T13:00",
+      "titel": "Online-Geschenk zurückschicken: Diese Frist rechnen alle falsch 📦",
+      "beschreibung": "Im November online bestellt: Rückgabe geht jetzt nicht mehr. Mythos oder Wahrheit?\n\n§ 355 Abs. 2, § 356 Abs. 2 BGB: Widerrufsfrist 14 Tage, beginnt bei Waren mit Erhalt (bei fehlender oder falscher Widerrufsbelehrung länger). Bei Lieferung im November ist sie bis Weihnachten meist abgelaufen. Freiwillig verlängerte Rückgabefristen nach den Bedingungen des Shops, z. B. Amazon: Käufe 01.11.–25.12.2026 bis 31.01.2027, manche Kategorien bis 15.01.2027 (https://onlinemarktplatz.de/295099/amazon-weihnachtsretouren-2026/). Kein gesetzliches Umtauschrecht beim Kauf im Laden (ohne Mangel).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "widerruf",
+        "rücksendung",
+        "online shopping",
+        "weihnachtsgeschenk",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "10",
+      "auftrag": "auftraege/kochen/2026-52_10_lebkuchen_tiramisu.json",
+      "slot": "2026-12-25T17:00",
+      "titel": "Lebkuchen übrig? Tiramisu für 76 Cent 🍪 #kochen #dessert",
+      "beschreibung": "Lebkuchen übrig? Mach Tiramisu draus\n\nLebkuchen-Tiramisu: 4,58 € für 6 Portionen, 0,76 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Lebkuchen (runde braune Lebkuchen, Aldi Nord) 1,89 € (Verbraucherzentrale Hamburg, Stand 03.11.2026): https://www.vzhh.de/print/pdf/node/6090; Mascarpone 250 g 1,79 € (Aldi Süd/Lidl): https://www.supermarktcheck.de/product/375876-cucina-nobile-mascarpone.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "lebkuchen tiramisu",
+        "reste verwerten",
+        "weihnachtsdessert",
+        "tiramisu",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "10",
+      "auftrag": "auftraege/gehaltscheck/2026-52_10_top5_ausbildung.json",
+      "slot": "2026-12-25T17:30",
+      "titel": "5 Ausbildungsberufe im Gehalts-Check: Platz 1? ⚡ #ausbildung #gehalt",
+      "beschreibung": "5 Ausbildungsberufe im Check: Platz 1 hättest du nie erraten\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025, BA-Veröffentlichung 20.07.2026: https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io, Stand 09/2026 https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte (Fachkraft-Niveau): Kfz-Mechatroniker/-in 3.755 €, Elektroinstallateur/-in (Bauelektrik) 3.935 €, Mechatroniker/-in 4.105 €, Elektroniker/-in Informationstechnik 4.568 €, Pflegefachkraft Gesundheits- und Krankenpflege 4.587 €. Gegencheck amtlich 2024: Fachkräfte Krankenpflege 4.329 € (IAB) https://doku.iab.de/arbeitsmarktdaten/Entgelte_von_Pflegekraeften_2024.pdf . Auswahl von 5 Berufen, keine Rangliste aller Ausbildungsberufe.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "ausbildung gehalt",
+        "elektroniker gehalt",
+        "mechatroniker gehalt",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "10",
+      "auftrag": "auftraege/quizgang/2026-52_10_weihnachtserfindungen.json",
+      "slot": "2026-12-25T18:30",
+      "titel": "Weihnachten früher: Stufe 5 ist älter als gedacht 📜 #geschichte #quiz",
+      "beschreibung": "Weihnachten früher: Stufe 5 ist älter als gedacht Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Weihnachtsbaum (frühe Belege 16. Jh., Elsass/Südwestdeutschland) und Gerhard Lang als \"Erfinder der Adventskalender\" (Kalender aus seinem Münchner Verlag ab 1904/1908; ältere Vorläufer schon 1900/1902): evangelisch.de, 24.11.2026 https://www.evangelisch.de/inhalte/261302/24-11-2026/kennen-sie-diese-funf-fakten-uber-adventskalender ; Christbaumkugeln aus Lauscha: Museum für Glaskunst Lauscha; erste Schokoladentafel 1847 (J. S. Fry & Sons): Encyclopaedia Britannica; erste Weihnachtskarte 1843 (Henry Cole, London): Victoria and Albert Museum. Alter Stand 2026.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "weihnachten geschichte",
+        "adventskalender",
+        "geschichte",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "10",
+      "auftrag": "auftraege/jura/2026-52_10_schluessel_verloren.json",
+      "slot": "2026-12-25T19:00",
+      "titel": "Schlüssel verloren: Zahlst du die Schließanlage? 🔑 #mietrecht #recht",
+      "beschreibung": "Wohnungsschlüssel verloren: Musst du die ganze Schließanlage zahlen? Das kann Tausende kosten.\n\nBGH, Urteil vom 05.03.2014, VIII ZR 205/13: Schadensersatz für die Erneuerung einer Schließanlage nur, wenn sie tatsächlich ausgetauscht wurde und der Austausch wegen Missbrauchsgefahr erforderlich war. Schlüsselverlust ist oft in der privaten Haftpflicht mitversichert (Vertrag prüfen). Quelle: https://www.berliner-mieterverein.de/recht/bgh/bgh1409.htm\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "schlüssel verloren",
+        "schließanlage",
+        "mietrecht",
+        "bgh",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "10",
+      "auftrag": "auftraege/gymfakten/2026-52_10_challenge_tag5.json",
+      "slot": "2026-12-25T19:30",
+      "titel": "Tag 5 von 30: Liegestütz in 1 Minute 💪 #fitness #challenge",
+      "beschreibung": "Tag 5 von 30: Liegestütz\n\nTag 5 von 30: Liegestütz. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "liegestuetz",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "11",
+      "auftrag": "auftraege/kochen/2026-52_11_pizzatoast.json",
+      "slot": "2026-12-26T11:00",
+      "titel": "Pizzatoast für 68 Cent in 10 Minuten 🍕 #kochen #günstig",
+      "beschreibung": "Pizzatoast für 68 Cent\n\nPizzatoast: 2,73 € für 4 Portionen, 0,68 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Für die übrigen Zutaten gibt es noch keinen geprüften Beleg.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "pizzatoast",
+        "schnelles essen",
+        "günstig kochen",
+        "studentenessen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "11",
+      "auftrag": "auftraege/gehaltscheck/2026-52_11_private_kv_grenze.json",
+      "slot": "2026-12-26T11:30",
+      "titel": "Ab diesem Gehalt darfst du in die Private 🏥 #gehalt #versicherung",
+      "beschreibung": "Ab diesem Gehalt darfst du in die Private\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Versicherungspflichtgrenze 2027: 84.150 €/Jahr (Sozialversicherungs-Rechengrößenverordnung 2027, Bundesrat-Zustimmung 20.11.2026) https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261120-sv-rechengroessen-vo-2027.html ; 84.150 € ÷ 12 = 7.012,50 €. Gilt für Angestellte, maßgeblich ist das regelmäßige Jahresarbeitsentgelt; Selbstständige und Beamte haben eigene Regeln. Keine Beratung.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "versicherungspflichtgrenze 2027",
+        "private krankenversicherung",
+        "gehalt",
+        "pkv",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "11",
+      "auftrag": "auftraege/quizgang/2026-52_11_geld_2027.json",
+      "slot": "2026-12-26T12:30",
+      "titel": "Ab Januar: Stufe 5 rechnet fast keiner richtig 💶 #geld #quiz",
+      "beschreibung": "Ab Januar: Schätz die neuen Zahlen! Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): Mindestlohn 14,60 €, Minijob 633 € https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 ; Mindestlohn 13,90 → 14,60 €, Minijob 603 → 633 €: Stuttgarter Zeitung https://www.stuttgarter-zeitung.de/wirtschaft/mindestlohn-und-verdienstgrenze-steigen-was-sich-fuer-minijobber-ab-januar-2027-aendert-79869255.html ; Kindergeld: Erhöhung von 259 auf 267 € vor Weihnachten nicht beschlossen, im Januar vorerst 259 €: Stuttgarter Zeitung, 18.12.2026 https://www.stuttgarter-zeitung.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html ; Deutschlandticket 66,80 € ab 01.01.2027 (Beschluss Verkehrsministerkonferenz): sonntagsblatt.de/epd https://sonntagsblatt.de/artikel/epd/verkehrsminister-deutschlandticket-ab-januar-380-euro-teurer ; news.de, 11.12.2026 https://www.news.de/politik/860234851/neue-gesetze-ab-1-januar-2027-mit-gesetzesaenderungen-aktuell-das-aendert-sich-bei-mindestlohn-kindergeld-minijobs-deutschlandticket/1/ ; Jahresbrutto: 14,60 € × 40 h × 52 Wochen = 30.368 €.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "mindestlohn 2027",
+        "kindergeld 2027",
+        "deutschlandticket",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "11",
+      "auftrag": "auftraege/jura/2026-52_11_boeller_fachwerk.json",
+      "slot": "2026-12-26T13:00",
+      "titel": "Böllern neben dem Fachwerkhaus: Auch an Silvester verboten? 🧨 #recht",
+      "beschreibung": "Silvester, Mitternacht, Böller neben dem Fachwerkhaus: Legal? Hier ist es sogar dann verboten.\n\n§ 23 Abs. 1 der 1. SprengV: Abbrennen pyrotechnischer Gegenstände in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen sowie besonders brandempfindlichen Gebäuden oder Anlagen verboten (darunter fallen typischerweise Reet- und Fachwerkhäuser); Gemeinden können weitere Verbotszonen festlegen. Verstöße sind Ordnungswidrigkeiten (§ 46 1. SprengV, § 41 SprengG), Bußgeld bis 50.000 €. Quellen: https://www.gesetze-im-internet.de/sprengv_1/__23.html und https://www.gesetze-im-internet.de/sprengg_1976/__41.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "silvester",
+        "böller",
+        "feuerwerk",
+        "verbotszone",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "L1",
+      "auftrag": "auftraege/gehaltscheck/2026-52_L1_10_berufe_ranking.json",
+      "slot": "2026-12-26T17:00",
+      "titel": "10 Berufe im Gehalts-Check: Wer verdient am meisten?",
+      "beschreibung": "10 Berufe von Berufskraftfahrer bis Bankkaufmann im Gehalts-Ranking: Median-Gehalt (Vollzeit, brutto) laut Entgeltatlas der Arbeitsagentur, mit ehrlichem Haken zu jedem Job. Platz 1 kommt zum Schluss.\n\nKapitel:\n0:00 Einstieg\n0:24 Platz 10: Berufskraftfahrer\n1:00 Platz 9: Elektroinstallateur\n1:34 Platz 8: Mechatroniker\n2:00 Platz 7: Erzieher\n2:28 Platz 6: Altenpflege\n3:05 Platz 5: Krankenpflege\n3:28 Platz 4: Programmierer\n3:54 Platz 3: Lehrer an der Grundschule\n4:27 Platz 2: Lehrer am Gymnasium\n4:54 Platz 1: Bankkaufmann\n5:14 Was heißt das für dich?\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen:\nEntgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (Stichtag 31.12.2025; BA-Veröffentlichung 20.07.2026 https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen ). Berufswerte zitiert nach elevel.io (Stand 09/2026) https://www.elevel.io/arbeitswelt/gehalt und entgeltatlas-online.de (Abgleich mit dem BA-Entgeltatlas 23.09.2026) https://entgeltatlas-online.de/berufe ; Original: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Berufskraftfahrer/-in Güterverkehr 3.196 €, Elektroinstallateur/-in (Bauelektrik) 3.935 €, Mechatroniker/-in 4.105 €, Erzieher/-in 4.314 €, Altenpflege (Fachkraft) 4.438 €, Gesundheits- und Krankenpflege (Fachkraft) 4.587 €, Softwareentwicklung Fachkraft/Ausbildung 4.612 €, Softwareentwicklung Experte/Studium 6.301 €, Lehrkräfte Grundschule 5.190 €, Lehrkräfte Sekundarstufe (u. a. Gymnasium) 5.702 €, Bankkaufleute 5.980 €. Gegencheck amtlich 2024: Fachkräfte Kinderbetreuung 4.100 € https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/Online-KV/Erzieher.html ; Fachkräfte Altenpflege 4.153 €, Krankenpflege 4.329 € https://doku.iab.de/arbeitsmarktdaten/Entgelte_von_Pflegekraeften_2024.pdf . Pflege-Mindestlohn Fachkräfte 21,58 €/h ab 01.07.2027: 7. Pflegearbeitsbedingungenverordnung § 2 https://www.gesetze-im-internet.de/pflegearbbv_7/__2.html . Auswahl von 10 Berufen, keine Rangliste aller Berufe.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "gehalt vergleich",
+        "was verdient",
+        "berufe ranking",
+        "entgeltatlas",
+        "lohn logik"
+      ]
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "L1",
+      "auftrag": "auftraege/gymfakten/2026-52_L1_10_min_ohne_geraete.json",
+      "slot": "2026-12-26T17:00",
+      "titel": "10 Minuten Ganzkörper ohne Geräte – zum Mitmachen für Anfänger",
+      "beschreibung": "10 Minuten Workout für zuhause, ohne Geräte: Hampelmann, Kniebeugen, Liegestütz, Ausfallschritte, Plank, Dehnen. Jede Übung mit leichter Stufe. Mach mit und schreib, welche Runde am schwersten war. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nKapitel:\n0:00 Einstieg\n0:22 Aufwärmen: Hampelmann\n1:38 Runde 1: Kniebeugen\n2:54 Runde 2: Liegestütz\n4:10 Runde 3: Ausfallschritte\n5:26 Runde 4: Plank\n6:12 Runde 5: Alles nochmal\n7:58 Dehnen und Atmen\n9:14 Warum sich das lohnt\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen:\nWHO Guidelines on physical activity and sedentary behaviour (2020) https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897) https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823, Zusammenfassung Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#workout #fitness #fitwise",
+      "tags": [
+        "10 minuten workout",
+        "workout zuhause",
+        "ohne geräte",
+        "anfänger workout",
+        "fitwise"
+      ]
+    },
+    {
+      "kanal": "jura",
+      "nr": "L1",
+      "auftrag": "auftraege/jura/2026-52_L1_8_alltagsfaelle.json",
+      "slot": "2026-12-26T17:00",
+      "titel": "Ist das legal? 8 Alltagsfälle, bei denen fast alle falsch liegen",
+      "beschreibung": "Acht Alltagsfälle aus Miete, Nachbarschaft, Arbeit und Silvester: Was sagt das Gesetz wirklich? Spiel mit und zähl deine Punkte. Allgemeine Information, keine Rechtsberatung.\n\nKapitel:\n0:00 Einstieg\n0:33 Fall 1: Vermieter behält einen Schlüssel\n1:15 Fall 2: Paket vom Nachbarn kaputt\n1:59 Fall 3: Unbestelltes Paket behalten\n2:44 Fall 4: Krankgeschrieben auf dem Weihnachtsmarkt\n3:24 Fall 5: Nachbars Äpfel\n3:59 Fall 6: Streusalz vor dem Haus\n4:38 Fall 7: Böller vor Silvester\n5:15 Fall 8: Gutschein abgelaufen\n5:50 Wie viele hattest du?\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen:\nVermieter-Schlüssel: Haus & Grund / Mieterbund (Betreten nur mit Zustimmung, Ausnahme Notfall). Paket Nachbar: § 690, § 277 BGB. Unbestelltes Paket: § 241a BGB, Verbraucherzentrale: https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/nicht-bestellte-ware-erhalten-was-tun-25001 Krankschreibung: ArbG Stuttgart, 22.03.2007, 9 Ca 475/06 (Marathon, https://www.handwerksblatt.de/betriebsfuehrung/kuendigungsgrund-marathonlauf-waehrend-der-krankheit); BAG, 02.03.2006, 2 AZR 53/05 (https://lexetius.com/2006,2021). Äpfel: § 911 BGB. Streusalz: Straßenreinigungssatzungen (z. B. Berlin, München § 5 Abs. 2). Böller: §§ 22, 23 der 1. SprengV (https://www.gesetze-im-internet.de/sprengv_1/__23.html), Bußgeld bis 50.000 € (§ 41 SprengG). Gutschein: §§ 195, 199, 307 BGB.\n\n#recht #istdaslegal #duhastrecht",
+      "tags": [
+        "ist das legal",
+        "recht im alltag",
+        "mietrecht",
+        "nachbarrecht",
+        "du hast recht"
+      ]
+    },
+    {
+      "kanal": "kochen",
+      "nr": "L1",
+      "auftrag": "auftraege/kochen/2026-52_L1_7_abendessen_unter_1_euro.json",
+      "slot": "2026-12-26T17:00",
+      "titel": "7 Abendessen unter 1 € pro Portion: der ganze Wochenplan",
+      "beschreibung": "Eine Woche Abendessen, jede Portion unter 1 €: Pasta mit Butter, Kartoffelpuffer, Milchreis, Tomatensuppe, Pizzatoast, Bratkartoffeln, Linsensuppe. Mit Preisen und Zubereitung.\n\nKapitel:\n0:00 Einstieg\n0:34 Montag: Pasta mit Butter und Käse\n1:13 Dienstag: Kartoffelpuffer\n1:52 Mittwoch: Milchreis mit Zimt\n2:34 Donnerstag: Tomatensuppe\n3:05 Freitag: Pizzatoast\n3:35 Samstag: Bratkartoffeln mit Ei\n4:08 Sonntag: Linsensuppe\n4:40 Einkaufsliste und 3 Spartipps\n5:27 Die ganze Woche: der Preis\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen (Richtpreise, Stand Dezember 2026, schwanken je nach Markt und Woche):\nSpaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi, seit 07.12.2026): https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/\nButter 250 g 0,99 € (Aldi/Lidl, seit 25.11.2026): https://ms-aktuell.de/welt/butterpreise-discounter-01-12-2026/\nKartoffeln 1,16 €/kg (AMI, Anfang Dezember 2026): https://monrose.de/2026/12/18/weihnachtsessen-2026-so-viel-kosten-gans-karpfen-wuerstchen-und-lebkuchen-in-deutschland/\nWiener Würstchen 400 g 2,89 € (Aldi/Lidl, seit 07.10.2026): https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/marke-und-produkte/2026/aldi-senkt-die-preise-fuer-zahlreiche-wurstwaren-um-bis-zu-50-cent\nPortionspreise aus den Shorts KW 52: 0,46 + 0,78 + 0,47 + 0,48 + 0,68 + 0,87 + 0,79 = 4,53 €; jedes Gericht für 4 Portionen: 1,83 + 3,13 + 1,89 + 1,91 + 2,73 + 3,46 + 3,17 = 18,12 €.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "wochenplan essen",
+        "günstig kochen",
+        "unter 1 euro",
+        "sparen",
+        "kochen für lau"
+      ]
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "12",
+      "auftrag": "auftraege/quizgang/2026-52_12_wintersport_2027.json",
+      "slot": "2026-12-26T18:30",
+      "titel": "Tournee & Heim-WM: Nur echte Fans schaffen 5 von 5 🏔️ #sport #quiz",
+      "beschreibung": "Tournee und Heim-WM: Nur echte Fans schaffen 5 Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Vierschanzentournee 2026/27 (75. Auflage, erstmals mit Frauen): Oberstdorf 28./29.12., Garmisch 31.12./01.01., Innsbruck 02./03.01., Bischofshofen 05./06.01.: heidelberg24, 16.12.2026 https://www.heidelberg24.de/sport/vierschanzentournee-2026-27-alle-termine-und-ergebnisse-zr-94641535.html ; Handball-WM 13.–31.01.2027, Deutschland Vorrunde SAP Garden München, 13.01. gegen Tunesien, ab Viertelfinale und Finale LANXESS arena Köln: Stuttgarter Zeitung, 06.10.2026 https://www.stuttgarter-zeitung.de/sport/sport-mix/deutscher-spielplan-handball-wm-2027-wann-ist-das-erste-deutschland-spiel-gegner-und-termine-79539722.html\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "vierschanzentournee",
+        "handball wm 2027",
+        "wintersport",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "11",
+      "auftrag": "auftraege/gymfakten/2026-52_11_challenge_tag6.json",
+      "slot": "2026-12-26T19:30",
+      "titel": "Tag 6 von 30: Kniebeuge Level 2 in 1 Minute 💪 #fitness #challenge",
+      "beschreibung": "Tag 6 von 30: Kniebeuge Level 2\n\nTag 6 von 30: Kniebeuge Level 2. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "kniebeuge",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "12",
+      "auftrag": "auftraege/gymfakten/2026-52_12_liegestuetz_falsch.json",
+      "slot": "2026-12-27T07:30",
+      "titel": "Liegestütz: Diesen Fehler machen fast alle 💪 #gym #technik",
+      "beschreibung": "Liegestütz: Diesen Fehler machen fast alle\n\nLiegestütz: So nicht!. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "liegestütz richtig",
+        "push up fehler",
+        "gym anfänger",
+        "technik",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "12",
+      "auftrag": "auftraege/kochen/2026-52_12_linsensuppe_silvester.json",
+      "slot": "2026-12-27T11:00",
+      "titel": "Linsen an Silvester: Warum sie Glück bringen sollen 🍀 #kochen",
+      "beschreibung": "Linsen an Silvester: Warum das Glück bringen soll\n\nLinsensuppe mit Würstchen: 3,17 € für 4 Portionen, 0,79 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Wiener Würstchen 400 g 2,89 € (Aldi/Lidl, seit 07.10.2026; im Rezept rund die halbe Packung): https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/marke-und-produkte/2026/aldi-senkt-die-preise-fuer-zahlreiche-wurstwaren-um-bis-zu-50-cent; Brauch Linsen an Silvester (sollen Geld bringen, Italien: Linsen mit Cotechino): https://www.italia.it/de/italien/erlebnisse-und-sehenswertes/neujahrstraditionen-in-italien.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "linsensuppe",
+        "silvester essen",
+        "glück",
+        "günstig kochen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "12",
+      "auftrag": "auftraege/gehaltscheck/2026-52_12_urlaub_auszahlen.json",
+      "slot": "2026-12-27T11:30",
+      "titel": "Urlaub auszahlen lassen? Nur in diesem Fall 💶 #urlaub #gehalt",
+      "beschreibung": "Urlaub auszahlen lassen statt freinehmen?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: § 7 Abs. 4 BUrlG: Urlaubsabgeltung nur, wenn der Urlaub wegen Beendigung des Arbeitsverhältnisses nicht mehr gewährt werden kann; während des Arbeitsverhältnisses ist Auszahlung grundsätzlich unzulässig https://www.gesetze-im-internet.de/burlg/__7.html . Rechnung: Urlaubstag ≈ 3.000 € × 3 ÷ 65 = 138,46 €, × 5 = 692,31 €. Keine Rechtsberatung.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "urlaub auszahlen",
+        "urlaubsabgeltung",
+        "resturlaub",
+        "job hack",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "13",
+      "auftrag": "auftraege/quizgang/2026-52_13_silvester_weltweit.json",
+      "slot": "2026-12-27T12:30",
+      "titel": "Silvester weltweit: Bei Stufe 5 liegen fast alle falsch 🎆 #quiz",
+      "beschreibung": "Silvester weltweit: Wahr oder falsch? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Zwölf Trauben (Las doce uvas): Instituto Cervantes; Dinner for One in Großbritannien kaum bekannt: BBC; Bleigießen: EU-Chemikalienrecht, seit März 2018 Grenzwert 0,3 % Blei für Gemische an Verbraucher, Bleigieß-Sets (über 70 % Blei) seitdem nicht mehr verkäuflich: Berliner Zeitung https://www.berliner-zeitung.de/aus-fuer-silvesterbrauch-aus-diesem-grund-gibt-es-dieses-jahr-kein-bleigiessen-mehr-li.414274 ; Joya no Kane (108 Schläge): Japan National Tourism Organization; Kiribati UTC+14 (13 h vor MEZ), Sydney UTC+11 im Sommer (10 h): timeanddate.de; Wikipedia \"Time in Kiribati\" https://en.wikipedia.org/wiki/Time_in_Kiribati\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "silvester",
+        "neujahr",
+        "bräuche",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "12",
+      "auftrag": "auftraege/jura/2026-52_12_weihnachtsbaum_strasse.json",
+      "slot": "2026-12-27T13:00",
+      "titel": "Weihnachtsbaum an die Straße stellen: Legal? 🎄 #recht #nachbarn",
+      "beschreibung": "Weihnachtsbaum einfach an die Straße stellen: Legal? Ein Datum entscheidet.\n\nDie Abholung von Weihnachtsbäumen regeln die Abfallsatzungen der Städte und Gemeinden (Abfuhrtermine im Abfallkalender); nicht überall wird abgeholt, z. B. in München nur Sammelstellen und Wertstoffhöfe (https://www.muenchen.de/freizeit/weihnachten/christbaum-entsorgen-die-abgabestellen-muenchen-2025). Abstellen außerhalb der Termine kann als unerlaubte Abfallablagerung geahndet werden (Kreislaufwirtschaftsgesetz und Landesrecht, Bußgeldkataloge der Länder). Baum vorher komplett abschmücken: https://www.zdfheute.de/ratgeber/weihnachtsbaum-entsorgen-100.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "weihnachtsbaum",
+        "entsorgen",
+        "müll",
+        "nachbarn",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "13",
+      "auftrag": "auftraege/kochen/2026-52_13_raclette_silvester.json",
+      "slot": "2026-12-27T17:00",
+      "titel": "Raclette für 4 unter 9 € 🧀 #kochen #silvester",
+      "beschreibung": "Raclette für 4 unter 9 €\n\nRaclette für 4: 8,42 € für 4 Portionen, 2,11 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Kartoffeln 1,16 €/kg (AMI, Anfang Dezember 2026): https://monrose.de/2026/12/18/weihnachtsessen-2026-so-viel-kosten-gans-karpfen-wuerstchen-und-lebkuchen-in-deutschland/; Raclettekäse 400 g 3,99 € (Aldi Nord/Süd, Lidl, 18.12.2026): https://www.familie.de/familienleben/raclette-kaese-im-preisvergleich-lidl-bietet-weihnachtsklassiker-zum-besten-preis--01M98C2H7K1NT3S6Z0G683RB9K.\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "raclette",
+        "silvester",
+        "günstig feiern",
+        "raclette ideen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "13",
+      "auftrag": "auftraege/gehaltscheck/2026-52_13_master_lohnt.json",
+      "slot": "2026-12-27T17:30",
+      "titel": "Programmierer: Lohnt sich der Master? 🎓 #gehalt #studium",
+      "beschreibung": "Programmierer: Lohnt sich der Master?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: get in IT, Einstiegsgehalt für Informatiker 2026 (Meta-Analyse u. a. Stepstone, gehalt.de, kununu; Durchschnitt): Bachelor 46.300 €/Jahr, Master 51.500 €/Jahr https://www.get-in-it.de/magazin/gehalt/statistik ; ÷ 12 = 3.858 € bzw. 4.292 € im Monat, Differenz rund 434 € (5.200 €/Jahr). Ähnlich ingenieur.de (Stand 14.10.2026): Bachelor ca. 46.000 €, Master ca. 51.500 €, Abstand wächst meist mit Erfahrung https://www.ingenieur.de/karriere/gehalt/was-informatiker-und-it-fachkraefte-wirklich-verdienen/ . Regelstudienzeit Master meist 4 Semester.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "programmierer gehalt",
+        "master lohnt sich",
+        "softwareentwickler gehalt",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "14",
+      "auftrag": "auftraege/quizgang/2026-52_14_kopfrechnen.json",
+      "slot": "2026-12-27T18:30",
+      "titel": "Kopfrechnen: Stufe 4 ist eine fiese Falle 🧮 #mathe #quiz",
+      "beschreibung": "Kopfrechnen: Stufe 5 ist ein fieser Trick Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Ball-und-Schläger-Aufgabe: Cognitive Reflection Test (Frederick, 2005, Journal of Economic Perspectives). Rechenwege selbst geprüft.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "kopfrechnen",
+        "mathe",
+        "logik",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "ende_teaser_vs_kommentar",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "13",
+      "auftrag": "auftraege/jura/2026-52_13_rente_2027.json",
+      "slot": "2026-12-27T19:00",
+      "titel": "Riester-Stopp und mehr Rente: Das ändert sich 2027 💶 #rente #recht",
+      "beschreibung": "Neu ab 2027: Riester-Stopp, neues Depot, mehr Rente\n\nAltersvorsorge-Reformgesetz (Bundestag 27.03.2026, Bundesrat 08.05.2026): ab 01.01.2027 keine neuen Riester-Verträge nach altem Recht, bestehende Verträge laufen weiter; neues gefördertes Altersvorsorgedepot, staatliches Standarddepot frühestens Sommer 2027. https://www.cash-online.de/a/altersvorsorgedepot-2027-das-aendert-sich-nach-dem-ende-der-riester-foerderung-fuer-neuvertraege-733235/\nRentenerhöhung zum 01.07.2027: rund 4,1 % (4,09 %) ist eine Prognose aus dem Entwurf des Rentenversicherungsberichts 2026; der genaue Wert wird erst im Frühjahr 2027 festgelegt. https://www.cash-online.de/a/warum-die-rentenprognose-f%C3%BCr-2027-ploetzlich-niedriger-ausfaellt-729338/\nAllgemeine Information, keine Rechtsberatung und keine Finanzberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "riester",
+        "rente 2027",
+        "altersvorsorge depot",
+        "neu ab 2027",
+        "recht"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "13",
+      "auftrag": "auftraege/gymfakten/2026-52_13_challenge_tag7.json",
+      "slot": "2026-12-27T19:30",
+      "titel": "Tag 7 von 30: Plank Level 2 in 1 Minute 💪 #fitness #challenge",
+      "beschreibung": "Tag 7 von 30: Plank Level 2\n\nTag 7 von 30: Plank Level 2. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Der größte Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining; mindestens zwei Einheiten pro Woche, auch Training mit dem eigenen Körpergewicht wirkt, Training bis zum Muskelversagen ist nicht nötig. Volltext: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823 · ACSM-Zusammenfassung: https://acsm.org/resistance-training-guidelines-update/ · Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "plank",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "loop_teaser_vs_nahtlos",
+        "variante": "B"
+      }
+    }
+  ],
+  "entfernt": []
+}

@@ -24,7 +24,7 @@
     "offen": "Stufe 5 ist älter als gedacht!",
     "rehook": "Jetzt wird es schwer.",
     "zu": "Erste Weihnachtskarte: 1843 in London",
-    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+    "ende": "Punktzahl in die Kommentare!"
   },
   "sprechen": {
     "hook": "Weihnachten früher!",
@@ -32,17 +32,17 @@
       "Stufe eins. Woher kommt der Brauch mit dem Weihnachtsbaum?",
       "In welchem Ort wurden Christbaumkugeln aus Glas erfunden?",
       "Was ist älter, der Lebkuchen oder die Tafel Schokolade?",
-      "Jetzt wird es schwer. Wer hat den ersten gedruckten Adventskalender verkauft?",
+      "Jetzt wird es schwer. Wer gilt als Vater des gedruckten Adventskalenders?",
       "Stufe fünf! Wann wurde die erste Weihnachtskarte verschickt?"
     ],
     "antworten": [
-      "Aus dem deutschsprachigen Raum! Frühe Belege stammen aus dem sechzehnten Jahrhundert.",
-      "In Lauscha in Thüringen! Dort bläst man sie bis heute.",
-      "Der Lebkuchen! Die erste Schokoladentafel gab es erst achtzehnhundertsiebenundvierzig.",
-      "Gerhard Lang aus München! Das war neunzehnhundertacht.",
+      "Aus dem deutschsprachigen Raum!",
+      "In Lauscha in Thüringen!",
+      "Der Lebkuchen!",
+      "Gerhard Lang aus München!",
       "Achtzehnhundertdreiundvierzig in London!"
     ],
-    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+    "ende": "Wie viele hattest du? Schreib es in die Kommentare!"
   },
   "fragen": [
     {
@@ -81,14 +81,14 @@
       "fakt": "Die erste Schokotafel gab es achtzehnhundertsiebenundvierzig."
     },
     {
-      "frage": "Wer druckte den ersten Adventskalender?",
+      "frage": "Wer gilt als Vater des Adventskalenders?",
       "visual": {
         "typ": "text",
         "text": "Wer?"
       },
       "antwort": "Gerhard Lang",
-      "zusatz": "München, 1908",
-      "fakt": "Er kam aus München."
+      "zusatz": "München, ab 1904/1908",
+      "fakt": "Ab neunzehnhundertacht brachte er gedruckte Kalender heraus."
     },
     {
       "frage": "Wann gab es die erste Weihnachtskarte?",
@@ -111,7 +111,7 @@
             179
           ],
           [
-            "Adventskalender",
+            "Lang-Kalender",
             118
           ]
         ],
@@ -133,7 +133,7 @@
   },
   "youtube": {
     "titel": "Weihnachten früher: Stufe 5 ist älter als gedacht 📜 #geschichte #quiz",
-    "beschreibung": "Weihnachten früher: Stufe 5 ist älter als gedacht Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Weihnachtsbaum (frühe Belege 16. Jh., Elsass/Südwestdeutschland) und erster gedruckter Adventskalender (Gerhard Lang, 1908): Haus der Geschichte / Brauchtumsforschung, u. a. planet-wissen.de; Christbaumkugeln aus Lauscha: Museum für Glaskunst Lauscha; erste Schokoladentafel 1847 (J. S. Fry & Sons): Encyclopaedia Britannica; erste Weihnachtskarte 1843 (Henry Cole, London): Victoria and Albert Museum. Alter Stand 2026.\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Weihnachten früher: Stufe 5 ist älter als gedacht Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Weihnachtsbaum (frühe Belege 16. Jh., Elsass/Südwestdeutschland) und Gerhard Lang als \"Erfinder der Adventskalender\" (Kalender aus seinem Münchner Verlag ab 1904/1908; ältere Vorläufer schon 1900/1902): evangelisch.de, 24.11.2026 https://www.evangelisch.de/inhalte/261302/24-11-2026/kennen-sie-diese-funf-fakten-uber-adventskalender ; Christbaumkugeln aus Lauscha: Museum für Glaskunst Lauscha; erste Schokoladentafel 1847 (J. S. Fry & Sons): Encyclopaedia Britannica; erste Weihnachtskarte 1843 (Henry Cole, London): Victoria and Albert Museum. Alter Stand 2026.\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "weihnachten geschichte",
       "adventskalender",

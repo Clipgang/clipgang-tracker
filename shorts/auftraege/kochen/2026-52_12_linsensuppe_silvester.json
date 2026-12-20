@@ -7,7 +7,7 @@
   "hook_varianten": [
     "Linsen an Silvester: Warum das Glück bringen soll",
     "Linsensuppe für 79 Cent",
-    "Der Brauch kommt aus Italien"
+    "In Italien gehören Linsen zu Silvester dazu"
   ],
   "stimme": true,
   "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
@@ -18,7 +18,7 @@
   },
   "loops": {
     "art": "brauch_aufloesen",
-    "chip": "Gleich: warum Linsen Glück bringen",
+    "chip": "Gleich: warum Linsen Glück bringen sollen",
     "offen": "Erst die Suppe, für unter achtzig Cent.",
     "rehook": "Und jetzt die Antwort:",
     "zu": "0,79 € pro Portion",
@@ -30,7 +30,7 @@
       "bild": "lentil soup with sausage",
       "titel": "Linsensuppe mit Würstchen",
       "sticker": "0,79 € pro Portion",
-      "sprechen": "Warum essen so viele an Silvester Linsen? Die Antwort kommt am Ende. Erst die Suppe, für unter achtzig Cent."
+      "sprechen": "Warum sollen Linsen an Silvester Glück bringen? Die Antwort kommt am Ende. Erst die Suppe, für unter achtzig Cent."
     },
     {
       "typ": "zutaten",
@@ -91,7 +91,7 @@
       "gesamt": 3.17,
       "pro_portion": 0.79,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
-      "sprechen": "Und jetzt die Antwort: Alles zusammen kostet drei Euro siebzehn. Das sind neunundsiebzig Cent pro Portion. Und der Brauch: In Italien stehen Linsen für Münzen, also für Geld im neuen Jahr."
+      "sprechen": "Und jetzt die Antwort: Alles zusammen kostet drei Euro siebzehn. Das sind neunundsiebzig Cent pro Portion. Und der Brauch: Linsen sehen aus wie kleine Münzen. Wer sie an Silvester isst, soll im neuen Jahr genug Geld haben. In Italien gibt es sie deshalb traditionell mit Wurst zum Jahreswechsel."
     },
     {
       "typ": "ende",
@@ -106,7 +106,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Linsen an Silvester: Warum sie Glück bringen sollen 🍀 #kochen",
-    "beschreibung": "Linsen an Silvester: Warum das Glück bringen soll\n\nLinsensuppe mit Würstchen: 3,17 € für 4 Portionen, 0,79 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). Brauch: Linsen (lenticchie) an Silvester als Symbol für Geld/Münzen in Italien (z. B. Enciclopedia Treccani, Brauchtum Capodanno).\n\n#kochen #günstigkochen #kochenfürlau",
+    "beschreibung": "Linsen an Silvester: Warum das Glück bringen soll\n\nLinsensuppe mit Würstchen: 3,17 € für 4 Portionen, 0,79 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Wiener Würstchen 400 g 2,89 € (Aldi/Lidl, seit 07.10.2026; im Rezept rund die halbe Packung): https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/marke-und-produkte/2026/aldi-senkt-die-preise-fuer-zahlreiche-wurstwaren-um-bis-zu-50-cent; Brauch Linsen an Silvester (sollen Geld bringen, Italien: Linsen mit Cotechino): https://www.italia.it/de/italien/erlebnisse-und-sehenswertes/neujahrstraditionen-in-italien.\n\n#kochen #günstigkochen #kochenfürlau",
     "tags": [
       "linsensuppe",
       "silvester essen",

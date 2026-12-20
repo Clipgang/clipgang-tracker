@@ -24,25 +24,25 @@
     "offen": "Stufe 5 rechnet kaum einer richtig!",
     "rehook": "Jetzt wird es schwer.",
     "zu": "Rund dreißigtausendvierhundert Euro im Jahr",
-    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+    "ende": "Punktzahl in die Kommentare!"
   },
   "sprechen": {
-    "hook": "Heute: Geld zweitausendsiebenundzwanzig!",
+    "hook": "Heute: Geld ab Januar!",
     "ansagen": [
       "Stufe eins. Wie hoch ist der Mindestlohn ab Januar?",
-      "Wie viel Kindergeld gibt es ab Januar pro Kind und Monat?",
+      "Wie viel Kindergeld gibt es im Januar pro Kind und Monat?",
       "Bis wie viel Euro im Monat geht ein Minijob ab Januar?",
-      "Jetzt wird es schwer. Was soll das Deutschlandticket ab Januar kosten?",
+      "Jetzt wird es schwer. Was kostet das Deutschlandticket ab Januar?",
       "Stufe fünf! Wie viel bringt Mindestlohn in Vollzeit im ganzen Jahr, brutto?"
     ],
     "antworten": [
-      "Vierzehn Euro sechzig! Bisher sind es dreizehn Euro neunzig.",
-      "Zweihundertsiebenundsechzig Euro! Acht Euro mehr als bisher.",
-      "Sechshundertdreiunddreißig Euro! Bisher waren es sechshundertdrei.",
-      "Sechsundsechzig Euro achtzig! Bisher sind es dreiundsechzig.",
-      "Rund dreißigtausendvierhundert Euro! Gerechnet mit vierzig Stunden pro Woche."
+      "Vierzehn Euro sechzig!",
+      "Vorerst weiter zweihundertneunundfünfzig Euro!",
+      "Sechshundertdreiunddreißig Euro!",
+      "Sechsundsechzig Euro achtzig!",
+      "Rund dreißigtausendvierhundert Euro!"
     ],
-    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+    "ende": "Wie viele hattest du? Schreib es in die Kommentare!"
   },
   "fragen": [
     {
@@ -59,7 +59,7 @@
       "fakt": "Bisher sind es dreizehn Euro neunzig."
     },
     {
-      "frage": "Kindergeld 2027 pro Kind?",
+      "frage": "Kindergeld im Januar: wie viel pro Kind?",
       "visual": {
         "typ": "zahlenstrahl",
         "von": 200,
@@ -67,18 +67,18 @@
         "einheit": "€",
         "text": "€ im Monat?"
       },
-      "antwort": "267 €",
-      "zusatz": "+8 €",
-      "fakt": "Acht Euro mehr als bisher.",
+      "antwort": "Vorerst 259 €",
+      "zusatz": "Erhöhung auf 267 € verzögert",
+      "fakt": "Die geplanten acht Euro mehr sind noch nicht beschlossen.",
       "fakt_visual": {
         "typ": "balken",
         "werte": [
           [
-            "2026",
+            "Januar 2027",
             259
           ],
           [
-            "2027",
+            "geplant",
             267
           ]
         ],
@@ -96,7 +96,7 @@
       "fakt": "Bisher waren es sechshundertdrei Euro."
     },
     {
-      "frage": "Was soll das Deutschlandticket kosten?",
+      "frage": "Was kostet das Deutschlandticket ab Januar?",
       "visual": {
         "typ": "bild",
         "suche": "regional train germany",
@@ -131,7 +131,7 @@
   },
   "youtube": {
     "titel": "Ab Januar: Stufe 5 rechnet fast keiner richtig 💶 #geld #quiz",
-    "beschreibung": "Ab Januar: Schätz die neuen Zahlen! Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): Mindestlohn 14,60 €, Minijob 633 €, Kindergeld 267 € (+8 €) https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 ; Deutschlandticket 66,80 € geplant: news.de, 11.12.2026 https://www.news.de/politik/860234851/neue-gesetze-ab-1-januar-2027-mit-gesetzesaenderungen-aktuell-das-aendert-sich-bei-mindestlohn-kindergeld-minijobs-deutschlandticket/1/ ; Jahresbrutto: 14,60 € × 40 h × 52 Wochen = 30.368 €.\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Ab Januar: Schätz die neuen Zahlen! Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): Mindestlohn 14,60 €, Minijob 633 € https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 ; Mindestlohn 13,90 → 14,60 €, Minijob 603 → 633 €: Stuttgarter Zeitung https://www.stuttgarter-zeitung.de/wirtschaft/mindestlohn-und-verdienstgrenze-steigen-was-sich-fuer-minijobber-ab-januar-2027-aendert-79869255.html ; Kindergeld: Erhöhung von 259 auf 267 € vor Weihnachten nicht beschlossen, im Januar vorerst 259 €: Stuttgarter Zeitung, 18.12.2026 https://www.stuttgarter-zeitung.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html ; Deutschlandticket 66,80 € ab 01.01.2027 (Beschluss Verkehrsministerkonferenz): sonntagsblatt.de/epd https://sonntagsblatt.de/artikel/epd/verkehrsminister-deutschlandticket-ab-januar-380-euro-teurer ; news.de, 11.12.2026 https://www.news.de/politik/860234851/neue-gesetze-ab-1-januar-2027-mit-gesetzesaenderungen-aktuell-das-aendert-sich-bei-mindestlohn-kindergeld-minijobs-deutschlandticket/1/ ; Jahresbrutto: 14,60 € × 40 h × 52 Wochen = 30.368 €.\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "mindestlohn 2027",
       "kindergeld 2027",

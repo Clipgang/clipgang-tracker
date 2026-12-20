@@ -24,25 +24,25 @@
     "offen": "Stufe 5: fast alle tippen falsch!",
     "rehook": "Jetzt wird es schwer.",
     "zu": "Würstchen mit Kartoffelsalat wurde billiger",
-    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+    "ende": "Punktzahl in die Kommentare!"
   },
   "sprechen": {
     "hook": "Heute: Festessen-Preise!",
     "ansagen": [
-      "Stufe eins. Was kostet ein Stück Markenbutter gerade bei Aldi und Lidl?",
+      "Stufe eins. Was kostet Markenbutter gerade beim Discounter?",
       "Sind Kartoffeln teurer oder billiger als letztes Jahr?",
       "Wie viel kosten vierhundert Gramm Gänsebrustfilet bei Aldi?",
       "Jetzt wird es schwer. Was kostet ein Kilo Gans direkt beim Erzeuger?",
-      "Stufe fünf! Würstchen mit Kartoffelsalat: teurer oder billiger als letztes Jahr?"
+      "Stufe fünf! Würstchen mit Kartoffelsalat: teurer oder billiger?"
     ],
     "antworten": [
-      "Neunundneunzig Cent! Vor einem Monat war es noch ein Euro fünfzehn.",
-      "Teurer, fast dreiundzwanzig Prozent! Die Ernte fiel rund ein Viertel kleiner aus.",
-      "Acht Euro neunundneunzig! Fünfzig Cent mehr als im Vorjahr.",
-      "Achtzehn bis zweiundzwanzig Euro! Eine ganze Gans wird schnell richtig teuer.",
-      "Billiger! Das Set kostet fünfzig Cent weniger als zweitausendfünfundzwanzig."
+      "Neunundneunzig Cent!",
+      "Teurer, fast dreiundzwanzig Prozent!",
+      "Acht Euro neunundneunzig!",
+      "Achtzehn bis zweiundzwanzig Euro!",
+      "Billiger! Das Set kostet fünfzig Cent weniger."
     ],
-    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+    "ende": "Wie viele hattest du? Schreib es in die Kommentare!"
   },
   "fragen": [
     {
@@ -66,7 +66,7 @@
       },
       "antwort": "Teurer",
       "zusatz": "fast +23 %",
-      "fakt": "Die Ernte fiel rund ein Viertel kleiner aus."
+      "fakt": "Die Ernte war wohl rund ein Viertel kleiner."
     },
     {
       "frage": "Was kostet 400 g Gänsebrust bei Aldi?",
@@ -132,7 +132,7 @@
   },
   "youtube": {
     "titel": "Weihnachtsessen 2026: Stufe 5 tippen fast alle falsch 🦆 #quiz",
-    "beschreibung": "Weihnachtsessen 2026: Was kostet das wirklich? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Butter 250 g 0,99 € (vorher 1,15 €) bei Aldi/Lidl ab 25.11.2026: ms-aktuell.de, 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/ ; Kartoffeln Anfang Dezember 1,16 €/kg, fast +23 % (AMI), Ernte rund ein Viertel kleiner, Aldi Gänsebrustfilet 400 g 8,99 € (+0,50 €), Gans beim Erzeuger 18–22 €/kg, Eigenmarken-Set 400 g Wiener + 1 kg Kartoffelsalat 5,18 € (0,50 € weniger als 2025): klamm.de/Eulerpool, 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Weihnachtsessen 2026: Was kostet das wirklich? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Butter 250 g 0,99 € (vorher 1,15 €) bei Aldi/Lidl ab 25.11.2026: ms-aktuell.de, 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/ (auch https://ms-aktuell.de/?p=186272) ; Kartoffeln Anfang Dezember 1,16 €/kg, fast +23 % (AMI), Ernte laut Schätzung rund ein Viertel kleiner, Aldi Gänsebrustfilet 400 g 8,99 € (+0,50 €), Gans beim Erzeuger 18–22 €/kg, Eigenmarken-Set 400 g Wiener + 1 kg Kartoffelsalat 5,18 € (0,50 € weniger als 2025): klamm.de/Eulerpool, 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html ; dieselben Zahlen: Lebensmittel Praxis https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50737-lebensmittelpreise-kartoffeln-verteuern-das-weihnachtsessen-wuerstchen-werden-billiger.html\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "weihnachtsessen",
       "preise",

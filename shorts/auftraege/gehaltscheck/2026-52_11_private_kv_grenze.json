@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "stadt",
-  "quelle": "Quelle: Versicherungspflichtgrenze 2027 (Verbraucherzentrale)",
+  "quelle": "Quelle: Versicherungspflichtgrenze 2027 (DRV, 20.11.2026)",
   "test": {
     "name": "loop_teaser_vs_nahtlos",
     "variante": "B"
@@ -72,7 +72,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Ab diesem Gehalt darfst du in die Private 🏥 #gehalt #versicherung",
-    "beschreibung": "Ab diesem Gehalt darfst du in die Private\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Versicherungspflichtgrenze 2027: 84.150 €/Jahr (Verbraucherzentrale, Neue Gesetze 2027, Stand 04.12.2026) https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 ; 84.150 € ÷ 12 = 7.012,50 €. Gilt für Angestellte; Selbstständige und Beamte haben eigene Regeln. Keine Beratung.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Ab diesem Gehalt darfst du in die Private\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Versicherungspflichtgrenze 2027: 84.150 €/Jahr (Sozialversicherungs-Rechengrößenverordnung 2027, Bundesrat-Zustimmung 20.11.2026) https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261120-sv-rechengroessen-vo-2027.html ; 84.150 € ÷ 12 = 7.012,50 €. Gilt für Angestellte, maßgeblich ist das regelmäßige Jahresarbeitsentgelt; Selbstständige und Beamte haben eigene Regeln. Keine Beratung.\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "versicherungspflichtgrenze 2027",
       "private krankenversicherung",

@@ -5,7 +5,7 @@
   "titel_muster": "studie_trick",
   "hook_art": "schock_zahl",
   "hook_varianten": [
-    "15 Sekunden Treppe: Neue Studie zum Gehirn",
+    "Kurz zügig die Treppe hoch: Neue Studie zum Gehirn",
     "Dieser Treppen-Trick fiel Forschern auf",
     "Wie oft am Tag? Die Zahl überrascht"
   ],
@@ -18,7 +18,7 @@
   "kulisse": "studio",
   "frage": "Der Treppen-Trick: kurz und zügig",
   "punkte": [
-    "Treppe zügig hoch, ca. 15 Sekunden",
+    "Treppe zügig hoch, bis du schneller atmest",
     "Zum Bus eilen, Einkäufe tragen",
     "Mehrmals am Tag sammeln"
   ],
@@ -29,15 +29,15 @@
   ],
   "statistik": {
     "art": "balken",
-    "titel": "Weniger Demenzfälle in der Studie",
+    "titel": "Geringeres Demenzrisiko (Beobachtung)",
     "werte": [
       {
-        "label": "7 kurze Einheiten/Tag",
+        "label": "7 kurze Einheiten/Tag (je bis 1 Min.)",
         "wert": 26,
         "einheit": "%"
       },
       {
-        "label": "18 kurze Einheiten/Tag",
+        "label": "18 kurze Einheiten/Tag (je bis 1 Min.)",
         "wert": 48,
         "einheit": "%"
       }
@@ -47,7 +47,7 @@
   },
   "studie": {
     "quelle": "Hong et al., British Journal of Sports Medicine 2026",
-    "aussage": "Kurze intensive Alltagsbewegung war mit weniger Demenz verbunden (Beobachtungsstudie)."
+    "aussage": "Mehr kurze, intensive Alltagsbewegung war mit einem geringeren Demenzrisiko verbunden (Beobachtungsstudie, kein Beweis für Ursache)."
   },
   "test": {
     "name": "loop_teaser_vs_nahtlos",
@@ -66,14 +66,14 @@
   "ende": "Nimm heute dreimal die Treppe, und zwar zügig.",
   "stimme": true,
   "sprechen": {
-    "hook": "Fünfzehn Sekunden zügig die Treppe hoch. Eine neue Studie hat sich genau das angeschaut, und gleich siehst du, wie oft am Tag es zählt.",
+    "hook": "Kurz und zügig die Treppe hoch. Eine neue Studie hat sich genau das angeschaut, und gleich siehst du, wie oft am Tag es zählt.",
     "punkte": [
-      "Nimm die Treppe und geh zügig, nur etwa fünfzehn Sekunden.",
+      "Nimm die Treppe und geh zügig, so dass du schneller atmest. Schon eine Minute oder weniger zählt.",
       "Das zählt auch: zum Bus eilen oder schwere Einkäufe tragen.",
       "Und jetzt die Zahl: Wie oft am Tag?"
     ],
-    "statistik": "Wer etwa sieben solcher kurzen Einheiten am Tag hatte, bekam in der Studie seltener Demenz, rund ein Viertel weniger. Bei achtzehn Einheiten war es rund die Hälfte. Das ist eine Beobachtung, kein Beweis.",
-    "studie": "Die Forscher sagen selbst: Das ersetzt kein Training, ist aber ein guter Anfang.",
+    "statistik": "Wer etwa sieben solcher kurzen Einheiten am Tag hatte, hatte in der Studie ein um rund ein Viertel geringeres Demenzrisiko. Bei achtzehn Einheiten war es rund die Hälfte. Das ist eine Beobachtung, kein Beweis.",
+    "studie": "Die Forscher betonen selbst: Das ersetzt kein richtiges Training. Aber jede zügige Treppe ist Bewegung.",
     "ende": "Nimm heute dreimal die Treppe, und zwar zügig.",
     "teaser": "Am Sonntag zeige ich dir den häufigsten Fehler beim Liegestütz."
   },
@@ -81,8 +81,8 @@
   "thumbnail_sekunde": 1.2,
   "slot": "2026-12-25T07:30",
   "youtube": {
-    "titel": "15 Sekunden Treppe: Neue Studie zum Gehirn 🧠 #gesund #alltag",
-    "beschreibung": "15 Sekunden Treppe: Neue Studie zum Gehirn\n\nDer Treppen-Trick: kurz und zügig. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Hong C, Sakal C, Li X, Luo Y et al.: Device-measured vigorous intermittent lifestyle physical activity and its association with dementia risk among non-exercising adults. British Journal of Sports Medicine 2026 (UK Biobank, 31.733 Nicht-Sportler, im Schnitt 7,4 Jahre beobachtet; 7 kurze Einheiten/Tag −26 %, 18 Einheiten −48 % relatives Risiko; Beobachtungsstudie). Zusammenfassung: Fitbook, 09.12.2026 https://www.fitbook.de/gesundheit/bewegung-senkt-demenz-risiko\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "titel": "Kurz zügig Treppe steigen: Neue Studie zum Gehirn 🧠 #gesund #alltag",
+    "beschreibung": "15 Sekunden Treppe: Neue Studie zum Gehirn\n\nDer Treppen-Trick: kurz und zügig. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Hong C et al., British Journal of Sports Medicine 2026, doi 10.1136/bjsports-2026-111776 https://bjsm.bmj.com/lookup/doi/10.1136/bjsports-2026-111776 (UK Biobank, 31.733 Erwachsene ohne Sport, Bewegung 7 Tage per Tracker gemessen, im Schnitt 7,4 Jahre beobachtet, 280 Demenzfälle; Einheiten von bis zu 1 Minute: 7 pro Tag −26 %, 18 pro Tag −48 % relatives Risiko; Beobachtungsstudie, zeigt keinen Ursache-Wirkungs-Zusammenhang; laut Autoren kein Ersatz für Training). Pressemitteilung BMJ, 08.12.2026 https://bmjgroup.com/1-2-min-bursts-of-incidental-vigorous-physical-activity-may-substantially-lower-dementia-risk/ · Zahlen (Hazard Ratios): Healio, 16.12.2026 https://www.healio.com/news/primary-care/20261216/vigorous-exercise-just-2-minutes-daily-may-lower-dementia-risk\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
     "tags": [
       "treppe steigen",
       "demenz studie",

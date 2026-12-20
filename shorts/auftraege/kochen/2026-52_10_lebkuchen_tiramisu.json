@@ -21,7 +21,7 @@
     "chip": "Gleich: der Preis pro Portion",
     "offen": "Rate mal, was eine Portion kostet.",
     "rehook": "Und jetzt der Preis:",
-    "zu": "0,58 € pro Portion",
+    "zu": "0,76 € pro Portion",
     "ende": "nahtlos zum Anfang: Und jetzt rate nochmal:"
   },
   "szenen": [
@@ -39,11 +39,11 @@
       "liste": [
         {
           "name": "200 g Lebkuchen",
-          "preis": 1.29
+          "preis": 1.89
         },
         {
           "name": "250 g Mascarpone",
-          "preis": 1.29
+          "preis": 1.79
         },
         {
           "name": "250 g Magerquark",
@@ -88,10 +88,10 @@
     {
       "typ": "summe",
       "bild": "tiramisu in glass",
-      "gesamt": 3.48,
-      "pro_portion": 0.58,
+      "gesamt": 4.58,
+      "pro_portion": 0.76,
       "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
-      "sprechen": "Und jetzt der Preis: Alles zusammen kostet drei Euro achtundvierzig. Das sind achtundfünfzig Cent pro Portion."
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet vier Euro achtundfünfzig. Das sind sechsundsiebzig Cent pro Portion."
     },
     {
       "typ": "ende",
@@ -104,8 +104,8 @@
   "erster_kommentar": "Was machst du mit übrigen Plätzchen und Lebkuchen? 🍪👇",
   "thumbnail_sekunde": 1.2,
   "youtube": {
-    "titel": "Lebkuchen übrig? Tiramisu für 58 Cent 🍪 #kochen #dessert",
-    "beschreibung": "Lebkuchen übrig? Mach Tiramisu draus\n\nLebkuchen-Tiramisu: 3,48 € für 6 Portionen, 0,58 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "titel": "Lebkuchen übrig? Tiramisu für 76 Cent 🍪 #kochen #dessert",
+    "beschreibung": "Lebkuchen übrig? Mach Tiramisu draus\n\nLebkuchen-Tiramisu: 4,58 € für 6 Portionen, 0,76 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise, Stand Dezember 2026 (schwanken je nach Markt und Woche). Quellen: Lebkuchen (runde braune Lebkuchen, Aldi Nord) 1,89 € (Verbraucherzentrale Hamburg, Stand 03.11.2026): https://www.vzhh.de/print/pdf/node/6090; Mascarpone 250 g 1,79 € (Aldi Süd/Lidl): https://www.supermarktcheck.de/product/375876-cucina-nobile-mascarpone.\n\n#kochen #günstigkochen #kochenfürlau",
     "tags": [
       "lebkuchen tiramisu",
       "reste verwerten",

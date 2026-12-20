@@ -30,19 +30,19 @@
     "hook": "Wahr oder falsch?",
     "ansagen": [
       "Stufe eins. Wahr oder falsch: In Spanien isst man um Mitternacht zwölf Trauben.",
-      "Wahr oder falsch: In England läuft an Silvester Dinner for One.",
-      "Wahr oder falsch: Bleigießen-Sets werden seit zweitausendachtzehn nicht mehr verkauft.",
-      "Jetzt wird es schwer. Wahr oder falsch: In Japan läuten die Tempelglocken hundertachtmal.",
+      "In England läuft an Silvester Dinner for One.",
+      "Bleigießen-Sets werden seit zweitausendachtzehn nicht mehr verkauft.",
+      "Jetzt wird es schwer. In Japan läuten die Tempelglocken hundertachtmal.",
       "Stufe fünf! Wahr oder falsch: Australien feiert als erstes Land Neujahr."
     ],
     "antworten": [
-      "Wahr! Eine Traube pro Glockenschlag.",
-      "Falsch! In England kennen den Sketch die wenigsten.",
-      "Wahr! Eine EU-Regel begrenzt Blei, heute nimmt man Wachs.",
-      "Wahr! Jeder Schlag steht für eine menschliche Begierde.",
+      "Wahr!",
+      "Falsch!",
+      "Wahr!",
+      "Wahr!",
       "Falsch! Kiribati im Pazifik ist dreizehn Stunden vor uns."
     ],
-    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Kopfrechnen."
+    "ende": "Wie viele hattest du? Heute Abend: Kopfrechnen."
   },
   "fragen": [
     {
@@ -129,7 +129,7 @@
   },
   "youtube": {
     "titel": "Silvester weltweit: Bei Stufe 5 liegen fast alle falsch 🎆 #quiz",
-    "beschreibung": "Silvester weltweit: Wahr oder falsch? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Zwölf Trauben (Las doce uvas): Instituto Cervantes; Dinner for One in Großbritannien kaum bekannt: BBC; Bleigießen: EU-REACH-Beschränkung für Blei in Verbraucherprodukten seit 01.03.2018 (Verordnung (EU) 2015/628), Verbraucherzentrale; Joya no Kane (108 Schläge): Japan National Tourism Organization; Kiribati UTC+14 (13 h vor MEZ), Sydney UTC+11 im Sommer (10 h): timeanddate.de.\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Silvester weltweit: Wahr oder falsch? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Zwölf Trauben (Las doce uvas): Instituto Cervantes; Dinner for One in Großbritannien kaum bekannt: BBC; Bleigießen: EU-Chemikalienrecht, seit März 2018 Grenzwert 0,3 % Blei für Gemische an Verbraucher, Bleigieß-Sets (über 70 % Blei) seitdem nicht mehr verkäuflich: Berliner Zeitung https://www.berliner-zeitung.de/aus-fuer-silvesterbrauch-aus-diesem-grund-gibt-es-dieses-jahr-kein-bleigiessen-mehr-li.414274 ; Joya no Kane (108 Schläge): Japan National Tourism Organization; Kiribati UTC+14 (13 h vor MEZ), Sydney UTC+11 im Sommer (10 h): timeanddate.de; Wikipedia \"Time in Kiribati\" https://en.wikipedia.org/wiki/Time_in_Kiribati\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "silvester",
       "neujahr",

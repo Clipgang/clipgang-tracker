@@ -180,8 +180,9 @@ class Dopamin:
         f = f_(groesse)
         d0 = ImageDraw.Draw(img)
         breiten = [d0.textlength(worte[k] + " ", font=f) for k in gruppe]
-        while sum(breiten) > 900 and groesse > 40:
-            groesse -= 4
+        # Lange Zahlwörter ("dreitausendeinhundertneunzig") dürfen nicht aus dem Bild laufen: notfalls bis 26 px
+        while sum(breiten) > 900 and groesse > 26:
+            groesse -= 2
             f = f_(groesse)
             breiten = [d0.textlength(worte[k] + " ", font=f) for k in gruppe]
         gesamt = sum(breiten) - d0.textlength(" ", font=f)

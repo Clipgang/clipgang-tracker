@@ -11,7 +11,7 @@
   ],
   "stimme": true,
   "umgebung": "stadt",
-  "quelle": "Quelle: Verbraucherzentrale, web.de (Minijob 2027)",
+  "quelle": "Quelle: web.de (20.10.2026), MiLoV 5 (Minijob 2027)",
   "test": {
     "name": "loop_teaser_vs_nahtlos",
     "variante": "B"
@@ -73,7 +73,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Minijob 2027: Diese Ausnahme kennt kaum einer ⏱️ #minijob #gehalt",
-    "beschreibung": "Minijob 2027: Diese Ausnahme kennt kaum einer\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Minijob-Grenze 633 €/Monat ab 01.01.2027 (bisher 603 €), Jahresgrenze 7.596 €; gelegentliches unvorhersehbares Überschreiten in bis zu zwei Kalendermonaten bis 1.266 € je Monat: web.de, 20.10.2026 https://web.de/magazine/ratgeber/job-gehalt/aendert-2027-minijob-42855940 ; Verbraucherzentrale, Stand 04.12.2026.\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Minijob 2027: Diese Ausnahme kennt kaum einer\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Minijob-Grenze 633 €/Monat ab 01.01.2027 (bisher 603 €), Jahresgrenze 7.596 € (633 × 12); gelegentliches unvorhersehbares Überschreiten in bis zu zwei Kalendermonaten bis 1.266 € je Monat (doppelte Grenze): web.de, 20.10.2026 https://web.de/magazine/ratgeber/job-gehalt/aendert-2027-minijob-42855940 ; Grundlage Mindestlohn 14,60 € (14,60 × 130 ÷ 3 = 632,67 €, aufgerundet 633 €) https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "minijob 2027",
       "minijob grenze",

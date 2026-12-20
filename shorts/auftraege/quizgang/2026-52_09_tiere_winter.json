@@ -36,13 +36,13 @@
       "Stufe fünf! Welches Tier kann einfrieren und trotzdem weiterleben?"
     ],
     "antworten": [
-      "Das Rentier! Auch die Weibchen tragen ein Geweih.",
-      "Der Igel! Eichhörnchen halten nur Winterruhe.",
-      "Gegen die Kälte! In der Mitte wird es richtig warm.",
-      "Auf rund fünf Grad! Sein Herz schlägt dann ganz langsam.",
+      "Das Rentier!",
+      "Der Igel!",
+      "Gegen die Kälte!",
+      "Auf rund fünf Grad!",
       "Der Waldfrosch! Im Frühling taut er einfach wieder auf."
     ],
-    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Weihnachtserfindungen."
+    "ende": "Wie viele hattest du? Heute Abend: Weihnachtserfindungen."
   },
   "fragen": [
     {
