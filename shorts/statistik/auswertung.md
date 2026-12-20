@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 19.12.2026 21:27 UTC)
+# Auswertung für die Agenten (Stand 20.12.2026 05:14 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -15,7 +15,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Aussage | 5 | 614 | 9.7 | 0.4 |
+| Aussage | 5 | 616 | 9.7 | 0.4 |
 | Frage im Titel | 16 | 78 | 7.0 | 0.0 |
 
 **Uhrzeit (UTC+1)**
@@ -31,10 +31,10 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 40–55 s | 2 | 705 | 12.1 | 0.0 |
-| über 55 s | 4 | 90 | 11.0 | 0.0 |
+| 40–55 s | 2 | 711 | 12.0 | 0.0 |
+| über 55 s | 4 | 91 | 11.0 | 0.0 |
 
-**Top 3:** 1001 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 677 – Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz | 614 – Wissenschafts-Quiz: Das schafft fast keiner! 🧪 #quiz
+**Top 3:** 1013 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 678 – Darts-WM: Nur echte Fans schaffen 5 von 5 🎯 #darts #quiz | 616 – Wissenschafts-Quiz: Das schafft fast keiner! 🧪 #quiz
 **Flop 3:** 19 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 10 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 4 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
 
 ## DuhastRECHT (jura), 15 Shorts
@@ -43,9 +43,9 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| ist_das_legal | 9 | 1012 | 7.9 | 0.3 |
+| ist_das_legal | 9 | 1013 | 7.9 | 0.3 |
 | mythos_wahrheit | 2 | 748 | 2.7 | 0.0 |
-| neu_ab_2027 | 2 | 732 | 1.4 | 0.0 |
+| neu_ab_2027 | 2 | 734 | 1.4 | 0.0 |
 | was_wuerdest_du_tun | 2 | 520 | 12.5 | 1.9 |
 
 **Titelmuster**
@@ -53,29 +53,29 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | Frage im Titel | 13 | 1003 | 7.6 | 0.5 |
-| Aussage | 2 | 732 | 1.4 | 0.0 |
+| Aussage | 2 | 734 | 1.4 | 0.0 |
 
 **Hook-Art**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| frage | 2 | 789 | 8.2 | 1.3 |
+| frage | 2 | 790 | 8.2 | 1.3 |
 
 **Loop-Art**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| antwort_ueberrascht | 1 | 1038 | 12.5 | 1.9 |
-| zweite_regel | 1 | 540 | 0.0 | 0.0 |
+| antwort_ueberrascht | 1 | 1039 | 12.5 | 1.9 |
+| zweite_regel | 1 | 542 | 0.0 | 0.0 |
 
 **Uhrzeit (UTC+1)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 12:00 | 3 | 1012 | 10.5 | 0.0 |
+| 12:00 | 3 | 1013 | 10.5 | 0.0 |
 | 13:00 | 4 | 969 | 9.0 | 0.7 |
-| 18:00 | 4 | 689 | 3.7 | 0.8 |
-| 19:00 | 4 | 516 | 2.0 | 0.0 |
+| 18:00 | 4 | 690 | 3.7 | 0.8 |
+| 19:00 | 4 | 518 | 2.0 | 0.0 |
 
 **Länge**
 
@@ -84,7 +84,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | unter 40 s | 5 | 925 | 4.8 | 0.6 |
 | 40–55 s | 1 | 1 | 0.0 | 0.0 |
 
-**Top 3:** 1041 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1038 – Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket | 1037 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket
+**Top 3:** 1041 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete | 1039 – Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket | 1037 – Nie bestelltes Paket einfach behalten: Ist das legal? 📦 #recht #paket
 **Flop 3:** 29 – Burger beim Autofahren: Erlaubt oder Bußgeld? 🍔 #recht #auto | 14 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 1 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
 
 ## Lohn LOGIK (gehaltscheck), 8 Shorts
