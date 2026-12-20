@@ -1,0 +1,2 @@
+auftraege/quizgang/2026-52_07_weihnachtsessen_preise.json
+auftraege/quizgang/2026-52_11_geld_2027.json

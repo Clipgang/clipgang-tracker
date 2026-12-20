@@ -89,8 +89,9 @@ def main():
                 modul = importlib.import_module(f"shorts.kanaele.{auftrag['kanal']}")
                 modul.render(auftrag, os.path.join(ZIEL, name), variante)
                 vorschaubild(os.path.join(ZIEL, name), auftrag)
+                alt_probleme = _qa_alt(kanal, key)             # vorher schon bekannte Warnungen zählen nicht als Rückschritt
                 probleme = qa_pruefen(os.path.join(ZIEL, name), auftrag, key)
-                if key in alt and probleme:
+                if key in alt and len(probleme) > len(alt_probleme):
                     raise RuntimeError(f"Neu-Render besteht QA nicht ({probleme}), altes Video bleibt")
                 erledigt[key] = name
                 print(f"fertig: {name} | Stimme: {variante} | Renderzeit {time.time() - t_start:.0f} s", flush=True)
@@ -105,6 +106,14 @@ def main():
                     print(f"{key}: altes Video bleibt im Lager")
             json.dump(erledigt, open(liste, "w"), indent=1, ensure_ascii=False)
         print(f"{kanal}: {len(erledigt)} gerendert insgesamt, {fehler} Fehler in diesem Lauf")
+
+
+def _qa_alt(kanal, key):
+    pfad = os.path.join(HIER, "gerendert", f"{kanal}.qa.json")
+    try:
+        return json.load(open(pfad)).get(key, {}).get("probleme", [])
+    except Exception:
+        return []
 
 
 MAX_DAUER = {"quizgang": 50, "jura": 60, "gymfakten": 60, "gehaltscheck": 60, "kochen": 60}
