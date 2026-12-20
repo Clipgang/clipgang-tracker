@@ -1,63 +1,63 @@
-# Clipgang Report – 20.12.2026 05:53 Uhr
+# Clipgang Report – 20.12.2026 13:05 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Zombey | [wie bitte?](https://www.twitch.tv/zombey/clip/HappyTiredPresidentHeyGuys-Ae_tOyUlfRBOa-Z8) | 88 | 22s |
-| 2 | diemilitanteveganerin | [GTA6 Vegan Zocken - Weiter Story und SideQuests](https://www.twitch.tv/diemilitanteveganerin/clip/CalmCrackyKoalaHassanChop-8tRJkn4e0TJCSuJp) | 66 | 40s |
-| 3 | Dili | [Die wahre Liebe zeigt sich anhand von blauen Flecken und Schürfwunden](https://www.twitch.tv/dili/clip/NurturingPeacefulPicklesOSsloth-DYauPcr2iNddm6ex) | 65 | 48s |
-| 4 | mon_official | [Der 🍏 fällt nicht weit vom 🛻](https://www.twitch.tv/mon_official/clip/HealthyLittleHabaneroKreygasm-tszQdlE7dXoim9uo) | 61 | 47s |
-| 5 | Zombey | [Time to Fly](https://www.twitch.tv/zombey/clip/CuteWanderingShrimpPartyTime-_cwBSKVO78BM5yl2) | 52 | 19s |
-| 6 | mon_official | [NEIN DIE DUSCHE BRENNT](https://www.twitch.tv/mon_official/clip/BusyRenownedLobsterM4xHeh-_U3LFMpK-XnA62nY) | 42 | 20s |
-| 7 | 2nizz | [Hahaha](https://www.twitch.tv/2nizz/clip/DeliciousDeadPheasantSwiftRage-KhBl-vGLHwG2P8VU) | 39 | 15s |
-| 8 | mertabimula | [Mertgioh Gameplay](https://www.twitch.tv/mertabimula/clip/RichMuddyEggplantNotLikeThis-4h4BBIToW2RvoN_y) | 32 | 30s |
-| 9 | 2nizz | [Mach mal ein Burger](https://www.twitch.tv/2nizz/clip/ViscousPlumpTapirBrokeBack-PDqL1hMPy4D4meNv) | 30 | 19s |
-| 10 | 2nizz | [Ein Schluck Biiiiier](https://www.twitch.tv/2nizz/clip/AffluentRelentlessFriseeSoBayed-gE5hlU7OjcuUa8PO) | 30 | 41s |
-| 11 | Comeganic | [Der Flug](https://www.twitch.tv/comeganic/clip/BlueVictoriousBibimbapNerfBlueBlaster-fLrz348gkg7uhjKi) | 29 | 15s |
-| 12 | Karagorni | [P9 Backflip](https://www.twitch.tv/karagorni/clip/PeacefulRoughDuckYouWHY-wgx3IcS26R2wsP5F) | 24 | 14s |
-| 13 | mertabimula | [maus in gta](https://www.twitch.tv/mertabimula/clip/HelpfulDarlingSagePRChase-0HPVj7ipJfdU3thM) | 24 | 36s |
-| 14 | Inzaynia | [DIe Klapperschlampe](https://www.twitch.tv/inzaynia/clip/LitigiousHedonisticPelicanTwitchRPG-v9_PxmuEsprzoaA6) | 24 | 13s |
-| 15 | donnie_oh | [Die Stimme wollte es so euer Ehren](https://www.twitch.tv/donnie_oh/clip/LitigiousFurtivePlumagePartyTime-bfT3WyP4wnls6S1h) | 23 | 60s |
+| 1 | Zombey | [wie bitte?](https://www.twitch.tv/zombey/clip/HappyTiredPresidentHeyGuys-Ae_tOyUlfRBOa-Z8) | 171 | 22s |
+| 2 | diemilitanteveganerin | [GTA6 Vegan Zocken - Weiter Story und SideQuests](https://www.twitch.tv/diemilitanteveganerin/clip/CalmCrackyKoalaHassanChop-8tRJkn4e0TJCSuJp) | 116 | 40s |
+| 3 | donnie_oh | [Die Stimme wollte es so euer Ehren](https://www.twitch.tv/donnie_oh/clip/LitigiousFurtivePlumagePartyTime-bfT3WyP4wnls6S1h) | 91 | 60s |
+| 4 | mertabimula | [Mertgioh Gameplay](https://www.twitch.tv/mertabimula/clip/RichMuddyEggplantNotLikeThis-4h4BBIToW2RvoN_y) | 91 | 30s |
+| 5 | mon_official | [Der 🍏 fällt nicht weit vom 🛻](https://www.twitch.tv/mon_official/clip/HealthyLittleHabaneroKreygasm-tszQdlE7dXoim9uo) | 88 | 47s |
+| 6 | Dili | [Die wahre Liebe zeigt sich anhand von blauen Flecken und Schürfwunden](https://www.twitch.tv/dili/clip/NurturingPeacefulPicklesOSsloth-DYauPcr2iNddm6ex) | 88 | 48s |
+| 7 | Zombey | [Time to Fly](https://www.twitch.tv/zombey/clip/CuteWanderingShrimpPartyTime-_cwBSKVO78BM5yl2) | 84 | 19s |
+| 8 | mertabimula | [Monster stunt](https://www.twitch.tv/mertabimula/clip/CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8) | 78 | 30s |
+| 9 | Sebo | [Fiebertraum.....](https://www.twitch.tv/sebo/clip/SavageCredulousTaroArgieB8-DTWKk2Fqc4RyDDJB) | 63 | 24s |
+| 10 | mon_official | [NEIN DIE DUSCHE BRENNT](https://www.twitch.tv/mon_official/clip/BusyRenownedLobsterM4xHeh-_U3LFMpK-XnA62nY) | 63 | 20s |
+| 11 | Sebo | [Rambazamba auf dem Highway...](https://www.twitch.tv/sebo/clip/VibrantInspiringHorseradishHoneyBadger-w1MIf2DfrqZ-eHz5) | 55 | 37s |
+| 12 | donnie_oh | [Dosier-Donnie 🔥](https://www.twitch.tv/donnie_oh/clip/ProudResolutePeachTebowing-vHdIrI9hjpC4J_tR) | 52 | 22s |
+| 13 | 2nizz | [Hahaha](https://www.twitch.tv/2nizz/clip/DeliciousDeadPheasantSwiftRage-KhBl-vGLHwG2P8VU) | 48 | 15s |
+| 14 | Comeganic | [Der Flug](https://www.twitch.tv/comeganic/clip/BlueVictoriousBibimbapNerfBlueBlaster-fLrz348gkg7uhjKi) | 43 | 15s |
+| 15 | donnie_oh | [Er is es!](https://www.twitch.tv/donnie_oh/clip/SoftRealLettuceShadyLulu-ii1CYMvptqNWkuYI) | 40 | 46s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| svoozz | 245 | Tot müde gehen wir in GTA6🔥🎮 |
-| soviasoela | 115 | 🌴 GTA 6 🌴70,3% Story |
-| ch7nti | 83 | Kapitel 3 & erkunden💜 // !alerts !dc !socials !scream !lost !peeplost  |
-| olyabay | 51 | Horrornight, danach GTA6 (49%) Geist ?! -nebenbei quatschen🖤- Zweiter  |
-| JayJo_CAPONE | 46 | GTA6 LetsPLAY 🥳 Richtige KINO Abend 💃 ALSO redet NICHT mit MIR 🤯 LiebL |
-| KeremS | 38 | 120 FPS 80% Autorennen, Story und KRIMINELLE Aktivitäten hehe🔴 !GClan  |
-| MrsRoniTV | 35 | [24/7 VOD] Stream vom 19.11.26: 🩷 GTA VI BABY KOMMT NACH HAUSE 🩷 |
-| Gert_Og | 33 | Nachtschicht! 😶‍🌫️ Dab n Vape Night 🔥 / !dc !insta !tiktok !Youtube /  |
-| FrameSecond | 31 | [kein BSG] 18+ Heute grinden und dann Endstory ^^🔴 [Kapitel 5] 🔴 [Lurk |
-| DreamingDragonTV | 26 | 2K guten morgen 🎮Chaos und jede Menge Gaming! 😂 / GTA, Variety & alles |
-| heygulli | 18 | (DROPS) VOD Gülli ist schlafen - 48h Stream  !wishlist |
-| 2club | 18 | GTA 6 - Tag 20 - Platin Grind - 81% - Stunts und so - !socials |
-| DerPuschkin | 17 | Bissl GTA6 "YEAH, OK!" / Wie wird man zu einem richtigen Mann? (277) |
-| frettchenzockt | 15 | 👀 Sehen wir heute das Ende? 🎬 / GTA VI |
-| BlackBrosGaming | 14 | GTA 6 AUF PLATIN! 🏆 Wir suchen ALLE Easter Eggs & Geheimnisse in Vice  |
+| MassiEats | 1.474 | GTA6 BIS ICH DA WAS ZUM NACHKOCHEN FINDE |
+| Emmo | 288 | Die Beste Sonntagsbegleitung🤍!baumi🎄 !ytp !insta 🤍!ahead !emp !meining |
+| FloydSchov | 247 | 🔥 ALLE GANGS AUSRAUBEN 🔥 / !VPN !holy !prep !aim #werbung |
+| Dili | 160 | Guten Morgen du Rentner ♡ !badge |
+| Skuuii | 146 | GTA 6 !giveaway 35% auf Subgifts, ALLE seltenen Tiere JAGEN! Neuer Par |
+| Kowinjo | 112 | 🌴 Kap. 4 - 76% Story-Fortschritt weiter pushen / GTA VI #27 |
+| EiKaRRRamba | 104 | ✅ 4. Advent ✅ No-Bait-Sunday! Kein Subgoal, kein Bait! - Euer liebster |
+| budibros | 101 | 91% - neverending story |
+| Aimbrot | 93 | [90%] !Tipps LEGENDÄRE AUTOS UND RENNEN in GTA 6 🌴🦩🐊 Guten Morgen Vice |
+| Moyanka | 87 | 🩵Kapitel 3 heute zu Ende?/🌴GTA VI Story🌴/ !blog |
+| N0FEYZ | 73 | Deadpool in GTA VI vor GTA VII |
+| katebionic | 67 | Mein erster böser Run: HELP! Lost Robohand goes EVIL in GTA VI (12%) |
+| SullivanCooper | 58 | DER SONNTAGSSTREAM FINDET STATT! #20 |
+| Ziewie | 45 | Moiniii – Zeit für GTA VI! #Urlaub |
+| DannyRunTv | 44 | 12 STUNDEN STREAM + GESCHENKE |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Zombey | 140 | 2 | – | – |
-| mon_official | 124 | 3 | – | – |
-| 2nizz | 99 | 3 | – | – |
-| diemilitanteveganerin | 66 | 1 | – | – |
-| Dili | 65 | 1 | – | – |
-| mertabimula | 62 | 3 | – | – |
-| Comeganic | 51 | 4 | – | – |
-| Sebo | 38 | 4 | – | – |
-| GamingARI1 | 31 | 13 | – | – |
-| Karagorni | 24 | 1 | – | – |
-| Inzaynia | 24 | 1 | – | – |
-| donnie_oh | 24 | 2 | – | – |
-| SpaceGoatOne | 23 | 1 | – | – |
-| malinskaa | 22 | 1 | – | – |
-| Wolverous | 22 | 4 | – | – |
+| Zombey | 285 | 3 | – | – |
+| donnie_oh | 214 | 5 | – | – |
+| mertabimula | 202 | 3 | – | – |
+| mon_official | 179 | 3 | – | – |
+| Sebo | 142 | 4 | – | – |
+| diemilitanteveganerin | 116 | 1 | – | – |
+| 2nizz | 114 | 3 | – | – |
+| Dili | 97 | 4 | 160 | 0,61 |
+| Comeganic | 72 | 4 | – | – |
+| Neskanell | 40 | 1 | – | – |
+| Inzaynia | 39 | 1 | – | – |
+| Wolverous | 39 | 4 | – | – |
+| SpaceGoatOne | 34 | 1 | – | – |
+| lenimaria | 34 | 1 | – | – |
+| Aimbrot | 34 | 5 | 93 | 0,37 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
