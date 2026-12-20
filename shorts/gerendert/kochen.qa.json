@@ -5,8 +5,8 @@
   "probleme": []
  },
  "auftraege/kochen/2026-52_02_kartoffelsalat_vergleich.json": {
-  "dauer_s": 49.5,
-  "lufs": -14.1,
+  "dauer_s": 48.7,
+  "lufs": -14.4,
   "probleme": []
  },
  "auftraege/kochen/2026-52_03_lasagne.json": {
@@ -62,6 +62,11 @@
  "auftraege/kochen/2026-52_13_raclette_silvester.json": {
   "dauer_s": 34.6,
   "lufs": -14.4,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_L1_7_abendessen_unter_1_euro.json": {
+  "dauer_s": 320.1,
+  "lufs": -14.3,
   "probleme": []
  }
 }
