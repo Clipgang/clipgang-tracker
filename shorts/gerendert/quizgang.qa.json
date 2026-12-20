@@ -117,7 +117,7 @@
   ]
  },
  "auftraege/quizgang/2026-52_07_weihnachtsessen_preise.json": {
-  "dauer_s": 65.2,
+  "dauer_s": 64.8,
   "lufs": -14.0,
   "probleme": [
    "zu lang (65 s, Ziel max. 50 s)"
@@ -145,7 +145,7 @@
   ]
  },
  "auftraege/quizgang/2026-52_11_geld_2027.json": {
-  "dauer_s": 63.5,
+  "dauer_s": 63.1,
   "lufs": -14.0,
   "probleme": [
    "zu lang (63 s, Ziel max. 50 s)"
