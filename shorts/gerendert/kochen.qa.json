@@ -1,16 +1,16 @@
 {
  "auftraege/kochen/2026-52_01_pasta_butter.json": {
-  "dauer_s": 44.6,
+  "dauer_s": 45.6,
   "lufs": -14.2,
   "probleme": []
  },
  "auftraege/kochen/2026-52_02_kartoffelsalat_vergleich.json": {
-  "dauer_s": 48.7,
-  "lufs": -14.4,
+  "dauer_s": 57.0,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/kochen/2026-52_03_lasagne.json": {
-  "dauer_s": 44.5,
+  "dauer_s": 50.0,
   "lufs": -14.3,
   "probleme": []
  },
@@ -20,22 +20,22 @@
   "probleme": []
  },
  "auftraege/kochen/2026-52_05_milchreis.json": {
-  "dauer_s": 41.9,
-  "lufs": -14.1,
-  "probleme": []
- },
- "auftraege/kochen/2026-52_06_rote_bete_ofen.json": {
-  "dauer_s": 40.8,
-  "lufs": -14.1,
-  "probleme": []
- },
- "auftraege/kochen/2026-52_07_arme_ritter.json": {
-  "dauer_s": 38.6,
+  "dauer_s": 41.8,
   "lufs": -14.2,
   "probleme": []
  },
+ "auftraege/kochen/2026-52_06_rote_bete_ofen.json": {
+  "dauer_s": 41.1,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_07_arme_ritter.json": {
+  "dauer_s": 42.8,
+  "lufs": -14.3,
+  "probleme": []
+ },
  "auftraege/kochen/2026-52_08_tomatensuppe.json": {
-  "dauer_s": 43.8,
+  "dauer_s": 44.8,
   "lufs": -14.1,
   "probleme": []
  },
@@ -45,7 +45,7 @@
   "probleme": []
  },
  "auftraege/kochen/2026-52_10_lebkuchen_tiramisu.json": {
-  "dauer_s": 37.2,
+  "dauer_s": 36.4,
   "lufs": -14.3,
   "probleme": []
  },
@@ -55,8 +55,8 @@
   "probleme": []
  },
  "auftraege/kochen/2026-52_12_linsensuppe_silvester.json": {
-  "dauer_s": 44.0,
-  "lufs": -14.2,
+  "dauer_s": 50.2,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/kochen/2026-52_13_raclette_silvester.json": {
@@ -65,8 +65,8 @@
   "probleme": []
  },
  "auftraege/kochen/2026-52_L1_7_abendessen_unter_1_euro.json": {
-  "dauer_s": 320.1,
-  "lufs": -14.3,
+  "dauer_s": 327.4,
+  "lufs": -14.2,
   "probleme": []
  }
 }
