@@ -65,7 +65,7 @@
   "probleme": []
  },
  "auftraege/jura/2026-52_02_chef_urlaub.json": {
-  "dauer_s": 43.2,
+  "dauer_s": 42.5,
   "lufs": -14.2,
   "probleme": []
  },
@@ -112,6 +112,21 @@
  "auftraege/jura/2026-52_13_rente_2027.json": {
   "dauer_s": 32.4,
   "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/jura/2026-52_05_treppenhaus_deko.json": {
+  "dauer_s": 45.3,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/jura/2026-52_12_weihnachtsbaum_strasse.json": {
+  "dauer_s": 45.8,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/jura/2026-52_L1_8_alltagsfaelle.json": {
+  "dauer_s": 280.4,
+  "lufs": -14.1,
   "probleme": []
  }
 }
