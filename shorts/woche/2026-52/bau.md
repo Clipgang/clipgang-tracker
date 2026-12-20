@@ -36,6 +36,20 @@ Eingetragen in `shorts/gerendert/<kanal>.neu.txt`, weil sie am Morgen mit Ersatz
 3. Zeitmarken sind jetzt echt (aus dem Render); die „(Zeitmarken …)“-Zeile in der Beschreibung entfällt beim Upload.
 4. Kochen-Fotos: lokal waren Pexels und Wikimedia gesperrt, Bildauswahl nur auf GitHub zu prüfen.
 
+## Läufe „Shorts rendern“ (Stimme Qwen)
+| Lauf | Ergebnis |
+|---|---|
+| 08:41 UTC (Regie-Push, alter Stand) | quizgang 14/14; jura 11/14 (treppenhaus, baum_strasse, lang fehlten); gymfakten 13/14, gehaltscheck 13/14, kochen 13/14 (je ohne langes Video) |
+| 11:52 UTC (per Hand nach Bau) | **0 Fehler.** Lange Videos: FITWISE 9,3 Min. / 27 MB / Renderzeit 36 Min.; Lohn LOGIK 5,3 Min.; Kochen 5,3 Min.; jura 4,7 Min. Dazu jura 05 + 12 (neue Szenen), Neu-Render jura 02, gymfakten 12, kochen 02. quizgang 07/11 wurden abgelehnt (QA „zu lang“, altes Video blieb) |
+| danach (nach Fix in `stapel.py`: bereits bekannte QA-Warnung ist kein Rückschritt) | quizgang 07 + 11 neu mit Zahlenstrahl gerendert; jura lang neu (Urteil-Stempel überdeckte lange Titel) – alles 0 Fehler, Lautheit -14 bis -16,6 LUFS |
+
+Lange Videos sind alle im Lager (Branch `shorts-lager-<kanal>`) mit `.thumb.jpg`, `.kapitel.txt` und `.sprechtext.txt`.
+Stichproben aus dem Lager angesehen: FITWISE (Timer, Checks, Untertitel), jura (Stempel, Punkte). Alle 70 Aufträge der KW 52 sind gerendert.
+
+## Auffällig (für Agent 1/2/4)
+- **Alle 14 Quiz-Videos der KW 52 sind 52–65 s lang** (Ziel max. 50 s, QA-Warnung). Die Texte sind zu lang für 5 Stufen; Regie sollte `sprechen` kürzen oder 4 statt 5 Stufen planen.
+- **Lange Videos unter 6 Min.:** jura 4,6 · Lohn LOGIK 5,3 · Kochen 5,3 (nur FITWISE im Ziel mit 9,3). Für Wiedergabezeit/Werbeeinnahmen mehr Text je Kapitel oder mehr Kapitel planen (Faustregel: 6 Min. ≈ 850 Wörter plus Pausen).
+- Untertitel zeigen den gesprochenen Text, Zahlen also ausgeschrieben („zweitausendsechsundzwanzig“). Besser lesbar wäre ein Feld `untertitel` je Absatz mit Ziffern; bei Bedarf einbauen.
+
 ## Offene Punkte
-- Lokal konnte ich nur ohne Stimme testen (Qwen-Modell fehlt hier). Länge der echten Videos kommt aus der Stimme; Ziel 6–10 Min. (Wortzahlen: jura 731, FITWISE 398 + 9 Timer-Minuten, Lohn LOGIK 672, Kochen 717).
 - Kommentartexte in `shorts/statistik/<kanal>.json` (Punkt 9) fehlen weiter.
