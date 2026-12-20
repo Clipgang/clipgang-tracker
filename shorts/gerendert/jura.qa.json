@@ -60,17 +60,17 @@
   "probleme": []
  },
  "auftraege/jura/2026-52_01_balkonkraftwerk.json": {
-  "dauer_s": 50.2,
-  "lufs": -14.2,
+  "dauer_s": 54.0,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-52_02_chef_urlaub.json": {
-  "dauer_s": 42.5,
+  "dauer_s": 44.6,
   "lufs": -14.2,
   "probleme": []
  },
  "auftraege/jura/2026-52_03_heiligabend_arbeiten.json": {
-  "dauer_s": 46.3,
+  "dauer_s": 44.5,
   "lufs": -14.1,
   "probleme": []
  },
@@ -80,13 +80,13 @@
   "probleme": []
  },
  "auftraege/jura/2026-52_06_kindergeld_2027.json": {
-  "dauer_s": 33.9,
+  "dauer_s": 45.0,
   "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-52_07_geschenk_trennung.json": {
-  "dauer_s": 45.8,
-  "lufs": -14.2,
+  "dauer_s": 53.2,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-52_08_kassenbon.json": {
@@ -95,8 +95,8 @@
   "probleme": []
  },
  "auftraege/jura/2026-52_09_online_rueckgabe.json": {
-  "dauer_s": 48.7,
-  "lufs": -14.2,
+  "dauer_s": 53.4,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-52_10_schluessel_verloren.json": {
@@ -105,13 +105,13 @@
   "probleme": []
  },
  "auftraege/jura/2026-52_11_boeller_fachwerk.json": {
-  "dauer_s": 47.3,
-  "lufs": -14.0,
+  "dauer_s": 52.1,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-52_13_rente_2027.json": {
-  "dauer_s": 32.4,
-  "lufs": -14.2,
+  "dauer_s": 34.8,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-52_05_treppenhaus_deko.json": {
@@ -120,12 +120,12 @@
   "probleme": []
  },
  "auftraege/jura/2026-52_12_weihnachtsbaum_strasse.json": {
-  "dauer_s": 45.8,
-  "lufs": -14.2,
+  "dauer_s": 53.5,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-52_L1_8_alltagsfaelle.json": {
-  "dauer_s": 278.2,
+  "dauer_s": 283.9,
   "lufs": -14.1,
   "probleme": []
  }
