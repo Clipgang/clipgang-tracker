@@ -98,5 +98,70 @@
   "dauer_s": 50.1,
   "lufs": -14.2,
   "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_01_fruehstueck_teil4.json": {
+  "dauer_s": 38.3,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_02_challenge_tag1.json": {
+  "dauer_s": 53.7,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_03_nacken_schreibtisch.json": {
+  "dauer_s": 41.8,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_04_challenge_tag2.json": {
+  "dauer_s": 37.4,
+  "lufs": -14.6,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_05_kniebeuge_falsch.json": {
+  "dauer_s": 41.5,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_06_challenge_tag3.json": {
+  "dauer_s": 39.5,
+  "lufs": -14.5,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_07_gehen_nach_festessen.json": {
+  "dauer_s": 37.1,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_08_challenge_tag4.json": {
+  "dauer_s": 43.7,
+  "lufs": -14.4,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_09_treppen_trick.json": {
+  "dauer_s": 55.7,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_10_challenge_tag5.json": {
+  "dauer_s": 39.0,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_11_challenge_tag6.json": {
+  "dauer_s": 40.6,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_12_liegestuetz_falsch.json": {
+  "dauer_s": 38.8,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_13_challenge_tag7.json": {
+  "dauer_s": 41.1,
+  "lufs": -14.2,
+  "probleme": []
  }
 }
