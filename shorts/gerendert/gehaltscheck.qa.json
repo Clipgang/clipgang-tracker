@@ -123,5 +123,10 @@
   "dauer_s": 28.6,
   "lufs": -14.3,
   "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-52_L1_10_berufe_ranking.json": {
+  "dauer_s": 315.6,
+  "lufs": -14.3,
+  "probleme": []
  }
 }
