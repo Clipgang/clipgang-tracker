@@ -1,0 +1,84 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Mach mit",
+  "titel_muster": "nach_dem_essen",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Nach dem Festessen: Geh diese Minuten mit mir",
+    "Voll gegessen? Das hilft deinem Körper sofort",
+    "Schon wenige Minuten reichen"
+  ],
+  "bausteine": [
+    "uebung",
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "park",
+  "frage": "Nach dem Festessen: kurz gehen",
+  "punkte": [
+    "Direkt nach dem Essen losgehen",
+    "Locker, du darfst reden können",
+    "Schon wenige Minuten zählen"
+  ],
+  "bilder": [
+    "foto:christmas dinner table",
+    "schuh",
+    "uhr"
+  ],
+  "uebung": {
+    "animation": "gehen",
+    "titel": "Locker gehen",
+    "checks": [
+      "locker",
+      "aufrecht",
+      "Arme schwingen"
+    ],
+    "sekunden": 30
+  },
+  "studie": {
+    "quelle": "Buffey et al., Sports Medicine 2022 (Übersichtsarbeit)",
+    "aussage": "Schon kurzes lockeres Gehen nach dem Essen dämpft den Blutzuckeranstieg."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "wie_lange",
+    "chip": "Gleich: wie lange du gehen musst",
+    "chip_bis": "studie",
+    "offen": "Gleich siehst du, wie wenig schon reicht.",
+    "rehook": "Und hier die Antwort",
+    "zu": "Schon wenige Minuten zählen",
+    "ende": "nahtlos zum Anfang: Und wenn du nach dem Essen wieder auf dem Sofa landest:"
+  },
+  "ende": "Nimm die Familie mit.",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Voll gegessen an Heiligabend? Dann geh nach dem Essen ein paar Minuten mit mir. Gleich siehst du, wie wenig schon reicht.",
+    "punkte": [
+      "Steh direkt nach dem Essen auf, nicht erst nach dem Nachtisch.",
+      "Geh locker. Du sollst dabei noch reden können.",
+      "Und hier die Antwort: Schon wenige Minuten zählen."
+    ],
+    "uebung": "Komm, dreißig Sekunden gehen wir zusammen. Arme locker mitschwingen.",
+    "studie": "Eine Übersichtsarbeit aus dem Jahr zweitausendzweiundzwanzig zeigt: Schon wenige Minuten lockeres Gehen nach dem Essen dämpfen den Anstieg des Blutzuckers.",
+    "ende": "Mach heute nach dem Essen eine Runde um den Block. Nimm die Familie mit. Und wenn du nach dem Essen wieder auf dem Sofa landest:"
+  },
+  "erster_kommentar": "Verdauungsspaziergang: Macht ihr das an Weihnachten? 🚶👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-24T07:30",
+  "youtube": {
+    "titel": "Nach dem Festessen: Diese Minuten helfen sofort 🚶 #gesund #weihnachten",
+    "beschreibung": "Nach dem Festessen: Geh diese Minuten mit mir\n\nNach dem Festessen: kurz gehen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Buffey AJ et al.: The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Medicine 2022;52:1765–1787. WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "verdauungsspaziergang",
+      "nach dem essen gehen",
+      "blutzucker",
+      "weihnachten",
+      "fitwise"
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Film & Serien",
+  "reihe": "Fan-Quiz",
+  "titel_muster": "nur_echte_fans",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Nur echte Marvel-Fans schaffen Stufe 5",
+    "Doomsday läuft: Wie gut kennst du die Avengers?",
+    "Stufe 5 überrascht sogar Marvel-Fans"
+  ],
+  "stimme": true,
+  "hook": "Avengers: Doomsday – nur echte Fans schaffen 5",
+  "frage": "Avengers Doomsday",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 überrascht sogar Fans",
+    "offen": "Stufe 5 überrascht sogar Fans!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Deutschland sah Doomsday zwei Tage vor den USA",
+    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+  },
+  "sprechen": {
+    "hook": "Heute: Avengers!",
+    "ansagen": [
+      "Stufe eins. Wer spielt im neuen Film den Schurken Doctor Doom?",
+      "Wie viele Infinity-Steine gibt es?",
+      "Welche Brüder führen bei Doomsday Regie?",
+      "Jetzt wird es schwer. Welcher Riesenfilm kam einen Tag nach Doomsday ins Kino?",
+      "Stufe fünf! Wo lief Doomsday zuerst im Kino, in den USA oder in Deutschland?"
+    ],
+    "antworten": [
+      "Robert Downey Junior! Früher war er Iron Man.",
+      "Sechs! Thanos sammelte alle im Handschuh.",
+      "Anthony und Joe Russo! Sie haben auch Endgame gedreht.",
+      "Dune Teil drei! Die Fans nennen das Doppel Dunesday.",
+      "In Deutschland! Hier lief er zwei Tage vor den USA."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+  },
+  "fragen": [
+    {
+      "frage": "Wer spielt Doctor Doom?",
+      "visual": {
+        "typ": "bild",
+        "suche": "comic book pages",
+        "ersatz": "Doctor Doom?"
+      },
+      "antwort": "Robert Downey Jr.",
+      "zusatz": "früher Iron Man",
+      "fakt": "Früher war er Iron Man."
+    },
+    {
+      "frage": "Wie viele Infinity-Steine gibt es?",
+      "visual": {
+        "typ": "text",
+        "text": "? Steine"
+      },
+      "antwort": "6",
+      "zusatz": "Thanos' Handschuh",
+      "fakt": "Thanos sammelte alle im Handschuh."
+    },
+    {
+      "frage": "Welche Brüder führen Regie?",
+      "visual": {
+        "typ": "text",
+        "text": "Regie?"
+      },
+      "antwort": "Anthony und Joe Russo",
+      "zusatz": "auch Endgame",
+      "fakt": "Sie drehten auch Avengers: Endgame.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Infinity War",
+            149
+          ],
+          [
+            "Endgame",
+            181
+          ]
+        ],
+        "einheit": "Minuten"
+      }
+    },
+    {
+      "frage": "Welcher Film startete einen Tag später?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Dune: Teil 3",
+        "rechts": "Wicked 3",
+        "text": "Am Tag danach?"
+      },
+      "antwort": "Dune: Teil 3",
+      "zusatz": "17. Dezember",
+      "fakt": "Fans nennen das Doppel Dunesday."
+    },
+    {
+      "frage": "Wo lief Doomsday zuerst: USA oder Deutschland?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "USA",
+        "rechts": "Deutschland",
+        "text": "Wo zuerst?"
+      },
+      "antwort": "Deutschland",
+      "zusatz": "16.12., USA 18.12.",
+      "fakt": "Zwei Tage vor den USA."
+    }
+  ],
+  "slot": "2026-12-22T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und schon gesehen: Doomsday oder Dune 3? 🍿",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Avengers: Doomsday – nur echte Fans schaffen Stufe 5 🍿 #marvel #quiz",
+    "beschreibung": "Avengers: Doomsday – nur echte Fans schaffen 5 Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Serienjunkies, 17.12.2026: Avengers: Doomsday Kinostart Deutschland 16.12.2026 (zwei Tage vor den USA), Regie Anthony und Joe Russo, Robert Downey Jr. als Doctor Doom; Dune: Teil 3 Kinostart 17.12.2026 https://www.serienjunkies.de/buzz/kino-doctor-doom-greift-paul-128602.html ; \"Dunesday\": moviepilot https://www.moviepilot.de/news/dunesday-4-wochen-countdown-1165571 ; Laufzeiten Infinity War 149 Min., Endgame 181 Min.: Marvel/FSK-Angaben.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "avengers doomsday",
+      "marvel",
+      "doctor doom",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

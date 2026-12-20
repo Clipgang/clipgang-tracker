@@ -1,0 +1,96 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "vergleich",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "lohnt_sich",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Programmierer: Lohnt sich der Master?",
+    "Software mit Master: So viel mehr pro Monat",
+    "Der Unterschied überrascht"
+  ],
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit)",
+  "folge": 5,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "unterschied_pro_monat",
+    "chip": "Gleich: der Unterschied pro Monat",
+    "chip_bis": 2,
+    "offen": "Programmierer: Lohnt sich der Master? Gleich siehst du den Unterschied pro Monat.",
+    "rehook": "Das sind vierhundertneunundzwanzig Euro mehr im Monat.",
+    "zu": "der Unterschied pro Monat",
+    "ende": "nahtlos zum Anfang: Und jetzt die Frage aller Fragen:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Programmierer: Lohnt sich der Master?",
+      "groesse": 92,
+      "sprechen": "Programmierer: Lohnt sich der Master? Gleich siehst du den Unterschied pro Monat."
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.6000000000000005,
+      "titel": "Median brutto im Monat",
+      "abstand": 2.2,
+      "werte": [
+        {
+          "name": "Programmierer/-in",
+          "wert": 4294,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Softwareingenieur/-in (Master)",
+          "wert": 4723,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "Vollzeit, Entgeltatlas",
+      "sprechen": "Programmierer liegen bei viertausendzweihundertvierundneunzig Euro, Softwareingenieure mit Master bei viertausendsiebenhundertdreiundzwanzig."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "429 €",
+      "groesse": 130,
+      "unter": "mehr pro Monat",
+      "sprechen": "Das sind vierhundertneunundzwanzig Euro mehr im Monat.",
+      "hervor": "mit Master"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 130,
+      "unter": "2 Jahre länger studieren",
+      "sprechen": "Der Haken: Der Master dauert meist zwei Jahre länger. In der Zeit verdient der andere schon."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Master oder direkt arbeiten?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Master oder direkt arbeiten? Schreib es in die Kommentare. Und jetzt die Frage aller Fragen:"
+    }
+  ],
+  "slot": "2026-12-27T17:30",
+  "erster_kommentar": "Master oder direkt arbeiten – wie hast du dich entschieden? 🎓👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Programmierer: Lohnt sich der Master? 🎓 #gehalt #studium",
+    "beschreibung": "Programmierer: Lohnt sich der Master?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Programmierer/-in 4.294 €, Softwareingenieur/-in (Master) 4.723 €. Regelstudienzeit Master meist 4 Semester.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "programmierer gehalt",
+      "master lohnt sich",
+      "softwareentwickler gehalt",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

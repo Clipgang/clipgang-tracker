@@ -1,0 +1,85 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "reihe": "Schätz mal!",
+  "titel_muster": "schaetz_mal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Schätz mal: Was bringt Mindestlohn im Jahr?",
+    "Mindestlohn Vollzeit: Die Jahreszahl überrascht",
+    "Dein Tipp: über oder unter 30.000 €?"
+  ],
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: Mindestlohn 14,60 € ab 01.01.2027 (Verbraucherzentrale)",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: Wie viel bringt Mindestlohn in Vollzeit im ganzen Jahr? Über oder unter dreißigtausend Euro?",
+    "rehook": "Dreißigtausenddreihundertachtundsechzig Euro brutto",
+    "zu": "die echte Zahl",
+    "ende": "Morgen: Verfällt dein Resturlaub?"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Schätz mal: Mindestlohn im Jahr?",
+      "groesse": 92,
+      "sprechen": "Schätz mal: Wie viel bringt Mindestlohn in Vollzeit im ganzen Jahr? Über oder unter dreißigtausend Euro?"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Drei Sekunden. Schreib deinen Tipp in die Kommentare. Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "MINDESTLOHN 2027, VOLLZEIT",
+      "frage": "Im Jahr brutto:",
+      "wert": 30368,
+      "unter": "14,60 € × 40 h × 52 Wochen",
+      "sprechen": "Dreißigtausenddreihundertachtundsechzig Euro brutto. Knapp über dreißigtausend."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "2.531 €",
+      "groesse": 130,
+      "unter": "brutto im Monat",
+      "sprechen": "Das sind rund zweitausendfünfhunderteinunddreißig Euro im Monat. Netto bleibt deutlich weniger.",
+      "hervor": "ab 1. Januar"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Lag dein Tipp richtig?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Lag dein Tipp richtig? Schreib es in die Kommentare. Morgen: Verfällt dein Resturlaub?."
+    }
+  ],
+  "teaser": "Morgen: Verfällt dein Resturlaub?",
+  "slot": "2026-12-22T17:30",
+  "erster_kommentar": "Was war dein Tipp – und wie nah warst du dran? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Schätz mal: Was bringt Mindestlohn im Jahr? 💶 #mindestlohn #gehalt",
+    "beschreibung": "Schätz mal: Was bringt Mindestlohn im Jahr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Mindestlohn 14,60 € ab 01.01.2027 (Fünfte Mindestlohnanpassungsverordnung; Verbraucherzentrale, Stand 04.12.2026). Rechnung: 14,60 € × 40 h × 52 Wochen = 30.368 €; pro Monat × 173,33 h = 2.530,62 €.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "mindestlohn 2027",
+      "mindestlohn jahr",
+      "schätz mal",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

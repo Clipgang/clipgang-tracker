@@ -1,0 +1,117 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Für die ganze Familie",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Raclette für 4 unter 9 €",
+    "Silvester-Raclette: So wird's nicht teuer",
+    "Rate den Preis pro Person"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was es pro Person kostet.",
+    "rehook": "Und jetzt der Preis pro Person:",
+    "zu": "2,11 € pro Portion",
+    "ende": "nahtlos zum Anfang: Und jetzt rate nochmal:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "raclette cheese melted potatoes",
+      "titel": "Raclette für 4",
+      "sticker": "Rate den Preis!",
+      "sprechen": "Raclette an Silvester muss nicht teuer sein. Rate mal, was es pro Person kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "small boiled potatoes",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg kleine Kartoffeln",
+          "preis": 1.16
+        },
+        {
+          "name": "400 g Raclettekäse",
+          "preis": 3.99
+        },
+        {
+          "name": "250 g Champignons",
+          "preis": 1.29
+        },
+        {
+          "name": "1 Paprika",
+          "preis": 0.69
+        },
+        {
+          "name": "1 Glas Gewürzgurken",
+          "preis": 0.99
+        },
+        {
+          "name": "2 Zwiebeln",
+          "preis": 0.3
+        }
+      ],
+      "sprechen": "Du brauchst kleine Kartoffeln, Raclettekäse, Champignons, Paprika, Gewürzgurken und Zwiebeln."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "small boiled potatoes",
+      "titel": "Kartoffeln",
+      "sprechen": "Kartoffeln mit Schale kochen und warm halten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "sliced mushrooms peppers",
+      "titel": "Schnippeln",
+      "sprechen": "Pilze, Paprika und Zwiebeln klein schneiden."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "raclette pans",
+      "titel": "Pfännchen",
+      "sprechen": "Alles ins Pfännchen, Käse drüber, fertig."
+    },
+    {
+      "typ": "summe",
+      "bild": "raclette cheese melted potatoes",
+      "gesamt": 8.42,
+      "pro_portion": 2.11,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Preis pro Person: Alles zusammen kostet acht Euro zweiundvierzig. Das sind zwei Euro elf pro Person."
+    },
+    {
+      "typ": "ende",
+      "bild": "raclette cheese melted potatoes",
+      "text": "Raclette oder Fondue?",
+      "sprechen": "Raclette oder Fondue? Schreib es in die Kommentare. Und jetzt rate nochmal:"
+    }
+  ],
+  "slot": "2026-12-27T17:00",
+  "erster_kommentar": "Was darf in deinem Raclette-Pfännchen nicht fehlen? 🧀👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Raclette für 4 unter 9 € 🧀 #kochen #silvester",
+    "beschreibung": "Raclette für 4 unter 9 €\n\nRaclette für 4: 8,42 € für 4 Portionen, 2,11 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "raclette",
+      "silvester",
+      "günstig feiern",
+      "raclette ideen",
+      "kochen für lau"
+    ]
+  }
+}

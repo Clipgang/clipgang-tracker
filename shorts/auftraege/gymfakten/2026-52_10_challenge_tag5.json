@@ -1,0 +1,87 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 5 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 5 von 30: Liegestütz",
+    "Jeden Tag 1 Minute fitter – Tag 5",
+    "Tag 5: Fehler 3 macht fast jeder"
+  ],
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops"
+  ],
+  "kulisse": "kueche",
+  "frage": "Tag 5 von 30: Liegestütz",
+  "punkte": [
+    "Zu schwer? An der Wand oder Küchenplatte",
+    "Körper bleibt gerade",
+    "Langsam runter, schnell hoch"
+  ],
+  "bilder": [
+    "hantel",
+    "blitz",
+    "uhr"
+  ],
+  "uebung": {
+    "animation": "liegestuetz",
+    "titel": "Liegestütz",
+    "checks": [
+      "Hände schulterbreit",
+      "Körper gerade",
+      "langsam runter"
+    ],
+    "wdh": 8
+  },
+  "tag": 5,
+  "tage": 30,
+  "studie": {
+    "quelle": "ACSM 2026, über 130 Studien",
+    "aussage": "Am wichtigsten ist, überhaupt regelmäßig zu trainieren."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:3",
+    "offen": "Liegestütze, und zwar so, dass jeder sie schafft.",
+    "rehook": "Und der Trick, den fast keiner kennt",
+    "zu": "Fehler drei vermieden, 8× geschafft",
+    "ende": "nahtlos zum Anfang: Und weil eine Minute reicht, fangen wir einfach nochmal an:"
+  },
+  "ende": "Und schreib mir: Tag fünf, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag fünf von dreißig. Liegestütze, und zwar so, dass jeder sie schafft.",
+    "punkte": [
+      "Zu schwer? Dann stütz dich an der Wand oder an der Küchenplatte ab.",
+      "Dein Körper bleibt gerade wie ein Brett.",
+      "Und der Trick, den fast keiner kennt: langsam runter, zügig hoch. So wird jede Wiederholung stärker."
+    ],
+    "uebung": "Acht Liegestütze. Eins, zwei, drei, vier, fünf, sechs, sieben, acht. Geschafft!",
+    "studie": "Eine große Auswertung von über hundertdreißig Studien sagt: Am wichtigsten ist, dass du überhaupt regelmäßig trainierst.",
+    "ende": "Mach das heute Abend. Und schreib mir: Tag fünf, geschafft! Und weil eine Minute reicht, fangen wir einfach nochmal an:"
+  },
+  "erster_kommentar": "Tag 5 geschafft? Schreib „✅ Tag 5“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-25T19:30",
+  "youtube": {
+    "titel": "Tag 5 von 30: Liegestütz in 1 Minute 💪 #fitness #challenge",
+    "beschreibung": "Tag 5 von 30: Liegestütz\n\nTag 5 von 30: Liegestütz. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Wichtigstes ist, überhaupt regelmäßig zu trainieren; zwei Einheiten pro Woche, Eigengewicht reicht, nicht bis zum Muskelversagen nötig. Zusammenfassung: Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "liegestuetz",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  }
+}

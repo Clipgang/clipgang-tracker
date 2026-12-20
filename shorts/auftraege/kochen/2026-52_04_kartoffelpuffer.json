@@ -1,0 +1,118 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Unter 1 Euro",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Kartoffeln sind teurer – Puffer trotzdem unter 1 €",
+    "Kartoffelpuffer wie vom Weihnachtsmarkt",
+    "Rate, was eine Portion kostet"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was eine Portion trotzdem kostet.",
+    "rehook": "Und jetzt der Trick:",
+    "zu": "0,78 € pro Portion",
+    "ende": "Morgen: Milchreis für 47 Cent"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "potato pancakes with applesauce",
+      "titel": "Kartoffelpuffer mit Apfelmus",
+      "sticker": "Rate den Preis!",
+      "sprechen": "Kartoffelpuffer wie vom Weihnachtsmarkt. Kartoffeln sind gerade teurer als letztes Jahr. Rate mal, was eine Portion trotzdem kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "grating potatoes",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg Kartoffeln",
+          "preis": 1.16
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.15
+        },
+        {
+          "name": "2 Eier",
+          "preis": 0.6
+        },
+        {
+          "name": "2 EL Mehl, Salz",
+          "preis": 0.03
+        },
+        {
+          "name": "Öl zum Braten",
+          "preis": 0.2
+        },
+        {
+          "name": "Apfelmus, 1 Glas",
+          "preis": 0.99
+        }
+      ],
+      "sprechen": "Du brauchst Kartoffeln, eine Zwiebel, zwei Eier, etwas Mehl, Öl und ein Glas Apfelmus."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "grating potatoes",
+      "titel": "Reiben",
+      "sprechen": "Kartoffeln und Zwiebel fein reiben."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "squeezing grated potatoes cloth",
+      "titel": "Ausdrücken",
+      "sprechen": "Und jetzt der Trick: In einem Tuch kräftig ausdrücken, dann werden sie knusprig. Eier, Mehl und Salz unterrühren."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "frying potato pancakes",
+      "titel": "Braten",
+      "sprechen": "Flache Puffer in heißem Öl von beiden Seiten goldbraun braten."
+    },
+    {
+      "typ": "summe",
+      "bild": "potato pancakes with applesauce",
+      "gesamt": 3.13,
+      "pro_portion": 0.78,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Trick: Alles zusammen kostet drei Euro dreizehn. Das sind achtundsiebzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "potato pancakes with applesauce",
+      "text": "Süß oder herzhaft?",
+      "sprechen": "Puffer mit Apfelmus oder mit Lachs? Schreib es in die Kommentare. Morgen: Milchreis mit Zimt für siebenundvierzig Cent."
+    }
+  ],
+  "teaser": "Morgen: Milchreis für 47 Cent",
+  "slot": "2026-12-22T17:00",
+  "erster_kommentar": "Kartoffelpuffer: Apfelmus, Zucker oder herzhaft? 🥔👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Kartoffelpuffer für 78 Cent wie vom Weihnachtsmarkt 🥔 #kochen",
+    "beschreibung": "Kartoffeln sind teurer – Puffer trotzdem unter 1 €\n\nKartoffelpuffer mit Apfelmus: 3,13 € für 4 Portionen, 0,78 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "kartoffelpuffer",
+      "reibekuchen",
+      "günstig kochen",
+      "weihnachtsmarkt",
+      "kochen für lau"
+    ]
+  }
+}

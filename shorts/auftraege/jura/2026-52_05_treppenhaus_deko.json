@@ -1,0 +1,70 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "treppenhaus",
+  "szene_ersatz": "zweitschluessel",
+  "reihe": "Miete",
+  "titel_muster": "situation_legal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Weihnachtsdeko im Treppenhaus: Legal?",
+    "Nachbar beschwert sich über deinen Türkranz",
+    "Ein Detail entscheidet alles"
+  ],
+  "frage": "Weihnachtsdeko im Treppenhaus: Ist das legal? Ein Detail entscheidet.",
+  "szene_text": "\"Das muss weg!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "Hausordnung, Brandschutz",
+  "punkte": [
+    "Türkranz an der eigenen Wohnungstür: meist erlaubt.",
+    "Treppenhaus ist Fluchtweg: nichts, was im Weg steht oder brennen kann.",
+    "Lichterketten und Kerzen im Flur: oft verboten, Hausordnung lesen."
+  ],
+  "ende": "Wie viel Deko hängt bei euch im Treppenhaus?",
+  "sprechen": {
+    "hook": "Weihnachtsdeko im Treppenhaus. Darf der Nachbar verlangen, dass sie wegkommt? Ein Detail entscheidet alles.",
+    "szene": "Der Nachbar steht vor deiner Tür und sagt: Das muss weg.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Kommt drauf an! Und hier ist das Detail.",
+    "punkte": [
+      "Ein Türkranz an deiner eigenen Wohnungstür ist in der Regel erlaubt.",
+      "Aber das Treppenhaus ist ein Fluchtweg. Was im Weg steht oder leicht brennen kann, hat dort nichts verloren.",
+      "Lichterketten und echte Kerzen im Flur verbieten viele Hausordnungen. Also: Hausordnung lesen."
+    ],
+    "ende": "Wie viel Deko hängt bei euch im Treppenhaus? Schreib es in die Kommentare. Im nächsten Video: Was sich ab Januar beim Kindergeld ändert."
+  },
+  "stimme": true,
+  "slot": "2026-12-23T13:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "ein_detail",
+    "offen": "Darf der Nachbar verlangen, dass sie wegkommt? Ein Detail entscheidet alles.",
+    "rehook": "Und hier ist das Detail.",
+    "zu": "Fluchtweg frei, Türkranz meist ok",
+    "ende": "Im nächsten Video: Was sich ab Januar beim Kindergeld ändert."
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Team Türkranz oder Team „Treppenhaus muss leer sein“? 🎄👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Weihnachtsdeko im Treppenhaus: Ist das legal? 🎄 #mietrecht #recht",
+    "beschreibung": "Weihnachtsdeko im Treppenhaus: Ist das legal? Ein Detail entscheidet.\n\nDas Treppenhaus ist Gemeinschaftsfläche und Rettungsweg (Landesbauordnungen, Brandschutz): Gegenstände, die den Weg versperren oder leicht brennen, sind unzulässig. Dezente Deko an der eigenen Wohnungstür (Türkranz) gilt nach überwiegender Rechtsprechung als sozialadäquat; maßgeblich ist zusätzlich die Hausordnung.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "treppenhaus",
+      "weihnachtsdeko",
+      "mietrecht",
+      "nachbarn",
+      "recht"
+    ]
+  }
+}

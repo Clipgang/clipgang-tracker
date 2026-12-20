@@ -1,0 +1,101 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "vergleich",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "was_verdient",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Was verdient eigentlich ein Erzieher?",
+    "Erzieher oder Pflege: Wer verdient mehr?",
+    "Die Zahl am Ende überrascht viele"
+  ],
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit)",
+  "folge": 2,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "vergleich_pflege",
+    "chip": "Gleich: der Vergleich mit der Pflege",
+    "chip_bis": 2,
+    "offen": "Was verdient eigentlich ein Erzieher? Und wer verdient mehr, Kita oder Pflege?",
+    "rehook": "Im Vergleich: Altenpflege zweitausendsechshunderteinundzwanzig, Krankenpflege dreitausendzweihundertneununddreißig Euro",
+    "zu": "der Vergleich mit der Pflege",
+    "ende": "nahtlos zum Anfang: Und jetzt die Frage, die alle stellen:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Was verdient eigentlich ein Erzieher?",
+      "groesse": 92,
+      "sprechen": "Was verdient eigentlich ein Erzieher? Und wer verdient mehr, Kita oder Pflege?"
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "ERZIEHER/-IN",
+      "frage": "Median brutto im Monat:",
+      "wert": 3139,
+      "unter": "Vollzeit, Entgeltatlas",
+      "sprechen": "Laut Arbeitsagentur liegt der Median bei dreitausendeinhundertneununddreißig Euro brutto. Die Hälfte verdient mehr, die Hälfte weniger."
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.8,
+      "titel": "Kita vs. Pflege",
+      "abstand": 2.2,
+      "werte": [
+        {
+          "name": "Altenpflege",
+          "wert": 2621,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Erzieher/-in",
+          "wert": 3139,
+          "farbe": "#22c55e"
+        },
+        {
+          "name": "Krankenpflege",
+          "wert": 3239,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "Median brutto im Monat",
+      "sprechen": "Im Vergleich: Altenpflege zweitausendsechshunderteinundzwanzig, Krankenpflege dreitausendzweihundertneununddreißig Euro. Erzieher liegen dazwischen."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 130,
+      "unter": "Viele arbeiten in Teilzeit",
+      "sprechen": "Der Haken: Viele Erzieher arbeiten in Teilzeit. Dann ist auf dem Konto deutlich weniger."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Fair bezahlt?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Findest du das fair bezahlt? Schreib es in die Kommentare. Und jetzt die Frage, die alle stellen:"
+    }
+  ],
+  "slot": "2026-12-22T11:30",
+  "erster_kommentar": "Arbeitest du in Kita oder Pflege? Passt die Zahl zu deinem Gehalt? 🧸👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Was verdient eigentlich ein Erzieher? 🧸 #gehalt #erzieher",
+    "beschreibung": "Was verdient eigentlich ein Erzieher?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Erzieher/-in 3.139 €, Krankenschwester/-pfleger 3.239 €, Altenpfleger/-in 2.621 €.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "erzieher gehalt",
+      "was verdient ein erzieher",
+      "pflege gehalt",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

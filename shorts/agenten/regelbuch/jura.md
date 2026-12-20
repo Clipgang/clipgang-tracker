@@ -2,17 +2,17 @@
 Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, höchstens 15 Regeln.
 
 ## Regeln
-- 13.12.2026: Alltagsfragen mit persönlichem Bezug laufen stark (Vermieter-Schlüssel 949, krankgeschrieben auf
-  dem Weihnachtsmarkt 905, Nachbars Äpfel 710 Aufrufe; Median ~500 nach 1–2 Tagen).
-- 13.12.2026: Titelmuster "<Situation>: Legal?" bzw. "Ist das legal?" funktioniert, beibehalten.
+- 13.12.2026, bestätigt 20.12.2026: Format ist_das_legal ist der Anker (Median 1.013, n = 9). Pro Woche 4× einsetzen (Format-Höchstgrenze), Rest rotiert.
+- 13.12.2026, bestätigt 20.12.2026: Frage im Titel ("<Situation>: Legal?", "Musst du zahlen?") Median 1.003 (n = 13) gegen Aussage 734 (n = 2).
+- 20.12.2026: Miete, Arbeit, Nachbarn, Pakete und Saison-Anlass (Silvester, Winter) tragen den Kanal: Top 3 = Vermieter-Schlüssel 1.041, Paket Nachbar 1.039, unbestelltes Paket 1.037; Böller vor Silvester 1.106 in 41 h. Verkehrsthemen schwach (Gehweg 14, Burger am Steuer 29, Motor warmlaufen 527): höchstens 1 Verkehrsfall pro Woche.
+- 20.12.2026: Kurz halten: Videos unter 40 s Median 925 (n = 5). Sprechtext ca. 110–125 Wörter.
+- 14.12.2026 (Bre): HD-Pixel-Art ist Standard; 3D-Spielzeug-Test gestrichen (Bre 16.12.: "passt so").
+- 14.12.2026 (Recherche, Punkt 27): pro Woche mindestens 3 verschiedene Abläufe, nie mehr als 2 gleiche Urteile hintereinander (Monetarisierungsrisiko "templated content").
 
 ## Hypothesen (testen)
-- 14.12.2026 (Bre): Stil-Entscheidung: HD-Pixel-Art wird Standard (schattierte Figuren mit Mimik, Dithering-Himmel, Parallax-Ebenen, Glut/Licht-Effekte, pixelfx). 3D-Spielzeug-Look (three.js) als A/B-Test bei ca. jedem 5. Video ("test": {"name": "stil_pixelhd_vs_3d"}). Vorlage: shorts/branding/stiltest/pixel_hd.png bzw. toy_3d.png.
-- 14.12.2026 (Bre): Open Loops & Closed Loops sind Pflicht (2_regie.md). Welche Loop-Art am besten hält, per A/B-Test und Auswertung "Loop-Art" klären.
-- Miete, Arbeit und Nachbarn schlagen Verkehr (Gehweg-Parken nur 10 Aufrufe).
-- 14.12.2026 (Recherche, wissen/viralitaet_2026-12.md Punkt 27): Größtes Risiko für die Monetarisierung ist der feste Ablauf
-  "Figur in Situation → Urteil". Pro Woche mindestens 3 Abläufe mischen (z. B. Situation → Urteil; Zuschauer-Frage aus den
-  Kommentaren; "3 Dinge, die dein Vermieter nicht darf"; Ausnahme-Twist), nie mehr als 2 gleiche Urteile hintereinander.
-- 14.12.2026 (Recherche, Punkt 24): Suchbegriff vorn ("Vermieter darf …?", "Krankgeschrieben: …?") gegen das bewährte
-  "<Situation>: Ist das legal?" als A/B-Test – die bestehende Regel bleibt, bis die Auswertung etwas anderes zeigt.
-- 16.12.2026 (Mittwochs-Check): ist_das_legal hält ~1.000 (Streusalz 1.003 in 43 h). Neue Formate liegen darunter: mythos_wahrheit 482 (37 h), neu_ab_2027 511 (19 h), was_wuerdest_du_tun 0 nach 13 h (auffällig, prüfen). Jeweils n = 1, Entscheidung frühestens bei n ≥ 3.
+- 14.12.2026 (Bre): Open/Closed Loops Pflicht. Loop-Art bisher je n = 1 (antwort_ueberrascht 1.039, zweite_regel 542). KW 52 A/B-Test "loop_teaser_vs_nahtlos": A = Teaser "Im nächsten Video …", B = letzter Satz führt nahtlos in den Hook.
+- 20.12.2026: Mittag schlägt Abend (12/13 Uhr Median 1.013/969, n = 3/4; 18/19 Uhr 690/518, n = 4). Slot-Test 12:30/16:00 gegen 13:00/19:00, sobald der Loop-Test ausgewertet ist (KW 1/2027).
+- 20.12.2026: Neue Formate laufen unter Anker, aber ordentlich (mythos_wahrheit 748, neu_ab_2027 734, was_wuerdest_du_tun 520 mit den meisten Kommentaren 1,9/1k). Weiter rotieren; Entscheidung bei n ≥ 4.
+- 20.12.2026: Neues Format drei_dinge ("3 Dinge, die dein Chef im Urlaub nicht darf") in KW 52 als Test (n = 1).
+- 14.12.2026 (Recherche): Suchbegriff vorn ("Vermieter darf …?") gegen "<Situation>: Legal?" – offen.
+- 16.12.2026: Schnee-Sturz hatte nach 107 h nur 1 Aufruf: in YouTube Studio auf Einschränkung prüfen (Bre/Agent 4).

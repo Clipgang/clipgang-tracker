@@ -1,10 +1,14 @@
 # Regelbuch Lohn LOGIK (gehaltscheck)
 Verbunden seit 14.12.2026 (Projekt S2). Konzept: 2_regie.md "LOHN LOGIK: Konzept". Regeln entstehen, sobald Daten da sind.
 
+## Regeln
+- 14.12.2026 (Bre): Stil 3D-Knete, eine Knetfigur pro Beruf, Lohn-Leiter als Münzturm; Konzept "Dein Kompass durch die Arbeitswelt" (5 Reihen).
+- 20.12.2026: Konkrete Schwellen und Anlässe schlagen allgemeine Mindestlohn-Videos: "Ab diesem Gehalt steigt dein Rentenbeitrag nicht mehr" 647 (13 h), Spitzensteuersatz 427, Weihnachtszuschlag 329; dagegen Mindestlohn netto 9, Mindestlohn seit 2015 1. Kein weiteres reines Mindestlohn-Video.
+- 20.12.2026: Junge Zielgruppe direkt ansprechen (Minijob 154, Azubi 120 schlagen allgemeine Lohn-News).
+
 ## Hypothesen (testen)
-- 14.12.2026 (Bre): Stil-Entscheidung Lohn LOGIK = 3D-Knete/Clay-Optik (Vorlage shorts/branding/stiltest/lohn_N4_knete.png), eine Knetfigur pro Beruf, Lohn-Leiter als Knet-Münzstapel.
-- 14.12.2026 (Bre): Open Loops & Closed Loops sind Pflicht (2_regie.md). Welche Loop-Art am besten hält, per A/B-Test und Auswertung "Loop-Art" klären.
-- 14.12.2026 (Recherche, wissen/viralitaet_2026-12.md Punkt 24): Suchbegriff in die ersten 30 Zeichen ("Pilot Gehalt: …",
-  "Mindestlohn 2027: …"), weil Berufs-/Gehaltsfragen gesucht werden. "Was verdient eigentlich …?" als Serie mit Folgennummer.
-- 14.12.2026 (Recherche, Punkt 27): Knetfigur und Kulisse je Beruf wechseln (keine identische Szene mit neuer Zahl).
-- 16.12.2026 (Mittwochs-Check): Themen für junge Leute laufen besser: Minijob 142 (21 h), Azubi-Mindestlohn 104 (15 h) gegen Mindestlohn netto 8 und Mindestlohn seit 2015 1 (je ~40 h). Hypothese: Zielgruppe Schüler/Azubis/Minijobber direkt ansprechen. Noch zu wenig Daten (alle < 48 h).
+- 14.12.2026 (Bre): Open/Closed Loops Pflicht. KW 52 A/B-Test "loop_teaser_vs_nahtlos" (A Teaser-Schild, B ohne Schild, nahtloser letzter Satz).
+- 20.12.2026: Vormittag 11:30 vor Nachmittag 17:30 (11 Uhr Median 124, 17 Uhr 64, je n = 4) – nächste Woche mit mehr Daten prüfen, dann Slot-Test.
+- 20.12.2026: KW 52 startet die Hauptreihe "Was verdient eigentlich …?" (5 Folgen, Berufsvergleiche). Erwartung: Vergleich mit Überraschung ("Bank schlägt Programmierer") holt Kommentare.
+- 14.12.2026 (Recherche): Suchbegriff in die ersten 30 Zeichen ("Pilot Gehalt: …").
+- 20.12.2026: Entgeltatlas-Zahlen der Woche stammen aus einer Zusammenstellung (Stand 06/2024). Vor neuen Berufs-Folgen direkt im Entgeltatlas nachsehen.

@@ -1,0 +1,117 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Für die ganze Familie",
+  "titel_muster": "gericht_preis",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Lasagne für 6: Rate den Preis pro Portion",
+    "Lasagne-Platten für 99 Cent: So geht's günstig",
+    "Die ganze Familie satt – für wie viel?"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Die Auflösung kommt ganz am Ende.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "1,23 € pro Portion",
+    "ende": "nahtlos zum Anfang: Und jetzt rate nochmal:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "lasagna in baking dish",
+      "titel": "Lasagne für 6",
+      "sticker": "Rate den Preis!",
+      "sprechen": "Lasagne für sechs Leute. Rate mal, was eine Portion kostet. Die Auflösung kommt ganz am Ende."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "bolognese sauce pan",
+      "titel": "Für 6 Portionen",
+      "liste": [
+        {
+          "name": "Lasagneplatten, 1 Pck.",
+          "preis": 0.99
+        },
+        {
+          "name": "500 g Hackfleisch gemischt",
+          "preis": 2.99
+        },
+        {
+          "name": "2 Dosen gehackte Tomaten",
+          "preis": 1.18
+        },
+        {
+          "name": "1 Zwiebel, 1 Möhre",
+          "preis": 0.3
+        },
+        {
+          "name": "500 ml Milch, 50 g Butter, 50 g Mehl",
+          "preis": 0.73
+        },
+        {
+          "name": "200 g Käse, gerieben",
+          "preis": 1.19
+        }
+      ],
+      "sprechen": "Du brauchst Lasagneplatten, gemischtes Hack, zwei Dosen Tomaten, Zwiebel und Möhre, Milch, Butter und Mehl für die helle Soße und geriebenen Käse."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "bolognese sauce pan",
+      "titel": "Ragout",
+      "sprechen": "Zwiebel und Möhre klein würfeln, mit dem Hack anbraten, Tomaten dazu und zehn Minuten köcheln."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "bechamel sauce whisk",
+      "titel": "Helle Soße",
+      "sprechen": "Butter schmelzen, Mehl einrühren, Milch nach und nach dazu, bis es dick wird."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "lasagna layers",
+      "titel": "Schichten und backen",
+      "sprechen": "Abwechselnd Soße und Platten schichten, Käse drauf und vierzig Minuten bei hundertachtzig Grad backen."
+    },
+    {
+      "typ": "summe",
+      "bild": "lasagna in baking dish",
+      "gesamt": 7.38,
+      "pro_portion": 1.23,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet sieben Euro achtunddreißig. Das sind ein Euro dreiundzwanzig pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "lasagna in baking dish",
+      "text": "Lag dein Tipp richtig?",
+      "sprechen": "Lag dein Tipp richtig? Schreib es in die Kommentare. Und jetzt rate nochmal:"
+    }
+  ],
+  "slot": "2026-12-22T11:00",
+  "erster_kommentar": "Was war dein Tipp für eine Portion? 🍝👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Lasagne für 6: 1,23 € pro Portion 🍝 #kochen #familie",
+    "beschreibung": "Lasagne für 6: Rate den Preis pro Portion\n\nLasagne für 6: 7,38 € für 6 Portionen, 1,23 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "lasagne",
+      "günstig kochen",
+      "familienessen",
+      "lasagne rezept",
+      "kochen für lau"
+    ]
+  }
+}

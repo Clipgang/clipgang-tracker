@@ -1,0 +1,182 @@
+{
+  "format": "lang",
+  "seitenverhaeltnis": "16:9",
+  "aufloesung": [
+    1920,
+    1080
+  ],
+  "stimme": true,
+  "slot": "2026-12-26T17:00",
+  "kanal": "kochen",
+  "reihe": "Wochenplan",
+  "titel_muster": "x_gerichte_unter_preis",
+  "hook_art": "schock_zahl",
+  "stellschraube": {
+    "laenge_min": 8,
+    "format": "wochenplan",
+    "kapitel": 9,
+    "einstieg": "Gesamtsumme als Open Loop, erstes Gericht in 20 s",
+    "thumbnail": "7 Teller im Raster + Preis-Sticker"
+  },
+  "ziel_minuten": 8,
+  "thumbnail_text": "7 Abendessen unter 1 €",
+  "thumbnail_stil": "7 Teller im Raster, gelber Preis-Sticker, Fragezeichen auf der Gesamtsumme",
+  "loops": {
+    "art": "gesamtpreis",
+    "offen": "Was die ganze Woche kostet, zeige ich dir am Ende.",
+    "rehook": "Halbzeit. Und das günstigste Gericht kommt noch.",
+    "zu": "Sieben Portionen für rund vier Euro fünfzig",
+    "ende": "Nächste Folge: Meal Prep für die ganze Woche"
+  },
+  "kapitel": [
+    {
+      "titel": "Einstieg",
+      "sprechen": [
+        "Sieben Abendessen, jede Portion unter einem Euro. Für jeden Tag der Woche ein Gericht, mit Einkaufsliste und Preis. Und was die ganze Woche pro Person kostet, zeige ich dir am Ende.",
+        "Du brauchst keine besonderen Geräte, nur einen Topf, eine Pfanne und einen Backofen. Alle Preise sind Richtpreise vom Discounter, gerechnet für vier Portionen und dann pro Portion geteilt. Wir fangen mit dem schnellsten Gericht an."
+      ],
+      "szenen": [
+        {
+          "bild": "weekly meal plan table",
+          "sticker": "7 × unter 1 €"
+        }
+      ]
+    },
+    {
+      "titel": "Montag: Pasta mit Butter und Käse",
+      "sprechen": [
+        "Montag: Pasta mit Butter und Käse. Spaghetti kochen, eine Tasse Nudelwasser aufheben. Butter in der Pfanne schmelzen, Nudeln und einen Schuss Nudelwasser dazu, Käse und Pfeffer drüber und schwenken, bis es cremig wird. Zehn Minuten, sechsundvierzig Cent pro Portion.",
+        "Du brauchst fünfhundert Gramm Spaghetti für neunundfünfzig Cent, ein halbes Stück Butter, das sind gerade rund fünfzig Cent, und fünfzig Gramm Hartkäse. Mein Tipp: Das Nudelwasser macht die Soße cremig, ganz ohne Sahne.",
+        "Dienstag wird es knusprig."
+      ],
+      "szenen": [
+        {
+          "bild": "pasta with butter and parmesan",
+          "preis": 0.46
+        }
+      ]
+    },
+    {
+      "titel": "Dienstag: Kartoffelpuffer",
+      "sprechen": [
+        "Dienstag: Kartoffelpuffer mit Apfelmus. Kartoffeln und Zwiebel reiben, in einem Tuch kräftig ausdrücken, das ist der Trick. Eier, Mehl und Salz dazu und flach in heißem Öl braten. Achtundsiebzig Cent pro Portion, obwohl Kartoffeln gerade teurer sind.",
+        "Für vier Portionen brauchst du ein Kilo Kartoffeln, eine Zwiebel, zwei Eier, zwei Esslöffel Mehl und ein Glas Apfelmus. Koch gleich ein Kilo Kartoffeln extra mit Schale. Die brauchst du am Samstag für die Bratkartoffeln.",
+        "Mittwoch ist süß."
+      ],
+      "szenen": [
+        {
+          "bild": "potato pancakes with applesauce",
+          "preis": 0.78
+        }
+      ]
+    },
+    {
+      "titel": "Mittwoch: Milchreis mit Zimt",
+      "sprechen": [
+        "Mittwoch: Milchreis. Milch mit etwas Butter und Zucker aufkochen, Reis rein, dann auf kleinster Stufe mit Deckel dreißig Minuten quellen lassen. Zimt und Zucker drüber. Siebenundvierzig Cent pro Portion.",
+        "Du brauchst zweihundertfünfzig Gramm Milchreis, einen Liter Milch, zwei Esslöffel Zucker und Zimt. Der Fehler, den fast alle machen: zu viel Hitze. Dann brennt der Reis unten an. Also kleinste Stufe und ab und zu umrühren. Reste schmecken am nächsten Tag kalt mit Apfelmus vom Dienstag.",
+        "Halbzeit. Und das günstigste Gericht kommt noch."
+      ],
+      "szenen": [
+        {
+          "bild": "rice pudding with cinnamon",
+          "preis": 0.47
+        }
+      ]
+    },
+    {
+      "titel": "Donnerstag: Tomatensuppe",
+      "sprechen": [
+        "Donnerstag: Tomatensuppe in fünfzehn Minuten. Zwiebel und Knoblauch anschwitzen, zwei Dosen Tomaten und Brühe dazu, eine Prise Zucker, zehn Minuten köcheln, pürieren, Schuss Sahne. Achtundvierzig Cent.",
+        "Für vier Portionen: zwei Dosen gehackte Tomaten, eine Zwiebel, eine Knoblauchzehe, ein halber Liter Brühe und hundert Milliliter Sahne. Tipp: Den Rest Toast vom Freitag kannst du als Croutons in der Pfanne rösten."
+      ],
+      "szenen": [
+        {
+          "bild": "tomato soup bowl",
+          "preis": 0.48
+        }
+      ]
+    },
+    {
+      "titel": "Freitag: Pizzatoast",
+      "sprechen": [
+        "Freitag: Pizzatoast. Toast mit passierten Tomaten bestreichen, Schinken und Käse drauf, zehn Minuten in den Ofen. Achtundsechzig Cent, günstiger als jede Tiefkühlpizza.",
+        "Du brauchst acht Scheiben Toast, passierte Tomaten, hundertfünfzig Gramm geriebenen Gouda, hundert Gramm Kochschinken und Oregano. Vegetarisch geht es mit Paprika oder Mais, das kostet fast dasselbe.",
+        "Am Samstag rettest du die Reste."
+      ],
+      "szenen": [
+        {
+          "bild": "pizza toast",
+          "preis": 0.68
+        }
+      ]
+    },
+    {
+      "titel": "Samstag: Bratkartoffeln mit Ei",
+      "sprechen": [
+        "Samstag: Bratkartoffeln aus den Kartoffeln vom Dienstag. Kalte, gekochte Kartoffeln in Scheiben schneiden und in heißem Öl braten, erst nach fünf Minuten wenden. Speck und Zwiebel dazu, Spiegelei drauf. Siebenundachtzig Cent.",
+        "Für vier Portionen: die Kartoffeln vom Dienstag, eine Zwiebel, hundert Gramm Speckwürfel und vier Eier. Der Trick für knusprige Bratkartoffeln: Kartoffeln vom Vortag nehmen, die sind fester. Und nicht ständig rühren."
+      ],
+      "szenen": [
+        {
+          "bild": "fried potatoes with fried egg",
+          "preis": 0.87
+        }
+      ]
+    },
+    {
+      "titel": "Sonntag: Linsensuppe",
+      "sprechen": [
+        "Sonntag: Linsensuppe mit Würstchen. Gemüse anschwitzen, Linsen und Brühe dazu, dreißig Minuten köcheln, Würstchen rein und mit einem Schuss Essig abschmecken. Neunundsiebzig Cent pro Portion.",
+        "Du brauchst zweihundertfünfzig Gramm Tellerlinsen, zwei Möhren, eine Zwiebel, zwei Kartoffeln, einen Liter Brühe und vier Wiener Würstchen. Tellerlinsen musst du nicht einweichen. Die Suppe hält sich drei Tage im Kühlschrank und wird sogar besser."
+      ],
+      "szenen": [
+        {
+          "bild": "lentil soup with sausage",
+          "preis": 0.79
+        }
+      ]
+    },
+    {
+      "titel": "Einkaufsliste und 3 Spartipps",
+      "sprechen": [
+        "Hier die Einkaufsliste für die ganze Woche, wenn du jedes Gericht für vier Personen kochst: zwei Kilo Kartoffeln, ein Pfund Spaghetti, Milchreis, Tellerlinsen, Toast, zwei Dosen Tomaten, passierte Tomaten, Milch, Sahne, Butter, sieben Eier, Käse, Schinken, Speck, Würstchen, Zwiebeln, Möhren und Apfelmus.",
+        "Drei Spartipps dazu. Erstens: Kauf die Eigenmarke. Die ist oft vom selben Hersteller und deutlich günstiger. Zweitens: Plane Reste ein, wie die Kartoffeln vom Dienstag für Samstag. Drittens: Schau in den Prospekt, bevor du losgehst. Butter und Nudeln sind gerade so billig wie lange nicht.",
+        "Und jetzt die Auflösung, was die Woche kostet."
+      ],
+      "szenen": [
+        {
+          "bild": "shopping list groceries",
+          "sticker": "Einkaufsliste"
+        }
+      ]
+    },
+    {
+      "titel": "Die ganze Woche: der Preis",
+      "sprechen": [
+        "Und jetzt die Auflösung. Alle sieben Portionen zusammen kosten vier Euro dreiundfünfzig. Das sind im Schnitt fünfundsechzig Cent pro Abendessen. Kochst du jedes Gericht für vier Personen, kostet die ganze Woche rund achtzehn Euro.",
+        "Zum Vergleich: Eine Tiefkühlpizza kostet oft schon mehr als zwei dieser Abendessen zusammen. Und selbst gekocht weißt du genau, was drin ist.",
+        "Die Preise sind Richtpreise vom Discounter und schwanken je nach Markt. Schreib mir, welches Gericht du als Erstes kochst. Nächste Folge: Meal Prep für die ganze Woche. Abonnier Kochen für LAU."
+      ],
+      "szenen": [
+        {
+          "bild": "grocery receipt",
+          "sticker": "4,53 € für 7 Portionen"
+        }
+      ]
+    }
+  ],
+  "erster_kommentar": "Welches der 7 Gerichte kochst du als Erstes? 🍽️👇",
+  "youtube": {
+    "titel": "7 Abendessen unter 1 € pro Portion: der ganze Wochenplan",
+    "beschreibung": "Eine Woche Abendessen, jede Portion unter 1 €: Pasta mit Butter, Kartoffelpuffer, Milchreis, Tomatensuppe, Pizzatoast, Bratkartoffeln, Linsensuppe. Mit Preisen und Zubereitung.\n\nKapitel:\n0:00 Einstieg\n0:34 Montag: Pasta mit Butter und Käse\n1:13 Dienstag: Kartoffelpuffer\n1:52 Mittwoch: Milchreis mit Zimt\n2:34 Donnerstag: Tomatensuppe\n3:05 Freitag: Pizzatoast\n3:35 Samstag: Bratkartoffeln mit Ei\n4:08 Sonntag: Linsensuppe\n4:40 Einkaufsliste und 3 Spartipps\n5:27 Die ganze Woche: der Preis\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen:\nRichtpreise Discounter-Eigenmarke, Stand 20.12.2026; geprüft: Spaghetti 500 g 0,59 € (Aldi, ms-aktuell.de 07.12.2026), Butter 250 g 0,99 € (Aldi/Lidl, ms-aktuell.de 24.11.2026), Kartoffeln 1,16 €/kg (AMI via klamm.de 18.12.2026). Portionspreise aus den Shorts KW 52: 0,46 + 0,78 + 0,47 + 0,48 + 0,68 + 0,87 + 0,79 = 4,53 €; jedes Gericht für 4 Portionen: 1,83 + 3,13 + 1,89 + 1,91 + 2,73 + 3,46 + 3,17 = 18,12 €.\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "wochenplan essen",
+      "günstig kochen",
+      "unter 1 euro",
+      "sparen",
+      "kochen für lau"
+    ]
+  },
+  "geschaetzte_dauer": "6:11"
+}

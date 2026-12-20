@@ -1,0 +1,113 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Saison",
+  "titel_muster": "gericht_preis",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Rote Bete aus dem Ofen: Das unterschätzte Wintergemüse",
+    "Ofengemüse mit Feta unter 1 €",
+    "Einmal Blech, fertig"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Und rate mal, was das Blech kostet.",
+    "rehook": "Und jetzt das Blech:",
+    "zu": "0,9 € pro Portion",
+    "ende": "nahtlos zum Anfang: Und jetzt rate nochmal:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "roasted beetroot with feta",
+      "titel": "Ofen-Rote-Bete mit Feta",
+      "sticker": "Rate den Preis!",
+      "sprechen": "Rote Bete magst du nicht? Warte, bis du sie aus dem Ofen probierst. Und rate mal, was das Blech kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "chopped beetroot",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg Rote Bete, roh",
+          "preis": 1.29
+        },
+        {
+          "name": "500 g Kartoffeln",
+          "preis": 0.58
+        },
+        {
+          "name": "1 rote Zwiebel",
+          "preis": 0.2
+        },
+        {
+          "name": "200 g Feta",
+          "preis": 1.29
+        },
+        {
+          "name": "Öl, Salz, Thymian",
+          "preis": 0.25
+        }
+      ],
+      "sprechen": "Du brauchst rohe Rote Bete, Kartoffeln, eine rote Zwiebel, Feta, Öl, Salz und Thymian."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "chopped beetroot",
+      "titel": "Schneiden",
+      "sprechen": "Rote Bete schälen, am besten mit Handschuhen, und wie die Kartoffeln in Spalten schneiden."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "vegetables on baking tray",
+      "titel": "Backen",
+      "sprechen": "Mit Öl, Salz und Thymian aufs Blech und fünfunddreißig Minuten bei zweihundert Grad backen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "crumbled feta cheese",
+      "titel": "Feta drüber",
+      "sprechen": "Feta drüberbröseln und nochmal fünf Minuten rein."
+    },
+    {
+      "typ": "summe",
+      "bild": "roasted beetroot with feta",
+      "gesamt": 3.61,
+      "pro_portion": 0.9,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt das Blech: Alles zusammen kostet drei Euro einundsechzig. Das sind neunzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "roasted beetroot with feta",
+      "text": "Rote Bete: ja oder nein?",
+      "sprechen": "Rote Bete: Liebst du sie oder hasst du sie? Schreib es in die Kommentare. Und jetzt rate nochmal:"
+    }
+  ],
+  "slot": "2026-12-23T17:00",
+  "erster_kommentar": "Team Rote Bete oder Team „nie im Leben“? 🟣👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Rote Bete aus dem Ofen: 90 Cent pro Portion 🟣 #kochen #saison",
+    "beschreibung": "Rote Bete aus dem Ofen: Das unterschätzte Wintergemüse\n\nOfen-Rote-Bete mit Feta: 3,61 € für 4 Portionen, 0,9 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "rote bete",
+      "ofengemüse",
+      "saisonal kochen",
+      "vegetarisch",
+      "kochen für lau"
+    ]
+  }
+}

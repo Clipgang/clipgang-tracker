@@ -1,0 +1,73 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "gutschein",
+  "reihe": "Familie",
+  "titel_muster": "frage_zurueck",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Nach der Trennung: Geschenk zurückfordern?",
+    "Ex will die Uhr zurück. Muss ich?",
+    "Es gibt eine Ausnahme, die kaum einer kennt"
+  ],
+  "frage": "Trennung nach Weihnachten: Darf dein Ex das Geschenk zurückfordern? Es gibt eine Ausnahme.",
+  "optionen": [
+    "A: Ja, alles zurück",
+    "B: Nein, meistens nicht"
+  ],
+  "szene_text": "\"Gib mir die Uhr zurück!\"",
+  "urteil": "B: Nein, meistens nicht",
+  "norm": "§§ 516, 530, 1301 BGB",
+  "punkte": [
+    "Geschenkt ist geschenkt: Trennung allein reicht nicht.",
+    "Zurück nur bei grobem Undank, zum Beispiel schwerer Beleidigung.",
+    "Ausnahme Verlobung: Platzt sie, gehen Geschenke zurück."
+  ],
+  "ende": "Was war das teuerste Geschenk, das du je zurückgeben solltest?",
+  "sprechen": {
+    "hook": "Ihr trennt euch nach Weihnachten, und dein Ex will das Geschenk zurück. Musst du es hergeben? Es gibt eine Ausnahme, die kaum einer kennt.",
+    "szene": "Dein Ex steht vor der Tür und sagt: Gib mir die Uhr zurück.",
+    "abstimmung": "Was glaubst du: A, ja, alles zurück, oder B, nein, meistens nicht? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort ist B! Aber jetzt kommt die Ausnahme.",
+    "punkte": [
+      "Geschenkt ist geschenkt. Eine Trennung allein reicht nicht, um ein Geschenk zurückzufordern.",
+      "Zurück geht es nur bei grobem Undank, zum Beispiel bei einer schweren Beleidigung.",
+      "Die Ausnahme: Wart ihr verlobt und die Verlobung platzt, können beide ihre Geschenke zurückverlangen."
+    ],
+    "ende": "Was war das teuerste Geschenk, das du je zurückgeben solltest? Schreib es in die Kommentare. Also, bevor du jetzt die Uhr zurückgibst:"
+  },
+  "stimme": true,
+  "slot": "2026-12-24T13:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "ausnahme",
+    "offen": "Musst du es hergeben? Es gibt eine Ausnahme, die kaum einer kennt.",
+    "rehook": "Aber jetzt kommt die Ausnahme.",
+    "zu": "B, außer bei einer geplatzten Verlobung",
+    "ende": "nahtlos zum Anfang: Also, bevor du jetzt die Uhr zurückgibst:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Ehrlich: Würdest du ein Geschenk nach der Trennung zurückgeben? 💔👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Nach der Trennung: Geschenk zurückgeben? 💔 #recht #beziehung",
+    "beschreibung": "Trennung nach Weihnachten: Darf dein Ex das Geschenk zurückfordern? Es gibt eine Ausnahme.\n\n§ 516 BGB (Schenkung), § 530 BGB (Widerruf nur bei grobem Undank), § 1301 BGB (Rückgabe von Verlobungsgeschenken bei Auflösung des Verlöbnisses).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "geschenk zurückfordern",
+      "trennung",
+      "verlobung",
+      "schenkung",
+      "recht"
+    ]
+  }
+}

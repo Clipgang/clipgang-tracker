@@ -1,0 +1,69 @@
+{
+  "kanal": "jura",
+  "format": "mythos_wahrheit",
+  "szene_typ": "paket_nachbar",
+  "reihe": "Kaufen",
+  "titel_muster": "mythos_aussage",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Online-Geschenk nach Weihnachten zurück? Die Frist!",
+    "Im November bestellt: Kannst du jetzt noch zurückschicken?",
+    "Mythos: 14 Tage ab Bestellung"
+  ],
+  "frage": "Im November online bestellt: Rückgabe geht jetzt nicht mehr. Mythos oder Wahrheit?",
+  "szene_text": "Bestellt am 20. November",
+  "urteil": "Mythos",
+  "norm": "§§ 355, 356 BGB",
+  "punkte": [
+    "14 Tage Widerruf zählen ab Erhalt, nicht ab Bestellung.",
+    "Viele Shops verlängern freiwillig bis Januar. AGB checken!",
+    "Im Laden gekauft? Dort gibt es kein gesetzliches Rückgaberecht."
+  ],
+  "ende": "Was schickst du dieses Jahr zurück?",
+  "sprechen": {
+    "hook": "Du hast das Geschenk im November online bestellt. Kannst du es nach Weihnachten noch zurückschicken? Die Frist rechnen fast alle falsch.",
+    "szene": "Bestellt am zwanzigsten November. Ausgepackt an Heiligabend.",
+    "abstimmung": "Was meinst du: Mythos oder Wahrheit? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Meistens ein Mythos! Und hier ist der Trick.",
+    "punkte": [
+      "Die vierzehn Tage Widerrufsrecht zählen ab dem Tag, an dem das Paket bei dir ankam, nicht ab der Bestellung.",
+      "Der Trick: Viele große Shops verlängern die Rückgabe zu Weihnachten freiwillig bis in den Januar. Schau in die Bedingungen.",
+      "Und im Laden gekauft? Dort gibt es kein gesetzliches Rückgaberecht, nur Kulanz."
+    ],
+    "ende": "Was schickst du dieses Jahr zurück? Schreib es in die Kommentare. Heute Abend: Schlüssel verloren. Zahlst du die ganze Schließanlage?"
+  },
+  "stimme": true,
+  "slot": "2026-12-25T13:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frist_raten",
+    "offen": "Kannst du es nach Weihnachten noch zurückschicken? Die Frist rechnen fast alle falsch.",
+    "rehook": "Und hier ist der Trick.",
+    "zu": "Ab Erhalt, und viele Shops verlängern",
+    "ende": "Heute Abend: Schlüssel verloren. Zahlst du die ganze Schließanlage?"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Welches Geschenk geht dieses Jahr zurück? 😅👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Online-Geschenk zurückschicken: Diese Frist rechnen alle falsch 📦",
+    "beschreibung": "Im November online bestellt: Rückgabe geht jetzt nicht mehr. Mythos oder Wahrheit?\n\n§ 355 Abs. 2, § 356 Abs. 2 BGB: Widerrufsfrist 14 Tage, beginnt bei Waren mit Erhalt. Freiwillig verlängerte Rückgabefristen nach den Bedingungen des Shops. Kein gesetzliches Umtauschrecht beim Kauf im Laden (ohne Mangel).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "widerruf",
+      "rücksendung",
+      "online shopping",
+      "weihnachtsgeschenk",
+      "recht"
+    ]
+  }
+}

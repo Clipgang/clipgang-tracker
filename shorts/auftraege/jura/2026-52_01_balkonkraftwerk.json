@@ -1,0 +1,69 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "lichterkette",
+  "reihe": "Miete",
+  "titel_muster": "situation_legal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Balkonkraftwerk ohne Erlaubnis aufhängen: Legal?",
+    "Dein Vermieter sagt Nein zum Balkonkraftwerk. Darf er das?",
+    "Ein neues BGH-Urteil ändert alles für Mieter"
+  ],
+  "frage": "Balkonkraftwerk aufhängen, Vermieter sagt Nein: Legal? Das Urteil ist ganz neu.",
+  "szene_text": "\"Strom vom Balkon!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "§ 554 BGB, BGH VIII ZR 248/25",
+  "punkte": [
+    "Mieter haben Anspruch auf Erlaubnis für ein Balkonkraftwerk.",
+    "Andere Optik allein reicht dem Vermieter nicht als Grund (BGH, 25.11.2026).",
+    "Aber: erst fragen, dann montieren. Ohne Erlaubnis droht Ärger."
+  ],
+  "ende": "Hast du schon ein Balkonkraftwerk?",
+  "sprechen": {
+    "hook": "Du willst ein Balkonkraftwerk aufhängen, und dein Vermieter sagt Nein. Darf er das? Das Urteil dazu ist ganz neu.",
+    "szene": "Die Module sind schon da. Und jetzt wird es spannend.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Kommt drauf an! Und der Bundesgerichtshof hat gerade entschieden.",
+    "punkte": [
+      "Seit zweitausendvierundzwanzig hast du als Mieter einen Anspruch darauf, dass dein Vermieter ein Balkonkraftwerk erlaubt.",
+      "Im November hat der Bundesgerichtshof klargestellt: Dass der Balkon dann anders aussieht, reicht als Grund für ein Nein nicht.",
+      "Aber Vorsicht: Erst um Erlaubnis fragen, dann montieren. Wer einfach loslegt, riskiert Ärger."
+    ],
+    "ende": "Hast du schon ein Balkonkraftwerk? Schreib es in die Kommentare. Im nächsten Video: drei Dinge, die dein Chef im Urlaub nicht darf."
+  },
+  "stimme": true,
+  "slot": "2026-12-21T13:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "urteil_ganz_neu",
+    "offen": "Darf er das? Das Urteil dazu ist ganz neu.",
+    "rehook": "Und der Bundesgerichtshof hat gerade entschieden.",
+    "zu": "Vermieter muss meist zustimmen, aber erst fragen",
+    "ende": "Im nächsten Video: drei Dinge, die dein Chef im Urlaub nicht darf."
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Balkonkraftwerk: Hast du eins, willst du eins – oder hat dein Vermieter Nein gesagt? ☀️👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Balkonkraftwerk: Darf der Vermieter Nein sagen? ☀️ #mietrecht #recht",
+    "beschreibung": "Balkonkraftwerk aufhängen, Vermieter sagt Nein: Legal? Das Urteil ist ganz neu.\n\n§ 554 Abs. 1 BGB (Anspruch auf Erlaubnis für Steckersolargeräte seit 17.10.2024); BGH, Urteil vom 25.11.2026, VIII ZR 248/25 (Pressemitteilung 226/2026): Optik-Änderung allein macht die Anlage nicht unzumutbar, Vermieter konnte Entfernung nicht verlangen. Quelle: Mietervereinigung Berlin, 26.11.2026 https://www.mietervereinigung-berlin.de/news/bgh-balkonkraftwerk-urteil-mieter-2026.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "balkonkraftwerk",
+      "mietrecht",
+      "bgh urteil",
+      "vermieter",
+      "recht"
+    ]
+  }
+}

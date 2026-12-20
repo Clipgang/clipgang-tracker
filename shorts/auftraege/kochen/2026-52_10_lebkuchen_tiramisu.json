@@ -1,0 +1,117 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Reste retten",
+  "titel_muster": "reste_retten",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Lebkuchen übrig? Mach Tiramisu draus",
+    "Das Weihnachts-Dessert aus Resten",
+    "Rate, was eine Portion kostet"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was eine Portion kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "0,58 € pro Portion",
+    "ende": "nahtlos zum Anfang: Und jetzt rate nochmal:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "tiramisu in glass",
+      "titel": "Lebkuchen-Tiramisu",
+      "sticker": "Rate den Preis!",
+      "sprechen": "Lebkuchen übrig? Mach daraus Tiramisu, ganz ohne Ei. Rate mal, was eine Portion kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "mascarpone cream bowl",
+      "titel": "Für 6 Portionen",
+      "liste": [
+        {
+          "name": "200 g Lebkuchen",
+          "preis": 1.29
+        },
+        {
+          "name": "250 g Mascarpone",
+          "preis": 1.29
+        },
+        {
+          "name": "250 g Magerquark",
+          "preis": 0.55
+        },
+        {
+          "name": "2 EL Zucker",
+          "preis": 0.05
+        },
+        {
+          "name": "200 ml Kaffee",
+          "preis": 0.2
+        },
+        {
+          "name": "Kakao",
+          "preis": 0.1
+        }
+      ],
+      "sprechen": "Du brauchst Lebkuchen, Mascarpone, Quark, Zucker, kalten Kaffee und Kakao."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "mascarpone cream bowl",
+      "titel": "Creme",
+      "sprechen": "Mascarpone, Quark und Zucker glatt rühren."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "layered dessert glass",
+      "titel": "Schichten",
+      "sprechen": "Lebkuchen kurz in Kaffee tunken und abwechselnd mit der Creme schichten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "cocoa powder dusting",
+      "titel": "Kalt stellen",
+      "sprechen": "Zwei Stunden kalt stellen und mit Kakao bestäuben."
+    },
+    {
+      "typ": "summe",
+      "bild": "tiramisu in glass",
+      "gesamt": 3.48,
+      "pro_portion": 0.58,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet drei Euro achtundvierzig. Das sind achtundfünfzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "tiramisu in glass",
+      "text": "Lag dein Tipp richtig?",
+      "sprechen": "Lag dein Tipp richtig? Schreib es in die Kommentare. Und jetzt rate nochmal:"
+    }
+  ],
+  "slot": "2026-12-25T17:00",
+  "erster_kommentar": "Was machst du mit übrigen Plätzchen und Lebkuchen? 🍪👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Lebkuchen übrig? Tiramisu für 58 Cent 🍪 #kochen #dessert",
+    "beschreibung": "Lebkuchen übrig? Mach Tiramisu draus\n\nLebkuchen-Tiramisu: 3,48 € für 6 Portionen, 0,58 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "lebkuchen tiramisu",
+      "reste verwerten",
+      "weihnachtsdessert",
+      "tiramisu",
+      "kochen für lau"
+    ]
+  }
+}

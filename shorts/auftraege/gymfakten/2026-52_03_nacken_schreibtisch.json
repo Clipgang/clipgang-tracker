@@ -1,0 +1,84 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Mach mit",
+  "titel_muster": "mach_mit_minuten",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Nacken verspannt vom Handy? 2 Min. mitmachen",
+    "Diese 3 Übungen lösen deinen Nacken",
+    "Übung 3 spürst du sofort"
+  ],
+  "bausteine": [
+    "uebung",
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "studio",
+  "frage": "Nacken verspannt? 2 Minuten mitmachen",
+  "punkte": [
+    "Kinn nach hinten schieben: 10×",
+    "Kopf zur Seite neigen: 20 s pro Seite",
+    "Schultern rückwärts kreisen: 10×"
+  ],
+  "bilder": [
+    "handy",
+    "stuhl",
+    "uhr"
+  ],
+  "uebung": {
+    "animation": "dehnen",
+    "titel": "Nacken lösen",
+    "checks": [
+      "langsam",
+      "ohne Schmerz",
+      "ruhig atmen"
+    ],
+    "sekunden": 20
+  },
+  "studie": {
+    "quelle": "WHO 2020",
+    "aussage": "Lange Sitzzeit begrenzen, jede Bewegung zählt."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "uebung3_wirkt",
+    "chip": "Gleich: Übung 3, die du sofort spürst",
+    "chip_bis": "punkt:3",
+    "offen": "Nacken verspannt vom Handy und vom Schreibtisch? Mach diese drei Übungen mit, das dauert zwei Minuten.",
+    "rehook": "Und Übung drei, die spürst du sofort",
+    "zu": "Schulterkreisen löst sofort",
+    "ende": "nahtlos zum Anfang: Und wenn der Nacken morgen wieder zieht:"
+  },
+  "ende": "Wo zwickt es bei dir?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Nacken verspannt vom Handy und vom Schreibtisch? Mach diese drei Übungen mit, das dauert zwei Minuten.",
+    "punkte": [
+      "Übung eins: Kinn gerade nach hinten schieben, als würdest du ein Doppelkinn machen. Zehnmal.",
+      "Übung zwei: Kopf langsam zur Seite neigen, Ohr Richtung Schulter. Zwanzig Sekunden pro Seite.",
+      "Und Übung drei, die spürst du sofort: Schultern zehnmal langsam nach hinten kreisen."
+    ],
+    "uebung": "Halten. Zwanzig Sekunden. Ruhig atmen. Und Seite wechseln.",
+    "studie": "Die Weltgesundheitsorganisation sagt: Sitzzeit unterbrechen, jede Bewegung zählt.",
+    "ende": "Mach das heute in deiner Pause. Es darf ziehen, aber nie wehtun. Wo zwickt es bei dir? Und wenn der Nacken morgen wieder zieht:"
+  },
+  "erster_kommentar": "Nacken, Schultern oder unterer Rücken: Wo zwickt es bei dir? Dazu mache ich die nächste Übung 👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-22T07:30",
+  "youtube": {
+    "titel": "Nacken verspannt vom Handy? 2 Min. mitmachen 🧘 #nacken #büro",
+    "beschreibung": "Nacken verspannt vom Handy? 2 Min. mitmachen\n\nNacken verspannt? 2 Minuten mitmachen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "nacken verspannt",
+      "nacken übungen",
+      "büro",
+      "mobility",
+      "fitwise"
+    ]
+  }
+}

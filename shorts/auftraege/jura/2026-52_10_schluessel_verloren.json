@@ -1,0 +1,73 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "zweitschluessel",
+  "reihe": "Miete",
+  "titel_muster": "frage_wer_zahlt",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Schlüssel verloren: Zahlst du die ganze Schließanlage?",
+    "Ein Schlüssel weg – und der Vermieter will Tausende",
+    "Der BGH hat dazu ganz klar entschieden"
+  ],
+  "frage": "Wohnungsschlüssel verloren: Musst du die ganze Schließanlage zahlen? Das kann Tausende kosten.",
+  "optionen": [
+    "A: Ja, sofort alles",
+    "B: Nur wenn wirklich getauscht wird"
+  ],
+  "szene_text": "*Schlüssel weg*",
+  "urteil": "B: Nur wenn wirklich getauscht wird",
+  "norm": "BGH VIII ZR 205/13",
+  "punkte": [
+    "Zahlen musst du nur, wenn die Anlage wirklich ausgetauscht wird.",
+    "Und nur, wenn der Tausch wegen Missbrauchsgefahr nötig ist.",
+    "Tipp: Viele Haftpflicht-Versicherungen zahlen verlorene Schlüssel."
+  ],
+  "ende": "Hast du schon mal einen Schlüssel verloren?",
+  "sprechen": {
+    "hook": "Wohnungsschlüssel verloren, und der Vermieter will die ganze Schließanlage tauschen. Das kann Tausende kosten. Musst du das zahlen?",
+    "szene": "Die Taschen sind leer. Der Schlüssel ist weg.",
+    "abstimmung": "Was glaubst du: A, ja, sofort alles, oder B, nur wenn wirklich getauscht wird? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort ist B! Und es gibt noch einen Tipp.",
+    "punkte": [
+      "Der Bundesgerichtshof sagt: Zahlen musst du nur, wenn die Schließanlage auch wirklich ausgetauscht wird.",
+      "Und nur, wenn der Austausch nötig ist, weil sonst jemand Fremdes in das Haus kommen könnte.",
+      "Der Tipp: Viele private Haftpflichtversicherungen zahlen für verlorene Schlüssel. Schau in deinen Vertrag."
+    ],
+    "ende": "Hast du schon mal einen Schlüssel verloren? Schreib es in die Kommentare. Also keine Panik, wenn der Vermieter fragt:"
+  },
+  "stimme": true,
+  "slot": "2026-12-25T19:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "wer_zahlt",
+    "offen": "Musst du das zahlen?",
+    "rehook": "Und es gibt noch einen Tipp.",
+    "zu": "B: nur bei tatsächlichem Austausch",
+    "ende": "nahtlos zum Anfang: Also keine Panik, wenn der Vermieter fragt:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Wo hast du schon mal deinen Schlüssel verloren? 🔑👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Schlüssel verloren: Zahlst du die Schließanlage? 🔑 #mietrecht #recht",
+    "beschreibung": "Wohnungsschlüssel verloren: Musst du die ganze Schließanlage zahlen? Das kann Tausende kosten.\n\nBGH, Urteil vom 05.03.2014, VIII ZR 205/13: Schadensersatz für die Erneuerung einer Schließanlage nur, wenn sie tatsächlich ausgetauscht wurde und der Austausch wegen Missbrauchsgefahr erforderlich war. Schlüsselverlust ist oft in der privaten Haftpflicht mitversichert (Vertrag prüfen).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "schlüssel verloren",
+      "schließanlage",
+      "mietrecht",
+      "bgh",
+      "recht"
+    ]
+  }
+}

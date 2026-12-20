@@ -1,0 +1,114 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Reste retten",
+  "titel_muster": "reste_retten",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Kartoffeln von gestern? Bratkartoffeln mit Ei",
+    "Reste vom Festessen: so wird's knusprig",
+    "Der Trick für knusprige Bratkartoffeln"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Der Trick kommt gleich.",
+    "rehook": "Und jetzt der Trick:",
+    "zu": "0,87 € pro Portion",
+    "ende": "Heute Abend: Lebkuchen-Tiramisu"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "fried potatoes with fried egg",
+      "titel": "Bratkartoffeln mit Spiegelei",
+      "sticker": "0,87 € pro Portion",
+      "sprechen": "Kartoffeln von gestern übrig? Daraus werden die knusprigsten Bratkartoffeln. Der Trick kommt gleich."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "sliced boiled potatoes",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg gekochte Kartoffeln",
+          "preis": 1.16
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.15
+        },
+        {
+          "name": "100 g Speckwürfel",
+          "preis": 0.8
+        },
+        {
+          "name": "4 Eier",
+          "preis": 1.2
+        },
+        {
+          "name": "Öl, Salz, Pfeffer",
+          "preis": 0.15
+        }
+      ],
+      "sprechen": "Du brauchst gekochte Kartoffeln vom Vortag, eine Zwiebel, Speckwürfel, vier Eier und Öl."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "sliced boiled potatoes",
+      "titel": "Schneiden",
+      "sprechen": "Kalte Kartoffeln in Scheiben schneiden."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "fried potatoes pan",
+      "titel": "Braten",
+      "sprechen": "Und jetzt der Trick: heißes Öl und die Kartoffeln erst nach fünf Minuten wenden. Dann werden sie knusprig."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "fried eggs in pan",
+      "titel": "Speck und Ei",
+      "sprechen": "Speck und Zwiebel dazu, zum Schluss die Spiegeleier."
+    },
+    {
+      "typ": "summe",
+      "bild": "fried potatoes with fried egg",
+      "gesamt": 3.46,
+      "pro_portion": 0.87,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Trick: Alles zusammen kostet drei Euro sechsundvierzig. Das sind siebenundachtzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "fried potatoes with fried egg",
+      "text": "Was ist übrig?",
+      "sprechen": "Was ist bei euch vom Festessen übrig? Schreib es in die Kommentare. Heute Abend: Tiramisu aus Lebkuchen."
+    }
+  ],
+  "teaser": "Heute Abend: Lebkuchen-Tiramisu",
+  "slot": "2026-12-25T11:00",
+  "erster_kommentar": "Was ist bei euch vom Festessen übrig geblieben? 🥔👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Bratkartoffeln aus Resten für 87 Cent 🍳 #kochen #restekochen",
+    "beschreibung": "Kartoffeln von gestern? Bratkartoffeln mit Ei\n\nBratkartoffeln mit Spiegelei: 3,46 € für 4 Portionen, 0,87 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "bratkartoffeln",
+      "reste verwerten",
+      "kartoffeln",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  }
+}

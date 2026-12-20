@@ -1,0 +1,89 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 2 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 2 von 30: Plank",
+    "Jeden Tag 1 Minute fitter – Tag 2",
+    "Tag 2: Fehler 3 macht fast jeder"
+  ],
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops"
+  ],
+  "kulisse": "schlafzimmer",
+  "frage": "Tag 2 von 30: Plank",
+  "punkte": [
+    "Unterarme unter die Schultern",
+    "Körper wie ein Brett",
+    "Atmen nicht vergessen"
+  ],
+  "bilder": [
+    "uhr",
+    "blitz",
+    "herz"
+  ],
+  "uebung": {
+    "animation": "plank",
+    "titel": "Plank",
+    "checks": [
+      "Körper eine Linie",
+      "Bauch fest",
+      "ruhig atmen"
+    ],
+    "sekunden": 20
+  },
+  "tag": 2,
+  "tage": 30,
+  "studie": {
+    "quelle": "ACSM 2026, über 130 Studien",
+    "aussage": "Am wichtigsten ist, überhaupt regelmäßig zu trainieren."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:3",
+    "offen": "Zwanzig Sekunden, die deinen ganzen Rumpf stärken.",
+    "rehook": "Und der Fehler, den fast alle machen",
+    "zu": "Fehler drei vermieden, 20 s geschafft",
+    "ende": "Morgen: Tag 3 – Hampelmann"
+  },
+  "teaser": "Morgen: Tag 3 – Hampelmann",
+  "ende": "Und schreib mir: Tag zwei, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag zwei von dreißig. Zwanzig Sekunden, die deinen ganzen Rumpf stärken.",
+    "punkte": [
+      "Unterarme direkt unter die Schultern.",
+      "Dein Körper ist ein gerades Brett, der Po hängt nicht durch.",
+      "Und der Fehler, den fast alle machen: Luft anhalten. Atme ruhig weiter."
+    ],
+    "uebung": "Zwanzig Sekunden halten. Los geht's. Noch zehn. Fünf, vier, drei, zwei, eins. Geschafft!",
+    "studie": "Eine große Auswertung von über hundertdreißig Studien sagt: Am wichtigsten ist, dass du überhaupt regelmäßig trainierst.",
+    "ende": "Mach das heute Abend. Und schreib mir: Tag zwei, geschafft!",
+    "teaser": "Morgen kommt Tag drei."
+  },
+  "erster_kommentar": "Tag 2 geschafft? Schreib „✅ Tag 2“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-22T19:30",
+  "youtube": {
+    "titel": "Tag 2 von 30: Plank in 1 Minute 💪 #fitness #challenge",
+    "beschreibung": "Tag 2 von 30: Plank\n\nTag 2 von 30: Plank. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Wichtigstes ist, überhaupt regelmäßig zu trainieren; zwei Einheiten pro Woche, Eigengewicht reicht, nicht bis zum Muskelversagen nötig. Zusammenfassung: Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "plank",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  }
+}

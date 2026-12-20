@@ -1,0 +1,69 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "boeller",
+  "reihe": "Silvester",
+  "titel_muster": "situation_legal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Böller neben dem Fachwerkhaus: Auch an Silvester verboten?",
+    "An Silvester ist alles erlaubt? Nicht hier!",
+    "Hier darfst du selbst um Mitternacht nicht böllern"
+  ],
+  "frage": "Silvester, Mitternacht, Böller neben dem Fachwerkhaus: Legal? Hier ist es sogar dann verboten.",
+  "szene_text": "\"Ist doch Silvester!\"",
+  "urteil": "Illegal",
+  "norm": "§ 23 Abs. 1 1. SprengV",
+  "punkte": [
+    "Verboten: in der Nähe von Kirchen, Krankenhäusern, Kinder- und Altenheimen.",
+    "Auch bei Reet- und Fachwerkhäusern ist Böllern tabu.",
+    "Viele Städte haben zusätzlich Verbotszonen. Bußgeld möglich."
+  ],
+  "ende": "Gibt es bei dir eine Böllerverbotszone?",
+  "sprechen": {
+    "hook": "Es ist Silvester, Mitternacht, und du zündest einen Böller direkt neben einem Fachwerkhaus. Legal? Hier ist es selbst an Silvester verboten.",
+    "szene": "Du denkst dir: Ist doch Silvester, da ist alles erlaubt.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist illegal! Und es gibt noch mehr solche Orte.",
+    "punkte": [
+      "Auch an Silvester verboten ist das Böllern in der Nähe von Kirchen, Krankenhäusern, Kinderheimen und Altenheimen.",
+      "Dasselbe gilt bei Häusern mit Reetdach und bei Fachwerkhäusern.",
+      "Viele Städte haben dazu eigene Verbotszonen. Wer dort knallt, riskiert ein Bußgeld."
+    ],
+    "ende": "Gibt es bei dir eine Böllerverbotszone? Schreib es in die Kommentare. Also schau dich um, bevor du anzündest, und frag dich:"
+  },
+  "stimme": true,
+  "slot": "2026-12-26T13:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "strafe_hoeher",
+    "offen": "Legal? Hier ist es selbst an Silvester verboten.",
+    "rehook": "Und es gibt noch mehr solche Orte.",
+    "zu": "Illegal: Schutzorte und Verbotszonen",
+    "ende": "nahtlos zum Anfang: Also schau dich um, bevor du anzündest, und frag dich:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Team Böller oder Team Feuerwerksverbot? 🧨👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Böllern neben dem Fachwerkhaus: Auch an Silvester verboten? 🧨 #recht",
+    "beschreibung": "Silvester, Mitternacht, Böller neben dem Fachwerkhaus: Legal? Hier ist es sogar dann verboten.\n\n§ 23 Abs. 1 der 1. SprengV: Abbrennen pyrotechnischer Gegenstände in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen sowie besonders brandempfindlichen Gebäuden (Reet-, Fachwerkhäuser) verboten; Gemeinden können weitere Verbotszonen festlegen. Verstöße sind Ordnungswidrigkeiten (§ 46 1. SprengV, § 41 SprengG).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "silvester",
+      "böller",
+      "feuerwerk",
+      "verbotszone",
+      "recht"
+    ]
+  }
+}

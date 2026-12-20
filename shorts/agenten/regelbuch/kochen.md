@@ -1,7 +1,11 @@
 # Regelbuch Kochen für LAU (kochen)
 Noch nicht verbunden. Regeln entstehen, sobald Daten da sind.
 
+## Regeln
+- 16.12.2026 (Bau): Pflicht `loops.chip` und `teaser`, Preis-Auflösung erst in der Summe.
+
 ## Hypothesen (testen)
-- 14.12.2026 (Bre): Open Loops & Closed Loops sind Pflicht (2_regie.md). Welche Loop-Art am besten hält, per A/B-Test und Auswertung "Loop-Art" klären.
-- 14.12.2026 (Recherche, wissen/viralitaet_2026-12.md Punkte 4, 24, 27): Gericht als Suchbegriff vorn im Titel ("Linsencurry für
-  <Preis mit Quelle> €: …"), Rezept-Shorts eher kurz (A/B-Test Länge), Fotos/Szenen nicht als reine Diashow: jede Szene mit Sprechtext und Bewegung.
+- Noch nicht verbunden (kein Upload-Protokoll). Regeln entstehen, sobald Daten da sind.
+- 14.12.2026 (Bre): Open/Closed Loops Pflicht. KW 52 A/B-Test "loop_teaser_vs_nahtlos" läuft mit, damit beim Start Daten da sind.
+- 14.12.2026 (Recherche): Gericht als Suchbegriff vorn im Titel, Rezept-Shorts eher kurz, keine Diashow.
+- 20.12.2026: Preisaktionen als Hook (Butter 0,99 €, Nudeln 0,59 €) und Reste-Reihe nach den Feiertagen testen.

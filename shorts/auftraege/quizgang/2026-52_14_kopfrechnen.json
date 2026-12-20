@@ -1,0 +1,137 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "rechnen",
+  "themenwelt": "Logik & Rechnen",
+  "reihe": "Kopfrechnen",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Stufe 5 ist ein fieser Trick",
+    "Rechnest du alle 5 ohne Taschenrechner?",
+    "Bei Stufe 4 tippen fast alle falsch"
+  ],
+  "stimme": true,
+  "hook": "Kopfrechnen: Stufe 5 ist ein fieser Trick",
+  "frage": "Kopfrechnen",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 4 ist eine Falle",
+    "offen": "Stufe 4 ist eine Falle!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Der Ball kostet fünf Cent, nicht zehn",
+    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+  },
+  "sprechen": {
+    "hook": "Heute: Kopfrechnen!",
+    "ansagen": [
+      "Stufe eins. Was ist fünfzehn mal vier?",
+      "Was sind fünfundzwanzig Prozent von achtzig?",
+      "Was ist die Hälfte von drei Komma fünf?",
+      "Jetzt wird es schwer. Ball und Schläger kosten zusammen einen Euro zehn. Der Schläger kostet einen Euro mehr als der Ball. Was kostet der Ball?",
+      "Stufe fünf! Was ist neunzehn mal einundzwanzig?"
+    ],
+    "antworten": [
+      "Sechzig! Einfach zweimal verdoppeln.",
+      "Zwanzig! Fünfundzwanzig Prozent sind ein Viertel.",
+      "Eins Komma sieben fünf!",
+      "Fünf Cent! Zehn Cent tippen die meisten, aber dann wäre der Schläger nur neunzig Cent teurer.",
+      "Dreihundertneunundneunzig! Trick: zwanzig mal zwanzig, minus eins."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+  },
+  "fragen": [
+    {
+      "frage": "Was ist 15 mal 4?",
+      "visual": {
+        "typ": "bild",
+        "suche": "chalkboard with math",
+        "ersatz": "15 × 4"
+      },
+      "antwort": "60",
+      "zusatz": "Trick: 15 × 2 × 2",
+      "fakt": "Erst verdoppeln, dann nochmal verdoppeln."
+    },
+    {
+      "frage": "Was sind 25 % von 80?",
+      "visual": {
+        "typ": "text",
+        "text": "25 % von 80"
+      },
+      "antwort": "20",
+      "zusatz": "ein Viertel",
+      "fakt": "Fünfundzwanzig Prozent sind ein Viertel."
+    },
+    {
+      "frage": "Was ist die Hälfte von 3,5?",
+      "visual": {
+        "typ": "text",
+        "text": "3,5 : 2"
+      },
+      "antwort": "1,75",
+      "zusatz": "1,5 + 0,25",
+      "fakt": "Erst drei halbieren, dann den Rest."
+    },
+    {
+      "frage": "Ball + Schläger: 1,10 €. Schläger 1 € teurer. Ball?",
+      "visual": {
+        "typ": "text",
+        "text": "Ball = ?"
+      },
+      "antwort": "5 Cent",
+      "zusatz": "nicht 10 Cent",
+      "fakt": "Zehn Cent tippen die meisten.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Ball",
+            0.05
+          ],
+          [
+            "Schläger",
+            1.05
+          ]
+        ],
+        "einheit": "€"
+      }
+    },
+    {
+      "frage": "Was ist 19 mal 21?",
+      "visual": {
+        "typ": "text",
+        "text": "19 × 21"
+      },
+      "antwort": "399",
+      "zusatz": "20 × 20 − 1",
+      "fakt": "Trick: zwanzig mal zwanzig minus eins."
+    }
+  ],
+  "slot": "2026-12-27T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du – ehrlich ohne Taschenrechner? 🧮",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Kopfrechnen: Stufe 4 ist eine fiese Falle 🧮 #mathe #quiz",
+    "beschreibung": "Kopfrechnen: Stufe 5 ist ein fieser Trick Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Ball-und-Schläger-Aufgabe: Cognitive Reflection Test (Frederick, 2005, Journal of Economic Perspectives). Rechenwege selbst geprüft.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "kopfrechnen",
+      "mathe",
+      "logik",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

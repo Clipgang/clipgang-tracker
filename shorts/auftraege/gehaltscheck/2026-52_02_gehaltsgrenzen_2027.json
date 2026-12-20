@@ -1,0 +1,101 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "ranking",
+  "reihe": "Top 5",
+  "titel_muster": "top5_platz1",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Die 5 wichtigsten Gehaltsgrenzen 2027",
+    "Ab diesem Gehalt zahlst du weniger Abgaben",
+    "Platz 1 betrifft nur wenige – aber die richtig"
+  ],
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026)",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "platz1",
+    "chip": "Gleich: Platz 1",
+    "chip_bis": 3,
+    "offen": "Platz eins kommt ganz zum Schluss.",
+    "rehook": "Und jetzt Platz zwei",
+    "zu": "Platz 1",
+    "ende": "nahtlos zum Anfang: Und weißt du jetzt, was Platz fünf ist?"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "5 Gehaltsgrenzen 2027 – Platz 1 zuletzt",
+      "groesse": 92,
+      "sprechen": "Die fünf wichtigsten Gehaltsgrenzen ab Januar. Platz eins kommt ganz zum Schluss."
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.8,
+      "titel": "Platz 5 bis 3",
+      "abstand": 2.2,
+      "werte": [
+        {
+          "name": "Minijob",
+          "wert": 633,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Mindestlohn Vollzeit",
+          "wert": 2531,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Kranken-/Pflegevers.",
+          "wert": 6375,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "brutto im Monat",
+      "sprechen": "Platz fünf: Minijob bis sechshundertdreiunddreißig Euro. Platz vier: Mindestlohn in Vollzeit, rund zweitausendfünfhunderteinunddreißig Euro. Platz drei: Ab sechstausenddreihundertfünfundsiebzig Euro steigt dein Kranken- und Pflegebeitrag nicht mehr."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 2: PRIVAT VERSICHERN",
+      "frage": "Ab diesem Monatsgehalt:",
+      "wert": 7013,
+      "unter": "brutto im Monat (84.150 € im Jahr)",
+      "sprechen": "Und jetzt Platz zwei. Ab etwa siebentausenddreizehn Euro im Monat darfst du in die private Krankenversicherung."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 1: RENTE",
+      "frage": "Darüber kein Rentenbeitrag:",
+      "wert": 8850,
+      "unter": "brutto im Monat",
+      "sprechen": "Platz eins: Ab achttausendachthundertfünfzig Euro im Monat steigt dein Rentenbeitrag nicht mehr."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Welche Grenze betrifft dich?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Welche Grenze betrifft dich? Schreib es in die Kommentare. Und weißt du jetzt, was Platz fünf ist?"
+    }
+  ],
+  "slot": "2026-12-21T17:30",
+  "erster_kommentar": "Welche Gehaltsgrenze ist für dich am wichtigsten? 📊👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Gehaltsgrenzen 2027: Platz 1 hättest du nie erraten 📊 #gehalt #2027",
+    "beschreibung": "Die 5 wichtigsten Gehaltsgrenzen 2027\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Verbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): Minijob 633 €, Mindestlohn 14,60 €, Beitragsbemessungsgrenze KV/PV 6.375 €/Monat, RV/AV 8.850 €/Monat, Versicherungspflichtgrenze 84.150 €/Jahr https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 . Mindestlohn Vollzeit = 14,60 € × 173,33 h = 2.530,62 €; 84.150 € ÷ 12 = 7.012,50 €.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "beitragsbemessungsgrenze 2027",
+      "versicherungspflichtgrenze",
+      "minijob 2027",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

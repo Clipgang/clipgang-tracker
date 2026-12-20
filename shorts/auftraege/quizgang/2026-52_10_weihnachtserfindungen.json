@@ -1,0 +1,145 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Geschichte",
+  "reihe": "Wie alt ist …?",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Die erste Weihnachtskarte ist älter als du denkst",
+    "Wer hat den Adventskalender erfunden?",
+    "Weihnachten früher: Stufe 5 überrascht"
+  ],
+  "stimme": true,
+  "hook": "Weihnachten früher: Stufe 5 ist älter als gedacht",
+  "frage": "Weihnachtserfindungen",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 ist älter als gedacht",
+    "offen": "Stufe 5 ist älter als gedacht!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Erste Weihnachtskarte: 1843 in London",
+    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+  },
+  "sprechen": {
+    "hook": "Weihnachten früher!",
+    "ansagen": [
+      "Stufe eins. Woher kommt der Brauch mit dem Weihnachtsbaum?",
+      "In welchem Ort wurden Christbaumkugeln aus Glas erfunden?",
+      "Was ist älter, der Lebkuchen oder die Tafel Schokolade?",
+      "Jetzt wird es schwer. Wer hat den ersten gedruckten Adventskalender verkauft?",
+      "Stufe fünf! Wann wurde die erste Weihnachtskarte verschickt?"
+    ],
+    "antworten": [
+      "Aus dem deutschsprachigen Raum! Frühe Belege stammen aus dem sechzehnten Jahrhundert.",
+      "In Lauscha in Thüringen! Dort bläst man sie bis heute.",
+      "Der Lebkuchen! Die erste Schokoladentafel gab es erst achtzehnhundertsiebenundvierzig.",
+      "Gerhard Lang aus München! Das war neunzehnhundertacht.",
+      "Achtzehnhundertdreiundvierzig in London!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+  },
+  "fragen": [
+    {
+      "frage": "Woher kommt der Weihnachtsbaum?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Deutschland",
+        "rechts": "USA",
+        "text": "Woher?"
+      },
+      "antwort": "Deutschland",
+      "zusatz": "16. Jahrhundert",
+      "fakt": "Frühe Belege stammen aus dem sechzehnten Jahrhundert."
+    },
+    {
+      "frage": "Wo wurden Glas-Christbaumkugeln erfunden?",
+      "visual": {
+        "typ": "bild",
+        "suche": "glass christmas ornaments",
+        "ersatz": "Wo?"
+      },
+      "antwort": "Lauscha, Thüringen",
+      "zusatz": "19. Jahrhundert",
+      "fakt": "Dort bläst man sie bis heute."
+    },
+    {
+      "frage": "Was ist älter: Lebkuchen oder Schokotafel?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Lebkuchen",
+        "rechts": "Schokotafel",
+        "text": "Älter?"
+      },
+      "antwort": "Lebkuchen",
+      "zusatz": "Mittelalter",
+      "fakt": "Die erste Schokotafel gab es achtzehnhundertsiebenundvierzig."
+    },
+    {
+      "frage": "Wer druckte den ersten Adventskalender?",
+      "visual": {
+        "typ": "text",
+        "text": "Wer?"
+      },
+      "antwort": "Gerhard Lang",
+      "zusatz": "München, 1908",
+      "fakt": "Er kam aus München."
+    },
+    {
+      "frage": "Wann gab es die erste Weihnachtskarte?",
+      "visual": {
+        "typ": "text",
+        "text": "Jahr?"
+      },
+      "antwort": "1843",
+      "zusatz": "London",
+      "fakt": "Sie wurde in London gedruckt.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Weihnachtskarte",
+            183
+          ],
+          [
+            "Schokotafel",
+            179
+          ],
+          [
+            "Adventskalender",
+            118
+          ]
+        ],
+        "einheit": "Jahre alt"
+      }
+    }
+  ],
+  "slot": "2026-12-25T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Welcher Weihnachtsbrauch ist bei euch der älteste? 🎄",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Weihnachten früher: Stufe 5 ist älter als gedacht 📜 #geschichte #quiz",
+    "beschreibung": "Weihnachten früher: Stufe 5 ist älter als gedacht Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Weihnachtsbaum (frühe Belege 16. Jh., Elsass/Südwestdeutschland) und erster gedruckter Adventskalender (Gerhard Lang, 1908): Haus der Geschichte / Brauchtumsforschung, u. a. planet-wissen.de; Christbaumkugeln aus Lauscha: Museum für Glaskunst Lauscha; erste Schokoladentafel 1847 (J. S. Fry & Sons): Encyclopaedia Britannica; erste Weihnachtskarte 1843 (Henry Cole, London): Victoria and Albert Museum. Alter Stand 2026.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "weihnachten geschichte",
+      "adventskalender",
+      "geschichte",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

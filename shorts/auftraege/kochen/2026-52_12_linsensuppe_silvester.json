@@ -1,0 +1,118 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Saison",
+  "titel_muster": "gericht_preis",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Linsen an Silvester: Warum das Glück bringen soll",
+    "Linsensuppe für 79 Cent",
+    "Der Brauch kommt aus Italien"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "brauch_aufloesen",
+    "chip": "Gleich: warum Linsen Glück bringen",
+    "offen": "Erst die Suppe, für unter achtzig Cent.",
+    "rehook": "Und jetzt die Antwort:",
+    "zu": "0,79 € pro Portion",
+    "ende": "Heute Abend: Raclette für 4 unter 9 €"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "lentil soup with sausage",
+      "titel": "Linsensuppe mit Würstchen",
+      "sticker": "0,79 € pro Portion",
+      "sprechen": "Warum essen so viele an Silvester Linsen? Die Antwort kommt am Ende. Erst die Suppe, für unter achtzig Cent."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "chopped vegetables pot",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "250 g Tellerlinsen",
+          "preis": 0.73
+        },
+        {
+          "name": "2 Möhren, 1 Zwiebel",
+          "preis": 0.45
+        },
+        {
+          "name": "2 Kartoffeln",
+          "preis": 0.25
+        },
+        {
+          "name": "1 l Gemüsebrühe",
+          "preis": 0.2
+        },
+        {
+          "name": "Essig",
+          "preis": 0.05
+        },
+        {
+          "name": "4 Wiener Würstchen",
+          "preis": 1.49
+        }
+      ],
+      "sprechen": "Du brauchst Linsen, Möhren, eine Zwiebel, zwei Kartoffeln, Brühe, einen Schuss Essig und Wiener Würstchen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "chopped vegetables pot",
+      "titel": "Anschwitzen",
+      "sprechen": "Gemüse würfeln und im Topf anschwitzen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "lentil soup pot",
+      "titel": "Köcheln",
+      "sprechen": "Linsen und Brühe dazu und etwa dreißig Minuten köcheln."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "sliced sausages soup",
+      "titel": "Abschmecken",
+      "sprechen": "Würstchen in Scheiben rein und mit einem Schuss Essig abschmecken."
+    },
+    {
+      "typ": "summe",
+      "bild": "lentil soup with sausage",
+      "gesamt": 3.17,
+      "pro_portion": 0.79,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt die Antwort: Alles zusammen kostet drei Euro siebzehn. Das sind neunundsiebzig Cent pro Portion. Und der Brauch: In Italien stehen Linsen für Münzen, also für Geld im neuen Jahr."
+    },
+    {
+      "typ": "ende",
+      "bild": "lentil soup with sausage",
+      "text": "Esst ihr Linsen?",
+      "sprechen": "Esst ihr an Silvester Linsen? Schreib es in die Kommentare. Heute Abend: Raclette für vier Leute unter neun Euro."
+    }
+  ],
+  "teaser": "Heute Abend: Raclette für 4 unter 9 €",
+  "slot": "2026-12-27T11:00",
+  "erster_kommentar": "Was gibt's bei euch an Silvester: Linsen, Raclette oder Fondue? 🎆👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Linsen an Silvester: Warum sie Glück bringen sollen 🍀 #kochen",
+    "beschreibung": "Linsen an Silvester: Warum das Glück bringen soll\n\nLinsensuppe mit Würstchen: 3,17 € für 4 Portionen, 0,79 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). Brauch: Linsen (lenticchie) an Silvester als Symbol für Geld/Münzen in Italien (z. B. Enciclopedia Treccani, Brauchtum Capodanno).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "linsensuppe",
+      "silvester essen",
+      "glück",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  }
+}

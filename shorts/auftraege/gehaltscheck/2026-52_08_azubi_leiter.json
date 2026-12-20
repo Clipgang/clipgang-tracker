@@ -1,0 +1,97 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "reihe": "Schätz mal!",
+  "titel_muster": "schaetz_mal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Schätz mal: Was bekommt ein Azubi im 4. Jahr?",
+    "Azubi 2027: So wächst dein Gehalt jedes Jahr",
+    "Die Zahl im 4. Jahr überrascht"
+  ],
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: BIBB, § 17 BBiG (Ausbildungsbeginn 2027)",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: das 4. Lehrjahr",
+    "chip_bis": 3,
+    "offen": "Schätz mal: Wie viel bekommt ein Azubi im vierten Lehrjahr mindestens? Dein Tipp in die Kommentare.",
+    "rehook": "Im zweiten Jahr rund neunhundertzwei Euro, im dritten rund tausendeinunddreißig.",
+    "zu": "das 4. Lehrjahr",
+    "ende": "Morgen: Lehrer an Grundschule oder Gymnasium?"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Schätz mal: Azubi im 4. Jahr?",
+      "groesse": 92,
+      "sprechen": "Schätz mal: Wie viel bekommt ein Azubi im vierten Lehrjahr mindestens? Dein Tipp in die Kommentare."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "1. LEHRJAHR",
+      "frage": "Mindestens:",
+      "wert": 764,
+      "unter": "Ausbildungsbeginn 2027",
+      "sprechen": "Im ersten Jahr sind es mindestens siebenhundertvierundsechzig Euro."
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.6000000000000005,
+      "titel": "Lohn-Leiter Azubi",
+      "abstand": 2.2,
+      "werte": [
+        {
+          "name": "2. Jahr",
+          "wert": 902,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "3. Jahr",
+          "wert": 1031,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "mindestens, brutto im Monat",
+      "sprechen": "Im zweiten Jahr rund neunhundertzwei Euro, im dritten rund tausendeinunddreißig."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "4. LEHRJAHR",
+      "frage": "Mindestens:",
+      "wert": 1070,
+      "unter": "+40 % zum 1. Jahr",
+      "sprechen": "Und im vierten Jahr: mindestens tausendsiebzig Euro."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Was bekommst du?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Was bekommst du in deiner Ausbildung? Schreib es in die Kommentare. Morgen: Lehrer an Grundschule oder Gymnasium?."
+    }
+  ],
+  "teaser": "Morgen: Lehrer an Grundschule oder Gymnasium?",
+  "slot": "2026-12-24T17:30",
+  "erster_kommentar": "Welches Lehrjahr bist du – und passt die Zahl? 🧰👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Schätz mal: Was bekommt ein Azubi im 4. Jahr? 🧰 #azubi #gehalt",
+    "beschreibung": "Schätz mal: Was bekommt ein Azubi im 4. Jahr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Mindestausbildungsvergütung für Ausbildungsbeginn 2027: 764 € im 1. Jahr, +18 % im 2., +35 % im 3., +40 % im 4. Jahr (§ 17 BBiG; BIBB-Pressemitteilung 07.10.2026). 4. Jahr mindestens 1.070 €: news.de, 11.12.2026. Tarifverträge können abweichen (meist mehr).\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "azubi gehalt 2027",
+      "mindestausbildungsvergütung",
+      "ausbildung",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Tiere",
+  "reihe": "Tier-Quiz",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Dieses Tier friert ein und lebt weiter",
+    "Tiere im Winter: Stufe 5 glaubt keiner",
+    "Welches Tier schläft wirklich?"
+  ],
+  "stimme": true,
+  "hook": "Tiere im Winter: Stufe 5 ist unglaublich",
+  "frage": "Tiere Winter",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 glaubt dir keiner",
+    "offen": "Stufe 5 glaubt dir keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Der Waldfrosch friert ein und taut wieder auf",
+    "ende": "Heute Abend: Weihnachtserfindungen"
+  },
+  "sprechen": {
+    "hook": "Heute: Wintertiere!",
+    "ansagen": [
+      "Stufe eins. Welches Tier zieht den Schlitten vom Weihnachtsmann?",
+      "Wer hält echten Winterschlaf, der Igel oder das Eichhörnchen?",
+      "Warum stehen Kaiserpinguine so eng zusammen?",
+      "Jetzt wird es schwer. Wie stark kühlt ein Igel im Winterschlaf ab?",
+      "Stufe fünf! Welches Tier kann einfrieren und trotzdem weiterleben?"
+    ],
+    "antworten": [
+      "Das Rentier! Auch die Weibchen tragen ein Geweih.",
+      "Der Igel! Eichhörnchen halten nur Winterruhe.",
+      "Gegen die Kälte! In der Mitte wird es richtig warm.",
+      "Auf rund fünf Grad! Sein Herz schlägt dann ganz langsam.",
+      "Der Waldfrosch! Im Frühling taut er einfach wieder auf."
+    ],
+    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Weihnachtserfindungen."
+  },
+  "fragen": [
+    {
+      "frage": "Welches Tier zieht den Schlitten?",
+      "visual": {
+        "typ": "bild",
+        "suche": "reindeer in snow",
+        "ersatz": "Schlitten?"
+      },
+      "antwort": "Rentier",
+      "zusatz": "auch Weibchen mit Geweih",
+      "fakt": "Auch Rentier-Weibchen tragen ein Geweih."
+    },
+    {
+      "frage": "Wer hält echten Winterschlaf?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Igel",
+        "rechts": "Eichhörnchen",
+        "text": "Winterschlaf?"
+      },
+      "antwort": "Igel",
+      "zusatz": "Eichhörnchen: Winterruhe",
+      "fakt": "Eichhörnchen halten nur Winterruhe."
+    },
+    {
+      "frage": "Warum kuscheln Kaiserpinguine?",
+      "visual": {
+        "typ": "bild",
+        "suche": "emperor penguins huddle",
+        "ersatz": "Warum?"
+      },
+      "antwort": "Gegen die Kälte",
+      "zusatz": "wechseln Plätze",
+      "fakt": "Innen wird es richtig warm."
+    },
+    {
+      "frage": "Wie kalt wird ein Igel im Winterschlaf?",
+      "visual": {
+        "typ": "text",
+        "text": "°C?"
+      },
+      "antwort": "Rund 5 Grad",
+      "zusatz": "sonst rund 35",
+      "fakt": "Sein Herz schlägt dann ganz langsam.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Igel wach",
+            35
+          ],
+          [
+            "Winterschlaf",
+            5
+          ]
+        ],
+        "einheit": "°C Körpertemperatur"
+      }
+    },
+    {
+      "frage": "Welches Tier friert ein und lebt weiter?",
+      "visual": {
+        "typ": "text",
+        "text": "Wer?"
+      },
+      "antwort": "Waldfrosch",
+      "zusatz": "Nordamerika",
+      "fakt": "Im Frühling taut er einfach wieder auf."
+    }
+  ],
+  "slot": "2026-12-25T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Welches Tier soll Professor Clever als Nächstes erklären? 🐸",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Dieses Tier friert ein und lebt weiter 🐸 #tiere #quiz",
+    "beschreibung": "Tiere im Winter: Stufe 5 ist unglaublich Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Rentiere (beide Geschlechter mit Geweih) und Waldfrosch (Gefriertoleranz): National Geographic; Igel Winterschlaf, Körpertemperatur rund 5 °C: NABU \"Igel im Winter\"; Eichhörnchen Winterruhe: Deutsche Wildtier Stiftung; Kaiserpinguine Huddle: Alfred-Wegener-Institut.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "tiere",
+      "winterschlaf",
+      "tierquiz",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

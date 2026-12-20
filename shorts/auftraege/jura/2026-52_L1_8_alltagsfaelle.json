@@ -1,0 +1,174 @@
+{
+  "format": "lang",
+  "seitenverhaeltnis": "16:9",
+  "aufloesung": [
+    1920,
+    1080
+  ],
+  "stimme": true,
+  "slot": "2026-12-26T17:00",
+  "kanal": "jura",
+  "reihe": "Ist das legal? Die große Folge",
+  "titel_muster": "liste_alltagsfaelle",
+  "hook_art": "frage",
+  "stellschraube": {
+    "laenge_min": 8,
+    "format": "liste",
+    "kapitel": 10,
+    "einstieg": "Fall mit Abstimmung in den ersten 30 s",
+    "thumbnail": "Figur + großes Fragezeichen + 3 Wörter"
+  },
+  "ziel_minuten": 8,
+  "thumbnail_text": "Legal oder nicht?",
+  "thumbnail_stil": "Pixel-Figur mit Paket, rot/grün geteilter Hintergrund, Text gelb, sehr groß",
+  "loops": {
+    "art": "fall8_ueberrascht",
+    "offen": "Bei Fall acht liegen fast alle falsch.",
+    "rehook": "Und jetzt kommt die zweite Hälfte, die wird schwerer.",
+    "zu": "Fall acht: Gutschein drei Jahre gültig",
+    "ende": "Nächste Folge: acht Fälle rund um die Miete"
+  },
+  "kapitel": [
+    {
+      "titel": "Einstieg",
+      "sprechen": [
+        "Acht Alltagsfälle, bei denen fast jeder falsch liegt. Ich sage dir bei jedem Fall, was das Gesetz wirklich sagt. Spiel mit: Tipp bei jedem Fall, legal oder illegal, und zähl deine Punkte. Und bei Fall acht liegen fast alle falsch.",
+        "Alle Fälle stammen aus unseren meistgesehenen Videos, hier mit mehr Details. Und bei jedem Fall gibt es einen Haken, den kaum jemand kennt."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "kalender_2027",
+          "text": "8 Fälle – zähl mit!"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 1: Vermieter behält einen Schlüssel",
+      "sprechen": [
+        "Fall eins. Dein Vermieter hat heimlich einen Schlüssel zu deiner Wohnung behalten. Für den Notfall, sagt er. Darf er das? Tipp jetzt.",
+        "Die Antwort: Nein, das ist nicht erlaubt. Ohne deine Erlaubnis darf er keinen Ersatzschlüssel behalten. In deine Wohnung darf er nur, wenn du zustimmst. Die einzige Ausnahme ist ein akuter Notfall, zum Beispiel ein Gasleck. Meistens darfst du sogar das Schloss austauschen. Heb das alte aber gut auf, für den Auszug.",
+        "Und Fall zwei betrifft fast jeden, der Pakete für Nachbarn annimmt."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "zweitschluessel"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 2: Paket vom Nachbarn kaputt",
+      "sprechen": [
+        "Fall zwei. Du nimmst ein Paket für deinen Nachbarn an, und es fällt dir runter. Musst du den Schaden zahlen? Tipp jetzt.",
+        "Die Antwort: meistens nicht. Wer ein Paket gratis für jemand anderen aufbewahrt, haftet laut Gesetz nur so, wie er mit seinen eigenen Sachen umgeht. Ein kleines Missgeschick ist deshalb meist kein Problem. Grob fahrlässig darfst du aber nicht sein. Und übrigens: Annehmen musst du Pakete für Nachbarn nie.",
+        "Bei Fall drei geht es auch um ein Paket. Aber eins, das du nie bestellt hast."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "paket_nachbar"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 3: Unbestelltes Paket behalten",
+      "sprechen": [
+        "Fall drei. Ein Händler schickt dir ein Paket, das du nie bestellt hast, und will Geld. Darfst du es einfach behalten? Tipp jetzt.",
+        "Die Antwort: Ja, das ist legal. Wer nichts bestellt hat, muss auch nichts bezahlen. Du musst das Paket nicht einmal zurückschicken, selbst wenn der Händler Druck macht. Anders ist es, wenn das Paket erkennbar für jemand anderen war oder es ein Versehen war. Dann darf er es zurückverlangen. Die Verbraucherzentrale rät, so ein Paket etwa sechs Monate aufzuheben.",
+        "Fall vier kennt jeder, der schon mal krankgeschrieben war."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "paket_unbestellt"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 4: Krankgeschrieben auf dem Weihnachtsmarkt",
+      "sprechen": [
+        "Fall vier. Du bist krankgeschrieben und gehst trotzdem auf den Weihnachtsmarkt. Darfst du das? Tipp jetzt.",
+        "Die Antwort: Kommt drauf an. Krankgeschrieben heißt nicht, dass du im Bett bleiben musst. Du darfst raus, solange es deiner Heilung nicht schadet. Ein Gericht fand bei einer Läuferin sogar einen Marathon in Ordnung. Wirst du durch den Ausflug aber später gesund, riskierst du deinen Lohn und im schlimmsten Fall die Kündigung.",
+        "Halbzeit. Und jetzt kommt die zweite Hälfte, die wird schwerer."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "weihnachtsmarkt"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 5: Nachbars Äpfel",
+      "sprechen": [
+        "Fall fünf. Am Baum deines Nachbarn hängen Äpfel über deinen Zaun. Darfst du sie pflücken? Tipp jetzt.",
+        "Die Antwort: Nein. Solange der Apfel am Ast hängt, gehört er deinem Nachbarn, auch wenn er über deinem Rasen baumelt. Aber fällt er von selbst zu dir rüber, gehört er dir. So steht es im Bürgerlichen Gesetzbuch. Am Baum schütteln gilt übrigens nicht.",
+        "Fall sechs passt perfekt zum Winter."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "apfel_nachbar"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 6: Streusalz vor dem Haus",
+      "sprechen": [
+        "Fall sechs. Es ist glatt, und du streust Salz auf den Gehweg vor deinem Haus. Legal? Tipp jetzt.",
+        "Die Antwort: Kommt drauf an, aber oft nicht. In vielen Städten ist Streusalz auf Gehwegen verboten, zum Beispiel in Berlin und München. Ausnahmen gibt es oft nur bei extremer Glätte, auf Treppen oder an steilen Stellen. Das regelt jede Gemeinde selbst. Besser sind Sand, Splitt oder Granulat.",
+        "Und Fall sieben ist für alle, die es an Silvester nicht abwarten können."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "salz_streuen"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 7: Böller vor Silvester",
+      "sprechen": [
+        "Fall sieben. Die Böller liegen schon im Schrank. Darfst du einen vor Silvester testen? Tipp jetzt.",
+        "Die Antwort: Nein, das ist illegal. Normale Böller und Raketen darfst du nur am einunddreißigsten Dezember und am ersten Januar zünden. Verkauft werden sie nur an den letzten drei Werktagen des Jahres. Wer früher knallt, riskiert ein Bußgeld, im Extremfall bis zu fünfzigtausend Euro.",
+        "Und jetzt Fall acht. Bei dem liegen fast alle falsch."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "boeller"
+        }
+      ]
+    },
+    {
+      "titel": "Fall 8: Gutschein abgelaufen",
+      "sprechen": [
+        "Fall acht. Du findest einen Gutschein von vor einem Jahr. Kein Datum drauf. Ist er abgelaufen? Tipp jetzt.",
+        "Die Antwort: Nein, meistens nicht. Steht kein Datum drauf, gilt die normale Verjährung von drei Jahren. Und die läuft erst ab dem Ende des Jahres, in dem du den Gutschein bekommen hast. Ein Gutschein von Weihnachten zweitausendsechsundzwanzig gilt also bis Ende zweitausendneunundzwanzig. Sehr kurze Fristen sind oft sogar unwirksam."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "gutschein"
+        }
+      ]
+    },
+    {
+      "titel": "Wie viele hattest du?",
+      "sprechen": [
+        "Wie viele hattest du von acht? Schreib deine Punktzahl in die Kommentare. Und welcher Fall hat dich am meisten überrascht? In der nächsten großen Folge geht es nur um die Miete: acht Fälle, die dein Vermieter dir lieber nicht verrät. Abonnier Du hast RECHT, damit du sie nicht verpasst."
+      ],
+      "szenen": [
+        {
+          "szene_typ": "zweitschluessel",
+          "text": "Wie viele von 8?"
+        }
+      ]
+    }
+  ],
+  "erster_kommentar": "Wie viele hattest du von 8? Und welcher Fall hat dich am meisten überrascht? ⚖️👇",
+  "youtube": {
+    "titel": "Ist das legal? 8 Alltagsfälle, bei denen fast alle falsch liegen",
+    "beschreibung": "Acht Alltagsfälle aus Miete, Nachbarschaft, Arbeit und Silvester: Was sagt das Gesetz wirklich? Spiel mit und zähl deine Punkte. Allgemeine Information, keine Rechtsberatung.\n\nKapitel:\n0:00 Einstieg\n0:33 Fall 1: Vermieter behält einen Schlüssel\n1:15 Fall 2: Paket vom Nachbarn kaputt\n1:59 Fall 3: Unbestelltes Paket behalten\n2:44 Fall 4: Krankgeschrieben auf dem Weihnachtsmarkt\n3:24 Fall 5: Nachbars Äpfel\n3:59 Fall 6: Streusalz vor dem Haus\n4:38 Fall 7: Böller vor Silvester\n5:15 Fall 8: Gutschein abgelaufen\n5:50 Wie viele hattest du?\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen:\nVermieter-Schlüssel: Haus & Grund / Mieterbund (Betreten nur mit Zustimmung, Ausnahme Notfall). Paket Nachbar: § 690, § 277 BGB. Unbestelltes Paket: § 241a BGB. Krankschreibung: LAG Baden-Württemberg 14 Sa 15/11; BAG 2 AZR 53/05. Äpfel: § 911 BGB. Streusalz: Straßenreinigungssatzungen (z. B. Berlin, München § 5 Abs. 2). Böller: §§ 22, 23 der 1. SprengV, Bußgeld bis 50.000 €. Gutschein: §§ 195, 199, 307 BGB.\n\n#recht #istdaslegal #duhastrecht",
+    "tags": [
+      "ist das legal",
+      "recht im alltag",
+      "mietrecht",
+      "nachbarrecht",
+      "du hast recht"
+    ]
+  },
+  "geschaetzte_dauer": "6:17"
+}

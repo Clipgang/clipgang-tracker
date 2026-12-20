@@ -1,0 +1,84 @@
+{
+  "kanal": "jura",
+  "format": "neu_ab_2027",
+  "szene_typ": "kalender_2027",
+  "reihe": "Neu ab 2027",
+  "titel_muster": "neu_ab_datum",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Ab Januar: Neues beim Kindergeld",
+    "Kindergeld 2027: So viel gibt es jetzt",
+    "Die dritte Änderung kennt fast niemand"
+  ],
+  "frage": "Neu ab 2027: Kindergeld, Antrag und Startgeld fürs Kind",
+  "regeln": [
+    {
+      "datum": "01.01.2027",
+      "titel": "Kindergeld 267 €",
+      "text": "8 € mehr pro Kind"
+    },
+    {
+      "datum": "Frühjahr 2027",
+      "titel": "Ohne Antrag",
+      "text": "für Geschwisterkinder"
+    },
+    {
+      "datum": "01.01.2027",
+      "titel": "Frühstart-Rente",
+      "text": "10 € pro Monat"
+    }
+  ],
+  "szene_text": "",
+  "urteil": "Neu ab 2027",
+  "norm": "BKGG, EStG",
+  "punkte": [
+    "Kindergeld: 267 € pro Kind und Monat.",
+    "Ab Frühjahr für neue Geschwister ohne Antrag.",
+    "Frühstart-Rente: 10 € im Monat für Schulkinder."
+  ],
+  "ende": "Wusstest du von der Frühstart-Rente?",
+  "sprechen": {
+    "hook": "Ab Januar ändert sich beim Kindergeld etwas. Und die dritte Änderung kennt fast niemand.",
+    "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "punkte": [
+      "Erstens: Das Kindergeld steigt auf zweihundertsiebenundsechzig Euro pro Kind und Monat.",
+      "Zweitens: Ab dem Frühjahr gibt es Kindergeld für ein neues Geschwisterkind ohne Antrag.",
+      "Und drittens, das kennt kaum jemand: Für Kinder im Schulalter gibt es die Frühstart-Rente, zehn Euro im Monat."
+    ],
+    "ende": "Wusstest du von der Frühstart-Rente? Schreib es in die Kommentare. Und das ist nur der Anfang. Denn"
+  },
+  "stimme": true,
+  "slot": "2026-12-23T19:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "dritte_regel",
+    "offen": "Und die dritte Änderung kennt fast niemand.",
+    "rehook": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "zu": "Frühstart-Rente zehn Euro im Monat",
+    "ende": "nahtlos zum Anfang: Und das ist nur der Anfang. Denn"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Welche Änderung bringt deiner Familie am meisten? 👶👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Kindergeld 2027: Diese 3 Änderungen kommen ab Januar 👶 #recht #2027",
+    "beschreibung": "Neu ab 2027: Kindergeld, Antrag und Startgeld fürs Kind\n\nVerbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): Kindergeld 267 € pro Kind (+8 €); Kindergeld ohne Antrag ab Frühjahr 2027 für Neugeborene mit Geschwisterkind im Bezug, Ende 2027 auch für Erstgeborene; Frühstart-Rente 10 € pro Monat für Kinder im Schulalter ab 01.01.2027. https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "kindergeld 2027",
+      "frühstart rente",
+      "neu ab 2027",
+      "familie",
+      "recht"
+    ]
+  }
+}

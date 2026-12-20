@@ -1,0 +1,73 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "weihnachtsfeier",
+  "reihe": "Arbeit",
+  "titel_muster": "frage_muss_ich",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Musst du an Heiligabend arbeiten?",
+    "Heiligabend ist kein Feiertag. Und jetzt?",
+    "Die Antwort überrascht fast alle"
+  ],
+  "frage": "Heiligabend: Musst du arbeiten? Die Antwort überrascht fast alle.",
+  "optionen": [
+    "A: Ja, normaler Arbeitstag",
+    "B: Nein, frei per Gesetz"
+  ],
+  "szene_text": "\"Bis 18 Uhr?!\"",
+  "urteil": "A: Ja, normaler Arbeitstag",
+  "norm": "Feiertagsgesetze der Länder",
+  "punkte": [
+    "Der 24.12. ist kein gesetzlicher Feiertag. Silvester auch nicht.",
+    "Frei gibt es nur per Vertrag, Tarif oder Betriebsvereinbarung.",
+    "Ab 14 Uhr gibt es oft steuerfreie Zuschläge."
+  ],
+  "ende": "Musst du dieses Jahr an Heiligabend arbeiten?",
+  "sprechen": {
+    "hook": "Musst du an Heiligabend arbeiten? Die Antwort überrascht fast alle.",
+    "szene": "Der Chef sagt: Wir haben bis achtzehn Uhr offen.",
+    "abstimmung": "Was glaubst du: A, ganz normaler Arbeitstag, oder B, frei per Gesetz? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort ist A! Aber es gibt einen Trost.",
+    "punkte": [
+      "Der vierundzwanzigste Dezember ist kein gesetzlicher Feiertag. Silvester übrigens auch nicht.",
+      "Frei hast du nur, wenn dein Arbeitsvertrag, ein Tarifvertrag oder eine Betriebsvereinbarung das sagt.",
+      "Der Trost: Ab vierzehn Uhr können Zuschläge steuerfrei sein, wenn dein Chef sie zahlt."
+    ],
+    "ende": "Musst du dieses Jahr an Heiligabend arbeiten? Schreib es in die Kommentare. Und weil das so viele nicht wissen, fragen sich jedes Jahr wieder alle:"
+  },
+  "stimme": true,
+  "slot": "2026-12-22T13:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "antwort_ueberrascht",
+    "offen": "Musst du an Heiligabend arbeiten? Die Antwort überrascht fast alle.",
+    "rehook": "Aber es gibt einen Trost.",
+    "zu": "A: Heiligabend ist kein gesetzlicher Feiertag",
+    "ende": "nahtlos zum Anfang: Und weil das so viele nicht wissen, fragen sich jedes Jahr wieder alle:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Wer muss an Heiligabend arbeiten? Erzählt mal, in welchem Job 🎄👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Musst du an Heiligabend arbeiten? 🎄 #arbeitsrecht #recht",
+    "beschreibung": "Heiligabend: Musst du arbeiten? Die Antwort überrascht fast alle.\n\nGesetzliche Feiertage regeln die Feiertagsgesetze der Länder; der 24.12. und der 31.12. gehören nicht dazu (in einigen Ländern gelten nur Einschränkungen z. B. im Ladenschluss). Freistellung nur über Arbeitsvertrag, Tarifvertrag oder Betriebsvereinbarung. § 3b EStG: Zuschläge am 24.12. ab 14 Uhr bis 150 % steuerfrei, ein Anspruch auf Zuschläge ergibt sich nur aus Vertrag/Tarif.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "heiligabend",
+      "arbeiten",
+      "feiertag",
+      "arbeitsrecht",
+      "recht"
+    ]
+  }
+}

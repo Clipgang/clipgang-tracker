@@ -1,0 +1,236 @@
+{
+  "format": "lang",
+  "seitenverhaeltnis": "16:9",
+  "aufloesung": [
+    1920,
+    1080
+  ],
+  "stimme": true,
+  "slot": "2026-12-26T17:00",
+  "kanal": "gehaltscheck",
+  "reihe": "10 Berufe im Gehalts-Check",
+  "titel_muster": "ranking_platz1",
+  "hook_art": "frage",
+  "stellschraube": {
+    "laenge_min": 8,
+    "format": "ranking",
+    "kapitel": 12,
+    "einstieg": "Platz 10 sofort, Platz 1 als Open Loop",
+    "thumbnail": "Knetfigur + Münzturm + €-Zahl"
+  },
+  "ziel_minuten": 8,
+  "thumbnail_text": "Wer verdient am meisten?",
+  "thumbnail_stil": "Knet-Figuren mit Münztürmen, größter Turm grün mit Fragezeichen",
+  "umgebung": "stadt",
+  "loops": {
+    "art": "platz1",
+    "offen": "Platz eins verrate ich ganz am Schluss.",
+    "rehook": "Ab jetzt wird es richtig spannend, wir sind in den Top fünf.",
+    "zu": "Platz eins: Lehrer am Gymnasium",
+    "ende": "Nächste Folge: zehn Ausbildungsberufe im Check"
+  },
+  "kapitel": [
+    {
+      "titel": "Einstieg",
+      "sprechen": [
+        "Zehn Berufe, ein Ranking. Wer verdient am meisten? Ich zeige dir für jeden Beruf, was die Hälfte der Vollzeit-Beschäftigten mindestens verdient. Das nennt man Median. Die Zahlen kommen aus dem Entgeltatlas der Arbeitsagentur. Platz eins verrate ich ganz am Schluss. Tipp mal mit."
+      ],
+      "szenen": [
+        {
+          "typ": "hook",
+          "text": "10 Berufe – wer verdient am meisten?"
+        }
+      ]
+    },
+    {
+      "titel": "Platz 10: Berufskraftfahrer",
+      "sprechen": [
+        "Platz zehn: Berufskraftfahrer. Der Median liegt bei zweitausenddreihundertfünfundvierzig Euro brutto im Monat. Der Haken: lange Touren, oft Nächte weg von zu Hause. Dafür werden Fahrer überall gesucht.",
+        "Der Weg: eine dreijährige Ausbildung zum Berufskraftfahrer oder der Lkw-Führerschein mit einer Zusatzqualifikation. Viele Betriebe zahlen den Führerschein sogar. Tipp: Im Fernverkehr gibt es oft Spesen obendrauf, die nicht versteuert werden.",
+        "Platz neun hat mit Menschen zu tun, die Hilfe brauchen."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "BERUFSKRAFTFAHRER/-IN",
+          "wert": 2345
+        }
+      ]
+    },
+    {
+      "titel": "Platz 9: Altenpflege",
+      "sprechen": [
+        "Platz neun: Altenpflege. Zweitausendsechshunderteinundzwanzig Euro. Wichtig: Der Pflege-Mindestlohn steigt in den nächsten Jahren deutlich. Fachkräfte bekommen ab Juli zweitausendsiebenundzwanzig mindestens einundzwanzig Euro achtundfünfzig pro Stunde.",
+        "Der Weg: die dreijährige Ausbildung zur Pflegefachfrau oder zum Pflegefachmann. Die ist seit zweitausendzwanzig für Alten-, Kranken- und Kinderpflege gemeinsam. Schon in der Ausbildung gibt es eine Vergütung, die über dem gesetzlichen Minimum liegt.",
+        "Platz acht arbeitet mit Strom."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "ALTENPFLEGER/-IN",
+          "wert": 2621
+        }
+      ]
+    },
+    {
+      "titel": "Platz 8: Elektroinstallateur",
+      "sprechen": [
+        "Platz acht: Elektroinstallateur. Zweitausendachthundertdreiunddreißig Euro. Mit Meister oder eigenem Betrieb geht deutlich mehr.",
+        "Der Weg: dreieinhalb Jahre Ausbildung zum Elektroniker. Danach kannst du den Meister machen, dafür gibt es Aufstiegs-BAföG. Und Elektriker werden gerade überall gesucht, wegen Solaranlagen, Wärmepumpen und Ladesäulen.",
+        "Platz sieben schraubt an Autos und Maschinen."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "ELEKTROINSTALLATEUR/-IN",
+          "wert": 2833
+        }
+      ]
+    },
+    {
+      "titel": "Platz 7: Mechatroniker",
+      "sprechen": [
+        "Platz sieben: Mechatroniker. Dreitausendsieben Euro. Ein Beruf mit Zukunft, weil Technik überall komplizierter wird.",
+        "Der Weg: ebenfalls dreieinhalb Jahre Ausbildung, zum Beispiel als Kfz-Mechatroniker oder in der Industrie. In der Industrie ist das Gehalt meist höher als in der Werkstatt, weil dort oft Tarifverträge gelten.",
+        "Platz sechs überrascht viele."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "MECHATRONIKER/-IN",
+          "wert": 3007
+        }
+      ]
+    },
+    {
+      "titel": "Platz 6: Erzieher",
+      "sprechen": [
+        "Platz sechs: Erzieher. Dreitausendeinhundertneununddreißig Euro, also mehr als viele denken. Der Haken: Sehr viele arbeiten in Teilzeit, dann ist auf dem Konto deutlich weniger.",
+        "Der Weg: eine schulische Ausbildung an der Fachschule, je nach Bundesland meist drei bis vier Jahre mit Praxis. In vielen Ländern gibt es inzwischen die praxisintegrierte Ausbildung, bei der du von Anfang an Geld bekommst.",
+        "Ab jetzt wird es richtig spannend, wir sind in den Top fünf."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "ERZIEHER/-IN",
+          "wert": 3139
+        }
+      ]
+    },
+    {
+      "titel": "Platz 5: Krankenpflege",
+      "sprechen": [
+        "Platz fünf: Krankenpflege. Dreitausendzweihundertneununddreißig Euro. Mit Schicht-, Nacht- und Feiertagszuschlägen kommt oft noch etwas dazu.",
+        "Der Weg: wieder die dreijährige Pflege-Ausbildung. Mit Weiterbildung, zum Beispiel für Intensivpflege oder als Stationsleitung, steigt das Gehalt deutlich.",
+        "Platz vier sitzt am Computer."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "KRANKENPFLEGER/-IN",
+          "wert": 3239
+        }
+      ]
+    },
+    {
+      "titel": "Platz 4: Programmierer",
+      "sprechen": [
+        "Platz vier: Programmierer. Viertausendzweihundertvierundneunzig Euro. Mit Master als Softwareingenieur sind es sogar viertausendsiebenhundertdreiundzwanzig.",
+        "Der Weg: entweder drei Jahre Ausbildung zum Fachinformatiker oder ein Informatik-Studium. Viele schaffen es auch als Quereinsteiger. Wichtig ist hier weniger das Zeugnis als das, was du wirklich kannst.",
+        "Platz drei steht vor einer Klasse."
+      ],
+      "szenen": [
+        {
+          "typ": "balken",
+          "werte": [
+            [
+              "Programmierer/-in",
+              4294
+            ],
+            [
+              "Softwareingenieur/-in (Master)",
+              4723
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Platz 3: Lehrer an der Grundschule",
+      "sprechen": [
+        "Platz drei: Lehrer an der Grundschule, angestellt. Viertausendsechzehn Euro. Verbeamtete Lehrer bekommen netto oft mehr, das zeigt diese Statistik nicht.",
+        "Der Weg: Lehramtsstudium und danach das Referendariat. In vielen Bundesländern werden Grundschullehrer inzwischen genauso eingestuft wie Lehrer an weiterführenden Schulen. Die Zahlen hier sind also eher am unteren Rand.",
+        "Platz zwei arbeitet mit Geld. Und Platz eins hättest du wahrscheinlich nicht erraten."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "LEHRER/-IN GRUNDSCHULE",
+          "wert": 4016
+        }
+      ]
+    },
+    {
+      "titel": "Platz 2: Bankkaufmann",
+      "sprechen": [
+        "Platz zwei: Bankkaufmann. Viertausendfünfhundertvierundsechzig Euro. Damit liegen Bankkaufleute vor den Programmierern. Der Haken: Banken schließen viele Filialen.",
+        "Der Weg: drei Jahre Ausbildung, mit Abitur oft kürzer. Danach geht es mit Weiterbildungen zum Bankfachwirt oder in die Beratung weiter. Gerade in der Vermögensberatung kann das Gehalt dann deutlich steigen."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "BANKKAUFMANN/-FRAU",
+          "wert": 4564
+        }
+      ]
+    },
+    {
+      "titel": "Platz 1: Lehrer am Gymnasium",
+      "sprechen": [
+        "Und Platz eins: Lehrer am Gymnasium, angestellt. Viertausendachthundertdreiundachtzig Euro. Das sind achthundertsiebenundsechzig Euro mehr als an der Grundschule. Der Weg dahin ist aber lang: Studium, Referendariat, insgesamt oft sechs bis sieben Jahre."
+      ],
+      "szenen": [
+        {
+          "typ": "balken",
+          "werte": [
+            [
+              "Grundschule",
+              4016
+            ],
+            [
+              "Gymnasium",
+              4883
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Was heißt das für dich?",
+      "sprechen": [
+        "Was heißt das für dich? Erstens: Eine Ausbildung kann sich genauso lohnen wie ein Studium. Zweitens: Teilzeit, Zuschläge und Tarif machen am Ende oft mehr aus als der Beruf selbst. Und drittens: Schau selbst im Entgeltatlas nach, der ist kostenlos.",
+        "Und noch ein Punkt, den viele vergessen: Brutto ist nicht netto. Von jedem dieser Gehälter gehen Steuern und Sozialabgaben ab. Wie viel genau, hängt von deiner Steuerklasse und deinem Bundesland ab.",
+        "Welchen Beruf soll ich als Nächstes checken? Schreib ihn in die Kommentare. In der nächsten großen Folge: zehn Ausbildungsberufe im Gehalts-Check. Abonnier Lohn LOGIK, damit du sie nicht verpasst."
+      ],
+      "szenen": [
+        {
+          "typ": "ende",
+          "text": "Welcher Beruf als Nächstes?"
+        }
+      ]
+    }
+  ],
+  "erster_kommentar": "Welcher Platz hat dich überrascht? Und welchen Beruf soll ich als Nächstes checken? 💶👇",
+  "youtube": {
+    "titel": "10 Berufe im Gehalts-Check: Wer verdient am meisten?",
+    "beschreibung": "10 Berufe von Berufskraftfahrer bis Lehrer im Gehalts-Ranking: Median-Gehalt (Vollzeit, brutto) laut Entgeltatlas der Arbeitsagentur, mit ehrlichem Haken zu jedem Job. Platz 1 kommt zum Schluss.\n\nKapitel:\n0:00 Einstieg\n0:24 Platz 10: Berufskraftfahrer\n1:00 Platz 9: Altenpflege\n1:34 Platz 8: Elektroinstallateur\n2:00 Platz 7: Mechatroniker\n2:28 Platz 6: Erzieher\n3:05 Platz 5: Krankenpflege\n3:28 Platz 4: Programmierer\n3:54 Platz 3: Lehrer an der Grundschule\n4:27 Platz 2: Bankkaufmann\n4:54 Platz 1: Lehrer am Gymnasium\n5:14 Was heißt das für dich?\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen:\nEntgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto/Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html ; aktuelle Werte im Entgeltatlas: https://web.arbeitsagentur.de/entgeltatlas/ Werte (Median brutto/Monat): Berufskraftfahrer/-in 2.345 €, Altenpfleger/-in 2.621 €, Elektroinstallateur/-in 2.833 €, Mechatroniker/-in 3.007 €, Erzieher/-in 3.139 €, Krankenschwester/-pfleger 3.239 €, Programmierer/-in 4.294 €, Softwareingenieur/-in (Master) 4.723 €, Lehrer/-in Grundschule 4.016 €, Bankkaufmann/-frau 4.564 €, Lehrer/-in Gymnasium 4.883 €. Pflege-Mindestlohn Fachkräfte 21,58 €/h ab 01.07.2027: 7. Pflegearbeitsbedingungenverordnung § 2. Auswahl von 10 Berufen aus dieser Liste, keine Rangliste aller Berufe.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "gehalt vergleich",
+      "was verdient",
+      "berufe ranking",
+      "entgeltatlas",
+      "lohn logik"
+    ]
+  },
+  "geschaetzte_dauer": "6:04"
+}

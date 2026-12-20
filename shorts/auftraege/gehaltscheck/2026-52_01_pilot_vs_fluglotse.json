@@ -1,0 +1,95 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "vergleich",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "beruf_vs_beruf",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Pilot oder Fluglotse: Wer verdient mehr?",
+    "Der Unterschied pro Jahr überrascht",
+    "Welcher Job am Flughafen zahlt am besten?"
+  ],
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Karrierebibel, Durchschnitt Jahresbrutto (Stand 30.11.2026)",
+  "folge": 1,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "unterschied_pro_jahr",
+    "chip": "Gleich: der Unterschied pro Jahr",
+    "chip_bis": 3,
+    "offen": "Pilot oder Fluglotse: Wer verdient mehr? Der Unterschied pro Jahr überrascht.",
+    "rehook": "Und jetzt der Fluglotse",
+    "zu": "der Unterschied pro Jahr",
+    "ende": "Heute Abend: Die 5 Gehaltsgrenzen 2027"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Pilot oder Fluglotse: Wer verdient mehr?",
+      "groesse": 92,
+      "sprechen": "Pilot oder Fluglotse: Wer verdient mehr? Der Unterschied pro Jahr überrascht."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PILOT",
+      "frage": "Durchschnitt pro Jahr:",
+      "wert": 129500,
+      "unter": "brutto im Jahr",
+      "sprechen": "Ein Pilot kommt im Schnitt auf hundertneunundzwanzigtausendfünfhundert Euro brutto im Jahr."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "FLUGLOTSE",
+      "frage": "Durchschnitt pro Jahr:",
+      "wert": 108000,
+      "unter": "brutto im Jahr",
+      "sprechen": "Und jetzt der Fluglotse. Er liegt bei hundertachttausend Euro."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "21.500 €",
+      "groesse": 130,
+      "unter": "Unterschied pro Jahr",
+      "sprechen": "Macht einen Unterschied von einundzwanzigtausendfünfhundert Euro im Jahr. Aber beide Jobs haben einen Haken.",
+      "hervor": "Pilot vorn"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 130,
+      "unter": "Schicht, Stress, harte Auswahl",
+      "sprechen": "Der Haken: Bei beiden arbeitest du in Schichten, auch nachts und an Feiertagen. Und die Auswahltests sind extrem streng."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Welchen Job soll ich checken?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Welchen Beruf soll ich als Nächstes checken? Schreib ihn in die Kommentare. Heute Abend: Die fünf Gehaltsgrenzen zweitausendsiebenundzwanzig."
+    }
+  ],
+  "teaser": "Heute Abend: Die 5 Gehaltsgrenzen 2027",
+  "slot": "2026-12-21T11:30",
+  "erster_kommentar": "Pilot oder Fluglotse: Welchen Job würdest du lieber machen? ✈️👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Pilot oder Fluglotse: Wer verdient mehr? ✈️ #gehalt #beruf",
+    "beschreibung": "Pilot oder Fluglotse: Wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Karrierebibel, Bestbezahlte Berufe (aktualisiert 30.11.2026): Pilot 129.500 €/Jahr, Fluglotse 108.000 €/Jahr (Durchschnittswerte aus Gehaltsstudien und Tarif-Orientierung) https://karrierebibel.de/bestbezahlte-berufe/ . Werte schwanken stark nach Airline, Erfahrung und Tarif.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "pilot gehalt",
+      "fluglotse gehalt",
+      "was verdient",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

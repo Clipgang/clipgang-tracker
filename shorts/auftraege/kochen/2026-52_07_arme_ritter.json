@@ -1,0 +1,113 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Reste retten",
+  "titel_muster": "reste_retten",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Altes Brot? Mach Arme Ritter für 67 Cent",
+    "Das beste Frühstück aus Resten",
+    "Wirf das Brot nicht weg"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Daraus wird das beste Frühstück an Heiligabend, und gleich siehst du den Preis.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "0,67 € pro Portion",
+    "ende": "nahtlos zum Anfang: Und wenn morgen wieder Brot übrig ist:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "french toast with cinnamon sugar",
+      "titel": "Arme Ritter",
+      "sticker": "0,67 € pro Portion",
+      "sprechen": "Altes Brot von gestern? Wirf es nicht weg. Daraus wird das beste Frühstück an Heiligabend, und gleich siehst du den Preis."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "eggs and milk whisked",
+      "titel": "Für 2 Portionen",
+      "liste": [
+        {
+          "name": "6 Scheiben altes Brot",
+          "preis": 0.3
+        },
+        {
+          "name": "2 Eier",
+          "preis": 0.6
+        },
+        {
+          "name": "250 ml Milch",
+          "preis": 0.25
+        },
+        {
+          "name": "Zimt und Zucker",
+          "preis": 0.1
+        },
+        {
+          "name": "20 g Butter",
+          "preis": 0.08
+        }
+      ],
+      "sprechen": "Du brauchst sechs Scheiben altes Brot, zwei Eier, Milch, Zimt, Zucker und etwas Butter."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "eggs and milk whisked",
+      "titel": "Verquirlen",
+      "sprechen": "Eier und Milch verquirlen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "bread soaking in egg",
+      "titel": "Einweichen",
+      "sprechen": "Brot kurz darin wenden. Nicht zu lange, sonst zerfällt es."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "french toast in pan",
+      "titel": "Braten",
+      "sprechen": "In Butter goldbraun braten und mit Zimt und Zucker bestreuen."
+    },
+    {
+      "typ": "summe",
+      "bild": "french toast with cinnamon sugar",
+      "gesamt": 1.33,
+      "pro_portion": 0.67,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet eins dreiunddreißig. Das sind siebenundsechzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "french toast with cinnamon sugar",
+      "text": "Was rettest du?",
+      "sprechen": "Was wirfst du am häufigsten weg? Schreib es in die Kommentare, dann rette ich es. Und wenn morgen wieder Brot übrig ist:"
+    }
+  ],
+  "slot": "2026-12-24T11:00",
+  "erster_kommentar": "Was wirfst du am häufigsten weg? Ich mache ein Rezept draus 🍞👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Altes Brot? Arme Ritter für 67 Cent 🍞 #kochen #restekochen",
+    "beschreibung": "Altes Brot? Mach Arme Ritter für 67 Cent\n\nArme Ritter: 1,33 € für 2 Portionen, 0,67 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "arme ritter",
+      "reste verwerten",
+      "altes brot",
+      "frühstück",
+      "kochen für lau"
+    ]
+  }
+}

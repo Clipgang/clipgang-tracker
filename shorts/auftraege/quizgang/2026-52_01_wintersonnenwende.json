@@ -1,0 +1,140 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Natur & Weltall",
+  "reihe": "Aktuell",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Heute ist die längste Nacht des Jahres!",
+    "Stufe 5 erklärt den Winter",
+    "Warum ist es heute so früh dunkel?"
+  ],
+  "stimme": true,
+  "hook": "Längste Nacht des Jahres: Weißt du, warum?",
+  "frage": "Wintersonnenwende",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 erklärt den Winter",
+    "offen": "Stufe 5 erklärt den Winter!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Die geneigte Erdachse macht den Winter, nicht der Abstand zur Sonne",
+    "ende": "Heute Abend: Darts-WM, Teil drei"
+  },
+  "sprechen": {
+    "hook": "Heute: längste Nacht!",
+    "ansagen": [
+      "Stufe eins. Wie heißt der Tag mit der längsten Nacht?",
+      "Wie lange ist es heute in Hamburg ungefähr hell?",
+      "Wo geht die Sonne heute überhaupt nicht auf?",
+      "Jetzt wird es schwer. Ist die Erde im Dezember näher an der Sonne oder weiter weg?",
+      "Stufe fünf! Wenn nicht der Abstand: Was macht dann den Winter?"
+    ],
+    "antworten": [
+      "Wintersonnenwende! Ab jetzt werden die Tage wieder länger.",
+      "Rund siebeneinhalb Stunden! Im Süden ist der Tag fast eine Stunde länger.",
+      "Nördlich des Polarkreises! Dort herrscht gerade Polarnacht.",
+      "Näher! Am nächsten ist sie Anfang Januar.",
+      "Die geneigte Erdachse! Ohne die Neigung gäbe es keine Jahreszeiten."
+    ],
+    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Darts-WM, Teil drei."
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt der Tag mit der längsten Nacht?",
+      "visual": {
+        "typ": "bild",
+        "suche": "winter sunset snow field",
+        "ersatz": "Längste Nacht?"
+      },
+      "antwort": "Wintersonnenwende",
+      "zusatz": "um den 21. Dezember",
+      "fakt": "Ab jetzt werden die Tage wieder länger."
+    },
+    {
+      "frage": "Wie lange ist es heute in Hamburg hell?",
+      "visual": {
+        "typ": "text",
+        "text": "? Stunden"
+      },
+      "antwort": "Rund 7,5 Stunden",
+      "zusatz": "München: rund 8,3",
+      "fakt": "Im Süden ist der Tag fast eine Stunde länger.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Hamburg",
+            7.5
+          ],
+          [
+            "München",
+            8.3
+          ]
+        ],
+        "einheit": "Stunden Tageslicht"
+      }
+    },
+    {
+      "frage": "Wo geht die Sonne heute gar nicht auf?",
+      "visual": {
+        "typ": "bild",
+        "suche": "polar night northern lights",
+        "ersatz": "Keine Sonne?"
+      },
+      "antwort": "Nördlich des Polarkreises",
+      "zusatz": "Polarnacht",
+      "fakt": "Dort herrscht gerade Polarnacht."
+    },
+    {
+      "frage": "Ist die Erde im Winter näher an der Sonne?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Näher",
+        "rechts": "Weiter weg",
+        "text": "Abstand zur Sonne?"
+      },
+      "antwort": "Näher",
+      "zusatz": "Anfang Januar am nächsten",
+      "fakt": "Am nächsten ist sie Anfang Januar."
+    },
+    {
+      "frage": "Was macht dann den Winter?",
+      "visual": {
+        "typ": "text",
+        "text": "Warum Winter?"
+      },
+      "antwort": "Die geneigte Erdachse",
+      "zusatz": "rund 23,4 Grad",
+      "fakt": "Ohne die Neigung gäbe es keine Jahreszeiten."
+    }
+  ],
+  "slot": "2026-12-21T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und ganz ehrlich: Hättest du bei Stufe 4 auch falsch getippt? ☀️",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Längste Nacht: Stufe 5 erklärt den Winter ☀️ #wissen #quiz",
+    "beschreibung": "Längste Nacht des Jahres: Weißt du, warum? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Tageslänge 21.12. (Sonnenauf-/-untergang Hamburg ca. 08:33–16:01, München ca. 08:02–16:23): timeanddate.de / Sonnenstand-Rechner; Perihel Anfang Januar und Achsneigung rund 23,4 Grad: NASA Science \"Seasons\" (https://science.nasa.gov/earth/); Polarnacht nördlich des Polarkreises: Deutscher Wetterdienst, Lexikon.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "wintersonnenwende",
+      "längste nacht",
+      "wissen",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

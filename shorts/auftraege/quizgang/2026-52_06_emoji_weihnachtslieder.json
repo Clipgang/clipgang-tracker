@@ -1,0 +1,145 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "emoji",
+  "themenwelt": "Weihnachten",
+  "reihe": "Emoji-Rätsel",
+  "titel_muster": "emoji_erkennen",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Erkennst du alle 5 Weihnachtslieder an den Emojis?",
+    "Lied 5 erkennt fast keiner",
+    "🔔🎄🤫 Welches Lied ist das?"
+  ],
+  "stimme": true,
+  "hook": "🔔🎄🤫 Erkennst du alle 5 Weihnachtslieder?",
+  "frage": "Emoji Weihnachtslieder",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Lied 5 erkennt fast keiner",
+    "offen": "Lied 5 erkennt fast keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Last Christmas",
+    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+  },
+  "sprechen": {
+    "hook": "Heute: Lieder-Emojis!",
+    "ansagen": [
+      "Stufe eins. Welches Lied steckt hinter diesen Emojis?",
+      "Welches deutsche Lied ist das?",
+      "Und dieses hier?",
+      "Jetzt wird es schwer. Welches Lied ist das?",
+      "Stufe fünf! Welcher Hit steckt hier drin?"
+    ],
+    "antworten": [
+      "Jingle Bells! Das lief sogar schon im Weltall.",
+      "O Tannenbaum! Die Melodie ist ein altes Volkslied.",
+      "Stille Nacht! Uraufgeführt achtzehnhundertachtzehn bei Salzburg.",
+      "Rudolph mit der roten Nase! Er wurde für ein Kaufhaus erfunden.",
+      "Last Christmas! Erst zweitausendeinundzwanzig wurde es Platz eins in England."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+  },
+  "fragen": [
+    {
+      "frage": "Welches Lied ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🔔🔔🔔",
+        "text": "Glocke, Glocke, Glocke"
+      },
+      "antwort": "Jingle Bells",
+      "zusatz": "1965 im All",
+      "fakt": "Es lief schon im Weltall."
+    },
+    {
+      "frage": "Welches Lied ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🌲💚🎶",
+        "text": "Baum, grün, Musik"
+      },
+      "antwort": "O Tannenbaum",
+      "zusatz": "Volkslied",
+      "fakt": "Die Melodie ist ein altes Volkslied."
+    },
+    {
+      "frage": "Welches Lied ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🤫🌙✨",
+        "text": "leise, Nacht, Stern"
+      },
+      "antwort": "Stille Nacht",
+      "zusatz": "1818 Oberndorf",
+      "fakt": "Uraufgeführt achtzehnhundertachtzehn bei Salzburg."
+    },
+    {
+      "frage": "Welches Lied ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🦌🔴👃",
+        "text": "Rentier, rote Nase"
+      },
+      "antwort": "Rudolph the Red-Nosed Reindeer",
+      "zusatz": "1939",
+      "fakt": "Rudolph wurde für ein Kaufhaus erfunden."
+    },
+    {
+      "frage": "Welches Lied ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "💔🎁🕺",
+        "text": "gebrochenes Herz, Geschenk"
+      },
+      "antwort": "Last Christmas",
+      "zusatz": "Wham!, 1984",
+      "fakt": "Erst zweitausendeinundzwanzig Platz eins in England.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Stille Nacht",
+            208
+          ],
+          [
+            "Rudolph",
+            87
+          ],
+          [
+            "Last Christmas",
+            42
+          ]
+        ],
+        "einheit": "Jahre alt"
+      }
+    }
+  ],
+  "slot": "2026-12-23T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Welches Weihnachtslied kannst du nicht mehr hören? 🎶",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Erkennst du alle 5 Weihnachtslieder an den Emojis? 🎶 #quiz",
+    "beschreibung": "🔔🎄🤫 Erkennst du alle 5 Weihnachtslieder? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Jingle Bells im All: Gemini 6, Dezember 1965 (Smithsonian National Air and Space Museum); Stille Nacht: Uraufführung 24.12.1818 Oberndorf bei Salzburg (Stille Nacht Gesellschaft); Rudolph: 1939 von Robert L. May für Montgomery Ward (Library of Congress); Last Christmas: erstmals UK-Platz 1 am 01.01.2021 (Official Charts Company). Alter Stand 2026.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "weihnachtslieder",
+      "emoji quiz",
+      "weihnachten",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

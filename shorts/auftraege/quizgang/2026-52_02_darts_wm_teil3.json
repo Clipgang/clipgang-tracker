@@ -1,0 +1,142 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Sport",
+  "reihe": "Darts-WM",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Darts-WM Teil 3: Stufe 5 schafft fast keiner",
+    "Diese Favoriten sind schon raus!",
+    "Weißt du, wer die Nummer 3 rausgeworfen hat?"
+  ],
+  "stimme": true,
+  "hook": "Darts-WM, Teil 3: Die Favoriten-Killer",
+  "frage": "Darts Wm Teil3",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 schafft fast keiner",
+    "offen": "Stufe 5 schafft fast keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Sieben Sätze braucht man im Finale",
+    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+  },
+  "sprechen": {
+    "hook": "Darts, Teil drei!",
+    "ansagen": [
+      "Stufe eins. In welcher Halle wird die Darts-WM gespielt?",
+      "Wann macht die WM Weihnachtspause?",
+      "Welcher Topspieler, die Nummer drei der Setzliste, ist schon in Runde eins raus?",
+      "Jetzt wird es schwer. Welche Spielerin hat James Wade glatt rausgeworfen?",
+      "Stufe fünf! Wie viele Sätze braucht man im Finale zum Sieg?"
+    ],
+    "antworten": [
+      "Im Alexandra Palace in London! Die Fans sagen einfach Ally Pally.",
+      "Vom vierundzwanzigsten bis zum sechsundzwanzigsten Dezember! Danach geht es mit Runde drei weiter.",
+      "Gerwyn Price! Er verlor knapp mit zwei zu drei Sätzen.",
+      "Beau Greaves! Sie gewann ohne einen einzigen Satz abzugeben.",
+      "Sieben! In Runde eins reichten noch drei."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+  },
+  "fragen": [
+    {
+      "frage": "Wo wird die Darts-WM gespielt?",
+      "visual": {
+        "typ": "bild",
+        "suche": "dartboard close up",
+        "ersatz": "Wo?"
+      },
+      "antwort": "Ally Pally, London",
+      "zusatz": "Alexandra Palace",
+      "fakt": "Die Fans nennen die Halle nur Ally Pally."
+    },
+    {
+      "frage": "Wann macht die WM Weihnachtspause?",
+      "visual": {
+        "typ": "text",
+        "text": "Pause?"
+      },
+      "antwort": "24. bis 26. Dezember",
+      "zusatz": "weiter ab 27.12.",
+      "fakt": "Danach geht es mit Runde drei weiter."
+    },
+    {
+      "frage": "Wer flog als Nummer drei der Setzliste raus?",
+      "visual": {
+        "typ": "text",
+        "text": "Nr. 3 raus?"
+      },
+      "antwort": "Gerwyn Price",
+      "zusatz": "2:3 gegen Raymond Smith",
+      "fakt": "Er verlor knapp mit zwei zu drei Sätzen."
+    },
+    {
+      "frage": "Wer warf James Wade glatt raus?",
+      "visual": {
+        "typ": "bild",
+        "suche": "woman throwing darts",
+        "ersatz": "Wer?"
+      },
+      "antwort": "Beau Greaves",
+      "zusatz": "3:0 in Runde eins",
+      "fakt": "Sie gewann ohne einen einzigen Satz abzugeben."
+    },
+    {
+      "frage": "Wie viele Sätze braucht man im Finale zum Sieg?",
+      "visual": {
+        "typ": "text",
+        "text": "Sätze?"
+      },
+      "antwort": "7",
+      "zusatz": "Finale am 3. Januar",
+      "fakt": "In Runde eins reichten noch drei.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Runde 1",
+            3
+          ],
+          [
+            "Runde 3",
+            4
+          ],
+          [
+            "Finale",
+            7
+          ]
+        ],
+        "einheit": "Sätze zum Sieg"
+      }
+    }
+  ],
+  "slot": "2026-12-21T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und wer holt den Titel: Littler oder doch ein Außenseiter? 🎯",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz",
+    "beschreibung": "Darts-WM, Teil 3: Die Favoriten-Killer Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: SPOX, Spielplan und Ergebnisse Darts-WM 2027 (Stand 19.12.2026) https://www.spox.com/darts/news/darts-wm-2027-kompletter-spielplan-und-turnierbaum-alle-paarungen-ergebnisse-sowie-termine-bei-der-weltmeisterschaft-im-ueberblick/bltaf6cbe0d1225cd44 ; darts-wm.org, Ergebnisse (Stand 18.12.2026): Price 2:3 Smith (17.12.), Greaves 3:0 Wade (12.12.), Weihnachtspause 24.–26.12., Finale 03.01.2027 Best of 13 https://darts-wm.org/nachrichten/darts-wm-ergebnisse/ ; ran.de Spielplan https://ran.joyn.de/sports/darts/darts-wm/spielplan\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "darts",
+      "darts wm",
+      "darts wm 2027",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

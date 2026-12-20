@@ -1,0 +1,69 @@
+{
+  "kanal": "jura",
+  "format": "drei_dinge",
+  "szene_typ": "krank_urlaub",
+  "reihe": "Arbeit",
+  "titel_muster": "drei_dinge_nicht_darf",
+  "hook_art": "aussage",
+  "hook_varianten": [
+    "3 Dinge, die dein Chef im Urlaub nicht darf",
+    "Chef ruft im Urlaub an: Musst du rangehen?",
+    "Punkt drei kennt fast niemand"
+  ],
+  "frage": "3 Dinge, die dein Chef im Urlaub nicht darf. Nummer drei kennt fast keiner.",
+  "szene_text": "*Handy klingelt am Strand*",
+  "urteil": "3 Dinge",
+  "norm": "§§ 1, 7, 9 BUrlG",
+  "punkte": [
+    "Er darf nicht verlangen, dass du erreichbar bist.",
+    "Er darf genehmigten Urlaub nicht einfach streichen.",
+    "Krank im Urlaub? Mit Attest bekommst du die Tage zurück."
+  ],
+  "ende": "Hat dein Chef dich schon mal im Urlaub angerufen?",
+  "sprechen": {
+    "hook": "Drei Dinge, die dein Chef im Urlaub nicht darf. Und Nummer drei kennt fast keiner.",
+    "szene": "Du liegst am Strand, und das Handy klingelt. Es ist der Chef.",
+    "abstimmung": "Rate mal, welche drei es sind. Schreib deinen Tipp in die Kommentare.",
+    "urteil": "Dinge, die dein Chef nicht darf. Und das Beste kommt zum Schluss.",
+    "punkte": [
+      "Erstens: Er darf nicht verlangen, dass du im Urlaub erreichbar bist. Urlaub ist zur Erholung da.",
+      "Zweitens: Ist dein Urlaub genehmigt, darf er ihn nicht einfach wieder streichen.",
+      "Und drittens: Wirst du im Urlaub krank und hast ein ärztliches Attest, bekommst du die Krankheitstage zurück."
+    ],
+    "ende": "Hat dein Chef dich schon mal im Urlaub angerufen? Schreib es in die Kommentare. Merk dir das für den nächsten Urlaub. Denn es gibt"
+  },
+  "stimme": true,
+  "slot": "2026-12-21T19:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "punkt3_ueberrascht",
+    "offen": "Und Nummer drei kennt fast keiner.",
+    "rehook": "Dinge, die dein Chef nicht darf. Und das Beste kommt zum Schluss.",
+    "zu": "Krankheitstage im Urlaub mit Attest zurück",
+    "ende": "nahtlos zum Anfang: Merk dir das für den nächsten Urlaub. Denn es gibt"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Ehrlich: Gehst du ran, wenn der Chef im Urlaub anruft? 📱👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "3 Dinge, die dein Chef im Urlaub nicht darf 🏖️ #arbeitsrecht #recht",
+    "beschreibung": "3 Dinge, die dein Chef im Urlaub nicht darf. Nummer drei kennt fast keiner.\n\n§ 1 BUrlG (Urlaub dient der Erholung); BAG, Urteil vom 20.06.2000, 9 AZR 405/99 (keine Pflicht, im Urlaub erreichbar zu sein, Rückrufvereinbarung unwirksam); genehmigter Urlaub kann grundsätzlich nicht einseitig widerrufen werden (§ 7 BUrlG, Rechtsprechung); § 9 BUrlG (durch Attest nachgewiesene Krankheitstage werden nicht angerechnet). Echte Notfälle können Ausnahmen sein.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "arbeitsrecht",
+      "urlaub",
+      "chef",
+      "erreichbarkeit",
+      "recht"
+    ]
+  }
+}

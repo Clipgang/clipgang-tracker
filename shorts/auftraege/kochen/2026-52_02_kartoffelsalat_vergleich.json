@@ -1,0 +1,121 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Selbst vs. fertig",
+  "titel_muster": "selbst_vs_fertig",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Kartoffelsalat selbst oder fertig: Was ist billiger?",
+    "Der Heiligabend-Klassiker im Preis-Duell",
+    "Der Unterschied überrascht"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "gewinner_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Selbst machen oder fertig kaufen? Der Preis-Unterschied überrascht.",
+    "rehook": "Und jetzt das Duell:",
+    "zu": "0,91 € pro Portion",
+    "ende": "nahtlos zum Anfang: Und jetzt nochmal die Frage:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "potato salad with sausages",
+      "titel": "Würstchen mit Kartoffelsalat",
+      "sticker": "0,91 € pro Portion",
+      "sprechen": "Würstchen mit Kartoffelsalat, der Klassiker an Heiligabend. Selbst machen oder fertig kaufen? Der Preis-Unterschied überrascht."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "boiled potatoes in pot",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg Kartoffeln",
+          "preis": 1.16
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.15
+        },
+        {
+          "name": "1 Gewürzgurken-Glas (Hälfte)",
+          "preis": 0.5
+        },
+        {
+          "name": "250 ml Gemüsebrühe",
+          "preis": 0.05
+        },
+        {
+          "name": "Essig, Öl, Senf",
+          "preis": 0.3
+        },
+        {
+          "name": "4 Wiener Würstchen",
+          "preis": 1.49
+        }
+      ],
+      "sprechen": "Für die selbst gemachte Version: Kartoffeln, eine Zwiebel, Gewürzgurken, etwas Brühe, Essig, Öl, Senf und vier Wiener."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "boiled potatoes in pot",
+      "titel": "Kartoffeln kochen",
+      "sprechen": "Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "onion vinegar dressing",
+      "titel": "Soße",
+      "sprechen": "Zwiebel fein hacken, mit warmer Brühe, Essig, Öl und Senf verrühren und über die warmen Kartoffeln geben."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "potato salad bowl",
+      "titel": "Ziehen lassen",
+      "sprechen": "Gurken dazu und mindestens eine Stunde ziehen lassen. Würstchen nur heiß machen, nicht kochen."
+    },
+    {
+      "typ": "summe",
+      "bild": "potato salad with sausages",
+      "gesamt": 3.65,
+      "pro_portion": 0.91,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt das Duell: Selbst gemacht kostet alles drei Euro fünfundsechzig. Fertig im Set sind es fünf Euro achtzehn. Selbst machen spart rund ein Euro fünfzig.",
+      "vergleich": {
+        "text": "Fertig-Set",
+        "preis": 5.18
+      }
+    },
+    {
+      "typ": "ende",
+      "bild": "potato salad with sausages",
+      "text": "Selbst oder fertig?",
+      "sprechen": "Bei euch selbst gemacht oder fertig? Schreib es in die Kommentare. Und jetzt nochmal die Frage:"
+    }
+  ],
+  "slot": "2026-12-21T17:00",
+  "erster_kommentar": "Kartoffelsalat: mit Mayo oder mit Essig und Öl? 🥔👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Kartoffelsalat selbst vs. fertig: Das sparst du 🥔 #kochen #weihnachten",
+    "beschreibung": "Kartoffelsalat selbst oder fertig: Was ist billiger?\n\nWürstchen mit Kartoffelsalat: 3,65 € für 4 Portionen, 0,91 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "kartoffelsalat",
+      "würstchen",
+      "heiligabend essen",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  }
+}

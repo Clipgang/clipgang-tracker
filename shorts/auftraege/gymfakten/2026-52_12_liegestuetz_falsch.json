@@ -1,0 +1,88 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Gym-Basics richtig",
+  "titel_muster": "so_nicht",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Liegestütz: Diesen Fehler machen fast alle",
+    "So nicht! Liegestütz richtig",
+    "Deine Schultern danken dir"
+  ],
+  "bausteine": [
+    "uebung",
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "gym",
+  "frage": "Liegestütz: So nicht!",
+  "punkte": [
+    "Hüfte hängt durch: Nein",
+    "Körper eine Linie, Bauch fest",
+    "Ellbogen leicht am Körper"
+  ],
+  "bilder": [
+    "hantel",
+    "blitz",
+    "uhr"
+  ],
+  "uebung": {
+    "animation": "liegestuetz",
+    "titel": "Liegestütz richtig",
+    "checks": [
+      "Körper gerade",
+      "Bauch fest",
+      "Ellbogen schräg"
+    ],
+    "wdh": 5,
+    "falsch": "liegestuetz_falsch",
+    "fehler": "Hüfte hängt durch"
+  },
+  "studie": {
+    "quelle": "ACSM 2026",
+    "aussage": "Eigengewicht reicht, Technik vor Wiederholungen."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "fehler_nr1",
+    "chip": "Gleich: der Fehler Nummer eins",
+    "chip_bis": "uebung",
+    "offen": "Erst siehst du ihn, dann die richtige Version.",
+    "rehook": "Und die Ellbogen zeigen schräg nach hinten, nicht zur Seite.",
+    "zu": "Körper bleibt eine Linie",
+    "ende": "Nächste Woche: Ausfallschritt – so nicht!"
+  },
+  "teaser": "Nächste Woche: Ausfallschritt – so nicht!",
+  "ende": "Welche Übung soll ich als Nächstes korrigieren?",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Beim Liegestütz macht fast jeder diesen einen Fehler. Erst siehst du ihn, dann die richtige Version.",
+    "punkte": [
+      "So nicht: Die Hüfte hängt durch.",
+      "So ist es richtig: Dein Körper ist eine Linie, der Bauch ist fest.",
+      "Und die Ellbogen zeigen schräg nach hinten, nicht zur Seite."
+    ],
+    "uebung": "Jetzt mit mir, fünf saubere Wiederholungen. Eins, zwei, drei, vier, fünf.",
+    "studie": "Und denk dran: Lieber fünf saubere als zwanzig schlampige.",
+    "ende": "Mach heute fünf saubere Liegestütze, zur Not an der Wand. Welche Übung soll ich als Nächstes korrigieren?",
+    "teaser": "Nächste Woche: der häufigste Fehler beim Ausfallschritt."
+  },
+  "erster_kommentar": "Wie viele saubere Liegestütze schaffst du? 💪👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-27T07:30",
+  "youtube": {
+    "titel": "Liegestütz: Diesen Fehler machen fast alle 💪 #gym #technik",
+    "beschreibung": "Liegestütz: Diesen Fehler machen fast alle\n\nLiegestütz: So nicht!. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Wichtigstes ist, überhaupt regelmäßig zu trainieren; zwei Einheiten pro Woche, Eigengewicht reicht, nicht bis zum Muskelversagen nötig. Zusammenfassung: Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "liegestütz richtig",
+      "push up fehler",
+      "gym anfänger",
+      "technik",
+      "fitwise"
+    ]
+  }
+}

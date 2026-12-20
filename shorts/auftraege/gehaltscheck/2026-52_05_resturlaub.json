@@ -1,0 +1,84 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "reihe": "Job-Hack",
+  "titel_muster": "job_hack_geld",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Resturlaub verfällt am 31.12.? Nicht unbedingt!",
+    "So viel Geld ist ein Urlaubstag wert",
+    "Dein Chef muss dich vorher warnen"
+  ],
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: BAG, 19.02.2019, 9 AZR 423/16; § 11 BUrlG",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "wert_eines_tages",
+    "chip": "Gleich: was ein Urlaubstag wert ist",
+    "chip_bis": 3,
+    "offen": "Und gleich siehst du, wie viel Geld ein Tag wert ist.",
+    "rehook": "Und aus betrieblichen oder persönlichen Gründen kann er bis Ende März mitgehen.",
+    "zu": "was ein Urlaubstag wert ist",
+    "ende": "Heute Abend: Bank oder Programmierer?"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Resturlaub weg am 31.12.?",
+      "groesse": 92,
+      "sprechen": "Dein Resturlaub verfällt am einunddreißigsten Dezember? Nicht unbedingt. Und gleich siehst du, wie viel Geld ein Tag wert ist."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Hinweis-Pflicht",
+      "groesse": 130,
+      "unter": "Chef muss dich warnen",
+      "sprechen": "Das Bundesarbeitsgericht sagt: Dein Urlaub verfällt nur, wenn dein Chef dich vorher klar darauf hingewiesen hat."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Bis 31. März",
+      "groesse": 130,
+      "unter": "mit gutem Grund übertragbar",
+      "sprechen": "Und aus betrieblichen oder persönlichen Gründen kann er bis Ende März mitgehen."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "1 URLAUBSTAG BEI 3.000 € BRUTTO",
+      "frage": "So viel ist er wert:",
+      "wert": 138,
+      "unter": "3.000 € × 3 ÷ 65 Arbeitstage",
+      "sprechen": "Jetzt die Rechnung: Bei dreitausend Euro brutto ist ein Urlaubstag rund hundertachtunddreißig Euro wert."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Wie viele Tage hast du noch?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Wie viele Urlaubstage hast du noch übrig? Schreib es in die Kommentare. Heute Abend: Bank oder Programmierer?."
+    }
+  ],
+  "teaser": "Heute Abend: Bank oder Programmierer?",
+  "slot": "2026-12-23T11:30",
+  "erster_kommentar": "Wie viele Urlaubstage hast du noch – und verfallen sie bei dir? 🏖️👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Resturlaub weg am 31.12.? So viel Geld steckt drin 🏖️ #urlaub #gehalt",
+    "beschreibung": "Resturlaub verfällt am 31.12.? Nicht unbedingt!\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: BAG, Urteil vom 19.02.2019, 9 AZR 423/16: Urlaub verfällt nur, wenn der Arbeitgeber rechtzeitig und klar auf den Verfall hingewiesen hat; § 7 Abs. 3 BUrlG: Übertragung bis 31.03. aus dringenden betrieblichen oder persönlichen Gründen; Urlaubsentgelt nach § 11 BUrlG (Durchschnitt der letzten 13 Wochen), Näherung bei 5-Tage-Woche: 3 Monatsgehälter ÷ 65 Arbeitstage = 3.000 × 3 ÷ 65 = 138,46 €. Tarifverträge können abweichen. Keine Rechtsberatung.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "resturlaub",
+      "urlaub verfällt",
+      "urlaubstag wert",
+      "job hack",
+      "lohn logik"
+    ]
+  }
+}

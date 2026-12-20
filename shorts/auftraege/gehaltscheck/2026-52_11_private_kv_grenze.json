@@ -1,0 +1,84 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "reihe": "Schätz mal!",
+  "titel_muster": "ab_diesem_gehalt",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Ab diesem Gehalt darfst du in die Private",
+    "Schätz mal: Ab wann darfst du privat versichern?",
+    "Die Grenze steigt ab Januar"
+  ],
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Versicherungspflichtgrenze 2027 (Verbraucherzentrale)",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die genaue Grenze",
+    "chip_bis": 2,
+    "offen": "Schätz mal: Ab welchem Gehalt darfst du in die private Krankenversicherung? Dein Tipp in die Kommentare.",
+    "rehook": "Ab vierundachtzigtausendeinhundertfünfzig Euro brutto im Jahr.",
+    "zu": "die genaue Grenze",
+    "ende": "nahtlos zum Anfang: Und jetzt schätz nochmal:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Ab wann darfst du in die Private?",
+      "groesse": 92,
+      "sprechen": "Schätz mal: Ab welchem Gehalt darfst du in die private Krankenversicherung? Dein Tipp in die Kommentare."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "VERSICHERUNGSPFLICHTGRENZE 2027",
+      "frage": "Im Jahr brutto:",
+      "wert": 84150,
+      "unter": "für Angestellte",
+      "sprechen": "Ab vierundachtzigtausendeinhundertfünfzig Euro brutto im Jahr."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "7.013 €",
+      "groesse": 130,
+      "unter": "pro Monat",
+      "sprechen": "Das sind rund siebentausenddreizehn Euro im Monat. Darunter bist du gesetzlich versichert.",
+      "hervor": "darunter: gesetzlich"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Privat oder gesetzlich?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Bist du privat oder gesetzlich versichert? Schreib es in die Kommentare. Und jetzt schätz nochmal:"
+    }
+  ],
+  "slot": "2026-12-26T11:30",
+  "erster_kommentar": "Privat oder gesetzlich – und würdest du wechseln? 🏥👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Ab diesem Gehalt darfst du in die Private 🏥 #gehalt #versicherung",
+    "beschreibung": "Ab diesem Gehalt darfst du in die Private\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Versicherungspflichtgrenze 2027: 84.150 €/Jahr (Verbraucherzentrale, Neue Gesetze 2027, Stand 04.12.2026) https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 ; 84.150 € ÷ 12 = 7.012,50 €. Gilt für Angestellte; Selbstständige und Beamte haben eigene Regeln. Keine Beratung.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "versicherungspflichtgrenze 2027",
+      "private krankenversicherung",
+      "gehalt",
+      "pkv",
+      "lohn logik"
+    ]
+  }
+}

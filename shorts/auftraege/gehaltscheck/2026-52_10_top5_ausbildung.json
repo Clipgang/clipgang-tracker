@@ -1,0 +1,101 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "ranking",
+  "reihe": "Top 5",
+  "titel_muster": "top5_platz1",
+  "hook_art": "aussage",
+  "hook_varianten": [
+    "5 Ausbildungsberufe im Check: Platz 1 hättest du nie erraten",
+    "Welcher Ausbildungsberuf zahlt am meisten?",
+    "Elektro, Kfz oder Pflege?"
+  ],
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit)",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "platz1",
+    "chip": "Gleich: Platz 1",
+    "chip_bis": 3,
+    "offen": "Platz eins hättest du nie erraten.",
+    "rehook": "Jetzt wird es knapp",
+    "zu": "Platz 1",
+    "ende": "nahtlos zum Anfang: Und jetzt rate nochmal, wer Platz eins ist:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "5 Ausbildungsberufe: Platz 1 zuletzt",
+      "groesse": 92,
+      "sprechen": "Fünf Ausbildungsberufe im Gehalts-Check. Platz eins hättest du nie erraten."
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.8,
+      "titel": "Platz 5 bis 3",
+      "abstand": 2.2,
+      "werte": [
+        {
+          "name": "Elektroinstallateur/-in",
+          "wert": 2833,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Mechatroniker/-in",
+          "wert": 3007,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Krankenpfleger/-in",
+          "wert": 3239,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "Median brutto im Monat",
+      "sprechen": "Platz fünf: Elektroinstallateur, zweitausendachthundertdreiunddreißig Euro. Platz vier: Mechatroniker, dreitausendsieben. Platz drei: Krankenpflege, dreitausendzweihundertneununddreißig."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 2: ELEKTROMECHANIKER/-IN",
+      "frage": "Median:",
+      "wert": 3245,
+      "unter": "brutto im Monat",
+      "sprechen": "Jetzt wird es knapp. Platz zwei: Elektromechaniker, dreitausendzweihundertfünfundvierzig Euro."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 1: ELEKTRONIKER/-IN IT",
+      "frage": "Median:",
+      "wert": 3473,
+      "unter": "brutto im Monat",
+      "sprechen": "Platz eins: Elektroniker für Informationstechnik, dreitausendvierhundertdreiundsiebzig Euro."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Welche Ausbildung machst du?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Welche Ausbildung machst du? Schreib es in die Kommentare. Und jetzt rate nochmal, wer Platz eins ist:"
+    }
+  ],
+  "slot": "2026-12-25T17:30",
+  "erster_kommentar": "Welche Ausbildung soll ich als Nächstes checken? ⚡👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "5 Ausbildungsberufe im Gehalts-Check: Platz 1? ⚡ #ausbildung #gehalt",
+    "beschreibung": "5 Ausbildungsberufe im Check: Platz 1 hättest du nie erraten\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Elektroinstallateur/-in 2.833 €, Mechatroniker/-in 3.007 €, Krankenschwester/-pfleger 3.239 €, Elektromechaniker/-in 3.245 €, Elektroniker/-in IT 3.473 €. Auswahl aus dieser Liste, keine Rangliste aller Berufe.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "ausbildung gehalt",
+      "elektroniker gehalt",
+      "mechatroniker gehalt",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

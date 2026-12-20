@@ -1,0 +1,113 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Unter 1 Euro",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Pizzatoast für 68 Cent",
+    "Keine Lust zu kochen? 10 Minuten",
+    "Billiger als jede Tiefkühlpizza"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Und günstiger als jede Tiefkühlpizza.",
+    "rehook": "Und jetzt der Vergleich:",
+    "zu": "0,68 € pro Portion",
+    "ende": "nahtlos zum Anfang: Und wenn du morgen wieder keine Lust hast:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "pizza toast",
+      "titel": "Pizzatoast",
+      "sticker": "0,68 € pro Portion",
+      "sprechen": "Keine Lust mehr auf Festessen? Pizzatoast in zehn Minuten. Und günstiger als jede Tiefkühlpizza."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "toast with tomato sauce",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "8 Scheiben Toast",
+          "preis": 0.4
+        },
+        {
+          "name": "200 g passierte Tomaten",
+          "preis": 0.3
+        },
+        {
+          "name": "150 g Gouda, gerieben",
+          "preis": 0.99
+        },
+        {
+          "name": "100 g Kochschinken",
+          "preis": 0.99
+        },
+        {
+          "name": "Oregano",
+          "preis": 0.05
+        }
+      ],
+      "sprechen": "Du brauchst Toast, passierte Tomaten, geriebenen Gouda, Kochschinken und Oregano."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "toast with tomato sauce",
+      "titel": "Belegen",
+      "sprechen": "Toast mit Tomaten bestreichen und mit Schinken belegen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "cheese on toast",
+      "titel": "Käse drauf",
+      "sprechen": "Käse und Oregano drüber."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "pizza toast in oven",
+      "titel": "Backen",
+      "sprechen": "Zehn Minuten bei zweihundert Grad backen, bis der Käse blubbert."
+    },
+    {
+      "typ": "summe",
+      "bild": "pizza toast",
+      "gesamt": 2.73,
+      "pro_portion": 0.68,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Vergleich: Alles zusammen kostet zwei Euro dreiundsiebzig. Das sind achtundsechzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "pizza toast",
+      "text": "Dein Lieblingsbelag?",
+      "sprechen": "Was kommt bei dir auf den Pizzatoast? Schreib es in die Kommentare. Und wenn du morgen wieder keine Lust hast:"
+    }
+  ],
+  "slot": "2026-12-26T11:00",
+  "erster_kommentar": "Was kommt bei dir drauf: Schinken, Salami oder Ananas? 🍕👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Pizzatoast für 68 Cent in 10 Minuten 🍕 #kochen #günstig",
+    "beschreibung": "Pizzatoast für 68 Cent\n\nPizzatoast: 2,73 € für 4 Portionen, 0,68 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "pizzatoast",
+      "schnelles essen",
+      "günstig kochen",
+      "studentenessen",
+      "kochen für lau"
+    ]
+  }
+}

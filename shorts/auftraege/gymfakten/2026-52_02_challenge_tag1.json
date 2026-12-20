@@ -1,0 +1,102 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 1 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 1 von 30: Kniebeuge",
+    "Jeden Tag 1 Minute fitter – Tag 1",
+    "Tag 1: Fehler 3 macht fast jeder"
+  ],
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops",
+    "statistik"
+  ],
+  "kulisse": "studio",
+  "frage": "Tag 1 von 30: Kniebeuge",
+  "punkte": [
+    "Füße schulterbreit",
+    "Po nach hinten, wie auf einen Stuhl",
+    "Fersen bleiben am Boden"
+  ],
+  "bilder": [
+    "stuhl",
+    "schuh",
+    "uhr"
+  ],
+  "uebung": {
+    "animation": "kniebeuge",
+    "titel": "Kniebeuge",
+    "checks": [
+      "Füße schulterbreit",
+      "Knie Richtung Zehen",
+      "Brust bleibt oben"
+    ],
+    "wdh": 10
+  },
+  "statistik": {
+    "art": "balken",
+    "titel": "WHO: Kraft-Training pro Woche",
+    "werte": [
+      {
+        "label": "Mindestens",
+        "wert": 2,
+        "einheit": "Tage"
+      }
+    ],
+    "quelle": "WHO 2020",
+    "nach_punkt": 3
+  },
+  "tag": 1,
+  "tage": 30,
+  "studie": {
+    "quelle": "ACSM 2026, über 130 Studien",
+    "aussage": "Am wichtigsten ist, überhaupt regelmäßig zu trainieren."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:3",
+    "offen": "Jeden Tag eine Minute, und heute fangen wir ganz leicht an.",
+    "rehook": "Und Punkt drei machen fast alle falsch",
+    "zu": "Fehler drei vermieden, 10× geschafft",
+    "ende": "nahtlos zum Anfang: Und weil eine Minute reicht, fangen wir einfach nochmal an:"
+  },
+  "ende": "Und schreib mir: Tag eins, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag eins von dreißig. Jeden Tag eine Minute, und heute fangen wir ganz leicht an.",
+    "punkte": [
+      "Stell die Füße schulterbreit auf.",
+      "Schieb den Po nach hinten, als würdest du dich auf einen Stuhl setzen.",
+      "Und Punkt drei machen fast alle falsch: Die Fersen bleiben am Boden."
+    ],
+    "uebung": "Zehn Kniebeugen. Eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn. Geschafft!",
+    "statistik": "Die Weltgesundheitsorganisation empfiehlt Kraftübungen an mindestens zwei Tagen pro Woche. Wir machen jeden Tag eine Minute.",
+    "studie": "Eine große Auswertung von über hundertdreißig Studien sagt: Am wichtigsten ist, dass du überhaupt regelmäßig trainierst.",
+    "ende": "Mach das heute Abend. Und schreib mir: Tag eins, geschafft! Und weil eine Minute reicht, fangen wir einfach nochmal an:"
+  },
+  "erster_kommentar": "Tag 1 geschafft? Schreib „✅ Tag 1“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-21T19:30",
+  "youtube": {
+    "titel": "Tag 1 von 30: Kniebeuge in 1 Minute 💪 #fitness #challenge",
+    "beschreibung": "Tag 1 von 30: Kniebeuge\n\nTag 1 von 30: Kniebeuge. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Wichtigstes ist, überhaupt regelmäßig zu trainieren; zwei Einheiten pro Woche, Eigengewicht reicht, nicht bis zum Muskelversagen nötig. Zusammenfassung: Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "kniebeuge",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  }
+}

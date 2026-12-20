@@ -1,0 +1,75 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Alltags-Hack",
+  "folge": "Schnelles Frühstück, Teil 4",
+  "titel_muster": "in_x_minuten",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Warm frühstücken in 2 Minuten: Teil 4",
+    "Rührei aus der Tasse – in 2 Minuten",
+    "Teil 4: Kein Herd, keine Pfanne"
+  ],
+  "bausteine": [
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "kueche",
+  "frage": "Warmes Frühstück in 2 Minuten: Rührei aus der Tasse",
+  "punkte": [
+    "2 Eier und ein Schuss Milch in die Tasse",
+    "1 Minute Mikrowelle, umrühren",
+    "Nochmal 30 Sekunden, bis es fest ist"
+  ],
+  "bilder": [
+    "ei",
+    "foto:egg in a mug",
+    "uhr"
+  ],
+  "studie": {
+    "quelle": "BfR, Verbrauchertipps Eier",
+    "aussage": "Eier gut durchgaren, bis Eiweiß und Eigelb fest sind."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zutat_reveal",
+    "chip": "Gleich: der Trick gegen Gummi-Ei",
+    "chip_bis": "punkt:2",
+    "offen": "Für Teil vier kam noch kein Vorschlag von euch, also gibt es heute Rührei aus der Tasse.",
+    "rehook": "Dann nochmal etwa dreißig Sekunden, bis alles fest ist.",
+    "zu": "Einmal umrühren nach einer Minute",
+    "ende": "Teil 5: dein Frühstück!"
+  },
+  "teaser": "Teil 5: dein Frühstück!",
+  "ende": "Und schreib mir dein Frühstück, dann wird es vielleicht Teil fünf.",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Teil vier: warm frühstücken in zwei Minuten, ohne Herd. Für Teil vier kam noch kein Vorschlag von euch, also gibt es heute Rührei aus der Tasse.",
+    "punkte": [
+      "Zwei Eier und einen Schuss Milch in eine große Tasse, Salz dazu und verquirlen.",
+      "Eine Minute in die Mikrowelle. Und jetzt der Trick gegen Gummi-Ei: einmal kräftig umrühren.",
+      "Dann nochmal etwa dreißig Sekunden, bis alles fest ist."
+    ],
+    "studie": "Wichtig: Das Ei muss ganz durch sein, bis nichts mehr flüssig ist. Das empfiehlt auch das Bundesinstitut für Risikobewertung.",
+    "ende": "Mach dir das morgen früh. Und schreib mir dein Frühstück, dann wird es vielleicht Teil fünf.",
+    "teaser": "Dein Vorschlag kann Teil fünf werden."
+  },
+  "erster_kommentar": "Was isst du morgens? Dein Vorschlag kann Teil 5 werden 🥚👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-21T07:30",
+  "youtube": {
+    "titel": "Rührei aus der Tasse: warm frühstücken in 2 Min. 🥚 #frühstück #schnell",
+    "beschreibung": "Warm frühstücken in 2 Minuten: Teil 4\n\nWarmes Frühstück in 2 Minuten: Rührei aus der Tasse. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Bundesinstitut für Risikobewertung (BfR), Schutz vor Lebensmittelinfektionen im Privathaushalt: Eierspeisen durcherhitzen https://www.bfr.bund.de/ . Mikrowellenzeiten je nach Gerät (600–800 Watt) anpassen.\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "rührei tasse",
+      "schnelles frühstück",
+      "mikrowelle",
+      "frühstück",
+      "fitwise"
+    ]
+  }
+}

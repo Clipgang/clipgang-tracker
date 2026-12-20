@@ -1,0 +1,137 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Film & Serien",
+  "reihe": "Fan-Quiz",
+  "titel_muster": "nur_echte_fans",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Harry Potter Teil 2: Stufe 5 ist gemein",
+    "Nur echte Potter-Fans wissen Frage 5",
+    "Teil 1 war leicht. Jetzt nicht mehr."
+  ],
+  "stimme": true,
+  "hook": "Harry Potter, Teil 2: Stufe 5 ist gemein",
+  "frage": "Harry Potter Teil2",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 ist gemein",
+    "offen": "Stufe 5 ist gemein!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Sechs Horkruxe hat Voldemort absichtlich gemacht",
+    "ende": "Morgen: der YouTube-Jahresrückblick"
+  },
+  "sprechen": {
+    "hook": "Harry Potter, Teil zwei!",
+    "ansagen": [
+      "Stufe eins. Wie heißt Harrys bester Freund?",
+      "Welcher Zauberspruch lässt Dinge schweben?",
+      "Wie heißt der Hauself, der Harry immer wieder hilft?",
+      "Jetzt wird es schwer. Wie viele Filme hat die Hauptreihe?",
+      "Stufe fünf! Wie viele Horkruxe hat Voldemort absichtlich gemacht?"
+    ],
+    "antworten": [
+      "Ron Weasley! Er hat fünf ältere Brüder.",
+      "Wingardium Leviosa! Hermine verbessert dabei Rons Aussprache.",
+      "Dobby! Eine Socke macht ihn frei.",
+      "Acht! Das letzte Buch wurde in zwei Filme geteilt.",
+      "Sechs! Harry selbst war ein ungewollter siebter."
+    ],
+    "ende": "Wie viele hattest du? Morgen fragt Professor Clever: der YouTube-Jahresrückblick."
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt Harrys bester Freund?",
+      "visual": {
+        "typ": "bild",
+        "suche": "old castle at night",
+        "ersatz": "Bester Freund?"
+      },
+      "antwort": "Ron Weasley",
+      "zusatz": "rote Haare",
+      "fakt": "Ron hat fünf ältere Brüder."
+    },
+    {
+      "frage": "Welcher Spruch lässt Dinge schweben?",
+      "visual": {
+        "typ": "text",
+        "text": "Schweben?"
+      },
+      "antwort": "Wingardium Leviosa",
+      "zusatz": "erstes Schuljahr",
+      "fakt": "Hermine verbessert dabei Rons Aussprache."
+    },
+    {
+      "frage": "Wie heißt der Hauself, der Harry hilft?",
+      "visual": {
+        "typ": "text",
+        "text": "Hauself?"
+      },
+      "antwort": "Dobby",
+      "zusatz": "freie Elfe",
+      "fakt": "Eine Socke macht ihn frei."
+    },
+    {
+      "frage": "Wie viele Filme hat die Hauptreihe?",
+      "visual": {
+        "typ": "text",
+        "text": "? Filme"
+      },
+      "antwort": "8",
+      "zusatz": "7 Bücher",
+      "fakt": "Das letzte Buch wurde zweigeteilt.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Bücher",
+            7
+          ],
+          [
+            "Filme",
+            8
+          ]
+        ],
+        "einheit": "Teile"
+      }
+    },
+    {
+      "frage": "Wie viele Horkruxe machte Voldemort absichtlich?",
+      "visual": {
+        "typ": "text",
+        "text": "Horkruxe?"
+      },
+      "antwort": "6",
+      "zusatz": "Harry: ungewollt Nr. 7",
+      "fakt": "Harry selbst war ein ungewollter siebter."
+    }
+  ],
+  "slot": "2026-12-22T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Welche Frage soll in Teil 3? ⚡",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Harry Potter Teil 2: Stufe 5 ist richtig gemein ⚡ #harrypotter #quiz",
+    "beschreibung": "Harry Potter, Teil 2: Stufe 5 ist gemein Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: J. K. Rowling, Harry Potter Bd. 1–7 (Carlsen); Filmreihe Warner Bros. (8 Filme, Teil 7 zweigeteilt). Horkruxe: Bd. 6/7 (sechs absichtlich, Harry als ungewollter Horkrux).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "harry potter",
+      "harry potter quiz",
+      "hogwarts",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

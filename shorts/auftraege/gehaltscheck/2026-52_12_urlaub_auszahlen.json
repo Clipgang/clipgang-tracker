@@ -1,0 +1,84 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "reihe": "Job-Hack",
+  "titel_muster": "job_hack_geld",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Urlaub auszahlen lassen statt freinehmen?",
+    "Geld statt Urlaub: Geht das?",
+    "Nur in einem Fall gibt es Geld"
+  ],
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: § 7 Abs. 4 BUrlG",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "einziger_fall",
+    "chip": "Gleich: der einzige Fall",
+    "chip_bis": 2,
+    "offen": "Lieber Geld statt Urlaub? Geht das? Es gibt nur einen Fall, in dem du Geld bekommst.",
+    "rehook": "Der einzige Fall: Dein Arbeitsverhältnis endet und du konntest den Urlaub nicht mehr nehmen",
+    "zu": "der einzige Fall",
+    "ende": "Heute Abend: Lohnt sich der Master?"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Urlaub auszahlen lassen?",
+      "groesse": 92,
+      "sprechen": "Lieber Geld statt Urlaub? Geht das? Es gibt nur einen Fall, in dem du Geld bekommst."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Im Job: Nein",
+      "groesse": 130,
+      "unter": "Urlaub ist zur Erholung da",
+      "sprechen": "Solange du im Job bist: Nein. Urlaub muss genommen werden, er ist zur Erholung da."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Bei Jobende: Ja",
+      "groesse": 130,
+      "unter": "Resturlaub wird ausgezahlt",
+      "sprechen": "Der einzige Fall: Dein Arbeitsverhältnis endet und du konntest den Urlaub nicht mehr nehmen. Dann wird er ausgezahlt."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "5 RESTTAGE BEI 3.000 € BRUTTO",
+      "frage": "Auszahlung rund:",
+      "wert": 692,
+      "unter": "5 × 138,46 €",
+      "sprechen": "Bei dreitausend Euro brutto bringen fünf Resttage rund sechshundertzweiundneunzig Euro."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Geld oder Urlaub?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Was ist dir lieber, Geld oder Urlaub? Schreib es in die Kommentare. Heute Abend: Lohnt sich der Master?."
+    }
+  ],
+  "teaser": "Heute Abend: Lohnt sich der Master?",
+  "slot": "2026-12-27T11:30",
+  "erster_kommentar": "Geld oder Urlaub: Was nimmst du? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Urlaub auszahlen lassen? Nur in diesem Fall 💶 #urlaub #gehalt",
+    "beschreibung": "Urlaub auszahlen lassen statt freinehmen?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: § 7 Abs. 4 BUrlG: Urlaubsabgeltung nur, wenn der Urlaub wegen Beendigung des Arbeitsverhältnisses nicht mehr gewährt werden kann; während des Arbeitsverhältnisses ist Auszahlung grundsätzlich unzulässig. Rechnung: Urlaubstag ≈ 3.000 € × 3 ÷ 65 = 138,46 €, × 5 = 692,31 €. Keine Rechtsberatung.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "urlaub auszahlen",
+      "urlaubsabgeltung",
+      "resturlaub",
+      "job hack",
+      "lohn logik"
+    ]
+  }
+}

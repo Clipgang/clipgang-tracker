@@ -1,0 +1,144 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "schaetzen",
+  "themenwelt": "Essen & Preise",
+  "reihe": "Aktuell",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Stufe 5: Was wurde billiger? Fast alle tippen falsch",
+    "Butter für 99 Cent – und was ist teurer geworden?",
+    "Rate die Preise fürs Weihnachtsessen"
+  ],
+  "stimme": true,
+  "hook": "Weihnachtsessen 2026: Was kostet das wirklich?",
+  "frage": "Weihnachtsessen Preise",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5: fast alle tippen falsch",
+    "offen": "Stufe 5: fast alle tippen falsch!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Würstchen mit Kartoffelsalat wurde billiger",
+    "ende": "Punktzahl in die Kommentare: Wer schafft fünf von fünf?"
+  },
+  "sprechen": {
+    "hook": "Heute: Festessen-Preise!",
+    "ansagen": [
+      "Stufe eins. Was kostet ein Stück Markenbutter gerade bei Aldi und Lidl?",
+      "Sind Kartoffeln teurer oder billiger als letztes Jahr?",
+      "Wie viel kosten vierhundert Gramm Gänsebrustfilet bei Aldi?",
+      "Jetzt wird es schwer. Was kostet ein Kilo Gans direkt beim Erzeuger?",
+      "Stufe fünf! Würstchen mit Kartoffelsalat: teurer oder billiger als letztes Jahr?"
+    ],
+    "antworten": [
+      "Neunundneunzig Cent! Vor einem Monat war es noch ein Euro fünfzehn.",
+      "Teurer, fast dreiundzwanzig Prozent! Die Ernte fiel rund ein Viertel kleiner aus.",
+      "Acht Euro neunundneunzig! Fünfzig Cent mehr als im Vorjahr.",
+      "Achtzehn bis zweiundzwanzig Euro! Eine ganze Gans wird schnell richtig teuer.",
+      "Billiger! Das Set kostet fünfzig Cent weniger als zweitausendfünfundzwanzig."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Punktzahl in die Kommentare. Fünf von fünf schaffen nur echte Profis."
+  },
+  "fragen": [
+    {
+      "frage": "Was kostet Markenbutter bei Aldi und Lidl?",
+      "visual": {
+        "typ": "bild",
+        "suche": "butter block on wooden board",
+        "ersatz": "250 g?"
+      },
+      "antwort": "99 Cent",
+      "zusatz": "250 g, vorher 1,15 €",
+      "fakt": "Vor einem Monat waren es noch ein Euro fünfzehn."
+    },
+    {
+      "frage": "Kartoffeln: teurer oder billiger als 2025?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Teurer",
+        "rechts": "Billiger",
+        "text": "Kartoffeln?"
+      },
+      "antwort": "Teurer",
+      "zusatz": "fast +23 %",
+      "fakt": "Die Ernte fiel rund ein Viertel kleiner aus."
+    },
+    {
+      "frage": "Was kostet 400 g Gänsebrust bei Aldi?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 5,
+        "bis": 15,
+        "einheit": "€",
+        "text": "€ ?"
+      },
+      "antwort": "8,99 €",
+      "zusatz": "+50 Cent",
+      "fakt": "Fünfzig Cent mehr als im Vorjahr."
+    },
+    {
+      "frage": "Was kostet ein Kilo Gans beim Erzeuger?",
+      "visual": {
+        "typ": "text",
+        "text": "€ pro Kilo?"
+      },
+      "antwort": "18 bis 22 €",
+      "zusatz": "pro Kilo",
+      "fakt": "Eine ganze Gans wird schnell richtig teuer."
+    },
+    {
+      "frage": "Würstchen mit Kartoffelsalat: teurer oder billiger?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Teurer",
+        "rechts": "Billiger",
+        "text": "Klassiker?"
+      },
+      "antwort": "Billiger",
+      "zusatz": "Set 5,18 €, 50 Cent weniger",
+      "fakt": "Der Klassiker kostet fünfzig Cent weniger.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "2025",
+            5.68
+          ],
+          [
+            "2026",
+            5.18
+          ]
+        ],
+        "einheit": "€ (Würstchen + Kartoffelsalat)"
+      }
+    }
+  ],
+  "slot": "2026-12-24T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Was gibt's bei euch an Heiligabend: Gans oder Würstchen? 🦆🌭",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Weihnachtsessen 2026: Stufe 5 tippen fast alle falsch 🦆 #quiz",
+    "beschreibung": "Weihnachtsessen 2026: Was kostet das wirklich? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Butter 250 g 0,99 € (vorher 1,15 €) bei Aldi/Lidl ab 25.11.2026: ms-aktuell.de, 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/ ; Kartoffeln Anfang Dezember 1,16 €/kg, fast +23 % (AMI), Ernte rund ein Viertel kleiner, Aldi Gänsebrustfilet 400 g 8,99 € (+0,50 €), Gans beim Erzeuger 18–22 €/kg, Eigenmarken-Set 400 g Wiener + 1 kg Kartoffelsalat 5,18 € (0,50 € weniger als 2025): klamm.de/Eulerpool, 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "weihnachtsessen",
+      "preise",
+      "butter",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

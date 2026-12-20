@@ -1,0 +1,138 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Sport",
+  "reihe": "Aktuell",
+  "titel_muster": "nur_echte_fans",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Nur echte Sportfans schaffen 5 von 5",
+    "Was ist bei der Vierschanzentournee diesmal neu?",
+    "Heim-WM im Januar: Wo spielt Deutschland?"
+  ],
+  "stimme": true,
+  "hook": "Tournee und Heim-WM: Nur echte Fans schaffen 5",
+  "frage": "Wintersport 2027",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Nur echte Fans schaffen 5",
+    "offen": "Nur echte Fans schaffen 5!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Das WM-Finale steigt am 31. Januar in Köln",
+    "ende": "Morgen: Silvester weltweit"
+  },
+  "sprechen": {
+    "hook": "Heute: Wintersport!",
+    "ansagen": [
+      "Stufe eins. Wo startet die Vierschanzentournee?",
+      "Was ist bei der Tournee diesmal ganz neu?",
+      "Wo fällt die Entscheidung der Tournee?",
+      "Jetzt wird es schwer. In welcher Stadt spielt Deutschland bei der Handball-WM die Vorrunde?",
+      "Stufe fünf! In welcher Stadt steigt das Finale der Handball-WM?"
+    ],
+    "antworten": [
+      "In Oberstdorf! Die Männer springen am neunundzwanzigsten Dezember.",
+      "Zum ersten Mal springen auch die Frauen! Es ist die fünfundsiebzigste Tournee.",
+      "In Bischofshofen! Am sechsten Januar ist alles entschieden.",
+      "In München! Erster Gegner ist Tunesien am dreizehnten Januar.",
+      "In Köln, am einunddreißigsten Januar!"
+    ],
+    "ende": "Wie viele hattest du? Morgen fragt Professor Clever: Silvester weltweit."
+  },
+  "fragen": [
+    {
+      "frage": "Wo startet die Vierschanzentournee?",
+      "visual": {
+        "typ": "bild",
+        "suche": "ski jumping hill winter",
+        "ersatz": "Start?"
+      },
+      "antwort": "Oberstdorf",
+      "zusatz": "ab 28.12.",
+      "fakt": "Die Männer springen am neunundzwanzigsten."
+    },
+    {
+      "frage": "Was ist diesmal neu?",
+      "visual": {
+        "typ": "text",
+        "text": "Neu?"
+      },
+      "antwort": "Frauen springen mit",
+      "zusatz": "75. Tournee",
+      "fakt": "Es ist die fünfundsiebzigste Tournee.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Männer",
+            4
+          ],
+          [
+            "Frauen",
+            4
+          ]
+        ],
+        "einheit": "Springen"
+      }
+    },
+    {
+      "frage": "Wo fällt die Entscheidung?",
+      "visual": {
+        "typ": "text",
+        "text": "Finale?"
+      },
+      "antwort": "Bischofshofen",
+      "zusatz": "6. Januar",
+      "fakt": "Am sechsten Januar ist alles entschieden."
+    },
+    {
+      "frage": "Wo spielt Deutschland die Vorrunde?",
+      "visual": {
+        "typ": "bild",
+        "suche": "handball arena",
+        "ersatz": "Wo?"
+      },
+      "antwort": "München",
+      "zusatz": "SAP Garden",
+      "fakt": "Erster Gegner ist Tunesien."
+    },
+    {
+      "frage": "Wo ist das WM-Finale?",
+      "visual": {
+        "typ": "text",
+        "text": "Finale?"
+      },
+      "antwort": "Köln",
+      "zusatz": "31. Januar",
+      "fakt": "Ab dem Viertelfinale wird nur in Köln gespielt."
+    }
+  ],
+  "slot": "2026-12-26T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Wer gewinnt die Tournee – und holt Deutschland den WM-Titel? 🤾",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Tournee & Heim-WM: Nur echte Fans schaffen 5 von 5 🏔️ #sport #quiz",
+    "beschreibung": "Tournee und Heim-WM: Nur echte Fans schaffen 5 Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Vierschanzentournee 2026/27 (75. Auflage, erstmals mit Frauen): Oberstdorf 28./29.12., Garmisch 31.12./01.01., Innsbruck 02./03.01., Bischofshofen 05./06.01.: heidelberg24, 16.12.2026 https://www.heidelberg24.de/sport/vierschanzentournee-2026-27-alle-termine-und-ergebnisse-zr-94641535.html ; Handball-WM 13.–31.01.2027, Deutschland Vorrunde SAP Garden München, 13.01. gegen Tunesien, ab Viertelfinale und Finale LANXESS arena Köln: Stuttgarter Zeitung, 06.10.2026 https://www.stuttgarter-zeitung.de/sport/sport-mix/deutscher-spielplan-handball-wm-2027-wann-ist-das-erste-deutschland-spiel-gegner-und-termine-79539722.html\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "vierschanzentournee",
+      "handball wm 2027",
+      "wintersport",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

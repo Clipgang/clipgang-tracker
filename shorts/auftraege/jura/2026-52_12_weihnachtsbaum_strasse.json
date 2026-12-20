@@ -1,0 +1,70 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "baum_strasse",
+  "szene_ersatz": "salz_streuen",
+  "reihe": "Nachbarn",
+  "titel_muster": "situation_legal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Weihnachtsbaum einfach an die Straße stellen: Legal?",
+    "Wohin mit dem Baum nach Weihnachten?",
+    "Ein Datum entscheidet, ob es Ärger gibt"
+  ],
+  "frage": "Weihnachtsbaum einfach an die Straße stellen: Legal? Ein Datum entscheidet.",
+  "szene_text": "\"Weg damit!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "Abfallsatzung der Gemeinde, KrWG",
+  "punkte": [
+    "Erlaubt nur zum Abholtermin deiner Stadt.",
+    "Vorher abstellen kann als illegale Müllentsorgung gelten.",
+    "Lametta und Deko vorher komplett ab."
+  ],
+  "ende": "Wann fliegt bei euch der Baum raus?",
+  "sprechen": {
+    "hook": "Weihnachten ist vorbei, und du stellst den Baum einfach an die Straße. Ist das legal? Ein Datum entscheidet, ob es Ärger gibt.",
+    "szene": "Du denkst dir: Die Stadt holt den schon irgendwann ab.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Kommt drauf an! Und zwar auf dieses Datum.",
+    "punkte": [
+      "Erlaubt ist es nur zum Abholtermin deiner Stadt. Der steht meist im Abfallkalender.",
+      "Stellst du ihn einfach vorher raus, kann das als illegale Müllentsorgung gelten, mit Bußgeld.",
+      "Und wichtig: Lametta, Kugeln und Haken vorher komplett ab, sonst nimmt ihn keiner mit."
+    ],
+    "ende": "Wann fliegt bei euch der Baum raus? Schreib es in die Kommentare. Heute Abend: Riester, Rente, Frühstart. Das ändert sich ab Januar."
+  },
+  "stimme": true,
+  "slot": "2026-12-27T13:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "ein_detail",
+    "offen": "Ist das legal? Ein Datum entscheidet, ob es Ärger gibt.",
+    "rehook": "Und zwar auf dieses Datum.",
+    "zu": "Nur zum Abholtermin der Stadt",
+    "ende": "Heute Abend: Riester, Rente, Frühstart. Das ändert sich ab Januar."
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Wann fliegt bei euch der Baum raus: direkt nach Weihnachten oder erst im Februar? 🎄👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Weihnachtsbaum an die Straße stellen: Legal? 🎄 #recht #nachbarn",
+    "beschreibung": "Weihnachtsbaum einfach an die Straße stellen: Legal? Ein Datum entscheidet.\n\nDie Abholung von Weihnachtsbäumen regeln die Abfallsatzungen der Städte und Gemeinden (Abfuhrtermine im Abfallkalender). Abstellen außerhalb der Termine kann als unerlaubte Abfallablagerung geahndet werden (Kreislaufwirtschaftsgesetz und Landesrecht, Bußgeldkataloge der Länder).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "weihnachtsbaum",
+      "entsorgen",
+      "müll",
+      "nachbarn",
+      "recht"
+    ]
+  }
+}

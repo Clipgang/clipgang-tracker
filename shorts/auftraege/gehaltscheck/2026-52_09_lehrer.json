@@ -1,0 +1,97 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "vergleich",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "beruf_vs_beruf",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Lehrer: Grundschule oder Gymnasium – wer verdient mehr?",
+    "Was verdient eigentlich ein Lehrer?",
+    "Der Unterschied pro Monat überrascht"
+  ],
+  "stimme": true,
+  "umgebung": "land",
+  "quelle": "Quelle: Entgeltatlas der BA (Median, Vollzeit, angestellt)",
+  "folge": 4,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "unterschied_pro_monat",
+    "chip": "Gleich: der Unterschied pro Monat",
+    "chip_bis": 2,
+    "offen": "Was verdient eigentlich ein Lehrer? Und wie groß ist der Unterschied zwischen Grundschule und Gymnasium?",
+    "rehook": "Das sind achthundertsiebenundsechzig Euro Unterschied im Monat.",
+    "zu": "der Unterschied pro Monat",
+    "ende": "Heute Abend: 5 Ausbildungsberufe im Gehalts-Check"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Lehrer: Grundschule oder Gymnasium?",
+      "groesse": 92,
+      "sprechen": "Was verdient eigentlich ein Lehrer? Und wie groß ist der Unterschied zwischen Grundschule und Gymnasium?"
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.6000000000000005,
+      "titel": "Median brutto im Monat",
+      "abstand": 2.2,
+      "werte": [
+        {
+          "name": "Grundschule",
+          "wert": 4016,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Gymnasium",
+          "wert": 4883,
+          "farbe": "#22c55e"
+        }
+      ],
+      "fuss": "Vollzeit, angestellt",
+      "sprechen": "An der Grundschule liegt der Median bei viertausendsechzehn Euro, am Gymnasium bei viertausendachthundertdreiundachtzig."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "867 €",
+      "groesse": 130,
+      "unter": "Unterschied pro Monat",
+      "sprechen": "Das sind achthundertsiebenundsechzig Euro Unterschied im Monat.",
+      "hervor": "Gymnasium vorn"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 130,
+      "unter": "Verbeamtet ist es anders",
+      "sprechen": "Der Haken: Das sind Werte für Angestellte. Verbeamtete Lehrer bekommen netto oft mehr. In vielen Ländern sind Grundschullehrer inzwischen gleichgestellt."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Welchen Job als Nächstes?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Welchen Beruf soll ich als Nächstes checken? Schreib ihn in die Kommentare. Heute Abend: fünf Ausbildungsberufe im Gehalts-Check."
+    }
+  ],
+  "teaser": "Heute Abend: 5 Ausbildungsberufe im Gehalts-Check",
+  "slot": "2026-12-25T11:30",
+  "erster_kommentar": "Bist du Lehrer oder willst du es werden? Passt die Zahl? 🍎👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr? 🍎 #gehalt",
+    "beschreibung": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit: Median, Vollzeit, brutto pro Monat (zitiert nach Merkur/leinetal24 \"Gehalts-Check: 100 beliebte Berufe\", Stand 22.06.2024) https://www.leinetal24.de/leben/karriere/gehalt-nach-beruf-beliebte-jobs-vergleich-zr-9908515.html – aktuelle Werte: https://web.arbeitsagentur.de/entgeltatlas/ Werte: Lehrer/-in Grundschule 4.016 €, Gymnasium 4.883 € (sozialversicherungspflichtig Beschäftigte, keine Beamten). Besoldung verbeamteter Lehrkräfte je Bundesland unterschiedlich.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "lehrer gehalt",
+      "grundschullehrer",
+      "gymnasiallehrer",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

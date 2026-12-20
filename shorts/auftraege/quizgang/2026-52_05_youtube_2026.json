@@ -1,0 +1,140 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Internet & Games",
+  "reihe": "Jahresrückblick",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "YouTube 2026: Stufe 5 kennt fast keiner",
+    "Wer war 2026 die Nummer 1 auf YouTube?",
+    "Platz 4 der YouTube-Trends errätst du nie"
+  ],
+  "stimme": true,
+  "hook": "YouTube 2026: Stufe 5 kennt fast keiner",
+  "frage": "Youtube 2026",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Platz 4 errätst du nie",
+    "offen": "Platz 4 errätst du nie!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Platz vier: Squishy",
+    "ende": "Heute Abend: Weihnachtslieder als Emojis"
+  },
+  "sprechen": {
+    "hook": "Heute: YouTube-Jahr!",
+    "ansagen": [
+      "Stufe eins. Welches Thema lag zweitausendsechsundzwanzig auf YouTube in Deutschland vorn?",
+      "Welches Spiel schaffte es in die Top fünf, GTA sechs oder Minecraft?",
+      "Welcher Creator war zweitausendsechsundzwanzig die Nummer eins in Deutschland?",
+      "Jetzt wird es schwer. Welche Girlgroup steht bei den Trends auf Platz drei?",
+      "Stufe fünf! Welcher Trend steht auf Platz vier?"
+    ],
+    "antworten": [
+      "Die Fußball-WM! Michael Jackson folgt auf Platz zwei.",
+      "GTA sechs! Es landete auf Platz fünf.",
+      "Arda Saatçi! Er lief über sechshundert Kilometer durch Kalifornien.",
+      "KATSEYE! Ihr Tanz wurde zum Shorts-Trend.",
+      "Squishy! Weiche Figuren zum Drücken."
+    ],
+    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Weihnachtslieder als Emojis."
+  },
+  "fragen": [
+    {
+      "frage": "Welches Thema lag 2026 auf YouTube vorn?",
+      "visual": {
+        "typ": "bild",
+        "suche": "football stadium night",
+        "ersatz": "Platz 1?"
+      },
+      "antwort": "Fußball-WM",
+      "zusatz": "Platz 1",
+      "fakt": "Michael Jackson folgt auf Platz zwei."
+    },
+    {
+      "frage": "Welches Game kam in die Top 5?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "GTA VI",
+        "rechts": "Minecraft",
+        "text": "Top 5?"
+      },
+      "antwort": "GTA VI",
+      "zusatz": "Platz 5",
+      "fakt": "Es landete auf Platz fünf."
+    },
+    {
+      "frage": "Wer war 2026 der Top-Creator?",
+      "visual": {
+        "typ": "text",
+        "text": "Nr. 1?"
+      },
+      "antwort": "Arda Saatçi",
+      "zusatz": "Lauf durch Kalifornien",
+      "fakt": "Er lief über sechshundert Kilometer.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Marathon",
+            42
+          ],
+          [
+            "Ardas Lauf",
+            600
+          ]
+        ],
+        "einheit": "km"
+      }
+    },
+    {
+      "frage": "Welche Girlgroup steht auf Platz 3?",
+      "visual": {
+        "typ": "text",
+        "text": "Platz 3?"
+      },
+      "antwort": "KATSEYE",
+      "zusatz": "Tanz-Trend",
+      "fakt": "Ihr Tanz wurde zum Shorts-Trend."
+    },
+    {
+      "frage": "Welcher Trend ist Platz 4?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🧸🫳",
+        "text": "Knautschen"
+      },
+      "antwort": "Squishy",
+      "zusatz": "weiche Knautschfiguren",
+      "fakt": "Weiche Figuren zum Drücken."
+    }
+  ],
+  "slot": "2026-12-23T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Welcher Trend hat dich 2026 am meisten genervt? 😅",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "YouTube 2026: Platz 4 der Trends errätst du nie 📱 #youtube #quiz",
+    "beschreibung": "YouTube 2026: Stufe 5 kennt fast keiner Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: YouTube Blog Deutschland, Jahresrückblick 2026 (02.12.2026): Top-Trends 1 Fußball-WM, 2 Michael Jackson, 3 KATSEYE, 4 Squishy, 5 Grand Theft Auto VI; Top-Creator 1 Arda Saatçi (über 600 km von Death Valley bis Santa Monica in über 123 Stunden) https://blog.youtube/intl/de-de/creator-and-artist-stories/youtube-recap-deutschland-2026/\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "youtube 2026",
+      "jahresrückblick",
+      "arda saatci",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

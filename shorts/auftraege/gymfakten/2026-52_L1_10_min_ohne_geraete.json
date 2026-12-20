@@ -1,0 +1,210 @@
+{
+  "format": "lang",
+  "seitenverhaeltnis": "16:9",
+  "aufloesung": [
+    1920,
+    1080
+  ],
+  "stimme": true,
+  "slot": "2026-12-26T17:00",
+  "kanal": "gymfakten",
+  "reihe": "Mach mit: Die ganze Einheit",
+  "titel_muster": "x_minuten_mitmachen",
+  "hook_art": "challenge",
+  "stellschraube": {
+    "laenge_min": 10,
+    "format": "mitmach_session",
+    "kapitel": 9,
+    "einstieg": "sofort losbewegen, Timer ab Sekunde 20",
+    "thumbnail": "Coach in Bewegung + Timer 10:00"
+  },
+  "ziel_minuten": 10,
+  "thumbnail_text": "10 Min. ohne Geräte",
+  "thumbnail_stil": "Low-Poly-Coach in Kniebeuge, großer Timer 10:00, Neon-Grün auf Dunkel",
+  "kulisse": "studio",
+  "loops": {
+    "art": "letzte_runde",
+    "offen": "Und die letzte Runde ist die, die am meisten bringt.",
+    "rehook": "Halbzeit. Jetzt kommt der Teil, der am meisten bringt.",
+    "zu": "Letzte Runde: Plank und Dehnen",
+    "ende": "Morgen geht die 30-Tage-Challenge mit Tag 7 weiter"
+  },
+  "kapitel": [
+    {
+      "titel": "Einstieg",
+      "sprechen": [
+        "Zehn Minuten, keine Geräte, kein Studio. Du brauchst nur etwas Platz. Ich mache jede Übung vor, du machst mit. Und die letzte Runde ist die, die am meisten bringt. Bei Schmerzen hörst du sofort auf. Los geht's."
+      ],
+      "szenen": [
+        {
+          "coach": "winken",
+          "titel": "10 Minuten – los!"
+        }
+      ]
+    },
+    {
+      "titel": "Aufwärmen: Hampelmann",
+      "sprechen": [
+        "Wir wärmen auf. Eine Minute Hampelmann. Wem Springen zu viel ist: einfach seitlich tippen statt springen. Los.",
+        "Arme ganz hoch, locker auf den Fußballen. Noch dreißig Sekunden. Gut so. Noch zehn. Fünf, vier, drei, zwei, eins. Kurz durchatmen.",
+        "Als Nächstes die Übung, die deine Beine stark macht."
+      ],
+      "szenen": [
+        {
+          "coach": "hampelmann",
+          "titel": "Hampelmann",
+          "sekunden": 60
+        }
+      ]
+    },
+    {
+      "titel": "Runde 1: Kniebeugen",
+      "sprechen": [
+        "Kniebeugen, eine Minute im eigenen Tempo. Füße schulterbreit, Po nach hinten wie auf einen Stuhl, Brust bleibt oben. Und die Fersen bleiben am Boden.",
+        "Ganz ruhig, sauber vor schnell. Noch dreißig Sekunden. Noch zehn. Fünf, vier, drei, zwei, eins. Pause, zehn Sekunden.",
+        "Jetzt kommen die Arme dran."
+      ],
+      "szenen": [
+        {
+          "coach": "kniebeuge",
+          "titel": "Kniebeugen",
+          "sekunden": 60,
+          "checks": [
+            "Füße schulterbreit",
+            "Fersen unten",
+            "Brust oben"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 2: Liegestütz",
+      "sprechen": [
+        "Liegestütze, eine Minute. Du entscheidest die Stufe: an der Wand, auf den Knien oder ganz klassisch. Der Körper bleibt gerade wie ein Brett.",
+        "Langsam runter, zügig hoch. Noch dreißig Sekunden. Wenn es nicht mehr geht, geh eine Stufe leichter. Fünf, vier, drei, zwei, eins. Pause.",
+        "Halbzeit. Jetzt kommt der Teil, der am meisten bringt."
+      ],
+      "szenen": [
+        {
+          "coach": "liegestuetz",
+          "titel": "Liegestütz",
+          "sekunden": 60,
+          "checks": [
+            "Körper gerade",
+            "Bauch fest",
+            "Ellbogen schräg"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 3: Ausfallschritte",
+      "sprechen": [
+        "Ausfallschritte, eine Minute, abwechselnd links und rechts. Großer Schritt, das hintere Knie sinkt Richtung Boden, das vordere bleibt über der Ferse.",
+        "Halt dich zur Not an einer Stuhllehne fest. Noch dreißig Sekunden. Noch zehn. Fünf, vier, drei, zwei, eins. Pause.",
+        "Jetzt wird es ruhig, aber nicht leichter."
+      ],
+      "szenen": [
+        {
+          "coach": "ausfallschritt",
+          "titel": "Ausfallschritte",
+          "sekunden": 60
+        }
+      ]
+    },
+    {
+      "titel": "Runde 4: Plank",
+      "sprechen": [
+        "Plank, dreißig Sekunden. Unterarme unter die Schultern, Körper gerade, und atme ruhig weiter.",
+        "Noch zwanzig. Noch zehn. Fünf, vier, drei, zwei, eins. Ablegen.",
+        "Und jetzt nochmal alles, ein bisschen schneller."
+      ],
+      "szenen": [
+        {
+          "coach": "plank",
+          "titel": "Plank",
+          "sekunden": 30
+        }
+      ]
+    },
+    {
+      "titel": "Runde 5: Alles nochmal",
+      "sprechen": [
+        "Letzte Runde, die am meisten bringt. Je dreißig Sekunden: Kniebeugen. Gut. Jetzt Liegestütze. Und jetzt Hampelmann, so schnell es sauber geht.",
+        "Fünf, vier, drei, zwei, eins. Geschafft. Das war die letzte Runde.",
+        "Bleib stehen, jetzt kommt die Belohnung."
+      ],
+      "szenen": [
+        {
+          "coach": "kniebeuge",
+          "titel": "Kniebeugen",
+          "sekunden": 30
+        },
+        {
+          "coach": "liegestuetz",
+          "titel": "Liegestütz",
+          "sekunden": 30
+        },
+        {
+          "coach": "hampelmann",
+          "titel": "Hampelmann",
+          "sekunden": 30
+        }
+      ]
+    },
+    {
+      "titel": "Dehnen und Atmen",
+      "sprechen": [
+        "Eine Minute dehnen. Beuge dich langsam nach vorn, die Knie dürfen gebeugt bleiben. Dann aufrichten und tief durch die Nase einatmen, langsam durch den Mund ausatmen. Noch zweimal."
+      ],
+      "szenen": [
+        {
+          "coach": "vorbeugen",
+          "titel": "Dehnen",
+          "sekunden": 30
+        },
+        {
+          "coach": "atmen",
+          "titel": "Atmen",
+          "sekunden": 30
+        }
+      ]
+    },
+    {
+      "titel": "Warum das reicht",
+      "sprechen": [
+        "Warum reichen zehn Minuten? Die Weltgesundheitsorganisation empfiehlt Kraftübungen an mindestens zwei Tagen pro Woche. Und eine große Auswertung von über hundertdreißig Studien sagt: Am wichtigsten ist, überhaupt regelmäßig zu trainieren. Eigengewicht reicht für den Anfang völlig.",
+        "Mach diese zehn Minuten zweimal pro Woche, und mach jeden Tag bei der dreißig-Tage-Challenge mit. Morgen kommt Tag sieben. Abonnier FITWISE, damit du keinen Tag verpasst. Und schreib mir: Welche Runde war am schwersten?"
+      ],
+      "szenen": [
+        {
+          "statistik": {
+            "art": "balken",
+            "titel": "WHO: Kraft pro Woche",
+            "werte": [
+              {
+                "label": "Mindestens",
+                "wert": 2,
+                "einheit": "Tage"
+              }
+            ],
+            "quelle": "WHO 2020"
+          }
+        }
+      ]
+    }
+  ],
+  "erster_kommentar": "Geschafft? Welche Runde war am schwersten? 💪👇",
+  "youtube": {
+    "titel": "10 Minuten Ganzkörper ohne Geräte – zum Mitmachen für Anfänger",
+    "beschreibung": "10 Minuten Workout für zuhause, ohne Geräte: Hampelmann, Kniebeugen, Liegestütz, Ausfallschritte, Plank, Dehnen. Jede Übung mit leichter Stufe. Mach mit und schreib, welche Runde am schwersten war. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nKapitel:\n0:00 Einstieg\n0:22 Aufwärmen: Hampelmann\n1:38 Runde 1: Kniebeugen\n2:54 Runde 2: Liegestütz\n4:10 Runde 3: Ausfallschritte\n5:26 Runde 4: Plank\n6:12 Runde 5: Alles nochmal\n7:58 Dehnen und Atmen\n9:14 Warum das reicht\n(Zeitmarken nach dem Rendern an die echten Kapitelstarts anpassen.)\n\nQuellen:\nWHO Guidelines on physical activity and sedentary behaviour (2020) https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897), Zusammenfassung Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#workout #fitness #fitwise",
+    "tags": [
+      "10 minuten workout",
+      "workout zuhause",
+      "ohne geräte",
+      "anfänger workout",
+      "fitwise"
+    ]
+  },
+  "geschaetzte_dauer": "9:50"
+}

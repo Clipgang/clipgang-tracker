@@ -1,0 +1,141 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "wahr_falsch",
+  "themenwelt": "Silvester & Neujahr",
+  "reihe": "Wahr oder falsch?",
+  "titel_muster": "wahr_falsch",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Silvester-Fakten: Stufe 5 ist falsch – oder?",
+    "Wer feiert als Erstes Neujahr?",
+    "Wahr oder falsch: fünf Silvester-Bräuche"
+  ],
+  "stimme": true,
+  "hook": "Silvester weltweit: Wahr oder falsch?",
+  "frage": "Silvester Weltweit",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "stufe5_falle",
+    "chip": "Bei Stufe 5 liegen fast alle falsch",
+    "offen": "Bei Stufe 5 liegen fast alle falsch!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Nicht Australien, sondern Kiribati feiert zuerst",
+    "ende": "Heute Abend: Kopfrechnen"
+  },
+  "sprechen": {
+    "hook": "Wahr oder falsch?",
+    "ansagen": [
+      "Stufe eins. Wahr oder falsch: In Spanien isst man um Mitternacht zwölf Trauben.",
+      "Wahr oder falsch: In England läuft an Silvester Dinner for One.",
+      "Wahr oder falsch: Bleigießen-Sets werden seit zweitausendachtzehn nicht mehr verkauft.",
+      "Jetzt wird es schwer. Wahr oder falsch: In Japan läuten die Tempelglocken hundertachtmal.",
+      "Stufe fünf! Wahr oder falsch: Australien feiert als erstes Land Neujahr."
+    ],
+    "antworten": [
+      "Wahr! Eine Traube pro Glockenschlag.",
+      "Falsch! In England kennen den Sketch die wenigsten.",
+      "Wahr! Eine EU-Regel begrenzt Blei, heute nimmt man Wachs.",
+      "Wahr! Jeder Schlag steht für eine menschliche Begierde.",
+      "Falsch! Kiribati im Pazifik ist dreizehn Stunden vor uns."
+    ],
+    "ende": "Wie viele hattest du? Heute Abend fragt Professor Clever: Kopfrechnen."
+  },
+  "fragen": [
+    {
+      "frage": "In Spanien isst man um Mitternacht 12 Trauben.",
+      "visual": {
+        "typ": "bild",
+        "suche": "green grapes",
+        "ersatz": "Wahr?"
+      },
+      "antwort": "Wahr",
+      "zusatz": "eine pro Glockenschlag",
+      "fakt": "Eine Traube pro Glockenschlag."
+    },
+    {
+      "frage": "In England läuft Dinner for One an Silvester.",
+      "visual": {
+        "typ": "text",
+        "text": "Wahr?"
+      },
+      "antwort": "Falsch",
+      "zusatz": "kaum bekannt",
+      "fakt": "In England kennen ihn die wenigsten."
+    },
+    {
+      "frage": "Bleigießen-Sets gibt es seit 2018 nicht mehr.",
+      "visual": {
+        "typ": "text",
+        "text": "Wahr?"
+      },
+      "antwort": "Wahr",
+      "zusatz": "EU-Regel",
+      "fakt": "Heute nimmt man Wachs oder Zinn-Ersatz."
+    },
+    {
+      "frage": "In Japan läuten Tempelglocken 108-mal.",
+      "visual": {
+        "typ": "text",
+        "text": "Wahr?"
+      },
+      "antwort": "Wahr",
+      "zusatz": "Joya no Kane",
+      "fakt": "Jeder Schlag steht für eine Begierde."
+    },
+    {
+      "frage": "Australien feiert als erstes Land Neujahr.",
+      "visual": {
+        "typ": "text",
+        "text": "Wahr?"
+      },
+      "antwort": "Falsch",
+      "zusatz": "Kiribati, Pazifik",
+      "fakt": "Kiribati ist dreizehn Stunden vor uns.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Kiribati",
+            13
+          ],
+          [
+            "Sydney",
+            10
+          ],
+          [
+            "Deutschland",
+            0
+          ]
+        ],
+        "einheit": "Stunden vor Deutschland"
+      }
+    }
+  ],
+  "slot": "2026-12-27T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Was ist euer Silvester-Brauch: Raclette, Fondue oder Böller? 🎆",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Silvester weltweit: Bei Stufe 5 liegen fast alle falsch 🎆 #quiz",
+    "beschreibung": "Silvester weltweit: Wahr oder falsch? Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Zwölf Trauben (Las doce uvas): Instituto Cervantes; Dinner for One in Großbritannien kaum bekannt: BBC; Bleigießen: EU-REACH-Beschränkung für Blei in Verbraucherprodukten seit 01.03.2018 (Verordnung (EU) 2015/628), Verbraucherzentrale; Joya no Kane (108 Schläge): Japan National Tourism Organization; Kiribati UTC+14 (13 h vor MEZ), Sydney UTC+11 im Sommer (10 h): timeanddate.de.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "silvester",
+      "neujahr",
+      "bräuche",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

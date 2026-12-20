@@ -1,0 +1,87 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 3 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 3 von 30: Hampelmann",
+    "Jeden Tag 1 Minute fitter – Tag 3",
+    "Tag 3: Fehler 3 macht fast jeder"
+  ],
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops"
+  ],
+  "kulisse": "park",
+  "frage": "Tag 3 von 30: Hampelmann",
+  "punkte": [
+    "Locker auf den Fußballen",
+    "Arme über den Kopf",
+    "Zu laut? Schritt statt Sprung"
+  ],
+  "bilder": [
+    "herz",
+    "flamme",
+    "schuh"
+  ],
+  "uebung": {
+    "animation": "hampelmann",
+    "titel": "Hampelmann",
+    "checks": [
+      "locker springen",
+      "Arme ganz hoch",
+      "leise landen"
+    ],
+    "sekunden": 30
+  },
+  "tag": 3,
+  "tage": 30,
+  "studie": {
+    "quelle": "ACSM 2026, über 130 Studien",
+    "aussage": "Am wichtigsten ist, überhaupt regelmäßig zu trainieren."
+  },
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:3",
+    "offen": "Heute bringen wir den Puls hoch, in nur dreißig Sekunden.",
+    "rehook": "Und der Trick für die Nachbarn",
+    "zu": "Fehler drei vermieden, 30 s geschafft",
+    "ende": "nahtlos zum Anfang: Und weil eine Minute reicht, fangen wir einfach nochmal an:"
+  },
+  "ende": "Und schreib mir: Tag drei, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag drei von dreißig. Heute bringen wir den Puls hoch, in nur dreißig Sekunden.",
+    "punkte": [
+      "Spring locker auf den Fußballen.",
+      "Die Arme gehen ganz über den Kopf.",
+      "Und der Trick für die Nachbarn: Statt zu springen, mach einen Schritt zur Seite. Das zählt genauso."
+    ],
+    "uebung": "Dreißig Sekunden Hampelmann. Los! Noch fünfzehn. Noch fünf, vier, drei, zwei, eins. Stark!",
+    "studie": "Eine große Auswertung von über hundertdreißig Studien sagt: Am wichtigsten ist, dass du überhaupt regelmäßig trainierst.",
+    "ende": "Mach das heute Abend. Und schreib mir: Tag drei, geschafft! Und weil eine Minute reicht, fangen wir einfach nochmal an:"
+  },
+  "erster_kommentar": "Tag 3 geschafft? Schreib „✅ Tag 3“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-23T19:30",
+  "youtube": {
+    "titel": "Tag 3 von 30: Hampelmann in 1 Minute 💪 #fitness #challenge",
+    "beschreibung": "Tag 3 von 30: Hampelmann\n\nTag 3 von 30: Hampelmann. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897; über 130 Studien, über 30.000 Personen): Wichtigstes ist, überhaupt regelmäßig zu trainieren; zwei Einheiten pro Woche, Eigengewicht reicht, nicht bis zum Muskelversagen nötig. Zusammenfassung: Ärzteblatt 16.03.2026 https://www.aerzteblatt.de/news/jedes-krafttraining-ist-besser-als-gar-keins-c527215f-27a3-4c48-a2a9-d212eddc8482\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "hampelmann",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  }
+}

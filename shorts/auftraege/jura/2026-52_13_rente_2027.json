@@ -1,0 +1,84 @@
+{
+  "kanal": "jura",
+  "format": "neu_ab_2027",
+  "szene_typ": "kalender_2027",
+  "reihe": "Neu ab 2027",
+  "titel_muster": "neu_ab_datum",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Riester ist ab Januar Geschichte – für neue Verträge",
+    "Rente 2027: Drei Änderungen, die dich betreffen",
+    "Nummer drei bringt dir mehr Geld"
+  ],
+  "frage": "Neu ab 2027: Riester-Stopp, neues Depot, mehr Rente",
+  "regeln": [
+    {
+      "datum": "01.01.2027",
+      "titel": "Kein neuer Riester",
+      "text": "keine neuen Verträge"
+    },
+    {
+      "datum": "01.01.2027",
+      "titel": "Altersvorsorge-Depot",
+      "text": "neues Spar-Depot"
+    },
+    {
+      "datum": "01.07.2027",
+      "titel": "Rente +4,1 %",
+      "text": "Schätzung"
+    }
+  ],
+  "szene_text": "",
+  "urteil": "Neu ab 2027",
+  "norm": "Altersvorsorgereform, Rentenversicherungsbericht",
+  "punkte": [
+    "Ab Januar keine neuen Riester-Verträge mehr.",
+    "Neu: das Altersvorsorge-Depot.",
+    "Im Juli voraussichtlich 4,1 % mehr Rente."
+  ],
+  "ende": "Hast du einen Riester-Vertrag?",
+  "sprechen": {
+    "hook": "Ab Januar ist Schluss mit neuen Riester-Verträgen. Und Nummer drei bringt vielen mehr Geld.",
+    "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "punkte": [
+      "Erstens: Ab Januar kannst du keinen neuen Riester-Vertrag mehr abschließen. Alte Verträge laufen weiter.",
+      "Zweitens: Dafür startet ein neues Altersvorsorge-Depot.",
+      "Und drittens: Im Juli sollen die Renten um rund vier Komma eins Prozent steigen. Das ist bisher eine Schätzung."
+    ],
+    "ende": "Hast du einen Riester-Vertrag? Schreib es in die Kommentare. Und das war erst der Anfang. Denn"
+  },
+  "stimme": true,
+  "slot": "2026-12-27T19:00",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "dritte_regel",
+    "offen": "Und Nummer drei bringt vielen mehr Geld.",
+    "rehook": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "zu": "Rente steigt im Juli voraussichtlich um vier Komma eins Prozent",
+    "ende": "nahtlos zum Anfang: Und das war erst der Anfang. Denn"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Riester: kündigen, behalten oder nie gehabt? 💶👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Riester-Stopp und mehr Rente: Das ändert sich 2027 💶 #rente #recht",
+    "beschreibung": "Neu ab 2027: Riester-Stopp, neues Depot, mehr Rente\n\nVerbraucherzentrale, Neue Gesetze 2027 (Stand 04.12.2026): ab 01.01.2027 keine neuen Riester-Verträge, Start Altersvorsorge-Depot; Rentenplus zum 01.07.2027 laut Entwurf des Rentenversicherungsberichts voraussichtlich 4,1 % (Schätzung). https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791 Allgemeine Information, keine Rechts- oder Finanzberatung.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "riester",
+      "rente 2027",
+      "altersvorsorge depot",
+      "neu ab 2027",
+      "recht"
+    ]
+  }
+}

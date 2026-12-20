@@ -1,0 +1,114 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "In 15 Minuten",
+  "titel_muster": "in_x_minuten",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Tomatensuppe in 15 Minuten für 47 Cent",
+    "Keine Zeit an Heiligabend? Diese Suppe geht immer",
+    "Ein Schuss davon macht sie cremig"
+  ],
+  "stimme": true,
+  "preise_quelle": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Und ein Schuss macht sie richtig cremig.",
+    "rehook": "Und jetzt der Schuss, der alles ändert:",
+    "zu": "0,48 € pro Portion",
+    "ende": "Morgen: Bratkartoffeln aus Resten"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "tomato soup bowl",
+      "titel": "Tomatensuppe",
+      "sticker": "0,48 € pro Portion",
+      "sprechen": "Heiligabend, keine Zeit, alle haben Hunger? Diese Tomatensuppe ist in fünfzehn Minuten fertig. Und ein Schuss macht sie richtig cremig."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "onion garlic pan",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "2 Dosen gehackte Tomaten",
+          "preis": 1.18
+        },
+        {
+          "name": "1 Zwiebel, 1 Knoblauchzehe",
+          "preis": 0.23
+        },
+        {
+          "name": "500 ml Gemüsebrühe",
+          "preis": 0.1
+        },
+        {
+          "name": "100 ml Sahne",
+          "preis": 0.35
+        },
+        {
+          "name": "Salz, Zucker, Pfeffer",
+          "preis": 0.05
+        }
+      ],
+      "sprechen": "Du brauchst zwei Dosen Tomaten, eine Zwiebel, Knoblauch, Brühe und einen Schuss Sahne."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "onion garlic pan",
+      "titel": "Anschwitzen",
+      "sprechen": "Zwiebel und Knoblauch im Topf glasig anschwitzen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "tomato soup simmering",
+      "titel": "Köcheln",
+      "sprechen": "Tomaten und Brühe dazu, eine Prise Zucker gegen die Säure, zehn Minuten köcheln."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "blending soup",
+      "titel": "Pürieren",
+      "sprechen": "Pürieren und dann der Schuss Sahne. Der macht sie cremig."
+    },
+    {
+      "typ": "summe",
+      "bild": "tomato soup bowl",
+      "gesamt": 1.91,
+      "pro_portion": 0.48,
+      "hinweis": "Richtpreise Discounter-Eigenmarke, Stand 20.12.2026",
+      "sprechen": "Und jetzt der Schuss, der alles ändert: Alles zusammen kostet eins einundneunzig. Das sind achtundvierzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "tomato soup bowl",
+      "text": "Was gibt's bei euch?",
+      "sprechen": "Was gibt es bei euch heute Abend? Schreib es in die Kommentare. Frohe Weihnachten! Morgen: Bratkartoffeln aus den Resten von heute."
+    }
+  ],
+  "teaser": "Morgen: Bratkartoffeln aus Resten",
+  "slot": "2026-12-24T17:00",
+  "erster_kommentar": "Was gibt's bei euch an Heiligabend? 🎄🍅👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Tomatensuppe in 15 Min. für 48 Cent 🍅 #kochen #schnell",
+    "beschreibung": "Tomatensuppe in 15 Minuten für 47 Cent\n\nTomatensuppe: 1,91 € für 4 Portionen, 0,48 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Richtpreise Discounter-Eigenmarke, Stand 20.12.2026 (Preise schwanken je nach Markt und Woche). Geprüfte Preise: Spaghetti 500 g 0,59 € und Lasagneplatten 0,99 € (Aldi ab 07.12.2026, ms-aktuell.de 07.12.2026 https://ms-aktuell.de/welt/aldi-lidl-preissenkung-07-12-2026/); Butter 250 g 0,99 € (Aldi/Lidl ab 25.11.2026, ms-aktuell.de 24.11.2026 https://ms-aktuell.de/welt/butterpreis-aldi-lidl-24-11-2026/); Kartoffeln 1,16 €/kg (AMI, Durchschnitt Anfang Dezember) und Eigenmarken-Set Wiener + Kartoffelsalat 5,18 € (klamm.de 18.12.2026 https://www.klamm.de/news/weihnachtstisch-wird-teurer-kartoffeln-und-energie-treiben-preise-eigenmarken-retten-sparer-64N20261218041005.html). \n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "tomatensuppe",
+      "schnelles essen",
+      "heiligabend",
+      "suppe",
+      "kochen für lau"
+    ]
+  }
+}
