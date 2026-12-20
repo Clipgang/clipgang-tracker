@@ -1228,8 +1228,8 @@
  },
  {
   "datum": "2026-12-20",
-  "abos": 5,
-  "aufrufe": 3242,
+  "abos": 6,
+  "aufrufe": 3724,
   "videos": [
    {
     "video": "m_Tl-pBzO2c",
@@ -1246,7 +1246,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 150.0,
+    "alter_h": 159.2,
     "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
@@ -1266,7 +1266,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 138.0,
+    "alter_h": 147.2,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -1286,7 +1286,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 150.0,
+    "alter_h": 159.2,
     "aufrufe": 604,
     "likes": 5,
     "kommentare": 0
@@ -1306,7 +1306,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 126.0,
+    "alter_h": 135.2,
     "aufrufe": 243,
     "likes": 1,
     "kommentare": 0
@@ -1326,7 +1326,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
     "status": "public",
-    "alter_h": 114.0,
+    "alter_h": 123.2,
     "aufrufe": 20,
     "likes": 0,
     "kommentare": 0
@@ -1346,7 +1346,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
     "status": "public",
-    "alter_h": 102.0,
+    "alter_h": 111.2,
     "aufrufe": 489,
     "likes": 1,
     "kommentare": 1
@@ -1366,7 +1366,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:30:00+01:00",
     "status": "public",
-    "alter_h": 90.0,
+    "alter_h": 99.2,
     "aufrufe": 151,
     "likes": 3,
     "kommentare": 0
@@ -1386,7 +1386,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T07:30:00+01:00",
     "status": "public",
-    "alter_h": 78.0,
+    "alter_h": 87.2,
     "aufrufe": 77,
     "likes": 0,
     "kommentare": 0
@@ -1406,7 +1406,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:30:00+01:00",
     "status": "public",
-    "alter_h": 66.0,
+    "alter_h": 75.2,
     "aufrufe": 11,
     "likes": 0,
     "kommentare": 0
@@ -1426,8 +1426,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T07:30:00+01:00",
     "status": "public",
-    "alter_h": 54.0,
-    "aufrufe": 883,
+    "alter_h": 63.2,
+    "aufrufe": 884,
     "likes": 6,
     "kommentare": 0
    },
@@ -1446,8 +1446,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:30:00+01:00",
     "status": "public",
-    "alter_h": 42.0,
-    "aufrufe": 220,
+    "alter_h": 51.2,
+    "aufrufe": 224,
     "likes": 0,
     "kommentare": 0
    },
@@ -1466,8 +1466,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T07:30:00+01:00",
     "status": "public",
-    "alter_h": 30.0,
-    "aufrufe": 417,
+    "alter_h": 39.2,
+    "aufrufe": 436,
     "likes": 3,
     "kommentare": 0
    },
@@ -1486,9 +1486,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T19:30:00+01:00",
     "status": "public",
-    "alter_h": 18.0,
-    "aufrufe": 309,
-    "likes": 2,
+    "alter_h": 27.2,
+    "aufrufe": 512,
+    "likes": 5,
     "kommentare": 0
    },
    {
@@ -1506,9 +1506,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T07:30:00+01:00",
     "status": "public",
-    "alter_h": 6.0,
-    "aufrufe": 280,
-    "likes": 2,
+    "alter_h": 15.2,
+    "aufrufe": 656,
+    "likes": 4,
     "kommentare": 0
    },
    {
@@ -1525,8 +1525,48 @@
     "dauer_s": 38.2,
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T19:30:00+01:00",
+    "status": "public",
+    "alter_h": 3.2,
+    "aufrufe": 52,
+    "likes": 1,
+    "kommentare": 0
+   },
+   {
+    "video": "JYVEywd1uVA",
+    "auftrag": "auftraege/gymfakten/2026-52_01_fruehstueck_teil4.json",
+    "format": "erklaert",
+    "titel": "Rührei aus der Tasse: warm frühstücken in 2 Min. 🥚 #frühstück #schnell",
+    "reihe": "Alltags-Hack",
+    "titel_muster": "in_x_minuten",
+    "hook_art": "situation",
+    "loop_art": "zutat_reveal",
+    "test": "loop_teaser_vs_nahtlos:A",
+    "stunde": 7,
+    "dauer_s": 18.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-21T07:30:00+01:00",
     "status": "private",
-    "alter_h": -6.0,
+    "alter_h": -8.8,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "aWEOw4TDrB0",
+    "auftrag": "auftraege/gymfakten/2026-52_02_challenge_tag1.json",
+    "format": "erklaert",
+    "titel": "Tag 1 von 30: Kniebeuge in 1 Minute 💪 #fitness #challenge",
+    "reihe": "30-Tage-Challenge",
+    "titel_muster": "tag_x_von_30",
+    "hook_art": "challenge",
+    "loop_art": "fehler_nr3",
+    "test": "loop_teaser_vs_nahtlos:B",
+    "stunde": 19,
+    "dauer_s": 53.7,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-21T19:30:00+01:00",
+    "status": "private",
+    "alter_h": -20.8,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

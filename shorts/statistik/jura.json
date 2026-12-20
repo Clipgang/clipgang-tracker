@@ -2122,7 +2122,7 @@
  {
   "datum": "2026-12-20",
   "abos": 3,
-  "aufrufe": 12521,
+  "aufrufe": 12908,
   "videos": [
    {
     "video": "rJTG88YUkTQ",
@@ -2139,7 +2139,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 235.0,
+    "alter_h": 244.2,
     "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
@@ -2159,7 +2159,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 217.0,
+    "alter_h": 226.2,
     "aufrufe": 527,
     "likes": 3,
     "kommentare": 0
@@ -2179,7 +2179,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 211.0,
+    "alter_h": 220.2,
     "aufrufe": 366,
     "likes": 1,
     "kommentare": 0
@@ -2199,7 +2199,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 193.0,
+    "alter_h": 202.2,
     "aufrufe": 1041,
     "likes": 13,
     "kommentare": 0
@@ -2219,7 +2219,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 187.0,
+    "alter_h": 196.2,
     "aufrufe": 1013,
     "likes": 3,
     "kommentare": 1
@@ -2239,7 +2239,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 169.0,
+    "alter_h": 178.2,
     "aufrufe": 1013,
     "likes": 11,
     "kommentare": 0
@@ -2259,8 +2259,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 163.0,
-    "aufrufe": 1037,
+    "alter_h": 172.2,
+    "aufrufe": 1038,
     "likes": 5,
     "kommentare": 1
    },
@@ -2279,7 +2279,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T13:00:00+01:00",
     "status": "public",
-    "alter_h": 144.5,
+    "alter_h": 153.7,
     "aufrufe": 1013,
     "likes": 12,
     "kommentare": 0
@@ -2299,7 +2299,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:00:00+01:00",
     "status": "public",
-    "alter_h": 138.5,
+    "alter_h": 147.7,
     "aufrufe": 493,
     "likes": 2,
     "kommentare": 0
@@ -2319,7 +2319,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T13:00:00+01:00",
     "status": "public",
-    "alter_h": 120.5,
+    "alter_h": 129.7,
     "aufrufe": 925,
     "likes": 2,
     "kommentare": 0
@@ -2339,8 +2339,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:00:00+01:00",
     "status": "public",
-    "alter_h": 114.5,
-    "aufrufe": 1,
+    "alter_h": 123.7,
+    "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
    },
@@ -2359,7 +2359,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T13:00:00+01:00",
     "status": "public",
-    "alter_h": 96.5,
+    "alter_h": 105.7,
     "aufrufe": 29,
     "likes": 0,
     "kommentare": 0
@@ -2379,8 +2379,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:00:00+01:00",
     "status": "public",
-    "alter_h": 90.5,
-    "aufrufe": 1003,
+    "alter_h": 99.7,
+    "aufrufe": 1004,
     "likes": 2,
     "kommentare": 0
    },
@@ -2399,8 +2399,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T13:00:00+01:00",
     "status": "public",
-    "alter_h": 72.5,
-    "aufrufe": 1040,
+    "alter_h": 81.7,
+    "aufrufe": 1044,
     "likes": 13,
     "kommentare": 2
    },
@@ -2419,8 +2419,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:00:00+01:00",
     "status": "public",
-    "alter_h": 66.5,
-    "aufrufe": 542,
+    "alter_h": 75.7,
+    "aufrufe": 544,
     "likes": 0,
     "kommentare": 0
    },
@@ -2439,8 +2439,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T13:00:00+01:00",
     "status": "public",
-    "alter_h": 48.5,
-    "aufrufe": 1134,
+    "alter_h": 57.7,
+    "aufrufe": 1217,
     "likes": 14,
     "kommentare": 0
    },
@@ -2459,8 +2459,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:00:00+01:00",
     "status": "public",
-    "alter_h": 42.5,
-    "aufrufe": 467,
+    "alter_h": 51.7,
+    "aufrufe": 466,
     "likes": 3,
     "kommentare": 0
    },
@@ -2479,9 +2479,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T13:00:00+01:00",
     "status": "public",
-    "alter_h": 24.5,
-    "aufrufe": 742,
-    "likes": 5,
+    "alter_h": 33.7,
+    "aufrufe": 904,
+    "likes": 7,
     "kommentare": 0
    },
    {
@@ -2499,8 +2499,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T19:00:00+01:00",
     "status": "public",
-    "alter_h": 18.5,
-    "aufrufe": 509,
+    "alter_h": 27.7,
+    "aufrufe": 500,
     "likes": 0,
     "kommentare": 0
    },
@@ -2519,9 +2519,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T13:00:00+01:00",
     "status": "public",
-    "alter_h": 0.5,
-    "aufrufe": 0,
-    "likes": 0,
+    "alter_h": 9.7,
+    "aufrufe": 496,
+    "likes": 3,
     "kommentare": 0
    },
    {
@@ -2538,8 +2538,48 @@
     "dauer_s": 37.0,
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T19:00:00+01:00",
+    "status": "public",
+    "alter_h": 3.7,
+    "aufrufe": 274,
+    "likes": 3,
+    "kommentare": 0
+   },
+   {
+    "video": "Hw7sp8_8eTQ",
+    "auftrag": "auftraege/jura/2026-52_01_balkonkraftwerk.json",
+    "format": "ist_das_legal",
+    "titel": "Balkonkraftwerk: Darf der Vermieter Nein sagen? ☀️ #mietrecht #recht",
+    "reihe": "Miete",
+    "titel_muster": "situation_legal",
+    "hook_art": "frage",
+    "loop_art": "urteil_ganz_neu",
+    "test": "loop_teaser_vs_nahtlos:A",
+    "stunde": 13,
+    "dauer_s": 54.0,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-21T13:00:00+01:00",
     "status": "private",
-    "alter_h": -5.5,
+    "alter_h": -14.3,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "qEECIyq5hj0",
+    "auftrag": "auftraege/jura/2026-52_02_chef_urlaub.json",
+    "format": "drei_dinge",
+    "titel": "3 Dinge, die dein Chef im Urlaub nicht darf 🏖️ #arbeitsrecht #recht",
+    "reihe": "Arbeit",
+    "titel_muster": "drei_dinge_nicht_darf",
+    "hook_art": "aussage",
+    "loop_art": "punkt3_ueberrascht",
+    "test": "loop_teaser_vs_nahtlos:B",
+    "stunde": 19,
+    "dauer_s": 44.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-21T19:00:00+01:00",
+    "status": "private",
+    "alter_h": -20.3,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
