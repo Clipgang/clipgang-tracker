@@ -1,0 +1,67 @@
+{
+ "auftraege/kochen/2026-52_01_pasta_butter.json": {
+  "dauer_s": 44.6,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_02_kartoffelsalat_vergleich.json": {
+  "dauer_s": 49.5,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_03_lasagne.json": {
+  "dauer_s": 44.5,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_04_kartoffelpuffer.json": {
+  "dauer_s": 44.0,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_05_milchreis.json": {
+  "dauer_s": 41.9,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_06_rote_bete_ofen.json": {
+  "dauer_s": 40.8,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_07_arme_ritter.json": {
+  "dauer_s": 38.6,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_08_tomatensuppe.json": {
+  "dauer_s": 43.8,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_09_bratkartoffeln_reste.json": {
+  "dauer_s": 38.5,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_10_lebkuchen_tiramisu.json": {
+  "dauer_s": 37.2,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_11_pizzatoast.json": {
+  "dauer_s": 35.8,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_12_linsensuppe_silvester.json": {
+  "dauer_s": 44.0,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/kochen/2026-52_13_raclette_silvester.json": {
+  "dauer_s": 34.6,
+  "lufs": -14.4,
+  "probleme": []
+ }
+}
