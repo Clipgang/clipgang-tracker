@@ -155,13 +155,18 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-52_12_liegestuetz_falsch.json": {
-  "dauer_s": 38.8,
+  "dauer_s": 37.7,
   "lufs": -14.2,
   "probleme": []
  },
  "auftraege/gymfakten/2026-52_13_challenge_tag7.json": {
   "dauer_s": 41.1,
   "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gymfakten/2026-52_L1_10_min_ohne_geraete.json": {
+  "dauer_s": 556.7,
+  "lufs": -16.6,
   "probleme": []
  }
 }
