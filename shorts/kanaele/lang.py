@@ -356,10 +356,10 @@ class Jura(Buehne):
                 _block(sd, 30, 165 - len(_umbruch(sd, txt, f2, 1040)) * f2.size * 0.56, txt, f2, 1040, fill=farbe,
                        stroke=0, mitte=True)
                 stempel = stempel.rotate(-4, expand=True, resample=Image.BICUBIC)
-                s2 = stempel.resize((int(stempel.width * p), int(stempel.height * p)), Image.LANCZOS) if p > 0.02 else None
+                sk = 0.8 * p
+                s2 = stempel.resize((max(1, int(stempel.width * sk)), max(1, int(stempel.height * sk))), Image.LANCZOS) if p > 0.02 else None
                 if s2:
-                    img.paste(s2, (x0 + 20 + (stempel.width - s2.width) // 2, 470 + (stempel.height - s2.height) // 2), s2)
-                _text(d, (x0, 810), "Was das Gesetz sagt – gleich im Detail", font("bold", 40), (210, 210, 235))
+                    img.paste(s2, (x0 + 10 + (int(stempel.width * 0.8) - s2.width) // 2, max(y + 10, 450) + (int(stempel.height * 0.8) - s2.height) // 2), s2)
         else:                                                   # Einstieg / Schluss
             txt = sc.get("text") or kp["titel"]
             f = _passend(d, txt, br, 3, start=130, minimum=70)
