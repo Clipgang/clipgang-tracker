@@ -60,72 +60,72 @@
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_01_pilot_vs_fluglotse.json": {
-  "dauer_s": 37.1,
+  "dauer_s": 39.7,
   "lufs": -14.4,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_02_gehaltsgrenzen_2027.json": {
-  "dauer_s": 40.7,
+  "dauer_s": 40.8,
   "lufs": -14.4,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_03_erzieher.json": {
-  "dauer_s": 33.7,
+  "dauer_s": 34.7,
   "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_04_mindestlohn_jahr.json": {
-  "dauer_s": 30.1,
-  "lufs": -14.6,
+  "dauer_s": 30.5,
+  "lufs": -14.7,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_05_resturlaub.json": {
-  "dauer_s": 32.7,
-  "lufs": -14.2,
+  "dauer_s": 33.6,
+  "lufs": -14.5,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_06_bank_vs_programmierer.json": {
-  "dauer_s": 30.0,
-  "lufs": -14.6,
+  "dauer_s": 30.4,
+  "lufs": -14.4,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_07_minijob_ausnahme.json": {
-  "dauer_s": 27.4,
-  "lufs": -14.2,
+  "dauer_s": 27.0,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_08_azubi_leiter.json": {
-  "dauer_s": 29.2,
-  "lufs": -14.2,
+  "dauer_s": 28.2,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_09_lehrer.json": {
-  "dauer_s": 33.7,
+  "dauer_s": 34.5,
   "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_10_top5_ausbildung.json": {
-  "dauer_s": 37.1,
-  "lufs": -14.3,
+  "dauer_s": 40.8,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_11_private_kv_grenze.json": {
-  "dauer_s": 25.8,
-  "lufs": -14.6,
-  "probleme": []
- },
- "auftraege/gehaltscheck/2026-52_12_urlaub_auszahlen.json": {
-  "dauer_s": 30.9,
+  "dauer_s": 24.8,
   "lufs": -14.4,
   "probleme": []
  },
+ "auftraege/gehaltscheck/2026-52_12_urlaub_auszahlen.json": {
+  "dauer_s": 31.9,
+  "lufs": -14.3,
+  "probleme": []
+ },
  "auftraege/gehaltscheck/2026-52_13_master_lohnt.json": {
-  "dauer_s": 28.6,
+  "dauer_s": 29.9,
   "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_L1_10_berufe_ranking.json": {
-  "dauer_s": 315.6,
+  "dauer_s": 325.7,
   "lufs": -14.3,
   "probleme": []
  }
