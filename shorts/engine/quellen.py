@@ -87,25 +87,25 @@ def commons_bild(suche, min_breite=900, quer_ok=True):
     return _lade(bild_url, ".jpg"), nachweis
 
 
-def pexels_bild(suche):
+def pexels_bild(suche, quer=False):
     key = os.environ.get("PEXELS_KEY")
     if not key:
         return None, None
     url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
-        {"query": suche, "orientation": "portrait", "per_page": 5, "locale": "de-DE"})
+        {"query": suche, "orientation": "landscape" if quer else "portrait", "per_page": 5, "locale": "de-DE"})
     daten = json.loads(_get(url, {"Authorization": key}))
     fotos = daten.get("photos") or []
     if not fotos:
         return None, None
     f = fotos[0]
-    return _lade(f["src"]["portrait"], ".jpg"), f"Foto: {f['photographer']} (Pexels)"
+    return _lade(f["src"]["large"] if quer else f["src"]["portrait"], ".jpg"), f"Foto: {f['photographer']} (Pexels)"
 
 
-def bild(suche):
+def bild(suche, quer=False):
     """Erst Pexels (wenn Key da), sonst Commons. Gibt (pfad, nachweis)."""
     for quelle in (pexels_bild, commons_bild):
         try:
-            pfad, nachweis = quelle(suche)
+            pfad, nachweis = quelle(suche, quer) if quelle is pexels_bild else quelle(suche)
             if pfad:
                 return pfad, nachweis
         except Exception as e:  # Quelle down -> nächste Quelle

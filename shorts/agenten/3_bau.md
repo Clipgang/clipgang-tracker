@@ -28,7 +28,7 @@ Seitenansicht. Dazu: großer Countdown-Timer (z. B. 30 s), Wiederholungszähler,
 (grün)" nebeneinander, Tag-Anzeige "Tag X von 30" für die Challenge. Neue Szenentypen in die Auftrags-Doku
 (shorts/agenten/2_regie.md) eintragen, damit die Regie sie nutzen kann.
 
-## Lange Videos (format "lang")
+## Lange Videos (format "lang") – ERLEDIGT 20.12.2026: `shorts/kanaele/lang.py` (siehe woche/2026-52/bau.md)
 Baue einen Renderer für 16:9 (1920×1080) je Kanal, der die vorhandenen Bausteine wiederverwendet (Pixel-Szenen
 jura, Low-Poly-Coach gymfakten, Balken/Zahlen gehaltscheck, Bilder/Preise kochen), Kapitel-Einblendungen,
 ruhigere Schnitte, Musik leise, feste Stimme des Kanals. Dazu ein Thumbnail 1280×720 (großer Text, Figur, hoher

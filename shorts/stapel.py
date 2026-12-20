@@ -22,7 +22,11 @@ ZIEL = os.path.join(HIER, "fertig")
 def sprechtext_probleme(auftrag):
     """Mit Stimme nur rendern, wenn es einen sauberen, ausformulierten Sprechtext gibt."""
     from shorts.engine.stimme import sprechtext_pruefen
-    if auftrag["kanal"] == "kochen":
+    if auftrag.get("format") == "lang":                # lange Videos: alle Absätze aller Kapitel
+        texte = [t for ka in auftrag["kapitel"] for t in ka.get("sprechen", [])]
+        if not texte:
+            return ["Kapitel ohne 'sprechen'"]
+    elif auftrag["kanal"] == "kochen":
         texte = [s.get("sprechen", "") for s in auftrag["szenen"]]
     elif auftrag["kanal"] == "quizgang":
         from shorts.kanaele.quizgang import sprechtexte
@@ -133,6 +137,8 @@ def qa_pruefen(video, auftrag, key):
 def vorschaubild(video, auftrag):
     """Thumbnail aus dem Video: Standbild beim Hook (Zeitpunkt per auftrag["thumbnail_sekunde"] änderbar)."""
     import subprocess
+    if auftrag.get("format") == "lang" and os.path.exists(video + ".thumb.jpg"):
+        return                                          # eigenes Thumbnail 1280x720 vom Lang-Renderer
     sek = str(auftrag.get("thumbnail_sekunde", 1.6))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", sek, "-i", video, "-frames:v", "1",
                     "-q:v", "3", video + ".thumb.jpg"], check=False)

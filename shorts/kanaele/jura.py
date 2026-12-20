@@ -894,6 +894,93 @@ SZENEN.update({"salz_streuen": _szene_salz, "weihnachtsfeier": _szene_weihnachts
                "weihnachtsbaum_wald": _szene_weihnachtsbaum_wald, "weihnachtsgeld": _szene_weihnachtsgeld})
 
 
+def _szene_treppenhaus(t_fall, t, urteil_t=None):
+    """'treppenhaus': Flur mit Wohnungstür + Türkranz, Lichterkette am Geländer, Nachbar zeigt genervt auf die Deko."""
+    s = pixel.innenraum((196, 200, 190), (120, 104, 92), (96, 84, 74), grund=250)
+    d = ImageDraw.Draw(s)
+    d.rectangle((16, 150, 76, 250), fill=(80, 56, 40))                       # Wohnungstür mit Rahmen
+    d.rectangle((20, 154, 72, 250), fill=(150, 104, 66), outline=(100, 68, 42))
+    d.rectangle((26, 164, 66, 196), outline=(120, 82, 52))
+    d.rectangle((26, 206, 66, 240), outline=(120, 82, 52))
+    d.rectangle((62, 204, 65, 208), fill=(255, 220, 90))
+    d.rectangle((38, 128, 56, 144), fill=(240, 240, 240), outline=(70, 70, 70))   # Klingelschild
+    pixel.wort(d, 40, 127, "14", (40, 40, 40))
+    d.ellipse((30, 166, 62, 198), outline=(40, 120, 60), width=5)             # Türkranz
+    for i, (kx, ky) in enumerate(((34, 172), (56, 174), (46, 194), (34, 188), (58, 190))):
+        d.rectangle((kx, ky, kx + 2, ky + 2), fill=(214, 48, 49) if i % 2 else (255, 220, 90))
+    d.polygon(((44, 196), (48, 196), (50, 206), (42, 206)), fill=(214, 48, 49))       # Schleife
+    # Treppe + Geländer rechts
+    for i in range(6):
+        d.rectangle((104 + i * 13, 250 - i * 14, 180, 256 - i * 14 + 6), fill=(150 - i * 6, 132 - i * 5, 112 - i * 4))
+    d.line((100, 190, 180, 120), fill=(70, 50, 36), width=3)                    # Handlauf
+    for i, x in enumerate(range(102, 180, 8)):
+        d.line((x, 250 - (x - 100) * 0.9 + 6, x, 192 - (x - 100) * 0.9 + 4), fill=(70, 50, 36))
+    for i, x in enumerate(range(104, 178, 6)):                                  # Lichterkette
+        y = int(190 - (x - 100) * 0.88 + 6 + 3 * math.sin(i))
+        an = (i + int(t * 4)) % 3 == 0
+        c = ((255, 80, 80), (255, 220, 90), (90, 220, 120), (90, 160, 255))[i % 4]
+        d.rectangle((x, y, x + 2, y + 2), fill=c if an else tuple(v // 2 for v in c))
+    # Nachbar läuft ein und zeigt auf die Deko
+    nx, laeuft = _lauf(t_fall, 0.2, 1.4, 150, 92)
+    if t_fall == 0:
+        nx, laeuft = 92, False
+    nx, no = pixel.figur(s, nx, 262, geht=laeuft, t=t, skala=4, spiegeln=True,
+                         palette={"B": (120, 120, 130), "H": (200, 200, 205)})
+    if not laeuft and (urteil_t is None):
+        d.line((nx + 4, no + 36, nx - 14, no + 30), fill=(240, 190, 150), width=3)   # Arm zeigt zur Tür
+        if t_fall > 1.8:
+            pixel.blase(s, nx - 10, no - 2, "DAS MUSS WEG!", ROT, versatz=40)
+    if urteil_t is not None and 0.5 < urteil_t < 2.5:
+        pixel.blase(s, nx - 10, no - 2, "HMM ...", (20, 20, 20), versatz=20)
+    return s
+
+
+def _szene_baum_strasse(t_fall, t, urteil_t=None):
+    """'baum_strasse': Gehweg vor Mehrfamilienhaus, abgeschmückter Baum am Straßenrand, Figur schleift einen zweiten
+    heran, Zettel 'Abholtermin?' an der Laterne."""
+    s = Image.new("RGBA", (pixel.SB, pixel.SH), (70, 72, 80, 255))
+    d = ImageDraw.Draw(s)
+    pixel.himmel(d, (140, 165, 200), (220, 228, 240), 200)
+    pixel.haus(d, 0, 110, 120, 236, (176, 140, 120))
+    pixel.haus(d, 124, 96, 182, 236, (150, 165, 185))
+    d.rectangle((50, 196, 74, 236), fill=(90, 60, 45))
+    d.rectangle((0, 236, 180, 268), fill=(190, 190, 196))                        # Gehweg
+    d.rectangle((0, 268, 180, 272), fill=(130, 130, 138))
+    d.rectangle((0, 272, 180, 320), fill=(76, 78, 88))
+    for x in range(0, 180, 26):
+        d.rectangle((x + 4, 296, x + 16, 298), fill=(210, 212, 220))
+    # Laterne + Zettel
+    d.rectangle((140, 170, 143, 266), fill=(50, 52, 60))
+    d.rectangle((134, 166, 150, 172), fill=(50, 52, 60))
+    d.rectangle((127, 196, 156, 220), fill=(255, 255, 255), outline=(60, 60, 70))
+    pixel.wort(d, 129, 189, "Abholtermin?", (50, 50, 60)) if False else None
+    d.line((131, 203, 152, 203), fill=(214, 48, 49))
+    d.line((131, 209, 148, 209), fill=(80, 80, 90))
+    d.line((131, 214, 150, 214), fill=(80, 80, 90))
+    # Baum 1 liegt am Rand (abgeschmückt), Baum 2 wird herangeschleift
+    b1 = Image.new("RGBA", (64, 40), (0, 0, 0, 0))
+    _tanne(ImageDraw.Draw(b1), 32, 40, 38, (40, 110, 60))
+    b1 = b1.rotate(86, expand=True, resample=Image.NEAREST)
+    pixel.setze(s, b1, 86, 262 - b1.height + 8)
+    x, l = _lauf(t_fall, 0.1, 1.5, -30, 40)
+    if t_fall == 0:
+        x = 40
+    x, oben = pixel.figur(s, x, 290, geht=l, t=t, skala=4, palette={"B": (60, 120, 200), "H": (90, 55, 30)})
+    b2 = Image.new("RGBA", (64, 40), (0, 0, 0, 0))
+    _tanne(ImageDraw.Draw(b2), 32, 40, 38, (50, 130, 70))
+    b2 = b2.rotate(86, expand=True, resample=Image.NEAREST)
+    pixel.setze(s, b2, x + 26, 292 - b2.height + 2)
+    if not l and urteil_t is None and t_fall > 1.8:
+        pixel.blase(s, x, oben - 2, "WEG DAMIT!", (20, 20, 20), versatz=10)
+    if urteil_t is not None and 0.5 < urteil_t < 2.5:
+        pixel.blase(s, x, oben - 2, "WANN?", ROT, versatz=10)
+    pixel.schnee(s, t, 12)
+    return s
+
+
+SZENEN.update({"treppenhaus": _szene_treppenhaus, "baum_strasse": _szene_baum_strasse})
+
+
 BLAU, ORANGE = (60, 120, 220), (235, 130, 40)
 
 
@@ -930,6 +1017,8 @@ def _format(a):
 def _wahl(a):
     """Knöpfe der Abstimmung: [(Text, Farbe), ...] und Index des richtigen Knopfs (oder None)."""
     f, u = _format(a), a["urteil"].strip().lower()
+    if f == "drei_dinge":
+        return [], None
     if f == "mythos_wahrheit":
         knoepfe = [("MYTHOS", ROT), ("WAHRHEIT", GRUEN)]
         return knoepfe, 0 if u.startswith("mythos") else 1 if u.startswith("wahr") else None
@@ -960,6 +1049,8 @@ def _abstimm_frage(a):
         return "Mythos oder Wahrheit?"
     if f == "was_wuerdest_du_tun":
         return "Was würdest du tun?"
+    if f == "drei_dinge":
+        return "Rate die drei!"
     return "Legal oder illegal?"
 
 
@@ -1067,6 +1158,9 @@ def _karte(txt, regel, x, y, breite, gross, alpha=255):
 
 
 def render(a, ausgabe, variante=None):
+    if a.get("format") == "lang":              # 16:9, 6-10 Minuten (kanaele/lang.py)
+        from shorts.kanaele import lang
+        return lang.render(a, ausgabe, variante)
     from shorts.engine import stimme
     fmt = _format(a)
     plan = _plan(a)
@@ -1077,7 +1171,7 @@ def render(a, ausgabe, variante=None):
     dauer = sum(p[1] for p in plan)
     u_farbe = _urteil_farbe(a)
     knoepfe, richtig = _wahl(a) if fmt != "neu_ab_2027" else ([], None)
-    szene_fn = SZENEN[a["szene_typ"]]
+    szene_fn = SZENEN.get(a["szene_typ"]) or SZENEN[a.get("szene_ersatz", "zweitschluessel")]
 
     spur = audio.Spur(dauer)
     starts, t0 = [], 0.0
@@ -1156,8 +1250,8 @@ def render(a, ausgabe, variante=None):
             if fmt == "mythos_wahrheit" and a.get("behauptung"):
                 pixel.pixeltext_mitte(d, yb + 10, "„" + a["behauptung"] + "“", fill=GELB, fett=False)
             elif lt > 0.6 and int(lt * 4) % 2 == 0:
-                label = {"neu_ab_2027": "> NEU AB 2027 <", "was_wuerdest_du_tun": "> Was würdest du tun? <"
-                         }.get(fmt, "> Mitraten! <")
+                label = {"neu_ab_2027": "> NEU AB 2027 <", "was_wuerdest_du_tun": "> Was würdest du tun? <",
+                         "drei_dinge": "> 3 Dinge <"}.get(fmt, "> Mitraten! <")
                 pixel.pixeltext_mitte(d, 78 + bh + 18, label, fill=GELB)
         elif typ == "szene":
             if a.get("szene_text"):
@@ -1169,6 +1263,12 @@ def render(a, ausgabe, variante=None):
             pixel.pixeltext_mitte(d, 122, "Schreib's in die Kommentare")
             puls = 1 + 0.06 * math.sin(lt * 12)
             breit = fmt == "was_wuerdest_du_tun"
+            if fmt == "drei_dinge":                                   # drei verdeckte Karten
+                for j in range(3):
+                    yk = 196 + j * 52
+                    d.rectangle((60, yk, 300, yk + 44), fill=(40, 40, 60, 235), outline=GELB)
+                    pixel.pixeltext(d, (72, yk + 13), str(j + 1), fill=GELB, umriss=None)
+                    pixel.pixeltext(d, (170, yk + 13), "?" if (int(lt * 3) + j) % 3 else "??", fill=(255, 255, 255), umriss=None)
             for j, (lab, farbe) in enumerate(knoepfe):
                 _knopf(d, 96 if j == 0 else 264, 228, lab, farbe, puls if j == 0 else 2 - puls,
                        breite=150 if breit else 120, hoehe=52 if breit else 36)
@@ -1190,6 +1290,28 @@ def render(a, ausgabe, variante=None):
             p = ease_out_cubic(clamp(lt / 0.4))
             x = int(30 + (1 - p) * 330)
             _karte(txt, a["regeln"][idx], x, y + 8, 300, True)
+        elif typ == "punkt" and fmt == "drei_dinge":
+            for j in range(3):
+                yk = 80 + j * 100
+                if j > idx:                                           # noch verdeckt
+                    d.rectangle((14, yk, 346, yk + 90), fill=(40, 40, 60, 235), outline=(110, 110, 140))
+                    pixel.pixeltext(d, (24, yk + 34), str(j + 1), fill=(150, 150, 180), umriss=None)
+                    pixel.pixeltext(d, (170, yk + 34), "?", fill=(150, 150, 180), umriss=None)
+                    continue
+                hh = 90 if j < idx else int(90 * ease_out_cubic(clamp(lt / 0.35)))      # neue Karte klappt auf
+                y0 = yk + (90 - hh) // 2
+                d.rectangle((14, y0, 346, y0 + hh), fill=(0, 0, 0, 200), outline=GELB if j == idx else (110, 100, 60))
+                if hh > 60:
+                    d.rectangle((22, yk + 8, 38, yk + 24), fill=GELB if j == idx else (110, 100, 60))
+                    pixel.pixeltext(d, (26, yk + 7), str(j + 1), fill=(20, 20, 20), umriss=None, fett=False)
+                    for zi, zl in enumerate(_umbruch(d, a["punkte"][j], pixel.schrift(16), 280)[:3]):
+                        pixel.pixeltext(d, (48, yk + 8 + zi * 20), zl, fill=(255, 255, 255) if j == idx else (160, 160, 160),
+                                        umriss=None, fett=(j == idx))
+            if a.get("norm") and idx == 0:
+                f = pixel.schrift(16)
+                tw = d.textlength(a["norm"], font=f)
+                d.rectangle((180 - tw / 2 - 12, 392, 180 + tw / 2 + 12, 416), fill=GELB)
+                pixel.pixeltext(d, ((360 - tw) / 2, 396), a["norm"], fill=(20, 20, 20), umriss=None)
         elif typ == "punkt":
             d.rectangle((14, 74, 346, 92 + 4 * 46), fill=(0, 0, 0, 185))
             y = 84

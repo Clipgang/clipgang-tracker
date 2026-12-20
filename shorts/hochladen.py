@@ -79,6 +79,21 @@ def _upload(tok, pfad, yt, publish_at, ki_stimme):
     return json.loads(raw)["id"]
 
 
+def _kapitel_ersetzen(beschreibung, kapitel_text):
+    """Ersetzt die geschätzten Zeitmarken im Block 'Kapitel:' durch die echten (Zeilen 'm:ss Titel')."""
+    import re
+    zeilen = beschreibung.split("\n")
+    try:
+        i = zeilen.index("Kapitel:")
+    except ValueError:
+        return beschreibung
+    j = i + 1
+    while j < len(zeilen) and zeilen[j].strip() and (re.match(r"^\d+:\d\d ", zeilen[j]) or zeilen[j].startswith("(Zeitmarken")):
+        j += 1
+    echte = [z for z in kapitel_text.split("\n") if z.strip()]
+    return "\n".join(zeilen[:i + 1] + echte + zeilen[j:])
+
+
 def _slot(auftrag):
     s = auftrag.get("slot")
     if not s:
@@ -144,6 +159,9 @@ def main():
         nachweis = pfad_video + ".nachweise.txt"   # Bildnachweise (CC BY verlangt Namensnennung)
         if os.path.exists(nachweis) and open(nachweis, encoding="utf-8").read().strip():
             yt["beschreibung"] = yt.get("beschreibung", "") + "\n\nBilder:\n" + open(nachweis, encoding="utf-8").read().strip()
+        kap = pfad_video + ".kapitel.txt"            # lange Videos: echte Kapitel-Zeitmarken aus dem Render
+        if auftrag.get("format") == "lang" and os.path.exists(kap):
+            yt["beschreibung"] = _kapitel_ersetzen(yt.get("beschreibung", ""), open(kap, encoding="utf-8").read())
         vid = _upload(tok, pfad_video, yt, publish_at, ki)
         thumb = pfad_video + ".thumb.jpg"
         if os.path.exists(thumb):   # eigenes Vorschaubild (für Kanalseite und Suche)
@@ -157,7 +175,8 @@ def main():
         protokoll[key] = {"video": vid, "slot": slot.isoformat(), "titel": auftrag["youtube"]["titel"],
                           "hochgeladen": jetzt.isoformat()}
         hochgeladen += 1
-        print(f"Hochgeladen: https://youtube.com/shorts/{vid} (geplant {slot:%d.%m. %H:%M})")
+        pfad_url = "watch?v=" if auftrag.get("format") == "lang" else "shorts/"
+        print(f"Hochgeladen: https://youtube.com/{pfad_url}{vid} (geplant {slot:%d.%m. %H:%M})")
         json.dump(protokoll, open(protokoll_pfad, "w"), indent=1, ensure_ascii=False)
     print(f"{kanal}: {hochgeladen} Videos hochgeladen")
 

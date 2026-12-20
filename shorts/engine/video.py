@@ -136,6 +136,7 @@ def kennzeichen(text):
 
 class Render:
     """Frames werden direkt in ffmpeg gepiped, danach Audio dazu und Lautheit normalisiert."""
+    AUDIO_KBIT = 192
 
     def __init__(self, pfad, dauer, dopamin=True):
         self.pfad, self.dauer = pfad, dauer
@@ -185,6 +186,6 @@ class Render:
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-i", self.roh, "-i", wav,
              "-af", filt, "-c:v", "copy", "-c:a", "aac",
-             "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", self.pfad],
+             "-b:a", f"{self.AUDIO_KBIT}k", "-ar", "44100", "-shortest", "-movflags", "+faststart", self.pfad],
             check=True)
         os.remove(self.roh)

@@ -223,6 +223,23 @@ Sprechtext, Szenen/Bilder), Thumbnail-Text (max. 4 Wörter) und youtube-Block mi
 Am Samstag dann nur 1 Short für diesen Kanal (Upload-Kontingent). Thema aus den Top-Shorts laut Statistik.
 Vor der Planung `shorts/agenten/lernen_lang.md` lesen und den Test der Woche aus analyse.md umsetzen.
 
+### Lange Videos: was der Renderer (`shorts/kanaele/lang.py`, ab KW 52) versteht
+- Kapitel: `titel`, `sprechen` (Liste von Absätzen), `szenen` (Liste, gleichmäßig über das Kapitel verteilt). Kapitel-Einblendung,
+  Satz-Untertitel, Fortschrittsleiste und echte Zeitmarken (`<video>.kapitel.txt`, Upload ersetzt damit den Block "Kapitel:") macht der Renderer.
+- jura: Szene `szene_typ` (Pixel-Szene links); Kapitel "Fall n: Titel" mit 2. Absatz "Die Antwort: ..." zeigt links Abstimmung, dann Stempel
+  (erste Satzhälfte nach "Die Antwort:"). Kapitel ohne "Fall" zeigen `szenen[0].text` groß.
+- gymfakten: Szene `coach` (Animation), `titel`, `sekunden` (echter Timer, Sätze mit "Noch dreißig Sekunden", "Fünf, vier, drei, zwei, eins",
+  "Jetzt <Übung>" werden auf den Timer gelegt), `checks`, oder `statistik` {art balken, titel, werte[label,wert,einheit], quelle}.
+- gehaltscheck: `typ` hook | zahl (`label`,`wert`) | balken (`werte` [[Name, Wert]]) | ende (`text`); Titel "Platz n: Beruf" füllt die Ranking-Leiste rechts.
+- kochen: `bild` (Suchbegriff), `preis` (Sticker + Wochenleiste, Kapitel "Montag: Gericht") oder `sticker` (Text).
+- Länge: Dateien über 95 MB passen nicht ins GitHub-Lager; 10 Min. bleiben bei ca. 40-90 MB. Höchstens 10 Min. planen.
+
+### Weitere neue Bausteine KW 52
+- jura: `szene_typ` treppenhaus, baum_strasse; `format: "drei_dinge"` (3 verdeckte Karten, klappen nacheinander auf; `punkte` = die 3 Dinge). Fehlt eine Szene, nutzt der Renderer `szene_ersatz`.
+- gymfakten: Animation `liegestuetz_falsch` (rotes Shirt, Hüfte hängt durch).
+- quizgang: `visual: {"typ": "zahlenstrahl", "von", "bis", "einheit"}`; Pfeil springt zur Auflösung auf den Zahlenwert aus `antwort`.
+- kochen: `summe.vergleich: {"text": "Fertig-Set", "preis": 5.18}` zeigt roten durchgestrichenen Sticker und grünen Sparbetrag.
+
 ## Titel, Beschreibung, Vorschaubild (jedes Video)
 - Titel: max. 60 Zeichen, Neugier + Nutzen, 1 Emoji, 1–2 Hashtags; Muster abwechseln (nicht immer "X-Quiz: …").
 - Beschreibung: 1. Zeile = Frage oder Hook, dann 1–2 Sätze Inhalt, Aufforderung zum Kommentieren und Abonnieren,

@@ -156,6 +156,13 @@ const ANIM = {
     for (const s of [-1, 1]) { const sp = welt(arm[s].sch); const ziel = new THREE.Vector3(sp.x, .05, sp.z); ziel.add(new THREE.Vector3(Math.sin(root.rotation.y) * .06, 0, Math.cos(root.rotation.y) * .06));
       const seit = new THREE.Vector3(Math.cos(root.rotation.y), 0, -Math.sin(root.rotation.y)).multiplyScalar(s * .08); ziel.add(seit);
       ik(arm[s].sch, arm[s].ell, A1, A2 + .06, ziel, false); } },
+  liegestuetz_falsch(p) { root.rotation.y = 1.25; const t = glatt(sw(p)); shirtFarbe(true);
+    becken.position.set(0, 1, 0); becken.rotation.x = 1.17 + .29 * t - .18; wirbel.rotation.x = SAG * (.6 + .4 * t); kopfG.rotation.x = -.35;
+    for (const s of [-1, 1]) { bein[s].hip.rotation.set(0, 0, -s * .03); bein[s].knie.rotation.set(0, 0, 0); bein[s].fg.rotation.set(-1.05, 0, 0); }
+    root.updateMatrixWorld(true); let m = Math.min(welt(bein[1].zeh).y, welt(bein[-1].zeh).y); becken.position.y -= m;
+    for (const s of [-1, 1]) { const sp = welt(arm[s].sch); const ziel = new THREE.Vector3(sp.x, .05, sp.z); ziel.add(new THREE.Vector3(Math.sin(root.rotation.y) * .06, 0, Math.cos(root.rotation.y) * .06));
+      const seit = new THREE.Vector3(Math.cos(root.rotation.y), 0, -Math.sin(root.rotation.y)).multiplyScalar(s * .08); ziel.add(seit);
+      ik(arm[s].sch, arm[s].ell, A1, A2 + .06, ziel, false); } },
   plank(p) { root.rotation.y = 1.25; const t = sw(p);
     becken.position.set(0, 1, 0); becken.rotation.x = 1.3 - .015 * t; kopfG.rotation.x = -.45; brust.scale.set(1 + .03 * t, 1, 1 + .03 * t);
     for (const s of [-1, 1]) { bein[s].hip.rotation.set(0, 0, -s * .03); bein[s].fg.rotation.set(-1.05, 0, 0); }
@@ -192,6 +199,7 @@ const ANIM = {
     becken.position.set(0, .985, 0); brust.scale.set(1 + .06 * t, 1 + .02 * t, 1 + .06 * t); kopfG.rotation.x = -.2 * t;
     for (const s of [-1, 1]) { stehen(s, s * .16, 0); arm[s].sch.rotation.set(-.15, 0, s * (.2 + 2.55 * t)); arm[s].ell.rotation.set(-.2, 0, 0); } },
 };
+const SAG = Number(new URLSearchParams(location.search).get('sag') || -0.5);
 const ANIMS = Object.keys(ANIM);
 window.ANIMS = ANIMS;
 window.posiere = (name, p) => { nullen(); ANIM[name](p); root.updateMatrixWorld(true); r.render(scene, cam); return true; };

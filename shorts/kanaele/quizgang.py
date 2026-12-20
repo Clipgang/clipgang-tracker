@@ -430,6 +430,41 @@ def _antwort_kreide(text):
     return k
 
 
+def _zahl_aus(text):
+    m = re.search(r"\d[\d.]*(?:,\d+)?", text or "")
+    return float(m.group(0).replace(".", "").replace(",", ".")) if m else None
+
+
+def _zahlenstrahl(v, wert=None, zeiger=None):
+    """Kreide-Zahlengerade von v["von"] bis v["bis"]. zeiger (0..1) = wandernder Fragezeichen-Pfeil,
+    wert = gelber Kreidepfeil auf dem richtigen Wert (nach der Auflösung)."""
+    w, h = 800, 250
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    x0, x1, y = 50, w - 50, 150
+    von, bis = float(v["von"]), float(v["bis"])
+    d.line((x0, y, x1, y), fill=(245, 245, 240), width=8)
+    ft = font("marker", 46)
+    n = 5
+    for k in range(n + 1):
+        x = x0 + (x1 - x0) * k / n
+        d.line((x, y - 18, x, y + 18), fill=(245, 245, 240), width=6)
+        zahl = von + (bis - von) * k / n
+        txt = f"{zahl:g}".replace(".", ",") + (" " + v["einheit"] if v.get("einheit") and k in (0, n) else "")
+        d.text((x - d.textlength(txt, font=ft) / 2, y + 28), txt, font=ft, fill=(245, 245, 240))
+
+    def pfeil(p, farbe, text):
+        x = x0 + (x1 - x0) * clamp(p)
+        d.polygon([(x, y - 14), (x - 22, y - 62), (x + 22, y - 62)], fill=farbe)
+        fm = font("marker", 56)
+        d.text((x - d.textlength(text, font=fm) / 2, y - 118), text, font=fm, fill=farbe)
+    if zeiger is not None:
+        pfeil(zeiger, (245, 245, 240, 255), "?")
+    if wert is not None:
+        pfeil((wert - von) / (bis - von), (253, 224, 71, 255), f"{wert:g}".replace(".", ","))
+    return img
+
+
 def _visual(v, nachweise=None):
     nachweise = nachweise if nachweise is not None else []
     if v["typ"] == "entweder_oder" and v.get("links") and v.get("rechts"):
@@ -442,6 +477,8 @@ def _visual(v, nachweise=None):
             for e, (x, y) in zip(emojis, pos):
                 voll.paste(e, (int(zettel.width / 2 + x - e.width / 2), int(zettel.height / 2 + y - e.height / 2)), e)
             return voll
+    if v["typ"] == "zahlenstrahl" and v.get("von") is not None and v.get("bis") is not None:
+        return _zahlenstrahl(v)
     if v["typ"] == "kennzeichen":
         k = kennzeichen(v["text"])
         return k.resize((int(k.width * 0.86), int(k.height * 0.86)))
@@ -678,6 +715,8 @@ def render(auftrag, ausgabe, variante=None):
     aufl_bilder = [_entweder_oder(q["visual"], q["antwort"])
                    if q["visual"]["typ"] == "entweder_oder" and q["visual"].get("links") and q["visual"].get("rechts")
                    else None for q in fr]
+    quiz_zs = [q["visual"] if q["visual"]["typ"] == "zahlenstrahl" and q["visual"].get("von") is not None else None
+               for q in fr]
     fragen_k = [kreide(q.get("frage", auftrag["frage"]), 54, max_b=920) for q in fr]
     vis_y = [max(_VIS_Y, TAFEL[1] + 165 + fk.height + 6 + max(b.height, (fb.height if fb else 0)) / 2)
              for fk, b, fb in zip(fragen_k, bilder, fakt_bilder)]
@@ -737,6 +776,11 @@ def render(auftrag, ausgabe, variante=None):
                     p = clamp((lt - EMOJI_START - j * EMOJI_TAKT) / 0.25)
                     if p > 0:
                         skaliert_einfuegen(img, e, tmitte + ex, vis_y[i] + ey, max(0.01, ease_out_back(p, 2.6)))
+            elif quiz_zs[i] is not None:
+                v_ = quiz_zs[i]
+                wert_ = _zahl_aus(fr[i]["antwort"]) if t >= aufl else None
+                zg = None if t >= aufl else 0.5 + 0.42 * math.sin(lt * 2.4) * (1 - clamp((t - timer) / 2.5) * 0.3)
+                skaliert_einfuegen(img, _zahlenstrahl(v_, wert_, zg), tmitte, vis_y[i], max(0.01, ease_out_back(clamp(lt / 0.35))))
             elif aufl_bilder[i] is not None and t >= aufl + 0.3:
                 skaliert_einfuegen(img, aufl_bilder[i], tmitte, vis_y[i], 1.0)
             else:

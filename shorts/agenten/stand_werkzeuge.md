@@ -21,6 +21,7 @@ Details zu jedem Punkt: `3_bau.md` (Werkzeug-Ausbau, Render-Techniken) und `shor
   (pixelfx "hammer"), Vignette weicher. Testrender Böller, Essen am Steuer, Paket Nachbar ok. KW 51 erneut zum Neu-Render.
 - 14.12.2026 Wissen: `wissen/viralitaet_2026-12.md`, Regeln in 2_regie/3_bau/4_qualitaet, Hypothesen in allen Regelbüchern.
 
+- 20.12.2026 Lange Videos: `kanaele/lang.py` (16:9, 1080p, Kapitel, Satz-Untertitel, echter Timer bei FITWISE, Ranking-Leiste bei Lohn LOGIK, Wochenleiste bei Kochen, Thumbnail 1280x720, Zeitmarken). Neue Szenen: jura treppenhaus/baum_strasse/drei_dinge, FITWISE liegestuetz_falsch, Quiz zahlenstrahl, Kochen summe.vergleich.
 - 16.12.2026 Du hast RECHT Teil 3: Mimik je Phase (pixel.STIMMUNG: neutral, nachdenklich bei der Abstimmung, beim Urteil
   froh/geschockt/nachdenklich je Effekt-Art; Brauen + Mund auf HD-Sprites), Parallax-Ebene `pixel.ferne()` (ferne Skyline
   driftet 1 px/s hinter allen Außenszenen, Wolken schneller), strasse() mit gerastertem Himmel. Wald-Szene ohne Skyline.

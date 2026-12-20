@@ -208,6 +208,9 @@ def _szene_vergleich(img, s, lt):
 
 
 def render(a, ausgabe, variante=None):
+    if a.get("format") == "lang":              # 16:9, 6-10 Minuten (kanaele/lang.py)
+        from shorts.kanaele import lang
+        return lang.render(a, ausgabe, variante)
     from shorts.engine import quellen
     variante = variante or a.get("stimme", "qwen")
     szenen = a["szenen"]
@@ -223,7 +226,7 @@ def render(a, ausgabe, variante=None):
     dauern = []
     for s, st in zip(szenen, stimmen):
         lang = (len(st) / audio.SR + 0.35) if st is not None else 0
-        dauern.append(max(MIN_DAUER[s["typ"]], lang))
+        dauern.append(max(MIN_DAUER[s["typ"]] + (1.6 if s.get("vergleich") else 0), lang))
     dauer = sum(dauern)
 
     # 2) Bilder automatisch suchen
@@ -326,7 +329,25 @@ def render(a, ausgabe, variante=None):
                 skaliert_einfuegen(img, _sticker(f"= {preis(s['pro_portion'])} pro Portion", 76, -4),
                                    B / 2, 940, ease_out_back((lt - 1.5) / 0.4))
                 d = ImageDraw.Draw(img, "RGBA")
-            text_mitte(d, 1090, s.get("hinweis", ""), font("bold", 38), fill=(230, 230, 230))
+            vg = s.get("vergleich")
+            if vg and lt > 2.3:                           # Fertig-Set rot durchgestrichen + grüner Sparbetrag
+                rot = _sticker(f"{vg['text']} {preis(vg['preis'])}", 64, 3)
+                rot_f = Image.new("RGBA", rot.size, (200, 40, 45, 255))
+                rot_f.putalpha(rot.getchannel("A"))
+                dr = ImageDraw.Draw(rot_f)
+                dr.text((rot.width / 2, rot.height / 2), f"{vg['text']} {preis(vg['preis'])}", font=font("black", 64),
+                        fill="white", anchor="mm")
+                dr.line((20, rot.height / 2 + 4, rot.width - 20, rot.height / 2 - 4), fill=(20, 20, 20, 235), width=6)
+                skaliert_einfuegen(img, rot_f, B / 2, 1110, ease_out_back((lt - 2.3) / 0.4))
+                if lt > 3.0 and vg["preis"] > s["gesamt"]:
+                    gr = _sticker(f"Du sparst {preis(vg['preis'] - s['gesamt'])}", 70, -3)
+                    gf = Image.new("RGBA", gr.size, (46, 160, 90, 255))
+                    gf.putalpha(gr.getchannel("A"))
+                    ImageDraw.Draw(gf).text((gr.width / 2, gr.height / 2), f"Du sparst {preis(vg['preis'] - s['gesamt'])}",
+                                            font=font("black", 70), fill="white", anchor="mm")
+                    skaliert_einfuegen(img, gf, B / 2, 1270, ease_out_back((lt - 3.0) / 0.4))
+                d = ImageDraw.Draw(img, "RGBA")
+            text_mitte(d, 1380 if vg else 1090, s.get("hinweis", ""), font("bold", 38), fill=(230, 230, 230))
         elif typ == "vergleich":
             _szene_vergleich(img, s, lt)
         elif typ == "ende":

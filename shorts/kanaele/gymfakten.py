@@ -52,7 +52,7 @@ T = {"hook": 2.4, "abstimmung": 2.6, "stempel": 2.0, "zahl": 3.0, "ergebnis": 2.
      "ende": 3.2, "uebung": 5.0, "statistik": 4.4}
 FALSCH_DAUER = 2.6
 ZYKLUS = {"idle": 2.4, "winken": 1.2, "zeigen": 2.0, "nachdenken": 3.0, "jubeln": 0.9, "kniebeuge": 2.0,
-          "kniebeuge_falsch": 2.0, "liegestuetz": 1.8, "plank": 3.0, "ausfallschritt": 2.2, "hampelmann": 1.0,
+          "kniebeuge_falsch": 2.0, "liegestuetz_falsch": 1.8, "liegestuetz": 1.8, "plank": 3.0, "ausfallschritt": 2.2, "hampelmann": 1.0,
           "dehnen": 3.2, "vorbeugen": 3.0, "gehen": 1.1, "atmen": 4.0}
 
 # Thema -> Kulisse / Icon (Wortanfänge, klein)
@@ -838,7 +838,7 @@ def _render(a, ausgabe, variante=None):
             v = FALSCH_DAUER if u.get("falsch") else 0
             if lt < v:
                 pille(d, B / 2, 330, "SO NICHT!", font("black", 60), ROT + (255,), text_fill=(255, 255, 255))
-                for j, c in enumerate(u.get("fehler", [])[:3]):
+                for j, c in enumerate(([u["fehler"]] if isinstance(u.get("fehler"), str) else u.get("fehler", []))[:3]):
                     tj = 0.4 + j * 0.6
                     if lt < tj:
                         continue
@@ -981,6 +981,9 @@ def _knopf(img, cx, cy, text, farbe, skala=1.0, breite=380, hoehe=170, groesse=6
 
 
 def render(a, ausgabe, variante=None):
+    if a.get("format") == "lang":              # 16:9, 6-10 Minuten (kanaele/lang.py)
+        from shorts.kanaele import lang
+        return lang.render(a, ausgabe, variante)
     if os.environ.get("FITWISE_ALT") != "1":
         try:
             return _render(a, ausgabe, variante)

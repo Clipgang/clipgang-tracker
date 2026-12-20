@@ -443,6 +443,9 @@ _LAUF = None
 
 
 def render(auftrag, ausgabe, variante=None):
+    if auftrag.get("format") == "lang":              # 16:9, 6-10 Minuten (kanaele/lang.py)
+        from shorts.kanaele import lang
+        return lang.render(auftrag, ausgabe, variante)
     """Neuer Knet-Renderer; bei einem Fehler automatisch der alte Renderer (Kanal fällt nie aus)."""
     if auftrag.get("renderer") != "alt":
         try:
