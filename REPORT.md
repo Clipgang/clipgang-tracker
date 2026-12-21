@@ -1,63 +1,63 @@
-# Clipgang Report – 20.12.2026 22:31 Uhr
+# Clipgang Report – 21.12.2026 06:30 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Zombey | [wie bitte?](https://www.twitch.tv/zombey/clip/HappyTiredPresidentHeyGuys-Ae_tOyUlfRBOa-Z8) | 272 | 22s |
-| 2 | donnie_oh | [Die Stimme wollte es so euer Ehren](https://www.twitch.tv/donnie_oh/clip/LitigiousFurtivePlumagePartyTime-bfT3WyP4wnls6S1h) | 179 | 60s |
-| 3 | Dili | [Tag-Team aus der Hölle](https://www.twitch.tv/dili/clip/CorrectStupidNeanderthalKappaWealth-QAJx3KpFrS2FlUGn) | 158 | 23s |
-| 4 | Zombey | [Time to Fly](https://www.twitch.tv/zombey/clip/CuteWanderingShrimpPartyTime-_cwBSKVO78BM5yl2) | 144 | 19s |
-| 5 | Sebo | [Fiebertraum.....](https://www.twitch.tv/sebo/clip/SavageCredulousTaroArgieB8-DTWKk2Fqc4RyDDJB) | 130 | 24s |
-| 6 | donnie_oh | [Dosier-Donnie 🔥](https://www.twitch.tv/donnie_oh/clip/ProudResolutePeachTebowing-vHdIrI9hjpC4J_tR) | 89 | 22s |
-| 7 | xPandorya | [Bär gerettet](https://www.twitch.tv/xpandorya/clip/FantasticCredulousCoffeeKappaWealth-ftId59hP0q9jDOWD) | 64 | 60s |
-| 8 | donnie_oh | [Er is es!](https://www.twitch.tv/donnie_oh/clip/SoftRealLettuceShadyLulu-ii1CYMvptqNWkuYI) | 62 | 46s |
-| 9 | KDRkitten | [Spiel ist "abgestürzt"](https://www.twitch.tv/kdrkitten/clip/WonderfulStylishPterodactylHumbleLife-THd7fECQx2Y59Cm9) | 60 | 24s |
-| 10 | donnie_oh | [Wer wohnt in ner Ananas?](https://www.twitch.tv/donnie_oh/clip/EntertainingDarlingBaboonSMOrc-81CV406UFqXP-pne) | 44 | 30s |
-| 11 | donnie_oh | [2 normale ingame Stunden](https://www.twitch.tv/donnie_oh/clip/SpoopyStupidGrassTF2John-__9DneOj25GQQ8JC) | 42 | 58s |
-| 12 | Zombey | [GTA 6 - Tag 13 - Kapitel 3 gegen Ende (Chillig durchspielen, PS5 PRO)](https://www.twitch.tv/zombey/clip/MoldyDifferentKimchiOSfrog-xBw3eN7omtLrMkyN) | 37 | 30s |
-| 13 | Wolverous | [shot des jahrtausends](https://www.twitch.tv/wolverous/clip/LongAstuteSoymilkSaltBae-9ttxFkrtWEPaNAY1) | 35 | 55s |
-| 14 | donnie_oh | [ITS HAPPENING! Late night GTA 6 mit Kamera und ohne progress oder Ziele](https://www.twitch.tv/donnie_oh/clip/BadHomelyFennelTriHard-WwM4LdXcEU4glymF) | 33 | 30s |
-| 15 | mrflex2345 | [W Dog](https://www.twitch.tv/mrflex2345/clip/AuspiciousBusyPanBleedPurple-x-uhaC2LdFM8aXkm) | 33 | 30s |
+| 1 | Dili | [Tag-Team aus der Hölle](https://www.twitch.tv/dili/clip/CorrectStupidNeanderthalKappaWealth-QAJx3KpFrS2FlUGn) | 356 | 23s |
+| 2 | KDRkitten | [Spiel ist "abgestürzt"](https://www.twitch.tv/kdrkitten/clip/WonderfulStylishPterodactylHumbleLife-THd7fECQx2Y59Cm9) | 120 | 24s |
+| 3 | mertabimula | [Mert bekommt keine luft](https://www.twitch.tv/mertabimula/clip/ThoughtfulInspiringCookieTheThing-V30gHRbJ30rG9K3G) | 115 | 30s |
+| 4 | Neskanell | [Was geht denn da ab](https://www.twitch.tv/neskanell/clip/PoisedLachrymoseKimchiOSsloth-fWJedpToQCdjk7Hp) | 110 | 30s |
+| 5 | KDRkitten | [Profi](https://www.twitch.tv/kdrkitten/clip/SourCallousSpaghettiUnSane-Ld6MTXfGSQYiIFux) | 63 | 20s |
+| 6 | KDRkitten | [Ach du *******, da ist ein ???](https://www.twitch.tv/kdrkitten/clip/EnjoyableInquisitiveMallardPhilosoraptor-_1AvJlC-mluj2-ax) | 62 | 15s |
+| 7 | KDRkitten | [3,2,1](https://www.twitch.tv/kdrkitten/clip/TriangularNaiveChickenMVGame-uWoP3YaI1pOYbnyk) | 56 | 21s |
+| 8 | KDRkitten | [äh Daddy](https://www.twitch.tv/kdrkitten/clip/EagerPlumpOrcaPeteZarollTie-KdqbUvvW9sroLGm5) | 54 | 35s |
+| 9 | mertabimula | [1](https://www.twitch.tv/mertabimula/clip/SarcasticCheerfulNoodleKlappa-nSbn4kXA59j3WCjg) | 49 | 30s |
+| 10 | KDRkitten | [Männlich](https://www.twitch.tv/kdrkitten/clip/OptimisticThirstyLemurVoteYea-AV_rYtUo_4aOPpfK) | 47 | 30s |
+| 11 | FloydSchov | [🔥 ALLE GANGS AUSRAUBEN 🔥 / !VPN !holy !prep !aim #werbung](https://www.twitch.tv/floydschov/clip/DullBashfulShrewKappaClaus-fb_LSHlt4icxOfb5) | 44 | 30s |
+| 12 | mrflex2345 | [W Dog](https://www.twitch.tv/mrflex2345/clip/AuspiciousBusyPanBleedPurple-x-uhaC2LdFM8aXkm) | 36 | 30s |
+| 13 | KDRkitten | [Fahrrad Fail Lmao](https://www.twitch.tv/kdrkitten/clip/RockySmellyGaurLeeroyJenkins-sqzdXlaUcmpl5SE5) | 35 | 46s |
+| 14 | KDRkitten | [aha](https://www.twitch.tv/kdrkitten/clip/CarefulSourOwlPastaThat-N7QJ9jqTCiICDPf9) | 35 | 30s |
+| 15 | Ranzratte | [🤧Hallo? 35 % auf alle Geschenk-Subs! / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/ShinyInnocentCoffeeJonCarnage-Odo-MpQ8VXJxbnw5) | 34 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| lati_twitch | 6.602 | GTA 6 stripclub und club |
-| mertabimula | 2.007 | Drohnen rennen abschließen... PLATIN JAGEN🔥 / !sidejeans !elusa !more  |
-| MasterTay | 1.297 | Sponsored by Razer 🎄ADVENTSMARATHON 2026 🎅 / 🎮 !Server / 🐍 !Razer / 💻  |
-| Neskanell | 418 | HAPPY 4. ADVENT 🔴80% STORY - Kapitel 4🔴TAG 20 🔴 !dc !ig !tt !yt !socia |
-| RealMrMovement | 373 | 🎄 TÜRCHEN NR. 20🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
-| Sebo | 345 | ✅ PLATIN RUN GTA6 - 99,5%! HERAUSFODERUNGEN!  #34✅ /!zugut / !GPORTAL  |
-| Visky | 331 | ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 14 / Raid Ready machen!!! !cor |
-| gerBrowny | 305 | [PS5 PRO/DROPS] Echter Fan! Hype is Real :D 29. Tag / 2812/9000 / !zas |
-| Ranzratte | 303 | 🤧Hallo? 35 % auf alle Geschenk-Subs! / !musik / !studio / #Werbung |
-| Herr_Currywurst | 198 | 🔥 GTA6 RELEASATHON IS DANK EUCH IMMER NOCH HIER 🔥 Achtung! Advents Zoc |
-| ipanema__ | 176 | Advent Advent / GTA VI Kapitel 3 53% [Tag 22/ PS5Pro] |
-| Kedos | 132 | GTA VI 🌴 Kapitel 4 - 84% !bonusrunde |
-| fabiovamoz | 116 | 120 FPS + PC GRAFIK! GEFÄNGNIS STÜRMEN UND ALLE GEFANGENEN BEFREIEN /  |
-| ayloschmeilo | 115 | 💜 GTAHHHHHHH - Tag 25 💜 / !elbenwald !kofi |
-| AladdinTV | 115 | 🔎 SideQuesten -🌴RP-Type Gameplay🌴Letzter Stream 2026 |
+| DJ_E_Style | 72 | 🟥[2K/90 FPS]🟥Ganggebiete Ausrauben🌴🦩GTA6 - 100% erspielen🦩🌴 |
+| Cembolone | 58 | KEIN PLAN, ABER GROSSE PLÄNE. 😂🌴 / GTA VI / GER 🇩🇪 |
+| YALUMIE | 45 | GTA VI ♡ / !dc !socials づ˶•̀ᴗ•́˶)づ♡ |
+| xRAGEandQUITx | 32 | Erst Reaction dann GTA das ist der Weg <3 / WEIHNACHTSBADGES / !PS !li |
+| danjax04 | 25 | Klasse A ist funny / !clip !prime !sub !dc !7tv |
+| MrsRoniTV | 18 | [24/7 VOD] Stream vom 25.11.26: 🩷 50% Story, 100% Beziehung 🩷 |
+| ToDo_Gaming_TV | 18 | kein Mikrofon / kapitel 3 / -> only gameplay <-/ Xbox / (づ ᴗ _ᴗ)づ♡ #Su |
+| w3rnox | 11 | GTA 6 PC Version / DEUTSCH / |
+| FrameSecond | 10 | Birthday Stream ^^ [kein BSG] 18+ Endstory  Endde ausprobieren und gri |
+| Fruiitix | 10 | [Kapitel 2] Wir stehlen Geld, renovieren Häuser und übernehmen ViceCit |
+| oni_theyokai | 10 | 🔥🏝️ Wir sind in Kapitel 4 angekommen! GTA VI 🏝️🔥 / !dc !befehle  !inst |
+| Taypacino | 9 | Der schlechteste RP´ler aber bester Unc. im Bänke rauben ! Komm rein C |
+| xnikgo247 | 7 | Replay: ✅🚨Wie Schnell Kann Man Wirklich 1 Mio in GTA 6 Verdienen 🚨 25. |
+| Tschenzo99 | 5 | Weiter geht es in Vice City GTA6 #17 🔥🔴 !loot !lurk !socials !clip !dc |
+| AlpiCtg | 5 | Gefängniseinbruch ohne entdeckt zu werden! GTA VI Grind!🔥😱 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| donnie_oh | 498 | 8 | – | – |
-| Zombey | 453 | 3 | – | – |
-| Dili | 185 | 3 | – | – |
-| Sebo | 136 | 3 | 345 | 0,39 |
-| KDRkitten | 130 | 7 | – | – |
-| mertabimula | 121 | 13 | 2.007 | 0,06 |
-| AladdinTV | 75 | 16 | 115 | 0,65 |
-| xPandorya | 64 | 1 | – | – |
-| Der_Mattze | 58 | 10 | 76 | 0,76 |
-| sarahley | 53 | 5 | – | – |
-| JeffdeRipper22ttv | 53 | 8 | – | – |
-| budibros | 49 | 2 | – | – |
-| Wolverous | 38 | 2 | – | – |
-| mrflex2345 | 33 | 1 | – | – |
-| ch7nti | 31 | 11 | 67 | 0,46 |
+| KDRkitten | 622 | 13 | – | – |
+| Dili | 390 | 3 | – | – |
+| mertabimula | 282 | 12 | – | – |
+| Neskanell | 137 | 2 | – | – |
+| FloydSchov | 93 | 3 | – | – |
+| budibros | 73 | 3 | – | – |
+| Dizzl | 70 | 6 | – | – |
+| Ranzratte | 59 | 7 | – | – |
+| XxGrinchixX | 58 | 21 | 3 | 19,33 |
+| mrflex2345 | 36 | 1 | – | – |
+| JeffdeRipper22ttv | 31 | 4 | – | – |
+| thommyfromwalle | 29 | 1 | – | – |
+| heygulli | 29 | 4 | – | – |
+| Moyanka | 27 | 1 | – | – |
+| Kahrilo | 27 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
