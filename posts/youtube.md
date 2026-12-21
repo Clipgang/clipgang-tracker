@@ -65,3 +65,4 @@
 | 20.12. 08:00 | 20.12. 12:30 | Zombey springt vom Hochhaus über Vice City 🪂 #gta6 #shorts | https://youtube.com/shorts/4UhV7VTYn4w | private, uploaded |
 | 20.12. 08:02 | 20.12. 16:30 | Backflip auf dem Gerüst – geht das gut? 😳 #gta6 #shorts | https://youtube.com/shorts/xVodjeL_BXg | private, uploaded |
 | 20.12. 08:04 | 20.12. 19:30 | Ab unter die Dusche… die auch brennt 🔥 #gta6 #shorts | https://youtube.com/shorts/tIIQLJQIGr0 | private, uploaded |
+| 21.12. 08:08 | 21.12. 12:30 | So parkt man einen Helikopter in Vice City 🚁 #gta6 #shorts | https://youtube.com/shorts/y31HGYYKipg | private, uploaded |
