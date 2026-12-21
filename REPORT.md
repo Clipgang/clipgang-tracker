@@ -1,63 +1,63 @@
-# Clipgang Report – 21.12.2026 16:04 Uhr
+# Clipgang Report – 21.12.2026 23:36 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | mertabimula | [Mert bekommt keine luft](https://www.twitch.tv/mertabimula/clip/ThoughtfulInspiringCookieTheThing-V30gHRbJ30rG9K3G) | 332 | 30s |
-| 2 | Neskanell | [Was geht denn da ab](https://www.twitch.tv/neskanell/clip/PoisedLachrymoseKimchiOSsloth-fWJedpToQCdjk7Hp) | 237 | 30s |
-| 3 | KDRkitten | [Spiel ist "abgestürzt"](https://www.twitch.tv/kdrkitten/clip/WonderfulStylishPterodactylHumbleLife-THd7fECQx2Y59Cm9) | 198 | 24s |
-| 4 | KDRkitten | [äh Daddy](https://www.twitch.tv/kdrkitten/clip/EagerPlumpOrcaPeteZarollTie-KdqbUvvW9sroLGm5) | 140 | 35s |
-| 5 | KDRkitten | [Profi](https://www.twitch.tv/kdrkitten/clip/SourCallousSpaghettiUnSane-Ld6MTXfGSQYiIFux) | 127 | 20s |
-| 6 | Ranzratte | [🤧Hallo? 35 % auf alle Geschenk-Subs! / !musik / !studio / #Werbung](https://www.twitch.tv/ranzratte/clip/ShinyInnocentCoffeeJonCarnage-Odo-MpQ8VXJxbnw5) | 115 | 30s |
-| 7 | KDRkitten | [Männlich](https://www.twitch.tv/kdrkitten/clip/OptimisticThirstyLemurVoteYea-AV_rYtUo_4aOPpfK) | 102 | 30s |
-| 8 | KDRkitten | [Ach du *******, da ist ein ???](https://www.twitch.tv/kdrkitten/clip/EnjoyableInquisitiveMallardPhilosoraptor-_1AvJlC-mluj2-ax) | 92 | 15s |
-| 9 | KDRkitten | [3,2,1](https://www.twitch.tv/kdrkitten/clip/TriangularNaiveChickenMVGame-uWoP3YaI1pOYbnyk) | 80 | 21s |
-| 10 | KDRkitten | [Fahrrad Fail Lmao](https://www.twitch.tv/kdrkitten/clip/RockySmellyGaurLeeroyJenkins-sqzdXlaUcmpl5SE5) | 65 | 46s |
-| 11 | Sebo | [Wochenlang Platin geplant und dann das!](https://www.twitch.tv/sebo/clip/MistyChillyAsparagusPeanutButterJellyTime-qGcZPntHhHNbnDZX) | 57 | 60s |
-| 12 | mertabimula | [6](https://www.twitch.tv/mertabimula/clip/LachrymoseScrumptiousSkirretPogChamp-5lASuPfMXPLEbRyh) | 54 | 28s |
-| 13 | KDRkitten | [aha](https://www.twitch.tv/kdrkitten/clip/CarefulSourOwlPastaThat-N7QJ9jqTCiICDPf9) | 54 | 30s |
-| 14 | Neskanell | [Nur ein Kratzer alles gut](https://www.twitch.tv/neskanell/clip/BashfulHotGrouseCoolCat-xHDDlFNCPBS_PJr1) | 54 | 60s |
-| 15 | KDRkitten | [er hat die Hose voll mit....](https://www.twitch.tv/kdrkitten/clip/ThirstySmoggyStarANELE-39OXlNwL5UySwHM2) | 54 | 31s |
+| 1 | HerrBergmann | [Der Heli ist wirklich Gold Wert!](https://www.twitch.tv/herrbergmann/clip/EmpathicPrettyApeWOOP-KUi8yY3nLraLpqKI) | 167 | 16s |
+| 2 | Sebo | [Wochenlang Platin geplant und dann das!](https://www.twitch.tv/sebo/clip/MistyChillyAsparagusPeanutButterJellyTime-qGcZPntHhHNbnDZX) | 147 | 60s |
+| 3 | xNikGo | [🚨Beste Sniper Im Game Holen🚨 !holy](https://www.twitch.tv/xnikgo/clip/ObliviousEasyHippoAliens-hTr-HsyhW3zzpiy6) | 61 | 30s |
+| 4 | mertabimula | [Drohnen rennen abschließen... PLATIN JAGEN🔥 / !sidejeans !elusa !more !sucuk !in](https://www.twitch.tv/mertabimula/clip/PlayfulBumblingMuleHassaanChop-NhwLF-bPCBaz2HzU) | 51 | 60s |
+| 5 | guirlyyy | [🌴ROAD TO PLATIN / 50/55 Trophys / NO TWITCHWERBUNG🌴🚗](https://www.twitch.tv/guirlyyy/clip/UnsightlyToughCheetahTheTarFu-bt05IcDuVvieZjKf) | 40 | 30s |
+| 6 | Miftaka | [⭐Kurz Aion dann GTA 6 Story weiter ballern⭐(35% off subs+bonus subs)⭐#destiny2 #](https://www.twitch.tv/miftaka/clip/UninterestedCoweringDonkeyShadyLulu-HYIhuG_0ecdWdfcM) | 35 | 30s |
+| 7 | Dizzl | [Mehr Geld als Platz in der Tasche](https://www.twitch.tv/dizzl/clip/LitigiousTenaciousMochaTBTacoRight-PlwttUm8AdRz9OlH) | 32 | 30s |
+| 8 | mertabimula | [Drohnen rennen abschließen... PLATIN JAGEN🔥 / !sidejeans !elusa !more !sucuk !in](https://www.twitch.tv/mertabimula/clip/ShortGloriousCockroachCclamChamp-1pNVykms36rQlWV3) | 29 | 60s |
+| 9 | Dizzl | [Ith was?](https://www.twitch.tv/dizzl/clip/SwissAwkwardPieDancingBaby-Zy__xIMlyj7sr1W0) | 26 | 23s |
+| 10 | au1umn__ | [Ohrenbluten](https://www.twitch.tv/au1umn__/clip/SillyColdPrariedogSwiftRage-l91WA0VmcM8XDUhB) | 26 | 10s |
+| 11 | FloydSchov | [RickRoll auf TikTok](https://www.twitch.tv/floydschov/clip/LongMushyManateePanicVis-Tt1xeNP3SMszMEX5) | 25 | 16s |
+| 12 | ch7nti | [nochmal bitte? xD](https://www.twitch.tv/ch7nti/clip/FlaccidScrumptiousEelHeyGirl-BxGOwFeo4IUrX6rT) | 25 | 15s |
+| 13 | Sebo | [Platin Drink(Platin Trophy) - Grand Theft Auto VI](https://www.twitch.tv/sebo/clip/AmorphousStrongGarageWTRuck-BBwlBEbTpeaPjxcK) | 23 | 46s |
+| 14 | Dizzl | [Die großen Pfirsiche exzitieren](https://www.twitch.tv/dizzl/clip/PiercingEphemeralAardvarkBCWarrior-nX6iG3V7SNejwSKq) | 21 | 34s |
+| 15 | malinskaa | [pipi-Pause](https://www.twitch.tv/malinskaa/clip/TsundereTenuousSaladPanicVis-VMn6WteD5gEpORif) | 21 | 18s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Aimbrot | 387 | [90%] LEGENDÄRE AUTOS UND RENNEN in GTA 6 🌴🦩🐊 Guten Morgen Vice City |
-| malinskaa | 315 | 🩷 24 H STREAM 🩷 inkl. Glücksrad + Verlosung 🔥🌴GTA 6 VICE CITY - (70%)  |
-| patrickschfr | 227 | 🚔 2M EX-COP AUF GTA 6 (50%) 🚔 / ❗️dc ❗️insta ❗️youtube |
-| Lory | 181 | LORYTHON TAG 8 / 🎁 !giveaway 🎁 / 🦋 GTA 6 [62%] Beziehungskrise bekomme |
-| LadyOnlyFails | 164 | ✨Einen fröhlichen 4. Advent / Chapter 4 72% ✨ / !dc |
-| cococan17 | 152 | wir gehen rein GTA6 LETS goo später ZELDA!! |
-| Kowinjo | 109 | 🌴 Kap. 4 - 80% Story-Fortschritt weiter pushen / GTA VI #28 |
-| NoobskillerTV | 88 | Trophy Hunt / !instantgaming / Socials -> @NoobskillerTV |
-| DJ_E_Style | 67 | 🟥[2K/90 FPS]🟥🌴🦩GTA6 - 100% erspielen🦩🌴 |
-| Moyanka | 66 | 🩵Kapitel 4🩵Wunderschönen Montag gewünscht /🌴GTA VI Story🌴/ !blog |
-| Nashilein | 61 | [TAG 18] Heute wird es turbulent /!ffkalender / !holy - !elbenwald - ! |
-| kanalonii | 57 | ⭐️ Runter von der Straße und rein in meinen Stream!! ⭐️ !nyfter !comma |
-| JadiTV | 53 | ♥️Neue Woche♥️ Mittwoch 12h [Unity-Life] ♥️ !ankerkraut !kosmos !yt #W |
-| T_GamesTV | 32 | 🎯 Auf der Fährte der Bestien: Jagd auf legendäre Tiere in der Wildnis! |
-| dasdanil | 31 | GTA6 Platin Alle Raubüberfälle |
+| Timgioh | 3.465 | Gute Laune ist Pflicht, Skill ist optional! |
+| Visky | 457 | ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 14 / Raid Ready machen!!! !cor |
+| RealMrMovement | 327 | 🎄 TÜRCHEN NR. 21🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
+| ipanema__ | 206 | Weihnachtswoche / GTA VI Kapitel 3 54% [Tag 23/ PS5Pro] |
+| Vahnilly | 187 | Chill & zock ♥️ / !ahead !tierschutz |
+| malinskaa | 187 | 🩷 24 H STREAM 🩷 inkl. Glücksrad + Verlosung 🔥🌴GTA 6 VICE CITY - (70%)  |
+| fabiovamoz | 148 | 120 FPS + PC GRAFIK! / GEFÄNGNIS STÜRMEN und MILITÄR VERNICHTEN / GTA  |
+| Kedos | 128 | GTA VI 🌴 Kapitel 5 // !bonusrunde |
+| Wolverous | 116 | Endlich !DARTSWM / 82,1% GTA 6 / Road To 100% / TAG 26 / 2 Wochen lang |
+| ChrizzPlay | 100 | Ich lade meine Ballermann und baller dann.. 🦝 / DE 💎2K / !Survival 🔥 / |
+| crizko | 99 | 🟣Ich spiele JEDES Need for Speed ... und GTA 6 |
+| ch7nti | 87 | 53% Kapitel 3 - Missionen & erkunden (ablenken lassen)💜 // !alerts !dc |
+| deinmou | 87 | 0 UHR AIRPODS VERLOSUNG 🔥!dc !merch |
+| AustriansHope | 73 | [PS5] 100 % RUN (heutiger Start: 83,8 %) - !hopes !tophopes !amazon !d |
+| rayydc | 72 | kleine Frau begeht Verbrechen in GTA (84%) / 5 Subs = Glücksrad / !goa |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| KDRkitten | 1.101 | 13 | – | – |
-| mertabimula | 717 | 15 | – | – |
-| Neskanell | 291 | 2 | – | – |
-| Ranzratte | 159 | 7 | – | – |
-| Dizzl | 76 | 6 | – | – |
-| Sebo | 63 | 3 | – | – |
+| Sebo | 170 | 2 | – | – |
+| HerrBergmann | 167 | 1 | – | – |
+| ch7nti | 82 | 7 | 87 | 0,94 |
+| mertabimula | 80 | 2 | – | – |
+| Dizzl | 79 | 3 | – | – |
+| xNikGo | 61 | 1 | – | – |
+| Timgioh | 60 | 12 | 3.465 | 0,02 |
 | XxGrinchixX | 58 | 21 | – | – |
-| Kahrilo | 44 | 1 | – | – |
-| die_prototypen | 41 | 1 | – | – |
-| budibros | 30 | 1 | – | – |
-| Kuunah | 30 | 5 | 20 | 1,5 |
-| Lory | 28 | 5 | 181 | 0,15 |
-| xNikGo | 25 | 1 | – | – |
-| guirlyyy | 25 | 1 | – | – |
-| TAURIN_TAURIN | 24 | 1 | – | – |
+| malinskaa | 47 | 8 | 187 | 0,25 |
+| rayydc | 43 | 8 | 72 | 0,6 |
+| guirlyyy | 40 | 1 | – | – |
+| taylor_tdf | 40 | 14 | 13 | 3,08 |
+| Kedos | 38 | 11 | 128 | 0,3 |
+| Miftaka | 35 | 1 | – | – |
+| MonStaRR_84 | 34 | 5 | 21 | 1,62 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
