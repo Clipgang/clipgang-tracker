@@ -1,63 +1,63 @@
-# Clipgang Report – 21.12.2026 23:36 Uhr
+# Clipgang Report – 22.12.2026 07:39 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | HerrBergmann | [Der Heli ist wirklich Gold Wert!](https://www.twitch.tv/herrbergmann/clip/EmpathicPrettyApeWOOP-KUi8yY3nLraLpqKI) | 167 | 16s |
-| 2 | Sebo | [Wochenlang Platin geplant und dann das!](https://www.twitch.tv/sebo/clip/MistyChillyAsparagusPeanutButterJellyTime-qGcZPntHhHNbnDZX) | 147 | 60s |
-| 3 | xNikGo | [🚨Beste Sniper Im Game Holen🚨 !holy](https://www.twitch.tv/xnikgo/clip/ObliviousEasyHippoAliens-hTr-HsyhW3zzpiy6) | 61 | 30s |
-| 4 | mertabimula | [Drohnen rennen abschließen... PLATIN JAGEN🔥 / !sidejeans !elusa !more !sucuk !in](https://www.twitch.tv/mertabimula/clip/PlayfulBumblingMuleHassaanChop-NhwLF-bPCBaz2HzU) | 51 | 60s |
-| 5 | guirlyyy | [🌴ROAD TO PLATIN / 50/55 Trophys / NO TWITCHWERBUNG🌴🚗](https://www.twitch.tv/guirlyyy/clip/UnsightlyToughCheetahTheTarFu-bt05IcDuVvieZjKf) | 40 | 30s |
-| 6 | Miftaka | [⭐Kurz Aion dann GTA 6 Story weiter ballern⭐(35% off subs+bonus subs)⭐#destiny2 #](https://www.twitch.tv/miftaka/clip/UninterestedCoweringDonkeyShadyLulu-HYIhuG_0ecdWdfcM) | 35 | 30s |
-| 7 | Dizzl | [Mehr Geld als Platz in der Tasche](https://www.twitch.tv/dizzl/clip/LitigiousTenaciousMochaTBTacoRight-PlwttUm8AdRz9OlH) | 32 | 30s |
-| 8 | mertabimula | [Drohnen rennen abschließen... PLATIN JAGEN🔥 / !sidejeans !elusa !more !sucuk !in](https://www.twitch.tv/mertabimula/clip/ShortGloriousCockroachCclamChamp-1pNVykms36rQlWV3) | 29 | 60s |
-| 9 | Dizzl | [Ith was?](https://www.twitch.tv/dizzl/clip/SwissAwkwardPieDancingBaby-Zy__xIMlyj7sr1W0) | 26 | 23s |
-| 10 | au1umn__ | [Ohrenbluten](https://www.twitch.tv/au1umn__/clip/SillyColdPrariedogSwiftRage-l91WA0VmcM8XDUhB) | 26 | 10s |
-| 11 | FloydSchov | [RickRoll auf TikTok](https://www.twitch.tv/floydschov/clip/LongMushyManateePanicVis-Tt1xeNP3SMszMEX5) | 25 | 16s |
-| 12 | ch7nti | [nochmal bitte? xD](https://www.twitch.tv/ch7nti/clip/FlaccidScrumptiousEelHeyGirl-BxGOwFeo4IUrX6rT) | 25 | 15s |
-| 13 | Sebo | [Platin Drink(Platin Trophy) - Grand Theft Auto VI](https://www.twitch.tv/sebo/clip/AmorphousStrongGarageWTRuck-BBwlBEbTpeaPjxcK) | 23 | 46s |
-| 14 | Dizzl | [Die großen Pfirsiche exzitieren](https://www.twitch.tv/dizzl/clip/PiercingEphemeralAardvarkBCWarrior-nX6iG3V7SNejwSKq) | 21 | 34s |
-| 15 | malinskaa | [pipi-Pause](https://www.twitch.tv/malinskaa/clip/TsundereTenuousSaladPanicVis-VMn6WteD5gEpORif) | 21 | 18s |
+| 1 | HerrBergmann | [Der Heli ist wirklich Gold Wert!](https://www.twitch.tv/herrbergmann/clip/EmpathicPrettyApeWOOP-KUi8yY3nLraLpqKI) | 244 | 16s |
+| 2 | xNikGo | [🚨Beste Sniper Im Game Holen🚨 !holy](https://www.twitch.tv/xnikgo/clip/ObliviousEasyHippoAliens-hTr-HsyhW3zzpiy6) | 80 | 30s |
+| 3 | FloydSchov | [RickRoll auf TikTok](https://www.twitch.tv/floydschov/clip/LongMushyManateePanicVis-Tt1xeNP3SMszMEX5) | 32 | 16s |
+| 4 | Timgioh | [trinkhalm](https://www.twitch.tv/timgioh/clip/FamousCrowdedHedgehogPJSalt-cl-txnru45m2_0CL) | 31 | 30s |
+| 5 | Ranzratte | [LOL 5000](https://www.twitch.tv/ranzratte/clip/SteamyDeterminedAuberginePeteZarollTie-xW0lXBbiOBSSbQkC) | 28 | 30s |
+| 6 | Timgioh | [m](https://www.twitch.tv/timgioh/clip/PleasantAttractivePeanutResidentSleeper-9HEi0pXy-xVxcZVK) | 27 | 20s |
+| 7 | xNikGo | [neuer Glich gefunden](https://www.twitch.tv/xnikgo/clip/GoldenUgliestReubenWholeWheat-upe0NR9mkMY8duOX) | 27 | 30s |
+| 8 | FloydSchov | [🔥 VERRÜCKTE EASTER EGGS MACHEN 🔥 / !VPN !holy !prep !aim #werbung](https://www.twitch.tv/floydschov/clip/SaltySpoopyKuduHeyGuys-UlJpySxodlwloVHw) | 26 | 30s |
+| 9 | Kedos | [Achtung Schild](https://www.twitch.tv/kedos/clip/GlutenFreeKnottyKoupreyThisIsSparta-RwPMK8tKy8mmNsK2) | 26 | 30s |
+| 10 | Comeganic | [Der Stunt](https://www.twitch.tv/comeganic/clip/ProtectiveRelentlessMallardBleedPurple-6y0bqH4RQ8S2PN_K) | 25 | 18s |
+| 11 | Timgioh | [köln dortmund](https://www.twitch.tv/timgioh/clip/ToughSweetCurlewPraiseIt-CerhDlHPS5kiFOCq) | 25 | 58s |
+| 12 | Timgioh | [Wie Tim Monte kennengelernt hat](https://www.twitch.tv/timgioh/clip/FancyWiseCucumberAliens-8HT8XxooT-RxE6m9) | 25 | 59s |
+| 13 | Timgioh | [ok](https://www.twitch.tv/timgioh/clip/PreciousCallousPterodactylSwiftRage-EdMWlZ2dNBtanHxx) | 25 | 30s |
+| 14 | Timgioh | [dfg](https://www.twitch.tv/timgioh/clip/ExquisiteRelatedZucchiniBlargNaut-JHQPHCBJkjo--yO-) | 25 | 60s |
+| 15 | LadyOnlyFails | [Nur Autogefahren](https://www.twitch.tv/ladyonlyfails/clip/SourLuckyHamNononoCat-vHr05SSbpV0wYTuU) | 24 | 26s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Timgioh | 3.465 | Gute Laune ist Pflicht, Skill ist optional! |
-| Visky | 457 | ROLEPLAYS GODFATHER im DEZEMBERTHON TAG 14 / Raid Ready machen!!! !cor |
-| RealMrMovement | 327 | 🎄 TÜRCHEN NR. 21🎁 / 8 Adventskalender & GTA 6 HYPE 🚗🔥 |
-| ipanema__ | 206 | Weihnachtswoche / GTA VI Kapitel 3 54% [Tag 23/ PS5Pro] |
-| Vahnilly | 187 | Chill & zock ♥️ / !ahead !tierschutz |
-| malinskaa | 187 | 🩷 24 H STREAM 🩷 inkl. Glücksrad + Verlosung 🔥🌴GTA 6 VICE CITY - (70%)  |
-| fabiovamoz | 148 | 120 FPS + PC GRAFIK! / GEFÄNGNIS STÜRMEN und MILITÄR VERNICHTEN / GTA  |
-| Kedos | 128 | GTA VI 🌴 Kapitel 5 // !bonusrunde |
-| Wolverous | 116 | Endlich !DARTSWM / 82,1% GTA 6 / Road To 100% / TAG 26 / 2 Wochen lang |
-| ChrizzPlay | 100 | Ich lade meine Ballermann und baller dann.. 🦝 / DE 💎2K / !Survival 🔥 / |
-| crizko | 99 | 🟣Ich spiele JEDES Need for Speed ... und GTA 6 |
-| ch7nti | 87 | 53% Kapitel 3 - Missionen & erkunden (ablenken lassen)💜 // !alerts !dc |
-| deinmou | 87 | 0 UHR AIRPODS VERLOSUNG 🔥!dc !merch |
-| AustriansHope | 73 | [PS5] 100 % RUN (heutiger Start: 83,8 %) - !hopes !tophopes !amazon !d |
-| rayydc | 72 | kleine Frau begeht Verbrechen in GTA (84%) / 5 Subs = Glücksrad / !goa |
+| malinskaa | 227 | Final countdown bis 9 uhr🩷 24 H STREAM 🩷 inkl. Glücksrad + Verlosung 🔥 |
+| budibros | 96 | immer noch GTAaaaaa |
+| danjax04 | 71 | Klasse A ist funny / !clip !prime !sub !dc !7tv |
+| VolkanEsmer | 70 | [2K] [!120FPS]🍿NEUE GRAFIK SETTINGS🌴EASTEREGG HUNTER🌴!AIM !ASUS |
+| AchAnnie | 46 | 🚩Dein AZB-Stream / Slow-Progress-Gameplay / 57% Story |
+| oni_theyokai | 38 | 🔥🏝️ Wir sind in Kapitel 4! Wie geht es weiter? 🏝️🔥 / !dc !befehle  !in |
+| Navetune98 | 28 | 🎮Chapter 4 wird rasiert!🦩/ 500 SUBS= GTA 6-VERLOSUNG! / !preis 🦩 |
+| og_414 | 19 | OscarverdächtiG!! GTAVI 100%! #PLATIN #TU-ES-DAY...! |
+| emmixirene | 18 | Fortnite |
+| MEIN_SCHWAGER | 13 | 304 Std+ / Chapter 3: Mitte / Love You Guys❤️ |
+| GamerHD1991 | 11 | [FSK18] Schau wa mal / !server !dc |
+| EzahHB | 11 | Heute GTA 6 weiter in der Sucht / 1 Follow = 3 Liegestütze 1 SUB = 10  |
+| xnikgo247 | 10 | Replay: ✅ 🚨 35% Auf SUBS! Wir Rauben Die Größte Bank Aus 🚨 30.11.2026 |
+| MrsRoniTV | 9 | [24/7 VOD] Stream vom 20.11.26: 🩷 GTA VI LUCIA BABY 🩷 |
+| bosspaddy90 | 9 | Ü30 Gameplay • Goodbye Reallife: Mein soziales Leben macht jetzt erstm |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Sebo | 170 | 2 | – | – |
-| HerrBergmann | 167 | 1 | – | – |
-| ch7nti | 82 | 7 | 87 | 0,94 |
-| mertabimula | 80 | 2 | – | – |
-| Dizzl | 79 | 3 | – | – |
-| xNikGo | 61 | 1 | – | – |
-| Timgioh | 60 | 12 | 3.465 | 0,02 |
-| XxGrinchixX | 58 | 21 | – | – |
-| malinskaa | 47 | 8 | 187 | 0,25 |
-| rayydc | 43 | 8 | 72 | 0,6 |
-| guirlyyy | 40 | 1 | – | – |
-| taylor_tdf | 40 | 14 | 13 | 3,08 |
-| Kedos | 38 | 11 | 128 | 0,3 |
-| Miftaka | 35 | 1 | – | – |
-| MonStaRR_84 | 34 | 5 | 21 | 1,62 |
+| HerrBergmann | 244 | 1 | – | – |
+| Timgioh | 191 | 13 | – | – |
+| xNikGo | 107 | 2 | – | – |
+| malinskaa | 71 | 11 | 227 | 0,31 |
+| FloydSchov | 58 | 2 | – | – |
+| Kedos | 54 | 11 | – | – |
+| AlpiCtg | 40 | 16 | 4 | 10,0 |
+| Ranzratte | 28 | 1 | – | – |
+| og_414 | 27 | 26 | 19 | 1,42 |
+| Comeganic | 25 | 1 | – | – |
+| LadyOnlyFails | 25 | 2 | – | – |
+| olyabay | 25 | 3 | – | – |
+| F3nixStream | 24 | 1 | – | – |
+| D8Crime | 24 | 24 | – | – |
+| Axurella | 23 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
