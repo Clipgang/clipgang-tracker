@@ -1798,7 +1798,7 @@
  {
   "datum": "2026-12-22",
   "abos": 1,
-  "aufrufe": 4379,
+  "aufrufe": 4520,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -1815,7 +1815,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 195.8,
+    "alter_h": 204.8,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -1835,7 +1835,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 189.8,
+    "alter_h": 198.8,
     "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
@@ -1855,7 +1855,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 171.8,
+    "alter_h": 180.8,
     "aufrufe": 158,
     "likes": 1,
     "kommentare": 0
@@ -1875,7 +1875,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 165.8,
+    "alter_h": 174.8,
     "aufrufe": 120,
     "likes": 0,
     "kommentare": 0
@@ -1895,7 +1895,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 147.8,
+    "alter_h": 156.8,
     "aufrufe": 118,
     "likes": 0,
     "kommentare": 0
@@ -1915,7 +1915,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 141.8,
+    "alter_h": 150.8,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -1935,7 +1935,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 123.8,
+    "alter_h": 132.8,
     "aufrufe": 135,
     "likes": 1,
     "kommentare": 0
@@ -1955,7 +1955,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 117.8,
+    "alter_h": 126.8,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -1975,8 +1975,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 99.8,
-    "aufrufe": 460,
+    "alter_h": 108.8,
+    "aufrufe": 461,
     "likes": 1,
     "kommentare": 0
    },
@@ -1995,7 +1995,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "public",
-    "alter_h": 93.8,
+    "alter_h": 102.8,
     "aufrufe": 164,
     "likes": 1,
     "kommentare": 0
@@ -2015,8 +2015,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
     "status": "public",
-    "alter_h": 75.8,
-    "aufrufe": 3,
+    "alter_h": 84.8,
+    "aufrufe": 4,
     "likes": 0,
     "kommentare": 0
    },
@@ -2035,8 +2035,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T17:30:00+01:00",
     "status": "public",
-    "alter_h": 69.8,
-    "aufrufe": 867,
+    "alter_h": 78.8,
+    "aufrufe": 868,
     "likes": 2,
     "kommentare": 1
    },
@@ -2055,8 +2055,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T11:30:00+01:00",
     "status": "public",
-    "alter_h": 51.8,
-    "aufrufe": 699,
+    "alter_h": 60.8,
+    "aufrufe": 700,
     "likes": 2,
     "kommentare": 0
    },
@@ -2075,8 +2075,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T17:30:00+01:00",
     "status": "public",
-    "alter_h": 45.8,
-    "aufrufe": 592,
+    "alter_h": 54.8,
+    "aufrufe": 624,
     "likes": 0,
     "kommentare": 0
    },
@@ -2095,8 +2095,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T11:30:00+01:00",
     "status": "public",
-    "alter_h": 27.8,
-    "aufrufe": 329,
+    "alter_h": 36.8,
+    "aufrufe": 380,
     "likes": 3,
     "kommentare": 0
    },
@@ -2115,9 +2115,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T17:30:00+01:00",
     "status": "public",
-    "alter_h": 21.8,
-    "aufrufe": 555,
-    "likes": 0,
+    "alter_h": 30.8,
+    "aufrufe": 577,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -2135,8 +2135,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T11:30:00+01:00",
     "status": "public",
-    "alter_h": 3.8,
-    "aufrufe": 240,
+    "alter_h": 12.8,
+    "aufrufe": 325,
     "likes": 1,
     "kommentare": 1
    },
@@ -2154,10 +2154,10 @@
     "dauer_s": 30.5,
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T17:30:00+01:00",
-    "status": "private",
-    "alter_h": -2.2,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 6.8,
+    "aufrufe": 696,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -2175,7 +2175,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T11:30:00+01:00",
     "status": "private",
-    "alter_h": -20.2,
+    "alter_h": -11.2,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "Mc87isG_rgc",
+    "auftrag": "auftraege/gehaltscheck/2026-52_06_bank_vs_programmierer.json",
+    "format": "vergleich",
+    "titel": "Bankkaufmann oder Programmierer: Wer verdient mehr? 💻 #gehalt",
+    "reihe": "Was verdient eigentlich …?",
+    "titel_muster": "beruf_vs_beruf",
+    "hook_art": "frage",
+    "loop_art": "gewinner_raten",
+    "test": "loop_teaser_vs_nahtlos:B",
+    "stunde": 17,
+    "dauer_s": 30.4,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-23T17:30:00+01:00",
+    "status": "private",
+    "alter_h": -17.2,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
