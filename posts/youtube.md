@@ -70,3 +70,4 @@
 | 21.12. 08:14 | 21.12. 19:30 | Jason & Lucia als Tag-Team aus der Hölle 😈 #gta6 #shorts | https://youtube.com/shorts/UM38FxVui3U | private, uploaded |
 | 22.12. 07:56 | 22.12. 12:30 | Herr Bergmann landet den Heli… kreativ 🚁 #gta6 #shorts | https://youtube.com/shorts/6oX3TxwXik8 | private, uploaded |
 | 22.12. 07:58 | 22.12. 16:30 | Absteigen mit Stil… oder so 💀 #gta6 #shorts | https://youtube.com/shorts/-RiPiH52SdA | private, uploaded |
+| 22.12. 08:00 | 22.12. 19:30 | Mit dem Pickup über die Rampe – der Stunt 🚀 #gta6 #shorts | https://youtube.com/shorts/bF56P95KgWI | private, uploaded |
