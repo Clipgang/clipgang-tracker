@@ -1943,7 +1943,7 @@
  {
   "datum": "2026-12-22",
   "abos": 8,
-  "aufrufe": 4661,
+  "aufrufe": 4928,
   "videos": [
    {
     "video": "m_Tl-pBzO2c",
@@ -1960,7 +1960,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 186.3,
+    "alter_h": 199.8,
     "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
@@ -1980,7 +1980,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 174.3,
+    "alter_h": 187.8,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -2000,7 +2000,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 186.3,
+    "alter_h": 199.8,
     "aufrufe": 604,
     "likes": 5,
     "kommentare": 0
@@ -2020,7 +2020,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 162.3,
+    "alter_h": 175.8,
     "aufrufe": 243,
     "likes": 1,
     "kommentare": 0
@@ -2040,7 +2040,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
     "status": "public",
-    "alter_h": 150.3,
+    "alter_h": 163.8,
     "aufrufe": 20,
     "likes": 0,
     "kommentare": 0
@@ -2060,7 +2060,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
     "status": "public",
-    "alter_h": 138.3,
+    "alter_h": 151.8,
     "aufrufe": 489,
     "likes": 1,
     "kommentare": 1
@@ -2080,7 +2080,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:30:00+01:00",
     "status": "public",
-    "alter_h": 126.3,
+    "alter_h": 139.8,
     "aufrufe": 152,
     "likes": 3,
     "kommentare": 0
@@ -2100,7 +2100,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T07:30:00+01:00",
     "status": "public",
-    "alter_h": 114.3,
+    "alter_h": 127.8,
     "aufrufe": 77,
     "likes": 0,
     "kommentare": 0
@@ -2120,7 +2120,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:30:00+01:00",
     "status": "public",
-    "alter_h": 102.3,
+    "alter_h": 115.8,
     "aufrufe": 11,
     "likes": 0,
     "kommentare": 0
@@ -2140,7 +2140,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T07:30:00+01:00",
     "status": "public",
-    "alter_h": 90.3,
+    "alter_h": 103.8,
     "aufrufe": 884,
     "likes": 6,
     "kommentare": 0
@@ -2160,7 +2160,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:30:00+01:00",
     "status": "public",
-    "alter_h": 78.3,
+    "alter_h": 91.8,
     "aufrufe": 224,
     "likes": 0,
     "kommentare": 0
@@ -2180,7 +2180,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T07:30:00+01:00",
     "status": "public",
-    "alter_h": 66.3,
+    "alter_h": 79.8,
     "aufrufe": 444,
     "likes": 3,
     "kommentare": 0
@@ -2200,7 +2200,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T19:30:00+01:00",
     "status": "public",
-    "alter_h": 54.3,
+    "alter_h": 67.8,
     "aufrufe": 520,
     "likes": 5,
     "kommentare": 0
@@ -2220,8 +2220,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T07:30:00+01:00",
     "status": "public",
-    "alter_h": 42.3,
-    "aufrufe": 854,
+    "alter_h": 55.8,
+    "aufrufe": 887,
     "likes": 4,
     "kommentare": 0
    },
@@ -2240,8 +2240,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T19:30:00+01:00",
     "status": "public",
-    "alter_h": 30.3,
-    "aufrufe": 94,
+    "alter_h": 43.8,
+    "aufrufe": 100,
     "likes": 1,
     "kommentare": 0
    },
@@ -2260,8 +2260,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T07:30:00+01:00",
     "status": "public",
-    "alter_h": 18.3,
-    "aufrufe": 127,
+    "alter_h": 31.8,
+    "aufrufe": 141,
     "likes": 1,
     "kommentare": 0
    },
@@ -2280,9 +2280,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T19:30:00+01:00",
     "status": "public",
-    "alter_h": 6.3,
-    "aufrufe": 194,
-    "likes": 2,
+    "alter_h": 19.8,
+    "aufrufe": 379,
+    "likes": 4,
     "kommentare": 0
    },
    {
@@ -2299,9 +2299,9 @@
     "dauer_s": 23.6,
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T07:30:00+01:00",
-    "status": "private",
-    "alter_h": -5.7,
-    "aufrufe": 0,
+    "status": "public",
+    "alter_h": 7.8,
+    "aufrufe": 61,
     "likes": 0,
     "kommentare": 0
    },
@@ -2320,7 +2320,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T19:30:00+01:00",
     "status": "private",
-    "alter_h": -17.7,
+    "alter_h": -4.2,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "qyXk-YbwL-M",
+    "auftrag": "auftraege/gymfakten/2026-52_05_kniebeuge_falsch.json",
+    "format": "erklaert",
+    "titel": "Kniebeuge: Diesen Fehler machen fast alle 🦵 #gym #technik",
+    "reihe": "Gym-Basics richtig",
+    "titel_muster": "so_nicht",
+    "hook_art": "situation",
+    "loop_art": "fehler_nr1",
+    "test": "loop_teaser_vs_nahtlos:A",
+    "stunde": 7,
+    "dauer_s": 26.2,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-23T07:30:00+01:00",
+    "status": "private",
+    "alter_h": -16.2,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

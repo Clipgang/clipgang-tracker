@@ -1798,7 +1798,7 @@
  {
   "datum": "2026-12-22",
   "abos": 1,
-  "aufrufe": 3379,
+  "aufrufe": 4379,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -1815,7 +1815,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 182.3,
+    "alter_h": 195.8,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -1835,7 +1835,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 176.3,
+    "alter_h": 189.8,
     "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
@@ -1855,7 +1855,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 158.3,
+    "alter_h": 171.8,
     "aufrufe": 158,
     "likes": 1,
     "kommentare": 0
@@ -1875,7 +1875,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 152.3,
+    "alter_h": 165.8,
     "aufrufe": 120,
     "likes": 0,
     "kommentare": 0
@@ -1895,7 +1895,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 134.3,
+    "alter_h": 147.8,
     "aufrufe": 118,
     "likes": 0,
     "kommentare": 0
@@ -1915,7 +1915,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 128.3,
+    "alter_h": 141.8,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -1935,7 +1935,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 110.3,
+    "alter_h": 123.8,
     "aufrufe": 135,
     "likes": 1,
     "kommentare": 0
@@ -1955,7 +1955,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 104.3,
+    "alter_h": 117.8,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -1975,7 +1975,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 86.3,
+    "alter_h": 99.8,
     "aufrufe": 460,
     "likes": 1,
     "kommentare": 0
@@ -1995,7 +1995,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "public",
-    "alter_h": 80.3,
+    "alter_h": 93.8,
     "aufrufe": 164,
     "likes": 1,
     "kommentare": 0
@@ -2015,7 +2015,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
     "status": "public",
-    "alter_h": 62.3,
+    "alter_h": 75.8,
     "aufrufe": 3,
     "likes": 0,
     "kommentare": 0
@@ -2035,8 +2035,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T17:30:00+01:00",
     "status": "public",
-    "alter_h": 56.3,
-    "aufrufe": 860,
+    "alter_h": 69.8,
+    "aufrufe": 867,
     "likes": 2,
     "kommentare": 1
    },
@@ -2055,8 +2055,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T11:30:00+01:00",
     "status": "public",
-    "alter_h": 38.3,
-    "aufrufe": 679,
+    "alter_h": 51.8,
+    "aufrufe": 699,
     "likes": 2,
     "kommentare": 0
    },
@@ -2075,8 +2075,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T17:30:00+01:00",
     "status": "public",
-    "alter_h": 32.3,
-    "aufrufe": 568,
+    "alter_h": 45.8,
+    "aufrufe": 592,
     "likes": 0,
     "kommentare": 0
    },
@@ -2095,9 +2095,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T11:30:00+01:00",
     "status": "public",
-    "alter_h": 14.3,
-    "aufrufe": 301,
-    "likes": 2,
+    "alter_h": 27.8,
+    "aufrufe": 329,
+    "likes": 3,
     "kommentare": 0
    },
    {
@@ -2115,8 +2115,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T17:30:00+01:00",
     "status": "public",
-    "alter_h": 8.3,
-    "aufrufe": 509,
+    "alter_h": 21.8,
+    "aufrufe": 555,
     "likes": 0,
     "kommentare": 0
    },
@@ -2134,11 +2134,11 @@
     "dauer_s": 34.7,
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T11:30:00+01:00",
-    "status": "private",
-    "alter_h": -9.7,
-    "aufrufe": 0,
-    "likes": 0,
-    "kommentare": 0
+    "status": "public",
+    "alter_h": 3.8,
+    "aufrufe": 240,
+    "likes": 1,
+    "kommentare": 1
    },
    {
     "video": "e3SKD34nY9Y",
@@ -2155,7 +2155,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T17:30:00+01:00",
     "status": "private",
-    "alter_h": -15.7,
+    "alter_h": -2.2,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "RzRRsvrHfU0",
+    "auftrag": "auftraege/gehaltscheck/2026-52_05_resturlaub.json",
+    "format": "rechnung",
+    "titel": "Resturlaub weg am 31.12.? So viel Geld steckt drin 🏖️ #urlaub #gehalt",
+    "reihe": "Job-Hack",
+    "titel_muster": "job_hack_geld",
+    "hook_art": "schock_zahl",
+    "loop_art": "wert_eines_tages",
+    "test": "loop_teaser_vs_nahtlos:A",
+    "stunde": 11,
+    "dauer_s": 33.6,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-23T11:30:00+01:00",
+    "status": "private",
+    "alter_h": -20.2,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
