@@ -73,3 +73,4 @@
 | 22.12. 08:00 | 22.12. 19:30 | Mit dem Pickup über die Rampe – der Stunt 🚀 #gta6 #shorts | https://youtube.com/shorts/bF56P95KgWI | private, uploaded |
 | 23.12. 07:59 | 23.12. 12:30 | Profi-Landung mit dem Fallschirm… fast 🪂 #gta6 #shorts | https://youtube.com/shorts/x4j-OHMi4S0 | private, uploaded |
 | 23.12. 08:01 | 23.12. 16:30 | GTA-6-Finale mit nur 1 HP 😰 #gta6 #shorts | https://youtube.com/shorts/6ZyCT_aXW0E | private, uploaded |
+| 23.12. 08:03 | 23.12. 19:30 | Cengo am Schießstand – das lief nicht wie geplant 🎯 #gta6 #shorts | https://youtube.com/shorts/FpCMhORjjFc | private, uploaded |
