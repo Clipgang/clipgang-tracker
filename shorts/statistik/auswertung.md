@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 22.12.2026 23:15 UTC)
+# Auswertung für die Agenten (Stand 23.12.2026 06:12 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -53,7 +53,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | 40–55 s | 7 | 410 | 8.3 | 0.0 |
 | über 55 s | 5 | 103 | 9.3 | 0.0 |
 
-**Top 3:** 1050 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 931 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz | 705 – 🚲🔦👾 Erkennst du alle Serien an den Emojis? #serien #quiz
+**Top 3:** 1050 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 931 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz | 706 – 🚲🔦👾 Erkennst du alle Serien an den Emojis? #serien #quiz
 **Flop 3:** 19 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 10 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 4 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
 
 ## DuhastRECHT (jura), 21 Shorts
@@ -119,7 +119,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | ranking | 2 | 371 | 0.0 | 0.0 |
-| schaetz_mal | 4 | 290 | 2.3 | 0.0 |
+| schaetz_mal | 4 | 292 | 2.3 | 0.0 |
 | rechnung | 4 | 246 | 2.6 | 0.7 |
 | vergleich | 2 | 68 | 7.3 | 0.0 |
 | brutto_netto | 2 | 7 | 0.0 | 0.0 |
@@ -136,7 +136,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 17:00 | 7 | 164 | 1.4 | 0.5 |
-| 11:00 | 7 | 135 | 3.2 | 0.0 |
+| 11:00 | 7 | 135 | 3.1 | 0.0 |
 
 **Länge**
 
@@ -154,7 +154,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Alltags-Hack | 5 | 444 | 8.1 | 0.0 |
+| Alltags-Hack | 5 | 445 | 8.1 | 0.0 |
 | Mach mit | 3 | 152 | 8.5 | 0.0 |
 
 **Format**
@@ -169,11 +169,11 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| nur_x_minuten | 1 | 520 | 9.6 | 0.0 |
+| nur_x_minuten | 1 | 519 | 9.6 | 0.0 |
 | Frage im Titel | 3 | 489 | 5.1 | 0.7 |
-| in_x_minuten | 3 | 444 | 7.6 | 0.0 |
+| in_x_minuten | 3 | 445 | 7.5 | 0.0 |
 | mach_mit_minuten | 2 | 198 | 10.1 | 0.0 |
-| Aussage | 4 | 163 | 4.1 | 0.0 |
+| Aussage | 4 | 164 | 4.1 | 0.0 |
 | keine_zeit | 1 | 77 | 0.0 | 0.0 |
 | studie_trick | 1 | 20 | 0.0 | 0.0 |
 
@@ -181,7 +181,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| schock_zahl | 1 | 520 | 9.6 | 0.0 |
+| schock_zahl | 1 | 519 | 9.6 | 0.0 |
 | situation | 6 | 160 | 6.4 | 0.0 |
 | frage | 1 | 152 | 19.7 | 0.0 |
 
@@ -189,14 +189,14 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| zutat_reveal | 1 | 444 | 6.8 | 0.0 |
+| zutat_reveal | 1 | 445 | 6.7 | 0.0 |
 | aufloesung_morgens | 1 | 11 | 0.0 | 0.0 |
 
 **Uhrzeit (UTC+1)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 7:00 | 8 | 466 | 5.5 | 0.3 |
+| 7:00 | 8 | 467 | 5.5 | 0.3 |
 | 19:00 | 7 | 102 | 8.7 | 0.0 |
 
 **Länge**
@@ -206,6 +206,6 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | 40–55 s | 3 | 243 | 5.7 | 0.0 |
 | unter 40 s | 12 | 188 | 6.3 | 0.3 |
 
-**Top 3:** 887 – Dehnen schützt kaum vor Verletzungen – das hier schon 🦵 #fitness #gym | 884 – 10.000 Schritte? 7.000 reichen schon fast 👟 #fitness #gesundheit | 604 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund
+**Top 3:** 889 – Dehnen schützt kaum vor Verletzungen – das hier schon 🦵 #fitness #gym | 884 – 10.000 Schritte? 7.000 reichen schon fast 👟 #fitness #gesundheit | 604 – Gesund frühstücken in 2 Minuten 🥣 #frühstück #gesund
 **Flop 3:** 14 – Krafttraining +50 %: Warum jetzt alle Gewichte heben 🏋️ #gym #fitness | 11 – Frühstück Teil 2: abends 2 Min., morgens fertig 🥣 #frühstück | 10 – 2 Wochen Weihnachtspause: Sind deine Muskeln weg? 🎄 #gym #muskelaufbau
 
