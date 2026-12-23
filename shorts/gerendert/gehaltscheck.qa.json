@@ -115,7 +115,7 @@
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-52_12_urlaub_auszahlen.json": {
-  "dauer_s": 31.9,
+  "dauer_s": 30.3,
   "lufs": -14.3,
   "probleme": []
  },
@@ -127,6 +127,11 @@
  "auftraege/gehaltscheck/2026-52_L1_10_berufe_ranking.json": {
   "dauer_s": 325.7,
   "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-52_13b_mindestlohn_arbeitsleben.json": {
+  "dauer_s": 41.9,
+  "lufs": -14.5,
   "probleme": []
  }
 }
