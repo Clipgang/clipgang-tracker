@@ -143,5 +143,10 @@
   "dauer_s": 48.6,
   "lufs": -14.0,
   "probleme": []
+ },
+ "auftraege/quizgang/2026-52_12b_darts_wm_teil4.json": {
+  "dauer_s": 49.3,
+  "lufs": -14.1,
+  "probleme": []
  }
 }
