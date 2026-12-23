@@ -12,3 +12,5 @@ Verbunden seit 14.12.2026 (Projekt S2). Konzept: 2_regie.md "LOHN LOGIK: Konzept
 - 20.12.2026: KW 52 startet die Hauptreihe "Was verdient eigentlich …?" (5 Folgen, Berufsvergleiche). Erwartung: Vergleich mit Überraschung ("Bank schlägt Programmierer") holt Kommentare.
 - 14.12.2026 (Recherche): Suchbegriff in die ersten 30 Zeichen ("Pilot Gehalt: …").
 - 20.12.2026: Entgeltatlas-Zahlen der Woche stammen aus einer Zusammenstellung (Stand 06/2024). Vor neuen Berufs-Folgen direkt im Entgeltatlas nachsehen.
+- 23.12.2026 (Mittwochs-Check): Die Regel "kein reines Mindestlohn-Video" gilt nur für News/Netto-Erklärungen. "Schätz mal: Was bringt Mindestlohn im Jahr?" 787 in 14 h (Kanal-Median 147). Hypothese: Schätz-mal mit einer einzigen großen Zahl zum Raten ("über oder unter 30.000 €?") zieht. Test: "Mindestlohn im ganzen Arbeitsleben" (So 27.12. 17:30, über/unter 1 Million).
+- 23.12.2026: Neues Konzept hebt den Kanal: alle KW-52-Videos 345–787 (vorher Median 147). Abendslot 17:30 diese Woche vorn (595, 787 gegen 390, 345 um 11:30), widerspricht der Vormittags-Hypothese vom 20.12. Am Sonntag mit allen Daten entscheiden.

@@ -16,3 +16,4 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
 - 20.12.2026: Neues Format drei_dinge ("3 Dinge, die dein Chef im Urlaub nicht darf") in KW 52 als Test (n = 1).
 - 14.12.2026 (Recherche): Suchbegriff vorn ("Vermieter darf …?") gegen "<Situation>: Legal?" – offen.
 - 16.12.2026: Schnee-Sturz hatte nach 107 h nur 1 Aufruf: in YouTube Studio auf Einschränkung prüfen (Bre/Agent 4).
+- 23.12.2026 (Mittwochs-Check): drei_dinge 829 in 36 h (n = 1), auf Kurs über Kanal-Median (606). Nächste Woche zweite drei_dinge-Folge (z. B. Vermieter), dann bewerten. Balkonkraftwerk 87 in 42 h: technisches Miet-Thema schwach, persönliche Konflikte (Vermieter, Chef, Nachbar) stärker.

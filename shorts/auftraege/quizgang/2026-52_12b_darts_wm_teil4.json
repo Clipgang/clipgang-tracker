@@ -1,0 +1,143 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Sport",
+  "reihe": "Darts-WM",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Darts-WM Teil 4: Stufe 5 ist eine fiese Falle",
+    "Morgen geht die WM weiter: Bist du bereit?",
+    "Diese Zahl kann kein Profi auschecken"
+  ],
+  "stimme": true,
+  "hook": "Darts-WM, Teil 4: Stufe 5 ist eine Falle",
+  "frage": "Darts Wm Teil4",
+  "test": {
+    "name": "ende_teaser_vs_kommentar",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 ist eine fiese Falle",
+    "offen": "Stufe fünf ist eine fiese Falle!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Hundertneunundsechzig geht nicht",
+    "ende": "Morgen: Silvester weltweit"
+  },
+  "sprechen": {
+    "hook": "Darts, Teil vier!",
+    "ansagen": [
+      "Stufe eins. Wie viele Spieler sind in Runde drei noch dabei?",
+      "Wen hat Beau Greaves in Runde zwei rausgeworfen?",
+      "Welcher Ex-Weltmeister hat gegen Henry Coates verloren?",
+      "Jetzt wird es schwer. Was ist das höchste Finish mit drei Pfeilen?",
+      "Stufe fünf! Welche dieser drei Zahlen kann man nicht auschecken?"
+    ],
+    "antworten": [
+      "Zweiunddreißig! Morgen geht es weiter.",
+      "Gabriel Clemens! Sie lag schon null zu zwei hinten.",
+      "Peter Wright!",
+      "Hundertsiebzig!",
+      "Hundertneunundsechzig! Dafür fehlt der passende letzte Pfeil."
+    ],
+    "ende": "Wie viele hattest du? Morgen: Silvester weltweit."
+  },
+  "fragen": [
+    {
+      "frage": "Wie viele Spieler sind in Runde drei noch dabei?",
+      "visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Runde 1",
+            128
+          ],
+          [
+            "Runde 2",
+            64
+          ],
+          [
+            "Runde 3",
+            32
+          ]
+        ],
+        "einheit": "Spieler"
+      },
+      "antwort": "32",
+      "zusatz": "von 128 am Start",
+      "fakt": "Ab morgen wird im Ally Pally wieder geworfen."
+    },
+    {
+      "frage": "Wen warf Beau Greaves in Runde zwei raus?",
+      "visual": {
+        "typ": "bild",
+        "suche": "woman throwing darts",
+        "ersatz": "Wer?"
+      },
+      "antwort": "Gabriel Clemens",
+      "zusatz": "3:2 nach 0:2",
+      "fakt": "Vor ihr schaffte nur Fallon Sherrock Runde drei."
+    },
+    {
+      "frage": "Welcher Ex-Weltmeister verlor gegen Henry Coates?",
+      "visual": {
+        "typ": "text",
+        "text": "Ex-Weltmeister raus?"
+      },
+      "antwort": "Peter Wright",
+      "zusatz": "1:3 in Runde eins",
+      "fakt": "Wright holte den WM-Titel schon zweimal."
+    },
+    {
+      "frage": "Was ist das höchste Finish mit drei Pfeilen?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 100,
+        "bis": 200,
+        "einheit": "",
+        "text": "Höchstes Finish?"
+      },
+      "antwort": "170",
+      "zusatz": "T20, T20, Bull",
+      "fakt": "Zweimal Triple zwanzig, dann Bull: der Big Fish."
+    },
+    {
+      "frage": "Welche Zahl geht mit drei Pfeilen NICHT aus?",
+      "visual": {
+        "typ": "text",
+        "text": "161 · 167 · 169"
+      },
+      "antwort": "169",
+      "zusatz": "161 und 167 gehen",
+      "fakt": "Profis nennen solche Zahlen Bogey-Zahlen."
+    }
+  ],
+  "slot": "2026-12-26T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und schafft Beau Greaves noch mehr Runden? 🎯",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz",
+      "Diagramm an der Tafel",
+      "Zahlenstrahl-Pfeil"
+    ]
+  },
+  "mittwoch": "Ersetzt 2026-52_12_wintersport_2027 (Mittwochs-Check 23.12.2026: Darts-Reihe klarer Gewinner)",
+  "youtube": {
+    "titel": "Darts-WM Teil 4: Stufe 5 ist eine fiese Falle 🎯 #darts #quiz",
+    "beschreibung": "Darts-WM Teil 4: Stufe 5 ist eine fiese Falle. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: dartn.de, Ergebnisse Darts-WM 2027 (Stand 23.12.2026): 128 Spieler, Runde 3 ab 27.12., Wright 1:3 Coates (18.12.), Greaves 3:2 Clemens (20.12.) https://www.dartn.de/dart-wm/ ; Vavel, Wright vs. Coates 1:3, Runde der letzten 128 (18.12.2026) https://www.vavel.com/en/more-sport/2026/12/18/1284310-peter-wright-vs-henry-coates-live-set-by-set-score-180s-and-world-darts-championship-updates.html ; Reuters/Cyprus Mail, Greaves zweite Frau in Runde drei nach Fallon Sherrock (21.12.2026) https://cyprus-mail.com/2026/12/21/greaves-only-second-woman-to-reach-third-round-at-darts-world-champs ; ran.de Spielplan https://ran.joyn.de/sports/darts/darts-wm/spielplan . Höchstes Finish 170 (T20, T20, Bull) und 169 ohne Checkout: Rechnung nach Double-Out-Regel (letzter Pfeil Doppel oder Bull).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "darts",
+      "darts wm",
+      "darts wm 2027",
+      "beau greaves",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

@@ -15,3 +15,4 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
 - 20.12.2026: Frühstück-Reihe: Teil 1 604 (morgens), Teil 2 11 (abends), Teil 3 399 (morgens, 23 h). Slot erklärt mehr als die Reihe. Teil 4 in KW 52 morgens.
 - Welche Bausteine halten am längsten? Feld `bausteine` auswerten, sobald Haltedauer in der Statistik steht.
 - 14.12.2026 (Recherche): Kommentar-Antworten als eigene Folge – bisher kaum Kommentare (Erster Kommentar ohne Berechtigung).
+- 23.12.2026 (Mittwochs-Check): Reihe Alltags-Hack stärkste Reihe (Median 445, n = 5; Kanal 225), Mach mit 152 (n = 3), Format zahl 102 (n = 3, nichts mehr davon geplant). Challenge Tag 1 557 in 36 h trotz Abendslot, Tag 2 106 in 12 h: abwarten, ob die Serie hält. Frühstück Teil 4 151 in 48 h: Frühstücks-Reihe ermüdet, nach Teil 5 beenden.

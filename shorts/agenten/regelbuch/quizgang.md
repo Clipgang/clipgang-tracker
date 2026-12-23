@@ -15,3 +15,5 @@ höchstens 15 Regeln. Agent 2 hält sich daran. Unbewiesenes gehört nach "Hypot
 - 14.12.2026: Folgen als YouTube-Serie bündeln, Folgennummer im Titel (Darts Teil 3, Harry Potter Teil 2 in KW 52).
 - 20.12.2026: Emoji-Spielart läuft (Serien-Emojis 688 in 42 h). KW 52: Weihnachtslieder-Emojis prüfen, ob es am Format oder am Thema lag.
 - 20.12.2026: Jahresrückblick-Quiz (Google 48) schwach, YouTube-Rückblick in KW 52 als Gegenprobe mit Aussage-Titel.
+- 23.12.2026 (Mittwochs-Check): Darts-WM-Reihe trägt über mehrere Folgen (Teil 1 525, Teil 2 367, Teil 3 926 in 37 h; Kanal-Median 107). Test: Teil 4 (Sa 26.12. 18:30) mit Stufe-5-Falle (Bogey-Zahl). Wenn Teil 4 > 300: Reihe bis zum WM-Finale (03.01.) weiterführen.
+- 23.12.2026: Fan-Quiz hängt am Thema, nicht am Format: Harry Potter Teil 2 247 in 13 h, Avengers: Doomsday 26 in 19 h (gleicher Tag, gleiches Titelmuster).

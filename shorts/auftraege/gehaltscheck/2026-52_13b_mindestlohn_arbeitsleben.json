@@ -1,0 +1,93 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "reihe": "Schätz mal!",
+  "titel_muster": "schaetz_mal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Schätz mal: Mindestlohn im ganzen Arbeitsleben?",
+    "Millionär mit Mindestlohn?",
+    "Dein Tipp: über oder unter einer Million?"
+  ],
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: Mindestlohn 14,60 € ab 01.01.2027 (MiLoV5); 45 Jahre = Rente für besonders langjährig Versicherte (DRV)",
+  "test": {
+    "name": "loop_teaser_vs_nahtlos",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die Zahl fürs ganze Arbeitsleben",
+    "chip_bis": 3,
+    "offen": "Schätz mal: Wie viel bringt Mindestlohn in einem ganzen Arbeitsleben? Über oder unter einer Million Euro?",
+    "rehook": "Das ist ein Jahr. Jetzt nimm das mal fünfundvierzig.",
+    "zu": "Eine Million dreihundertsechsundsechzigtausend Euro brutto",
+    "ende": "nahtlos zum Anfang: Und jetzt schätz nochmal:"
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Mindestlohn: Millionär im Arbeitsleben?",
+      "groesse": 92,
+      "sprechen": "Schätz mal: Wie viel bringt Mindestlohn in einem ganzen Arbeitsleben? Über oder unter einer Million Euro?"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Drei Sekunden. Schreib deinen Tipp in die Kommentare. Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "MINDESTLOHN 2027, VOLLZEIT",
+      "frage": "Ein Jahr brutto:",
+      "wert": 30368,
+      "unter": "14,60 € × 40 h × 52 Wochen",
+      "sprechen": "Ein Jahr Vollzeit bringt dreißigtausenddreihundertachtundsechzig Euro brutto. Das ist ein Jahr. Jetzt nimm das mal fünfundvierzig."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "45 JAHRE MINDESTLOHN",
+      "frage": "Arbeitsleben brutto:",
+      "wert": 1366560,
+      "unter": "30.368 € × 45 Jahre",
+      "sprechen": "Fünfundvierzig Jahre, so lange arbeiten viele bis zur Rente. Das macht eine Million dreihundertsechsundsechzigtausend Euro brutto. Also knapp über einer Million."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 130,
+      "unter": "netto bleibt deutlich weniger",
+      "sprechen": "Der Haken: Das ist brutto. Nach Steuern und Abgaben bleibt deutlich weniger übrig."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Lag dein Tipp drüber oder drunter?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Lag dein Tipp drüber oder drunter? Schreib es in die Kommentare. Und jetzt schätz nochmal:"
+    }
+  ],
+  "slot": "2026-12-27T17:30",
+  "erster_kommentar": "Über oder unter einer Million – was war dein Tipp? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "mittwoch": "Ersetzt 2026-52_13_master_lohnt (Mittwochs-Check 23.12.2026: Schätz-mal-Mindestlohn klarer Gewinner)",
+  "youtube": {
+    "titel": "Mindestlohn im ganzen Arbeitsleben: Schätz mal! 💶 #mindestlohn #gehalt",
+    "beschreibung": "Mindestlohn im ganzen Arbeitsleben: über oder unter einer Million?\n\nWelche Zahl soll ich als Nächstes schätzen lassen? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nRechnung (Annahme: Vollzeit 40 h, 52 bezahlte Wochen, Stundenlohn bleibt bei 14,60 €, keine Erhöhungen): 14,60 € × 40 × 52 = 30.368 € brutto im Jahr; × 45 Jahre = 1.366.560 € brutto. Netto deutlich weniger.\n\nQuellen: Mindestlohn 14,60 € ab 01.01.2027 (Fünfte Mindestlohnanpassungsverordnung) https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html ; IHK Hannover (01.12.2026) https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/mindestlohn-steigt-zum-1-januar-2027-auf-14-60-euro-7253232 ; 45 Versicherungsjahre = Altersrente für besonders langjährig Versicherte, Deutsche Rentenversicherung https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Rentenarten-und-Leistungen/Altersrente-fuer-langjaehrig-Versicherte/Altersrente_fuer_langjaehrig_Versicherte.html\n\n#gehalt #mindestlohn #lohnlogik",
+    "tags": [
+      "mindestlohn 2027",
+      "mindestlohn arbeitsleben",
+      "schätz mal",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

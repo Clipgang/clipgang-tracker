@@ -23,7 +23,7 @@
     "offen": "Lieber Geld statt Urlaub? Geht das? Es gibt nur einen Fall, in dem du Geld bekommst.",
     "rehook": "Der einzige Fall: Dein Arbeitsverhältnis endet und du konntest den Urlaub nicht mehr nehmen",
     "zu": "der einzige Fall",
-    "ende": "Heute Abend: Lohnt sich der Master?"
+    "ende": "Heute Abend: Millionär mit Mindestlohn?"
   },
   "szenen": [
     {
@@ -63,10 +63,10 @@
       "dauer": 3.0,
       "text": "Geld oder Urlaub?",
       "unter": "Schreib's in die Kommentare",
-      "sprechen": "Was ist dir lieber, Geld oder Urlaub? Schreib es in die Kommentare. Heute Abend: Lohnt sich der Master?"
+      "sprechen": "Was ist dir lieber, Geld oder Urlaub? Schreib es in die Kommentare. Heute Abend: Wirst du mit Mindestlohn Millionär?"
     }
   ],
-  "teaser": "Heute Abend: Lohnt sich der Master?",
+  "teaser": "Heute Abend: Millionär mit Mindestlohn?",
   "slot": "2026-12-27T11:30",
   "erster_kommentar": "Geld oder Urlaub: Was nimmst du? 💶👇",
   "thumbnail_sekunde": 1.2,

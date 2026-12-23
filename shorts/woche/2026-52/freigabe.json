@@ -1091,15 +1091,16 @@
     },
     {
       "kanal": "quizgang",
-      "nr": "12",
-      "auftrag": "auftraege/quizgang/2026-52_12_wintersport_2027.json",
+      "nr": "12b",
+      "auftrag": "auftraege/quizgang/2026-52_12b_darts_wm_teil4.json",
       "slot": "2026-12-26T18:30",
-      "titel": "Tournee & Heim-WM: Nur echte Fans schaffen 5 von 5 🏔️ #sport #quiz",
-      "beschreibung": "Tournee und Heim-WM: Nur echte Fans schaffen 5 Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Vierschanzentournee 2026/27 (75. Auflage, erstmals mit Frauen): Oberstdorf 28./29.12., Garmisch 31.12./01.01., Innsbruck 02./03.01., Bischofshofen 05./06.01.: heidelberg24, 16.12.2026 https://www.heidelberg24.de/sport/vierschanzentournee-2026-27-alle-termine-und-ergebnisse-zr-94641535.html ; Handball-WM 13.–31.01.2027, Deutschland Vorrunde SAP Garden München, 13.01. gegen Tunesien, ab Viertelfinale und Finale LANXESS arena Köln: Stuttgarter Zeitung, 06.10.2026 https://www.stuttgarter-zeitung.de/sport/sport-mix/deutscher-spielplan-handball-wm-2027-wann-ist-das-erste-deutschland-spiel-gegner-und-termine-79539722.html\n\n#quiz #allgemeinwissen #professorclever",
+      "titel": "Darts-WM Teil 4: Stufe 5 ist eine fiese Falle 🎯 #darts #quiz",
+      "beschreibung": "Darts-WM Teil 4: Stufe 5 ist eine fiese Falle. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: dartn.de, Ergebnisse Darts-WM 2027 (Stand 23.12.2026): 128 Spieler, Runde 3 ab 27.12., Wright 1:3 Coates (18.12.), Greaves 3:2 Clemens (20.12.) https://www.dartn.de/dart-wm/ ; Vavel, Wright vs. Coates 1:3, Runde der letzten 128 (18.12.2026) https://www.vavel.com/en/more-sport/2026/12/18/1284310-peter-wright-vs-henry-coates-live-set-by-set-score-180s-and-world-darts-championship-updates.html ; Reuters/Cyprus Mail, Greaves zweite Frau in Runde drei nach Fallon Sherrock (21.12.2026) https://cyprus-mail.com/2026/12/21/greaves-only-second-woman-to-reach-third-round-at-darts-world-champs ; ran.de Spielplan https://ran.joyn.de/sports/darts/darts-wm/spielplan . Höchstes Finish 170 (T20, T20, Bull) und 169 ohne Checkout: Rechnung nach Double-Out-Regel (letzter Pfeil Doppel oder Bull).\n\n#quiz #allgemeinwissen #professorclever",
       "tags": [
-        "vierschanzentournee",
-        "handball wm 2027",
-        "wintersport",
+        "darts",
+        "darts wm",
+        "darts wm 2027",
+        "beau greaves",
         "quiz",
         "professor clever"
       ],
@@ -1243,15 +1244,15 @@
     },
     {
       "kanal": "gehaltscheck",
-      "nr": "13",
-      "auftrag": "auftraege/gehaltscheck/2026-52_13_master_lohnt.json",
+      "nr": "13b",
+      "auftrag": "auftraege/gehaltscheck/2026-52_13b_mindestlohn_arbeitsleben.json",
       "slot": "2026-12-27T17:30",
-      "titel": "Programmierer: Lohnt sich der Master? 🎓 #gehalt #studium",
-      "beschreibung": "Programmierer: Lohnt sich der Master?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: get in IT, Einstiegsgehalt für Informatiker 2026 (Meta-Analyse u. a. Stepstone, gehalt.de, kununu; Durchschnitt): Bachelor 46.300 €/Jahr, Master 51.500 €/Jahr https://www.get-in-it.de/magazin/gehalt/statistik ; ÷ 12 = 3.858 € bzw. 4.292 € im Monat, Differenz rund 434 € (5.200 €/Jahr). Ähnlich ingenieur.de (Stand 14.10.2026): Bachelor ca. 46.000 €, Master ca. 51.500 €, Abstand wächst meist mit Erfahrung https://www.ingenieur.de/karriere/gehalt/was-informatiker-und-it-fachkraefte-wirklich-verdienen/ . Regelstudienzeit Master meist 4 Semester.\n\n#gehalt #beruf #lohnlogik",
+      "titel": "Mindestlohn im ganzen Arbeitsleben: Schätz mal! 💶 #mindestlohn #gehalt",
+      "beschreibung": "Mindestlohn im ganzen Arbeitsleben: über oder unter einer Million?\n\nWelche Zahl soll ich als Nächstes schätzen lassen? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nRechnung (Annahme: Vollzeit 40 h, 52 bezahlte Wochen, Stundenlohn bleibt bei 14,60 €, keine Erhöhungen): 14,60 € × 40 × 52 = 30.368 € brutto im Jahr; × 45 Jahre = 1.366.560 € brutto. Netto deutlich weniger.\n\nQuellen: Mindestlohn 14,60 € ab 01.01.2027 (Fünfte Mindestlohnanpassungsverordnung) https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html ; IHK Hannover (01.12.2026) https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/mindestlohn-steigt-zum-1-januar-2027-auf-14-60-euro-7253232 ; 45 Versicherungsjahre = Altersrente für besonders langjährig Versicherte, Deutsche Rentenversicherung https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Rentenarten-und-Leistungen/Altersrente-fuer-langjaehrig-Versicherte/Altersrente_fuer_langjaehrig_Versicherte.html\n\n#gehalt #mindestlohn #lohnlogik",
       "tags": [
-        "programmierer gehalt",
-        "master lohnt sich",
-        "softwareentwickler gehalt",
+        "mindestlohn 2027",
+        "mindestlohn arbeitsleben",
+        "schätz mal",
         "gehalt",
         "lohn logik"
       ],
@@ -1318,5 +1319,14 @@
       }
     }
   ],
-  "entfernt": []
+  "entfernt": [
+    {
+      "datum": "2026-12-23",
+      "grund": "Mittwochs-Check: ersetzt durch Gewinner-Folgen (Darts-WM Teil 4, Schätz mal Mindestlohn Arbeitsleben)",
+      "videos": [
+        "2026-52_12_wintersport_2027",
+        "2026-52_13_master_lohnt"
+      ]
+    }
+  ]
 }
