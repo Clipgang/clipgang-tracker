@@ -3622,8 +3622,8 @@
  },
  {
   "datum": "2026-12-23",
-  "abos": 3,
-  "aufrufe": 15260,
+  "abos": 4,
+  "aufrufe": 16097,
   "videos": [
    {
     "video": "rJTG88YUkTQ",
@@ -3640,8 +3640,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 300.7,
-    "aufrufe": 14,
+    "alter_h": 308.5,
+    "aufrufe": 15,
     "likes": 0,
     "kommentare": 0
    },
@@ -3660,7 +3660,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 282.7,
+    "alter_h": 290.5,
     "aufrufe": 527,
     "likes": 3,
     "kommentare": 0
@@ -3680,7 +3680,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 276.7,
+    "alter_h": 284.5,
     "aufrufe": 366,
     "likes": 1,
     "kommentare": 0
@@ -3700,7 +3700,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 258.7,
+    "alter_h": 266.5,
     "aufrufe": 1041,
     "likes": 13,
     "kommentare": 0
@@ -3720,7 +3720,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 252.7,
+    "alter_h": 260.5,
     "aufrufe": 1013,
     "likes": 3,
     "kommentare": 1
@@ -3740,7 +3740,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 234.7,
+    "alter_h": 242.5,
     "aufrufe": 1013,
     "likes": 11,
     "kommentare": 0
@@ -3760,7 +3760,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 228.7,
+    "alter_h": 236.5,
     "aufrufe": 1038,
     "likes": 5,
     "kommentare": 1
@@ -3780,7 +3780,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T13:00:00+01:00",
     "status": "public",
-    "alter_h": 210.2,
+    "alter_h": 218.0,
     "aufrufe": 1013,
     "likes": 12,
     "kommentare": 0
@@ -3800,8 +3800,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:00:00+01:00",
     "status": "public",
-    "alter_h": 204.2,
-    "aufrufe": 494,
+    "alter_h": 212.0,
+    "aufrufe": 495,
     "likes": 2,
     "kommentare": 0
    },
@@ -3820,7 +3820,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T13:00:00+01:00",
     "status": "public",
-    "alter_h": 186.2,
+    "alter_h": 194.0,
     "aufrufe": 929,
     "likes": 2,
     "kommentare": 0
@@ -3840,7 +3840,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:00:00+01:00",
     "status": "public",
-    "alter_h": 180.2,
+    "alter_h": 188.0,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -3860,7 +3860,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T13:00:00+01:00",
     "status": "public",
-    "alter_h": 162.2,
+    "alter_h": 170.0,
     "aufrufe": 29,
     "likes": 0,
     "kommentare": 0
@@ -3880,7 +3880,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:00:00+01:00",
     "status": "public",
-    "alter_h": 156.2,
+    "alter_h": 164.0,
     "aufrufe": 1004,
     "likes": 2,
     "kommentare": 0
@@ -3900,7 +3900,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T13:00:00+01:00",
     "status": "public",
-    "alter_h": 138.2,
+    "alter_h": 146.0,
     "aufrufe": 1048,
     "likes": 13,
     "kommentare": 2
@@ -3920,7 +3920,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:00:00+01:00",
     "status": "public",
-    "alter_h": 132.2,
+    "alter_h": 140.0,
     "aufrufe": 550,
     "likes": 0,
     "kommentare": 0
@@ -3940,7 +3940,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T13:00:00+01:00",
     "status": "public",
-    "alter_h": 114.2,
+    "alter_h": 122.0,
     "aufrufe": 1258,
     "likes": 14,
     "kommentare": 0
@@ -3960,7 +3960,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:00:00+01:00",
     "status": "public",
-    "alter_h": 108.2,
+    "alter_h": 116.0,
     "aufrufe": 466,
     "likes": 3,
     "kommentare": 0
@@ -3980,7 +3980,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T13:00:00+01:00",
     "status": "public",
-    "alter_h": 90.2,
+    "alter_h": 98.0,
     "aufrufe": 1030,
     "likes": 9,
     "kommentare": 0
@@ -4000,7 +4000,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T19:00:00+01:00",
     "status": "public",
-    "alter_h": 84.2,
+    "alter_h": 92.0,
     "aufrufe": 589,
     "likes": 0,
     "kommentare": 0
@@ -4020,7 +4020,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T13:00:00+01:00",
     "status": "public",
-    "alter_h": 66.2,
+    "alter_h": 74.0,
     "aufrufe": 499,
     "likes": 3,
     "kommentare": 0
@@ -4040,8 +4040,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T19:00:00+01:00",
     "status": "public",
-    "alter_h": 60.2,
-    "aufrufe": 606,
+    "alter_h": 68.0,
+    "aufrufe": 611,
     "likes": 4,
     "kommentare": 0
    },
@@ -4060,8 +4060,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T13:00:00+01:00",
     "status": "public",
-    "alter_h": 42.2,
-    "aufrufe": 87,
+    "alter_h": 50.0,
+    "aufrufe": 89,
     "likes": 0,
     "kommentare": 1
    },
@@ -4080,8 +4080,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T19:00:00+01:00",
     "status": "public",
-    "alter_h": 36.2,
-    "aufrufe": 829,
+    "alter_h": 44.0,
+    "aufrufe": 858,
     "likes": 5,
     "kommentare": 0
    },
@@ -4100,8 +4100,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T13:00:00+01:00",
     "status": "public",
-    "alter_h": 18.2,
-    "aufrufe": 598,
+    "alter_h": 26.0,
+    "aufrufe": 603,
     "likes": 3,
     "kommentare": 0
    },
@@ -4120,8 +4120,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T19:00:00+01:00",
     "status": "public",
-    "alter_h": 12.2,
-    "aufrufe": 112,
+    "alter_h": 20.0,
+    "aufrufe": 121,
     "likes": 1,
     "kommentare": 0
    },
@@ -4139,10 +4139,10 @@
     "dauer_s": 45.3,
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T13:00:00+01:00",
-    "status": "private",
-    "alter_h": -5.8,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 2.0,
+    "aufrufe": 125,
+    "likes": 2,
     "kommentare": 0
    },
    {
@@ -4160,7 +4160,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T19:00:00+01:00",
     "status": "private",
-    "alter_h": -11.8,
+    "alter_h": -4.0,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "pTkcq4ATzYw",
+    "auftrag": "auftraege/jura/2026-52_07_geschenk_trennung.json",
+    "format": "was_wuerdest_du_tun",
+    "titel": "Nach der Trennung: Geschenk zurückgeben? 💔 #recht #beziehung",
+    "reihe": "Familie",
+    "titel_muster": "frage_zurueck",
+    "hook_art": "situation",
+    "loop_art": "ausnahme",
+    "test": "loop_teaser_vs_nahtlos:B",
+    "stunde": 13,
+    "dauer_s": 53.2,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-24T13:00:00+01:00",
+    "status": "private",
+    "alter_h": -22.0,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

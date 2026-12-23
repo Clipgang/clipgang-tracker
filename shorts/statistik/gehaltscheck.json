@@ -2205,7 +2205,7 @@
  {
   "datum": "2026-12-23",
   "abos": 1,
-  "aufrufe": 4520,
+  "aufrufe": 5742,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -2222,7 +2222,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 211.7,
+    "alter_h": 219.5,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -2242,7 +2242,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 205.7,
+    "alter_h": 213.5,
     "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
@@ -2262,7 +2262,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 187.7,
+    "alter_h": 195.5,
     "aufrufe": 158,
     "likes": 1,
     "kommentare": 0
@@ -2282,7 +2282,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 181.7,
+    "alter_h": 189.5,
     "aufrufe": 120,
     "likes": 0,
     "kommentare": 0
@@ -2302,7 +2302,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 163.7,
+    "alter_h": 171.5,
     "aufrufe": 118,
     "likes": 0,
     "kommentare": 0
@@ -2322,7 +2322,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 157.7,
+    "alter_h": 165.5,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -2342,7 +2342,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 139.7,
+    "alter_h": 147.5,
     "aufrufe": 135,
     "likes": 1,
     "kommentare": 0
@@ -2362,7 +2362,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 133.7,
+    "alter_h": 141.5,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -2382,7 +2382,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 115.7,
+    "alter_h": 123.5,
     "aufrufe": 463,
     "likes": 1,
     "kommentare": 0
@@ -2402,7 +2402,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "public",
-    "alter_h": 109.7,
+    "alter_h": 117.5,
     "aufrufe": 164,
     "likes": 1,
     "kommentare": 0
@@ -2422,7 +2422,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
     "status": "public",
-    "alter_h": 91.7,
+    "alter_h": 99.5,
     "aufrufe": 4,
     "likes": 0,
     "kommentare": 0
@@ -2442,7 +2442,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T17:30:00+01:00",
     "status": "public",
-    "alter_h": 85.7,
+    "alter_h": 93.5,
     "aufrufe": 868,
     "likes": 2,
     "kommentare": 1
@@ -2462,7 +2462,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T11:30:00+01:00",
     "status": "public",
-    "alter_h": 67.7,
+    "alter_h": 75.5,
     "aufrufe": 700,
     "likes": 2,
     "kommentare": 0
@@ -2482,7 +2482,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T17:30:00+01:00",
     "status": "public",
-    "alter_h": 61.7,
+    "alter_h": 69.5,
     "aufrufe": 624,
     "likes": 0,
     "kommentare": 0
@@ -2502,8 +2502,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T11:30:00+01:00",
     "status": "public",
-    "alter_h": 43.7,
-    "aufrufe": 390,
+    "alter_h": 51.5,
+    "aufrufe": 405,
     "likes": 3,
     "kommentare": 0
    },
@@ -2522,8 +2522,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T17:30:00+01:00",
     "status": "public",
-    "alter_h": 37.7,
-    "aufrufe": 595,
+    "alter_h": 45.5,
+    "aufrufe": 613,
     "likes": 1,
     "kommentare": 0
    },
@@ -2542,8 +2542,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T11:30:00+01:00",
     "status": "public",
-    "alter_h": 19.7,
-    "aufrufe": 345,
+    "alter_h": 27.5,
+    "aufrufe": 354,
     "likes": 1,
     "kommentare": 1
    },
@@ -2562,9 +2562,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T17:30:00+01:00",
     "status": "public",
-    "alter_h": 13.7,
-    "aufrufe": 787,
-    "likes": 1,
+    "alter_h": 21.5,
+    "aufrufe": 807,
+    "likes": 2,
     "kommentare": 0
    },
    {
@@ -2581,10 +2581,10 @@
     "dauer_s": 33.6,
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T11:30:00+01:00",
-    "status": "private",
-    "alter_h": -4.3,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 3.5,
+    "aufrufe": 364,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -2602,7 +2602,27 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T17:30:00+01:00",
     "status": "private",
-    "alter_h": -10.3,
+    "alter_h": -2.5,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "oyca34oMt0w",
+    "auftrag": "auftraege/gehaltscheck/2026-52_07_minijob_ausnahme.json",
+    "format": "news",
+    "titel": "Minijob 2027: Diese Ausnahme kennt kaum einer ⏱️ #minijob #gehalt",
+    "reihe": "Lohn-News",
+    "titel_muster": "neu_ab_2027",
+    "hook_art": "aussage",
+    "loop_art": "ausnahme",
+    "test": "loop_teaser_vs_nahtlos:B",
+    "stunde": 11,
+    "dauer_s": 27.0,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-24T11:30:00+01:00",
+    "status": "private",
+    "alter_h": -20.5,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
