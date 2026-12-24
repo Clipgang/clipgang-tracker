@@ -2836,8 +2836,8 @@
  },
  {
   "datum": "2026-12-24",
-  "abos": 9,
-  "aufrufe": 5993,
+  "abos": 10,
+  "aufrufe": 6223,
   "videos": [
    {
     "video": "m_Tl-pBzO2c",
@@ -2854,7 +2854,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 239.8,
+    "alter_h": 252.4,
     "aufrufe": 14,
     "likes": 0,
     "kommentare": 0
@@ -2874,7 +2874,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:30:00+01:00",
     "status": "public",
-    "alter_h": 227.8,
+    "alter_h": 240.4,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -2894,7 +2894,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T07:30:00+01:00",
     "status": "public",
-    "alter_h": 239.8,
+    "alter_h": 252.4,
     "aufrufe": 604,
     "likes": 5,
     "kommentare": 0
@@ -2914,7 +2914,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T07:30:00+01:00",
     "status": "public",
-    "alter_h": 215.8,
+    "alter_h": 228.4,
     "aufrufe": 245,
     "likes": 1,
     "kommentare": 0
@@ -2934,7 +2934,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:30:00+01:00",
     "status": "public",
-    "alter_h": 203.8,
+    "alter_h": 216.4,
     "aufrufe": 22,
     "likes": 0,
     "kommentare": 0
@@ -2954,7 +2954,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T07:30:00+01:00",
     "status": "public",
-    "alter_h": 191.8,
+    "alter_h": 204.4,
     "aufrufe": 489,
     "likes": 1,
     "kommentare": 1
@@ -2974,7 +2974,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:30:00+01:00",
     "status": "public",
-    "alter_h": 179.8,
+    "alter_h": 192.4,
     "aufrufe": 152,
     "likes": 3,
     "kommentare": 0
@@ -2994,7 +2994,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T07:30:00+01:00",
     "status": "public",
-    "alter_h": 167.8,
+    "alter_h": 180.4,
     "aufrufe": 77,
     "likes": 0,
     "kommentare": 0
@@ -3014,7 +3014,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:30:00+01:00",
     "status": "public",
-    "alter_h": 155.8,
+    "alter_h": 168.4,
     "aufrufe": 11,
     "likes": 0,
     "kommentare": 0
@@ -3034,7 +3034,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T07:30:00+01:00",
     "status": "public",
-    "alter_h": 143.8,
+    "alter_h": 156.4,
     "aufrufe": 884,
     "likes": 6,
     "kommentare": 0
@@ -3054,8 +3054,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:30:00+01:00",
     "status": "public",
-    "alter_h": 131.8,
-    "aufrufe": 224,
+    "alter_h": 144.4,
+    "aufrufe": 225,
     "likes": 0,
     "kommentare": 0
    },
@@ -3074,8 +3074,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T07:30:00+01:00",
     "status": "public",
-    "alter_h": 119.8,
-    "aufrufe": 445,
+    "alter_h": 132.4,
+    "aufrufe": 446,
     "likes": 3,
     "kommentare": 0
    },
@@ -3094,8 +3094,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T19:30:00+01:00",
     "status": "public",
-    "alter_h": 107.8,
-    "aufrufe": 521,
+    "alter_h": 120.4,
+    "aufrufe": 522,
     "likes": 5,
     "kommentare": 0
    },
@@ -3114,8 +3114,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T07:30:00+01:00",
     "status": "public",
-    "alter_h": 95.8,
-    "aufrufe": 889,
+    "alter_h": 108.4,
+    "aufrufe": 892,
     "likes": 4,
     "kommentare": 0
    },
@@ -3134,8 +3134,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T19:30:00+01:00",
     "status": "public",
-    "alter_h": 83.8,
-    "aufrufe": 102,
+    "alter_h": 96.4,
+    "aufrufe": 103,
     "likes": 1,
     "kommentare": 0
    },
@@ -3154,8 +3154,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T07:30:00+01:00",
     "status": "public",
-    "alter_h": 71.8,
-    "aufrufe": 154,
+    "alter_h": 84.4,
+    "aufrufe": 159,
     "likes": 1,
     "kommentare": 0
    },
@@ -3174,9 +3174,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T19:30:00+01:00",
     "status": "public",
-    "alter_h": 59.8,
-    "aufrufe": 584,
-    "likes": 8,
+    "alter_h": 72.4,
+    "aufrufe": 588,
+    "likes": 9,
     "kommentare": 0
    },
    {
@@ -3194,8 +3194,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T07:30:00+01:00",
     "status": "public",
-    "alter_h": 47.8,
-    "aufrufe": 72,
+    "alter_h": 60.4,
+    "aufrufe": 73,
     "likes": 0,
     "kommentare": 0
    },
@@ -3214,8 +3214,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T19:30:00+01:00",
     "status": "public",
-    "alter_h": 35.8,
-    "aufrufe": 206,
+    "alter_h": 48.4,
+    "aufrufe": 207,
     "likes": 0,
     "kommentare": 0
    },
@@ -3234,8 +3234,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T07:30:00+01:00",
     "status": "public",
-    "alter_h": 23.8,
-    "aufrufe": 157,
+    "alter_h": 36.4,
+    "aufrufe": 158,
     "likes": 1,
     "kommentare": 0
    },
@@ -3254,9 +3254,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T19:30:00+01:00",
     "status": "public",
-    "alter_h": 11.8,
-    "aufrufe": 147,
-    "likes": 0,
+    "alter_h": 24.4,
+    "aufrufe": 176,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -3273,10 +3273,10 @@
     "dauer_s": 23.6,
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T07:30:00+01:00",
-    "status": "private",
-    "alter_h": -0.2,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 12.4,
+    "aufrufe": 323,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -3293,8 +3293,28 @@
     "dauer_s": 23.6,
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T19:30:00+01:00",
+    "status": "public",
+    "alter_h": 0.4,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "Wd0DX3LQQKE",
+    "auftrag": "auftraege/gymfakten/2026-52_09_treppen_trick.json",
+    "format": "erklaert",
+    "titel": "Kurz zügig Treppe steigen: Neue Studie zum Gehirn 🧠 #gesund #alltag",
+    "reihe": "Alltags-Hack",
+    "titel_muster": "studie_trick",
+    "hook_art": "schock_zahl",
+    "loop_art": "wie_oft",
+    "test": "loop_teaser_vs_nahtlos:A",
+    "stunde": 7,
+    "dauer_s": 27.4,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-25T07:30:00+01:00",
     "status": "private",
-    "alter_h": -12.2,
+    "alter_h": -11.6,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0

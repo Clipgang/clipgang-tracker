@@ -2652,7 +2652,7 @@
  {
   "datum": "2026-12-24",
   "abos": 1,
-  "aufrufe": 6634,
+  "aufrufe": 6924,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -2669,7 +2669,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 235.8,
+    "alter_h": 248.4,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -2689,7 +2689,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 229.8,
+    "alter_h": 242.4,
     "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
@@ -2709,7 +2709,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 211.8,
+    "alter_h": 224.4,
     "aufrufe": 158,
     "likes": 1,
     "kommentare": 0
@@ -2729,7 +2729,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 205.8,
+    "alter_h": 218.4,
     "aufrufe": 121,
     "likes": 0,
     "kommentare": 0
@@ -2749,7 +2749,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 187.8,
+    "alter_h": 200.4,
     "aufrufe": 118,
     "likes": 0,
     "kommentare": 0
@@ -2769,7 +2769,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 181.8,
+    "alter_h": 194.4,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -2789,8 +2789,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 163.8,
-    "aufrufe": 135,
+    "alter_h": 176.4,
+    "aufrufe": 139,
     "likes": 1,
     "kommentare": 0
    },
@@ -2809,7 +2809,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 157.8,
+    "alter_h": 170.4,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -2829,8 +2829,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 139.8,
-    "aufrufe": 463,
+    "alter_h": 152.4,
+    "aufrufe": 468,
     "likes": 1,
     "kommentare": 0
    },
@@ -2849,7 +2849,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "public",
-    "alter_h": 133.8,
+    "alter_h": 146.4,
     "aufrufe": 164,
     "likes": 1,
     "kommentare": 0
@@ -2869,7 +2869,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
     "status": "public",
-    "alter_h": 115.8,
+    "alter_h": 128.4,
     "aufrufe": 4,
     "likes": 0,
     "kommentare": 0
@@ -2889,7 +2889,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T17:30:00+01:00",
     "status": "public",
-    "alter_h": 109.8,
+    "alter_h": 122.4,
     "aufrufe": 868,
     "likes": 2,
     "kommentare": 1
@@ -2909,7 +2909,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T11:30:00+01:00",
     "status": "public",
-    "alter_h": 91.8,
+    "alter_h": 104.4,
     "aufrufe": 702,
     "likes": 2,
     "kommentare": 0
@@ -2929,7 +2929,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T17:30:00+01:00",
     "status": "public",
-    "alter_h": 85.8,
+    "alter_h": 98.4,
     "aufrufe": 624,
     "likes": 0,
     "kommentare": 0
@@ -2949,8 +2949,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T11:30:00+01:00",
     "status": "public",
-    "alter_h": 67.8,
-    "aufrufe": 405,
+    "alter_h": 80.4,
+    "aufrufe": 407,
     "likes": 3,
     "kommentare": 0
    },
@@ -2969,7 +2969,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T17:30:00+01:00",
     "status": "public",
-    "alter_h": 61.8,
+    "alter_h": 74.4,
     "aufrufe": 623,
     "likes": 1,
     "kommentare": 0
@@ -2989,8 +2989,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T11:30:00+01:00",
     "status": "public",
-    "alter_h": 43.8,
-    "aufrufe": 380,
+    "alter_h": 56.4,
+    "aufrufe": 394,
     "likes": 1,
     "kommentare": 1
    },
@@ -3009,8 +3009,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T17:30:00+01:00",
     "status": "public",
-    "alter_h": 37.8,
-    "aufrufe": 801,
+    "alter_h": 50.4,
+    "aufrufe": 972,
     "likes": 2,
     "kommentare": 0
    },
@@ -3029,9 +3029,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T11:30:00+01:00",
     "status": "public",
-    "alter_h": 19.8,
-    "aufrufe": 700,
-    "likes": 2,
+    "alter_h": 32.4,
+    "aufrufe": 779,
+    "likes": 3,
     "kommentare": 0
    },
    {
@@ -3049,8 +3049,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T17:30:00+01:00",
     "status": "public",
-    "alter_h": 13.8,
-    "aufrufe": 75,
+    "alter_h": 26.4,
+    "aufrufe": 73,
     "likes": 0,
     "kommentare": 0
    },
@@ -3068,10 +3068,10 @@
     "dauer_s": 27.0,
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T11:30:00+01:00",
-    "status": "private",
-    "alter_h": -4.2,
-    "aufrufe": 0,
-    "likes": 0,
+    "status": "public",
+    "alter_h": 8.4,
+    "aufrufe": 385,
+    "likes": 2,
     "kommentare": 0
    },
    {
@@ -3088,8 +3088,28 @@
     "dauer_s": 28.2,
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T17:30:00+01:00",
+    "status": "public",
+    "alter_h": 2.4,
+    "aufrufe": 48,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "EJAv3ftAjf8",
+    "auftrag": "auftraege/gehaltscheck/2026-52_09_lehrer.json",
+    "format": "vergleich",
+    "titel": "Lehrer: Grundschule oder Gymnasium – wer verdient mehr? 🍎 #gehalt",
+    "reihe": "Was verdient eigentlich …?",
+    "titel_muster": "beruf_vs_beruf",
+    "hook_art": "frage",
+    "loop_art": "unterschied_pro_monat",
+    "test": "loop_teaser_vs_nahtlos:A",
+    "stunde": 11,
+    "dauer_s": 34.5,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-25T11:30:00+01:00",
     "status": "private",
-    "alter_h": -10.2,
+    "alter_h": -15.6,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
