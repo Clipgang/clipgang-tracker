@@ -74,3 +74,4 @@
 | 23.12. 07:59 | 23.12. 12:30 | Profi-Landung mit dem Fallschirm… fast 🪂 #gta6 #shorts | https://youtube.com/shorts/x4j-OHMi4S0 | private, uploaded |
 | 23.12. 08:01 | 23.12. 16:30 | GTA-6-Finale mit nur 1 HP 😰 #gta6 #shorts | https://youtube.com/shorts/6ZyCT_aXW0E | private, uploaded |
 | 23.12. 08:03 | 23.12. 19:30 | Cengo am Schießstand – das lief nicht wie geplant 🎯 #gta6 #shorts | https://youtube.com/shorts/FpCMhORjjFc | private, uploaded |
+| 24.12. 07:55 | 24.12. 12:30 | Stürmisch heute… Autos fliegen durch Vice City 🌪️ #gta6 #shorts | https://youtube.com/shorts/TlFuiHdYkm0 | private, uploaded |
