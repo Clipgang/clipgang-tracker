@@ -76,3 +76,4 @@
 | 23.12. 08:03 | 23.12. 19:30 | Cengo am Schießstand – das lief nicht wie geplant 🎯 #gta6 #shorts | https://youtube.com/shorts/FpCMhORjjFc | private, uploaded |
 | 24.12. 07:55 | 24.12. 12:30 | Stürmisch heute… Autos fliegen durch Vice City 🌪️ #gta6 #shorts | https://youtube.com/shorts/TlFuiHdYkm0 | private, uploaded |
 | 24.12. 07:57 | 24.12. 16:30 | Baum gefällt… mit dem Motorrad 🌲 #gta6 #shorts | https://youtube.com/shorts/dw-c49VdZrc | private, uploaded |
+| 24.12. 07:59 | 24.12. 19:30 | Auto kaputt? Dann eben ein Flugzeug ✈️ #gta6 #shorts | https://youtube.com/shorts/gT0afVNjjGM | private, uploaded |
