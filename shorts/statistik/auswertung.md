@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 23.12.2026 23:10 UTC)
+# Auswertung für die Agenten (Stand 24.12.2026 06:19 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -9,7 +9,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Darts-WM | 2 | 674 | 6.7 | 0.7 |
+| Darts-WM | 2 | 676 | 6.7 | 0.7 |
 | Aktuell | 1 | 220 | 4.5 | 0.0 |
 
 **Format**
@@ -22,7 +22,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Aussage | 6 | 377 | 10.4 | 0.4 |
+| Aussage | 6 | 377 | 10.3 | 0.4 |
 | aussage_stufe5 | 3 | 369 | 6.4 | 0.6 |
 | Frage im Titel | 20 | 104 | 7.5 | 0.0 |
 
@@ -58,10 +58,10 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| ende_teaser_vs_kommentar:B | 1 | 979 | 6.1 | 1.0 |
+| ende_teaser_vs_kommentar:B | 1 | 984 | 6.1 | 1.0 |
 | ende_teaser_vs_kommentar:A | 1 | 220 | 4.5 | 0.0 |
 
-**Top 3:** 1051 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 979 – Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz | 931 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz
+**Top 3:** 1055 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 984 – Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz | 931 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz
 **Flop 3:** 20 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 11 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 8 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
 
 ## DuhastRECHT (jura), 23 Shorts
@@ -70,7 +70,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Arbeit | 1 | 897 | 5.6 | 0.0 |
+| Arbeit | 1 | 898 | 5.6 | 0.0 |
 | Miete | 1 | 91 | 0.0 | 11.0 |
 
 **Format**
@@ -78,7 +78,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | was_wuerdest_du_tun | 3 | 1030 | 10.6 | 1.0 |
-| drei_dinge | 1 | 897 | 5.6 | 0.0 |
+| drei_dinge | 1 | 898 | 5.6 | 0.0 |
 | ist_das_legal | 12 | 770 | 8.2 | 0.4 |
 | neu_ab_2027 | 3 | 589 | 1.0 | 0.0 |
 | mythos_wahrheit | 4 | 552 | 4.3 | 0.0 |
@@ -87,7 +87,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| drei_dinge_nicht_darf | 1 | 897 | 5.6 | 0.0 |
+| drei_dinge_nicht_darf | 1 | 898 | 5.6 | 0.0 |
 | Frage im Titel | 18 | 806 | 7.9 | 0.3 |
 | Aussage | 3 | 589 | 1.0 | 0.0 |
 | situation_legal | 1 | 91 | 0.0 | 11.0 |
@@ -96,17 +96,17 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| aussage | 1 | 897 | 5.6 | 0.0 |
+| aussage | 1 | 898 | 5.6 | 0.0 |
 | frage | 9 | 589 | 7.5 | 0.5 |
 
 **Loop-Art**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| strafe_hoeher | 1 | 1258 | 11.1 | 0.0 |
+| strafe_hoeher | 1 | 1259 | 11.1 | 0.0 |
 | antwort_ueberrascht | 1 | 1048 | 12.4 | 1.9 |
 | eine_sache_verboten | 1 | 1030 | 8.7 | 0.0 |
-| punkt3_ueberrascht | 1 | 897 | 5.6 | 0.0 |
+| punkt3_ueberrascht | 1 | 898 | 5.6 | 0.0 |
 | ein_detail | 1 | 608 | 6.6 | 0.0 |
 | gehoerst_du_dazu | 1 | 589 | 0.0 | 0.0 |
 | zweite_regel | 1 | 553 | 0.0 | 0.0 |
@@ -119,7 +119,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 12:00 | 3 | 1013 | 10.5 | 0.0 |
-| 13:00 | 8 | 971 | 9.0 | 0.5 |
+| 13:00 | 8 | 972 | 9.0 | 0.5 |
 | 18:00 | 4 | 690 | 3.7 | 0.8 |
 | 19:00 | 8 | 571 | 3.5 | 0.0 |
 
@@ -134,10 +134,10 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| loop_teaser_vs_nahtlos:B | 1 | 897 | 5.6 | 0.0 |
+| loop_teaser_vs_nahtlos:B | 1 | 898 | 5.6 | 0.0 |
 | loop_teaser_vs_nahtlos:A | 1 | 91 | 0.0 | 11.0 |
 
-**Top 3:** 1258 – Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester | 1048 – Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket | 1041 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete
+**Top 3:** 1259 – Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester | 1048 – Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket | 1041 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete
 **Flop 3:** 29 – Burger beim Autofahren: Erlaubt oder Bußgeld? 🍔 #recht #auto | 15 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 1 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
 
 ## Lohn LOGIK (gehaltscheck), 16 Shorts
