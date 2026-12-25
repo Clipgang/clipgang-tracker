@@ -79,3 +79,4 @@
 | 24.12. 07:59 | 24.12. 19:30 | Auto kaputt? Dann eben ein Flugzeug ✈️ #gta6 #shorts | https://youtube.com/shorts/gT0afVNjjGM | private, uploaded |
 | 25.12. 08:08 | 25.12. 12:30 | Alles friedlich… bis der Biker kommt 😭 #gta6 #shorts | https://youtube.com/shorts/CHLtF8s3_NM | private, uploaded |
 | 25.12. 08:10 | 25.12. 16:30 | Lucia lässt sich von nichts aufhalten 💅 #gta6 #shorts | https://youtube.com/shorts/9WryvRsGzEA | private, uploaded |
+| 25.12. 08:16 | 25.12. 19:30 | Wettrennen gegen die Omi im Seniorenmobil 👵🏁 #gta6 #shorts | https://youtube.com/shorts/29UqBuaSkHw | private, uploaded |
