@@ -77,3 +77,4 @@
 | 24.12. 07:55 | 24.12. 12:30 | Stürmisch heute… Autos fliegen durch Vice City 🌪️ #gta6 #shorts | https://youtube.com/shorts/TlFuiHdYkm0 | private, uploaded |
 | 24.12. 07:57 | 24.12. 16:30 | Baum gefällt… mit dem Motorrad 🌲 #gta6 #shorts | https://youtube.com/shorts/dw-c49VdZrc | private, uploaded |
 | 24.12. 07:59 | 24.12. 19:30 | Auto kaputt? Dann eben ein Flugzeug ✈️ #gta6 #shorts | https://youtube.com/shorts/gT0afVNjjGM | private, uploaded |
+| 25.12. 08:08 | 25.12. 12:30 | Alles friedlich… bis der Biker kommt 😭 #gta6 #shorts | https://youtube.com/shorts/CHLtF8s3_NM | private, uploaded |
