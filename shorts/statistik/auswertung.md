@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 25.12.2026 18:47 UTC)
+# Auswertung für die Agenten (Stand 26.12.2026 06:08 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -10,8 +10,8 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | Emoji-Rätsel | 1 | 810 | 11.1 | 1.2 |
-| Darts-WM | 2 | 719 | 6.3 | 0.7 |
-| Fan-Quiz | 2 | 500 | 20.0 | 1.0 |
+| Darts-WM | 2 | 720 | 6.2 | 0.7 |
+| Fan-Quiz | 2 | 502 | 19.9 | 1.0 |
 | Aktuell | 1 | 220 | 4.5 | 0.0 |
 | Jahresrückblick | 1 | 179 | 11.2 | 0.0 |
 
@@ -19,14 +19,14 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 5stufen | 33 | 147 | 9.6 | 0.4 |
+| 5stufen | 33 | 147 | 9.5 | 0.4 |
 
 **Titelmuster**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | emoji_erkennen | 1 | 810 | 11.1 | 1.2 |
-| nur_echte_fans | 2 | 500 | 20.0 | 1.0 |
+| nur_echte_fans | 2 | 502 | 19.9 | 1.0 |
 | Aussage | 6 | 377 | 10.3 | 0.4 |
 | aussage_stufe5 | 4 | 294 | 6.5 | 0.5 |
 | Frage im Titel | 20 | 108 | 7.5 | 0.0 |
@@ -56,7 +56,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 40–55 s | 13 | 411 | 10.2 | 0.5 |
+| 40–55 s | 13 | 411 | 10.2 | 0.4 |
 | über 55 s | 5 | 111 | 9.0 | 0.0 |
 
 **A/B-Tests (name:variante)**
@@ -66,7 +66,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | ende_teaser_vs_kommentar:B | 3 | 810 | 8.1 | 1.0 |
 | ende_teaser_vs_kommentar:A | 3 | 220 | 16.8 | 0.8 |
 
-**Top 3:** 1069 – Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz | 1056 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 930 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz
+**Top 3:** 1072 – Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz | 1056 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 930 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz
 **Flop 3:** 20 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 11 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 8 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
 
 ## DuhastRECHT (jura), 27 Shorts
@@ -75,8 +75,8 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Arbeit | 2 | 804 | 5.0 | 0.0 |
-| Neu ab 2027 | 1 | 472 | 2.1 | 0.0 |
+| Arbeit | 2 | 806 | 5.0 | 0.0 |
+| Neu ab 2027 | 1 | 473 | 2.1 | 0.0 |
 | Miete | 2 | 282 | 1.8 | 1.8 |
 | Kaufen | 1 | 183 | 10.9 | 0.0 |
 
@@ -85,7 +85,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | drei_dinge | 1 | 910 | 5.5 | 0.0 |
-| was_wuerdest_du_tun | 4 | 864 | 9.0 | 0.7 |
+| was_wuerdest_du_tun | 4 | 866 | 9.0 | 0.7 |
 | neu_ab_2027 | 4 | 571 | 1.2 | 0.0 |
 | ist_das_legal | 13 | 527 | 7.9 | 0.4 |
 | mythos_wahrheit | 5 | 495 | 4.7 | 0.0 |
@@ -96,9 +96,9 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | drei_dinge_nicht_darf | 1 | 910 | 5.5 | 0.0 |
 | Frage im Titel | 18 | 806 | 7.9 | 0.3 |
-| frage_muss_ich | 1 | 699 | 4.3 | 0.0 |
+| frage_muss_ich | 1 | 702 | 4.3 | 0.0 |
 | Aussage | 3 | 589 | 1.0 | 0.0 |
-| neu_ab_datum | 1 | 472 | 2.1 | 0.0 |
+| neu_ab_datum | 1 | 473 | 2.1 | 0.0 |
 | situation_legal | 2 | 282 | 1.8 | 1.8 |
 | mythos_aussage | 1 | 183 | 10.9 | 0.0 |
 
@@ -117,13 +117,13 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | strafe_hoeher | 1 | 1262 | 11.1 | 0.0 |
 | eine_sache_verboten | 1 | 1030 | 8.7 | 0.0 |
 | punkt3_ueberrascht | 1 | 910 | 5.5 | 0.0 |
-| antwort_ueberrascht | 2 | 874 | 9.2 | 1.1 |
+| antwort_ueberrascht | 2 | 875 | 9.1 | 1.1 |
 | gehoerst_du_dazu | 1 | 589 | 0.0 | 0.0 |
 | zweite_regel | 1 | 553 | 0.0 | 0.0 |
 | ein_detail | 2 | 541 | 4.6 | 0.0 |
 | legaler_weg | 1 | 499 | 6.0 | 0.0 |
-| dritte_regel | 1 | 472 | 2.1 | 0.0 |
-| ein_schritt | 1 | 466 | 6.4 | 0.0 |
+| dritte_regel | 1 | 473 | 2.1 | 0.0 |
+| ein_schritt | 1 | 467 | 6.4 | 0.0 |
 | wer_zahlt | 1 | 183 | 10.9 | 0.0 |
 | urteil_ganz_neu | 1 | 91 | 0.0 | 11.0 |
 
@@ -132,7 +132,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 12:00 | 3 | 1013 | 10.5 | 0.0 |
-| 13:00 | 10 | 814 | 8.1 | 0.4 |
+| 13:00 | 10 | 816 | 8.1 | 0.4 |
 | 18:00 | 4 | 690 | 3.7 | 0.8 |
 | 19:00 | 10 | 524 | 3.6 | 0.0 |
 
@@ -141,13 +141,13 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | unter 40 s | 10 | 598 | 5.9 | 0.3 |
-| 40–55 s | 8 | 473 | 5.4 | 0.3 |
+| 40–55 s | 8 | 474 | 5.4 | 0.3 |
 
 **A/B-Tests (name:variante)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| loop_teaser_vs_nahtlos:B | 3 | 699 | 4.3 | 0.0 |
+| loop_teaser_vs_nahtlos:B | 3 | 702 | 4.3 | 0.0 |
 | loop_teaser_vs_nahtlos:A | 3 | 183 | 4.0 | 1.3 |
 
 **Top 3:** 1262 – Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester | 1048 – Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket | 1041 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete
@@ -182,7 +182,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | job_hack_geld | 1 | 826 | 3.6 | 0.0 |
 | top5_platz1 | 1 | 624 | 1.6 | 0.0 |
 | was_verdient | 1 | 395 | 2.5 | 2.5 |
-| beruf_vs_beruf | 2 | 240 | 6.2 | 0.0 |
+| beruf_vs_beruf | 2 | 241 | 6.2 | 0.0 |
 | Aussage | 11 | 158 | 1.9 | 0.3 |
 | Frage im Titel | 3 | 139 | 3.3 | 0.0 |
 
@@ -191,7 +191,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | schock_zahl | 2 | 725 | 2.8 | 0.0 |
-| frage | 4 | 401 | 3.2 | 0.5 |
+| frage | 4 | 402 | 3.2 | 0.5 |
 
 **Loop-Art**
 
@@ -200,9 +200,9 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | zahl_raten | 1 | 972 | 2.1 | 0.0 |
 | wert_eines_tages | 1 | 826 | 3.6 | 0.0 |
 | platz1 | 1 | 624 | 1.6 | 0.0 |
-| unterschied_pro_jahr | 1 | 407 | 7.4 | 0.0 |
+| unterschied_pro_jahr | 1 | 408 | 7.4 | 0.0 |
 | vergleich_pflege | 1 | 395 | 2.5 | 2.5 |
-| gewinner_raten | 1 | 73 | 0.0 | 0.0 |
+| gewinner_raten | 1 | 74 | 0.0 | 0.0 |
 
 **Uhrzeit (UTC+1)**
 
