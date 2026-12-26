@@ -1,63 +1,63 @@
-# Clipgang Report – 26.12.2026 10:50 Uhr
+# Clipgang Report – 26.12.2026 18:38 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Fibii | [W](https://www.twitch.tv/fibii/clip/ColdComfortableChickpeaDansGame-sk_XHb0fmCnaO346) | 67 | 16s |
-| 2 | Fibii | [wuhu](https://www.twitch.tv/fibii/clip/LuckyWonderfulTildeUWot-LgcDupiN7Xlp3fJT) | 64 | 30s |
-| 3 | Fibii | [KI](https://www.twitch.tv/fibii/clip/PreciousCrackySalsifyFeelsBadMan-vGJSGfXmGnANq6MM) | 58 | 30s |
-| 4 | Fibii | [wollt eh duschen](https://www.twitch.tv/fibii/clip/CrazySmellyCrabNerfRedBlaster-ZSFNYE0s8pmozmp5) | 56 | 21s |
-| 5 | jennydiedroge | [Bauernprotest](https://www.twitch.tv/jennydiedroge/clip/GentleStrongCocoaBudStar-dmU3ZVaHmauGZ1Gw) | 56 | 30s |
-| 6 | QuiiX_TTV | [Nur verrückte am Strand](https://www.twitch.tv/quiix_ttv/clip/ElegantSteamyPieTBTacoLeft-BNwBa2zeDZOTjW3g) | 43 | 32s |
-| 7 | mamaxsamedi | [wieso hast du mich erkannt !](https://www.twitch.tv/mamaxsamedi/clip/FairMoralCattleKappaWealth-1dHbQWcdhamTsGDv) | 41 | 30s |
-| 8 | LadyOnlyFails | [Das fragen wir uns auch](https://www.twitch.tv/ladyonlyfails/clip/SmoothFunnySharkKeepo-che1oQMuEK-w0vuK) | 33 | 29s |
-| 9 | miss_parabellum | [Jumpscare Alvan Ghost 🧟‍♂️👻](https://www.twitch.tv/miss_parabellum/clip/PowerfulUnusualLegTBCheesePull-9dQ3X-fUgdilS15a) | 30 | 30s |
-| 10 | Heideltraut | [💛🌴 LUCKYV.de -> Frohe Weihnachten! <- Subs 35% reduziert](https://www.twitch.tv/heideltraut/clip/InquisitiveWrongWolverineUnSane-tDg03G2fjXyqmpUL) | 28 | 30s |
-| 11 | LadyOnlyFails | [War das ein Fan Girl ?](https://www.twitch.tv/ladyonlyfails/clip/FancyArtsyNikudonWOOP-siq1JZmniDOdKk3f) | 27 | 19s |
-| 12 | Dili | [Bauchplatscher der etwas extremeren Art](https://www.twitch.tv/dili/clip/CourteousLuckyTofuTF2John-A90i1qYNVjajjMTH) | 26 | 43s |
-| 13 | SenpaiMelone | [Have a nice day!](https://www.twitch.tv/senpaimelone/clip/TallJazzyTeaSMOrc-cU7WodSmPV7j27ly) | 26 | 10s |
-| 14 | MrStifler_TV | [Ich bin übrigens Single = RUN RUN RUN](https://www.twitch.tv/mrstifler_tv/clip/DifficultThankfulPorcupineEleGiggle-bmQNRqYxUgoyAT8O) | 26 | 18s |
-| 15 | MikeLS_91 | [Treppe 1 - Mike 0](https://www.twitch.tv/mikels_91/clip/ImpossibleCaringPoultryDerp-jJIU9QAKDc9rMzGN) | 24 | 25s |
+| 1 | Fibii | [W](https://www.twitch.tv/fibii/clip/ColdComfortableChickpeaDansGame-sk_XHb0fmCnaO346) | 128 | 16s |
+| 2 | Fibii | [wuhu](https://www.twitch.tv/fibii/clip/LuckyWonderfulTildeUWot-LgcDupiN7Xlp3fJT) | 105 | 30s |
+| 3 | Fibii | [KI](https://www.twitch.tv/fibii/clip/PreciousCrackySalsifyFeelsBadMan-vGJSGfXmGnANq6MM) | 97 | 30s |
+| 4 | Fibii | [wollt eh duschen](https://www.twitch.tv/fibii/clip/CrazySmellyCrabNerfRedBlaster-ZSFNYE0s8pmozmp5) | 91 | 21s |
+| 5 | jennydiedroge | [Bauernprotest](https://www.twitch.tv/jennydiedroge/clip/GentleStrongCocoaBudStar-dmU3ZVaHmauGZ1Gw) | 76 | 30s |
+| 6 | LadyOnlyFails | [Das fragen wir uns auch](https://www.twitch.tv/ladyonlyfails/clip/SmoothFunnySharkKeepo-che1oQMuEK-w0vuK) | 62 | 29s |
+| 7 | Heideltraut | [💛🌴 LUCKYV.de -> Frohe Weihnachten! <- Subs 35% reduziert](https://www.twitch.tv/heideltraut/clip/InquisitiveWrongWolverineUnSane-tDg03G2fjXyqmpUL) | 52 | 30s |
+| 8 | miss_parabellum | [Jumpscare Alvan Ghost 🧟‍♂️👻](https://www.twitch.tv/miss_parabellum/clip/PowerfulUnusualLegTBCheesePull-9dQ3X-fUgdilS15a) | 40 | 30s |
+| 9 | MrStifler_TV | [Ich bin übrigens Single = RUN RUN RUN](https://www.twitch.tv/mrstifler_tv/clip/DifficultThankfulPorcupineEleGiggle-bmQNRqYxUgoyAT8O) | 37 | 18s |
+| 10 | mon_official | [Scooter-Time](https://www.twitch.tv/mon_official/clip/DoubtfulWonderfulOstrichDendiFace-YjwfDMxtR8VdaT2R) | 35 | 27s |
+| 11 | Trymacs | [stinger](https://www.twitch.tv/trymacs/clip/MoldyWildPicklesKeepo-ohxAWV4TEtmcTylt) | 33 | 30s |
+| 12 | Dizzl | [Vorliebe für Hüte schlägt zu](https://www.twitch.tv/dizzl/clip/PlacidBlushingReubenGivePLZ-zuNcOiIW7FmeO3yl) | 29 | 27s |
+| 13 | MikeLS_91 | [Treppe 1 - Mike 0](https://www.twitch.tv/mikels_91/clip/ImpossibleCaringPoultryDerp-jJIU9QAKDc9rMzGN) | 28 | 25s |
+| 14 | Keido_29 | [Instent Karma 🤝💀](https://www.twitch.tv/keido_29/clip/PiercingIcyLampWoofer-JvnteOL4xPtAgv1z) | 25 | 6s |
+| 15 | Okisebi | [Wenn er sich duckt ist sebi coocked](https://www.twitch.tv/okisebi/clip/BlushingAggressiveSnakeChocolateRain-ikjwBfai1bv2uj82) | 24 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| xNikGo | 519 | 🎄Frohe Weihnachten🎄 !holy |
-| F3nixStream | 196 | 🎁🎄Frohe Weihnachten🎄🎁35% auf SubBomben + Free !marvel / !Holy !❄️ |
-| cust730 | 173 | GTA 6 auf ein neues |
-| ChinPanZeee | 86 | They see me rollin' / #10 / GTA VI // #Werbung !emp |
-| AeriStrife | 66 | FROHER 2ter WEIHNACHTSTAG [BLIND] VICE CITY - 035 - Wir spielen Entspa |
-| Lunewaa | 58 | GTA 6✨74% easter eggs and good vibes🎊💖 |
-| Pong_Blog | 44 | 🎄GER/PC/+18🎄12H X-MAS SUB STREAM🎄5-SUB BOMB ALERT🎄!discordbigswing !dc |
-| MrsRoniTV | 27 | [24/7 VOD] Stream vom 25.11.26: 🩷 50% Story, 100% Beziehung 🩷 |
-| Schnirchii | 23 | 🎄Merry Christmas🎄 Heute letzter GTA-Stream!⭐️35 % auf Subs & Bonus-Sub |
-| LouLuxaris | 17 | ✩🌿₊˚.  Merry Chrysler! ✦.  + GTA 6 .✦. / @louluxaris/ !merch !dc ⋆🌿 ⋆⁺ |
-| Frank_Moers1 | 16 | Kapitel 1 endlich abschließen |
-| meloonie24 | 15 | [24/7 VODs] Melcia knüppelt alles um |
-| sonnenbume_88 | 15 | Double B isch da <3 |
-| Underground__TV | 13 | ✅ DROPS AKTIV ✅ GTA 6 ENDLICH GEHT DER WAHNSINN WEITER ✅ JUST 4 FUN ✅ |
-| Smerk28 | 13 | GTA 6 - Chaos mit Herz erobert Vice City 💥💕💥 |
+| Fibii | 2.013 | 🔴HI♥️💲GIFTED SUB RABATT WOHO💲bin washed geworden🔴!juuz !dominos !jbl ᵂ |
+| knirpz | 634 | GTA 6 MIT KNIRPZ / !shop !knabekola !zasta !ubigi !holzkern #werbung |
+| CSYON | 288 | ÜBERFALL-MARATHON in GTA 6 bis zum BUST! |
+| malinskaa | 239 | 🎄 Happy Weihnachten 🎄❤️ 🔥🌴GTA 6 VICE CITY - (72%) 🌴🔥 /❗️dc ❗️insta ❗️t |
+| LadyOnlyFails | 185 | ✨Frohe Weihnachten ✨ / Chapter 4 74% ✨ / !dc |
+| TAURIN_TAURIN | 118 | Feinster Gaming Content(Werbung) |
+| MaddlDaddl | 106 | GTA 6 - Ihr wolltet es - ihr bekommt es! 👀/ *NEUE KARTE*🎅 / !plan !lin |
+| VolkanEsmer | 90 | [2K][!120FPS] INSANE GRAPHIC🎅❤️ FROHE WEIHNACHTEN❤️🎅 🍿GOOD VIBES 🍿NEUE |
+| TimmeyCrew | 65 | 🎅 GTA 6 CHRISTMAS CHAOS 🎄 / Santa Is Not Behaving! 🇺🇸🇩🇪 |
+| sarahley | 55 | [77% Story]🎄Merry Chrstmas / Vice City unsicher machen / !wishlist !do |
+| QueenNerdidala | 48 | Merry Xmas 🎄 GTW.. #Hnnnnwargh #Wookieelove  😊❤️🌺🦖  #nobsg #noCamNoCry |
+| mamaxsamedi | 48 | Bin eher der Grinch & Du? Machen wir den Bums Platin? Sicher!👑!anfasse |
+| DaWhamBam | 39 | / Kaffee & Chill / |
+| BARTSCHERER | 39 | 🔴 Playsi Time Longa !socials |
+| Flowtek95 | 36 | FROHE WEIHNACHTEN - 100% Run kein Story spoiler // !dc !socials |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Fibii | 245 | 4 | – | – |
-| jennydiedroge | 72 | 4 | – | – |
-| miss_parabellum | 62 | 3 | – | – |
-| LadyOnlyFails | 60 | 2 | – | – |
-| mamaxsamedi | 58 | 2 | – | – |
-| Dili | 45 | 3 | – | – |
-| QuiiX_TTV | 43 | 1 | – | – |
-| MrStifler_TV | 39 | 2 | – | – |
-| LULNEY | 37 | 14 | – | – |
-| MikeLS_91 | 36 | 2 | – | – |
-| mon_official | 34 | 2 | – | – |
-| Dizzl | 32 | 3 | – | – |
-| KaizzaxBriiNaGaming | 29 | 2 | – | – |
-| Heideltraut | 28 | 1 | – | – |
-| SenpaiMelone | 26 | 1 | – | – |
+| Fibii | 435 | 7 | 2.013 | 0,22 |
+| BARTSCHERER | 105 | 12 | 39 | 2,69 |
+| jennydiedroge | 93 | 4 | – | – |
+| miss_parabellum | 78 | 3 | – | – |
+| LadyOnlyFails | 63 | 2 | 185 | 0,34 |
+| Dizzl | 60 | 3 | – | – |
+| mon_official | 58 | 2 | – | – |
+| MrStifler_TV | 54 | 2 | – | – |
+| Heideltraut | 52 | 1 | – | – |
+| MikeLS_91 | 44 | 2 | – | – |
+| Okisebi | 44 | 3 | – | – |
+| LULNEY | 39 | 14 | – | – |
+| Trymacs | 33 | 1 | – | – |
+| VolkanEsmer | 32 | 4 | 90 | 0,36 |
+| KnirpzBanane | 28 | 2 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
