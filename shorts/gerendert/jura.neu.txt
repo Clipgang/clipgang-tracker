@@ -1,0 +1,7 @@
+auftraege/jura/2026-53_02_feuerwerk_polen.json
+auftraege/jura/2026-53_05_raketen_balkon.json
+auftraege/jura/2026-53_06_silvesterparty_nachbar.json
+auftraege/jura/2026-53_07_auto_rakete_versicherung.json
+auftraege/jura/2026-53_09_raketenreste_aufraeumen.json
+auftraege/jura/2026-53_11_katze_mietwohnung.json
+auftraege/jura/2026-53_12_fitnessstudio_kuendigen.json

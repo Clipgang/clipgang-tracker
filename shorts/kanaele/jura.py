@@ -981,6 +981,287 @@ def _szene_baum_strasse(t_fall, t, urteil_t=None):
 SZENEN.update({"treppenhaus": _szene_treppenhaus, "baum_strasse": _szene_baum_strasse})
 
 
+# ---------------------------------------------------------------- Szenen KW 53 (Silvester & Co.)
+def _rakete(d, x, y, schraeg=0):
+    d.rectangle((x, y, x + 3, y + 12), fill=ROT)
+    d.polygon(((x, y), (x + 3, y), (x + 1, y - 5)), fill=(255, 255, 255))
+    d.line((x + 1, y + 12, x + 1 + schraeg, y + 30), fill=(120, 80, 40))
+
+
+def _funken(d, cx, cy, q, farben=((255, 80, 80), (255, 220, 90), (90, 200, 255))):
+    for i in range(12):
+        w = i * 0.52
+        r = 4 + 24 * q
+        d.rectangle((cx + math.cos(w) * r, cy + math.sin(w) * r * 0.9, cx + math.cos(w) * r + 1,
+                     cy + math.sin(w) * r * 0.9 + 1), fill=farben[i % 3])
+
+
+def _nachthimmel(d, bis=200):
+    pixel.himmel(d, (14, 18, 48), (52, 44, 92), bis, ferne_ebene=False)
+    for i in range(18):
+        d.point(((i * 47) % 180, (i * 29) % int(bis * 0.6)), fill=(240, 240, 255))
+
+
+def _szene_balkon_rakete(t_fall, t, urteil_t=None):
+    """'balkon_rakete': Mehrfamilienhaus bei Nacht, Figur auf dem Balkon zündet eine Rakete, Nachbar im Fenster darüber."""
+    s = Image.new("RGBA", (pixel.SB, pixel.SH), (20, 22, 40, 255))
+    d = ImageDraw.Draw(s)
+    _nachthimmel(d, 200)
+    d.rectangle((20, 70, 160, 300), fill=(150, 120, 105))
+    d.rectangle((18, 64, 162, 72), fill=(100, 60, 55))
+    for fx in (36, 112):
+        for fy in (88, 150):
+            d.rectangle((fx, fy, fx + 22, fy + 30), fill=(250, 230, 150), outline=(60, 50, 50))
+            d.line((fx + 11, fy, fx + 11, fy + 30), fill=(60, 50, 50))
+    # Nachbar im oberen Fenster rechts
+    d.rectangle((112, 88, 134, 118), fill=(60, 55, 70))
+    d.rectangle((118, 94, 128, 106), fill=(240, 190, 150))
+    # Balkon (Erdgeschoss-Fenster der Figur ersetzt durch Balkon im 2. Stock)
+    d.rectangle((30, 196, 118, 202), fill=(90, 90, 100))
+    for x in range(30, 119, 8):
+        d.line((x, 202, x, 222), fill=(60, 60, 70))
+    d.rectangle((30, 222, 118, 225), fill=(90, 90, 100))
+    knall = 2.3
+    x0 = 56
+    pixel.figur(s, x0, 196, skala=3, palette={"B": (200, 90, 40), "H": (60, 40, 30)})
+    rx = x0 + 28
+    if t_fall < knall:
+        ry = 182
+        _rakete(d, rx, ry)
+        if t_fall > 0.6:
+            for i in range(4):
+                q = (t * 4 + i / 4) % 1
+                d.point((rx + 2 + math.cos(i * 2) * 4 * q, ry - 6 - 6 * q), fill=(255, 220 - i * 30, 90))
+    else:
+        q = clamp((t_fall - knall) / 1.4)
+        ry = 182 - q * 150
+        _rakete(d, rx, int(ry))
+        for i in range(8):
+            d.rectangle((rx + 1, ry + 14 + i * 5, rx + 2, ry + 16 + i * 5), fill=(255, 200 - i * 20, 70))
+        if q >= 0.95 or urteil_t is not None:
+            _funken(d, rx + 10, 36, clamp((t_fall - knall - 1.3) / 1.0) if urteil_t is None else 1.0)
+    if t_fall > knall + 0.5 or urteil_t is not None:
+        if urteil_t is None and t_fall < 4.2:
+            pixel.blase(s, 100, 86, "HEY!", ROT, versatz=40)
+    if urteil_t is not None and urteil_t > 0.6:
+        px, pl = _lauf(urteil_t, 0.6, 1.1, 190, 140)
+        pixel.figur(s, px, 300, pixel.POLIZEI, skala=4, spiegeln=True)
+    return s
+
+
+def _szene_grenze_feuerwerk(t_fall, t, urteil_t=None):
+    """'grenze_feuerwerk': Straße bei Nacht, Grenzschild, Auto mit offenem Kofferraum voller Böllerkisten, Figur lädt ein."""
+    s = Image.new("RGBA", (pixel.SB, pixel.SH), (20, 22, 40, 255))
+    d = ImageDraw.Draw(s)
+    _nachthimmel(d, 200)
+    d.rectangle((0, 236, 180, 320), fill=(66, 68, 78))
+    for x in range(0, 180, 26):
+        d.rectangle((x + 4, 290, x + 16, 292), fill=(210, 212, 220))
+    d.rectangle((0, 226, 180, 236), fill=(120, 120, 128))
+    # Grenzschild + Schranke
+    d.rectangle((150, 130, 153, 236), fill=(200, 200, 205))
+    d.rectangle((126, 120, 178, 150), fill=(30, 80, 190), outline=(255, 255, 255))
+    pixel.wort(d, 130, 123, "PL", (255, 255, 255))
+    d.rectangle((96, 214, 150, 220), fill=(255, 255, 255))
+    for x in range(98, 150, 12):
+        d.rectangle((x, 214, x + 5, 220), fill=ROT)
+    auto = pixel.sprite(pixel.AUTO, spiegeln=True)
+    ax = int(-60 + 90 * ease_out_cubic(clamp(t_fall / 1.5)))
+    s.alpha_composite(auto, (ax, 250))
+    # offener Kofferraum mit Kisten (links am Heck)
+    kx = ax - 4
+    d.rectangle((kx - 16, 262, kx + 4, 270), fill=(70, 70, 78))
+    for i, c in enumerate(((214, 48, 49), (255, 210, 63), (60, 160, 220))):
+        d.rectangle((kx - 14 + i * 6, 252 - i % 2 * 4, kx - 9 + i * 6, 262), fill=c, outline=(30, 30, 30))
+        d.rectangle((kx - 13 + i * 6, 248 - i % 2 * 4, kx - 12 + i * 6, 252 - i % 2 * 4), fill=(255, 255, 255))
+    if t_fall > 1.6:
+        pixel.figur(s, ax + 56, 276, skala=3, geht=t_fall < 2.4, t=t, palette={"B": (40, 150, 90)})
+    if t_fall > 2.2 and urteil_t is None:
+        pixel.blase(s, ax + 52, 238, "Nur 3 Kisten!", (20, 20, 20), versatz=40)
+    if urteil_t is not None and urteil_t > 0.6:
+        px, pl = _lauf(urteil_t, 0.6, 1.1, 190, 130)
+        pixel.figur(s, px, 300, pixel.POLIZEI, skala=4, spiegeln=True)
+        if not pl:
+            pixel.setze(s, pixel.sprite(pixel.ZETTEL), 120, 262)
+    return s
+
+
+def _szene_silvesterparty(t_fall, t, urteil_t=None):
+    """'silvesterparty': Wand zwischen zwei Wohnungen, links Party mit Lichtern und Noten, rechts Figur im Bett."""
+    s = Image.new("RGBA", (pixel.SB, pixel.SH), (40, 30, 60, 255))
+    d = ImageDraw.Draw(s)
+    d.rectangle((0, 0, 88, 320), fill=(70, 40, 100))                      # links: Party
+    d.rectangle((92, 0, 180, 320), fill=(60, 70, 110))                    # rechts: Schlafzimmer
+    d.rectangle((88, 0, 92, 320), fill=(30, 25, 40))                      # Wand
+    d.rectangle((0, 246, 88, 320), fill=(60, 36, 80))
+    d.rectangle((92, 246, 180, 320), fill=(80, 60, 50))
+    farben = ((255, 80, 80), (255, 220, 90), (90, 220, 120), (90, 160, 255))
+    for i in range(7):                                                      # Lichterkette
+        y = 40 + int(8 * math.sin(i))
+        an = (i + int(t * 5)) % 2 == 0
+        c = farben[i % 4]
+        d.rectangle((6 + i * 12, y, 9 + i * 12, y + 3), fill=c if an else tuple(v // 3 for v in c))
+    d.rectangle((6, 40, 84, 41), fill=(30, 30, 30)) if False else None
+    for i, (fx, fy) in enumerate(((20, 220), (52, 230), (70, 214))):         # Partyfiguren hüpfen
+        hop = int(abs(math.sin(t * 7 + i)) * 8)
+        pixel.figur(s, fx, 280 - hop, skala=3, palette={"B": farben[i % 4]})
+    for i in range(3):                                                      # Musiknoten
+        q = (t * 0.8 + i / 3) % 1
+        pixel.wort(d, 20 + i * 24, int(200 - q * 120), "♪", (255, 230, 120))
+    # rechts: Bett mit Figur und Kissen über dem Kopf
+    d.rectangle((100, 236, 176, 262), fill=(200, 200, 215))
+    d.rectangle((100, 230, 176, 240), fill=(90, 60, 50))
+    d.rectangle((104, 226, 130, 240), fill=(250, 250, 255))
+    d.rectangle((110, 240, 176, 262), fill=(90, 130, 200))
+    d.ellipse((110, 224, 126, 238), fill=(240, 190, 150))
+    d.rectangle((106, 216, 134, 228), fill=(250, 250, 255), outline=(150, 150, 160))   # Kissen über dem Kopf
+    zeit = "23:58" if t_fall < 2.5 else "00:00"
+    d.rectangle((126, 170, 174, 188), fill=(20, 20, 24))
+    pixel.wort(d, 130, 169, zeit, (255, 80, 80))
+    if t_fall > 1.8 and urteil_t is None:
+        pixel.blase(s, 106, 212, "RUHE!", ROT, versatz=20)
+    if urteil_t is not None and 0.5 < urteil_t < 2.5:
+        pixel.blase(s, 106, 212, "HMM ...", (20, 20, 20), versatz=20)
+    return s
+
+
+def _szene_auto_rakete(t_fall, t, urteil_t=None):
+    """'auto_rakete': geparktes Auto, Raketenstab auf dem Dach, Rauch, Brandloch, Besitzer kommt dazu."""
+    s = pixel.strasse(False, t)
+    d = ImageDraw.Draw(s)
+    d.rectangle((52, 118, 128, 232), fill=(225, 205, 175))          # Haus in der Lücke
+    for fx in (60, 100):
+        d.rectangle((fx, 140, fx + 18, 164), fill=(170, 220, 245), outline=(80, 60, 40))
+    d.rectangle((76, 190, 100, 232), fill=(110, 70, 40))
+    s.alpha_composite(pixel.sprite(pixel.AUTO), (66, 284))
+    knall = 1.8
+    if t_fall < knall:
+        d.rectangle((94, 270, 96, 284), fill=(120, 80, 40))               # Raketenstab steckt im Dach
+        _rakete(d, 92, 258)
+    elif t_fall < knall + 1.2:
+        q = (t_fall - knall) / 1.2
+        d.rectangle((94, 250 - q * 160, 96, 264 - q * 160), fill=(120, 80, 40))
+        for i in range(6):
+            d.rectangle((92, 270 - i * 5 + q * 10, 94, 273 - i * 5 + q * 10), fill=(255, 200 - i * 25, 70))
+    else:
+        d.ellipse((100, 285, 108, 291), fill=(30, 28, 28))                # Brandloch
+        for i in range(4):
+            q = (t * 1.5 + i / 4) % 1
+            d.rectangle((100 + i * 3, 276 - q * 24, 104 + i * 3, 280 - q * 24), fill=(175, 175, 180))
+    ox, lau = _lauf(t_fall, 2.0, 1.2, 170, 128)
+    if t_fall > 2.0:
+        pixel.figur(s, ox, 300, skala=4, spiegeln=True, geht=lau, t=t, palette={"B": (180, 80, 60)})
+        if not lau and urteil_t is None:
+            pixel.blase(s, ox - 6, 242, "MEIN AUTO!", ROT, versatz=50)
+    if urteil_t is not None and urteil_t > 0.6:
+        px, pl = _lauf(urteil_t, 0.6, 1.1, 190, 150)
+        pixel.figur(s, px, 300, pixel.POLIZEI, skala=4, spiegeln=True)
+    return s
+
+
+def _szene_boellerreste(t_fall, t, urteil_t=None):
+    """'boellerreste': Gehweg am Neujahrsmorgen voller Pappe und Raketenstäbe, Figur mit Besen, Hausfassade."""
+    s = Image.new("RGBA", (pixel.SB, pixel.SH), (70, 72, 80, 255))
+    d = ImageDraw.Draw(s)
+    pixel.himmel(d, (200, 190, 200), (250, 225, 200), 200)
+    pixel.haus(d, 0, 100, 180, 236, (200, 180, 160))
+    d.rectangle((70, 190, 96, 236), fill=(110, 70, 40))
+    d.rectangle((0, 236, 180, 276), fill=(180, 180, 188))
+    d.rectangle((0, 276, 180, 320), fill=(76, 78, 88))
+    reste = ((14, 250, 3, (214, 48, 49)), (30, 258, 3, (255, 210, 63)), (52, 246, 1, (140, 100, 60)),
+             (100, 254, 3, (60, 160, 220)), (126, 248, 1, (140, 100, 60)), (150, 258, 3, (214, 48, 49)),
+             (40, 266, 1, (140, 100, 60)), (84, 264, 3, (255, 255, 255)), (140, 268, 1, (140, 100, 60)))
+    wen = max(0, 1.0 - clamp((t_fall - 1.6) / 2.4)) if urteil_t is None else 0.4
+    for i, (rx, ry, w, c) in enumerate(reste):
+        if (i % 3) / 3 < wen + 0.01:
+            d.rectangle((rx, ry, rx + w + 3, ry + w), fill=c)
+    bx, lau = _lauf(t_fall, 0.1, 1.0, -20, 24)
+    if t_fall == 0:
+        bx, lau = 24, False
+    bx, oben = pixel.figur(s, bx, 296, skala=4, geht=lau, t=t, palette={"B": (90, 130, 90), "H": (60, 40, 30)})
+    kehr = int(math.sin(t * 6) * 4) if not lau else 0
+    d.line((bx + 26, oben + 28, bx + 40 + kehr, 292), fill=(120, 80, 40), width=2)       # Besen
+    d.rectangle((bx + 34 + kehr, 290, bx + 46 + kehr, 296), fill=(200, 160, 70))
+    if not lau and urteil_t is None and t_fall > 1.4:
+        pixel.blase(s, bx, oben - 2, "WER RÄUMT AUF?", (20, 20, 20), versatz=10)
+    if urteil_t is not None and urteil_t > 0.6:
+        px, pl = _lauf(urteil_t, 0.6, 1.1, 190, 120)
+        pixel.figur(s, px, 296, pixel.POLIZEI, skala=4, spiegeln=True)
+    return s
+
+
+def _szene_fitnessstudio(t_fall, t, urteil_t=None):
+    """'fitnessstudio': Empfangstresen mit Vertrag, Kalender "Januar", Figur mit Sporttasche."""
+    s = pixel.innenraum((210, 215, 225), (90, 95, 110), (60, 64, 80), grund=250)
+    d = ImageDraw.Draw(s)
+    d.rectangle((14, 60, 166, 86), fill=(255, 140, 40))                              # Banner
+    pixel.wort(d, 24, 62, "FIT-CLUB", (255, 255, 255))
+    d.rectangle((120, 110, 164, 160), fill=(255, 255, 255), outline=(60, 60, 70))    # Kalender
+    d.rectangle((120, 110, 164, 124), fill=ROT)
+    pixel.wort(d, 128, 109, "JAN", (255, 255, 255))
+    for i in range(12):
+        d.rectangle((124 + (i % 4) * 10, 130 + (i // 4) * 8, 129 + (i % 4) * 10, 134 + (i // 4) * 8), fill=(110, 110, 120))
+    d.rectangle((96, 200, 176, 262), fill=(120, 80, 50))                              # Tresen
+    d.rectangle((96, 196, 176, 202), fill=(170, 120, 80))
+    d.rectangle((120, 184, 148, 196), fill=(255, 255, 255), outline=(60, 60, 70))     # Vertrag
+    d.line((124, 188, 144, 188), fill=(110, 110, 120))
+    d.line((124, 191, 138, 191), fill=(110, 110, 120))
+    d.rectangle((156, 168, 164, 196), fill=(70, 70, 80))                              # Empfangsfigur
+    d.rectangle((154, 160, 166, 170), fill=(240, 190, 150))
+    fx, lau = _lauf(t_fall, 0.1, 1.2, -20, 40)
+    if t_fall == 0:
+        fx, lau = 40, False
+    fx, oben = pixel.figur(s, fx, 280, skala=4, geht=lau, t=t, palette={"B": (60, 120, 200)})
+    d.rectangle((fx + 26, oben + 36, fx + 44, oben + 52), fill=(214, 48, 49), outline=(40, 40, 40))   # Sporttasche
+    if not lau and t_fall > 1.5 and urteil_t is None:
+        pixel.blase(s, fx, oben - 2, "KÜNDIGEN!", (20, 20, 20), versatz=10)
+    if urteil_t is not None and 0.5 < urteil_t < 2.5:
+        pixel.blase(s, fx, oben - 2, "UND JETZT?", ROT, versatz=10)
+    return s
+
+
+def _szene_katze_wohnung(t_fall, t, urteil_t=None):
+    """'katze_wohnung': Wohnzimmer, Katze auf dem Sofa, Vermieter in der Tür mit Zettel 'Keine Haustiere'."""
+    s = pixel.innenraum((225, 205, 175), (140, 100, 70), (110, 80, 60), grund=250)
+    d = ImageDraw.Draw(s)
+    d.rectangle((120, 120, 170, 250), fill=(90, 60, 45))                              # Tür
+    d.rectangle((124, 124, 166, 250), fill=(70, 50, 38))
+    d.rectangle((20, 196, 108, 250), fill=(70, 120, 150))                             # Sofa
+    d.rectangle((20, 180, 108, 200), fill=(90, 140, 170))
+    d.rectangle((14, 192, 26, 250), fill=(60, 105, 135))
+    d.rectangle((102, 192, 114, 250), fill=(60, 105, 135))
+    d.rectangle((26, 90, 70, 140), fill=(170, 220, 245), outline=(80, 60, 40))        # Fenster
+    d.line((48, 90, 48, 140), fill=(80, 60, 40))
+    # Katze auf dem Sofa (Schwanz wedelt)
+    cx, cy = 56, 184
+    d.rectangle((cx, cy, cx + 20, cy + 12), fill=(235, 150, 60))
+    d.rectangle((cx + 16, cy - 8, cx + 28, cy + 4), fill=(235, 150, 60))
+    d.polygon(((cx + 16, cy - 8), (cx + 18, cy - 13), (cx + 21, cy - 8)), fill=(235, 150, 60))
+    d.polygon(((cx + 23, cy - 8), (cx + 26, cy - 13), (cx + 28, cy - 8)), fill=(235, 150, 60))
+    d.point((cx + 20, cy - 3), fill=(20, 20, 20))
+    d.point((cx + 25, cy - 3), fill=(20, 20, 20))
+    wedel = int(math.sin(t * 5) * 5)
+    d.line((cx, cy + 4, cx - 8, cy - 4 + wedel), fill=(235, 150, 60), width=3)
+    # Vermieter kommt in die Tür
+    vx, lau = _lauf(t_fall, 0.2, 1.0, 190, 134)
+    if t_fall == 0:
+        vx, lau = 134, False
+    vx, oben = pixel.figur(s, vx, 262, skala=4, spiegeln=True, geht=lau, t=t, palette={"B": (90, 90, 100), "H": (200, 200, 205)})
+    if not lau:
+        pixel.setze(s, pixel.sprite(pixel.ZETTEL, skala=3), vx - 14, oben + 30)
+        if t_fall > 1.6 and urteil_t is None:
+            pixel.blase(s, vx - 12, oben - 2, "KEINE TIERE!", ROT, versatz=50)
+    if urteil_t is not None and 0.5 < urteil_t < 2.5:
+        pixel.blase(s, vx - 12, oben - 2, "HMM ...", (20, 20, 20), versatz=50)
+    return s
+
+
+SZENEN.update({"balkon_rakete": _szene_balkon_rakete, "grenze_feuerwerk": _szene_grenze_feuerwerk,
+               "silvesterparty": _szene_silvesterparty, "auto_rakete": _szene_auto_rakete,
+               "boellerreste": _szene_boellerreste, "fitnessstudio": _szene_fitnessstudio,
+               "katze_wohnung": _szene_katze_wohnung})
+
+
 BLAU, ORANGE = (60, 120, 220), (235, 130, 40)
 
 

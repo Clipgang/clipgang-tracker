@@ -52,7 +52,7 @@ T = {"hook": 2.4, "abstimmung": 2.6, "stempel": 2.0, "zahl": 3.0, "ergebnis": 2.
      "ende": 3.2, "uebung": 5.0, "statistik": 4.4}
 FALSCH_DAUER = 2.6
 ZYKLUS = {"idle": 2.4, "winken": 1.2, "zeigen": 2.0, "nachdenken": 3.0, "jubeln": 0.9, "kniebeuge": 2.0,
-          "kniebeuge_falsch": 2.0, "liegestuetz_falsch": 1.8, "liegestuetz": 1.8, "plank": 3.0, "ausfallschritt": 2.2, "hampelmann": 1.0,
+          "kniebeuge_falsch": 2.0, "liegestuetz_falsch": 1.8, "liegestuetz": 1.8, "plank": 3.0, "ausfallschritt": 2.2, "ausfallschritt_falsch": 2.2, "hampelmann": 1.0,
           "dehnen": 3.2, "vorbeugen": 3.0, "gehen": 1.1, "atmen": 4.0}
 
 # Thema -> Kulisse / Icon (Wortanfänge, klein)

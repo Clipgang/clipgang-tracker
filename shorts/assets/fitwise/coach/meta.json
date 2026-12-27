@@ -176,6 +176,17 @@
     853,
     755
    ]
+  },
+  "ausfallschritt_falsch": {
+   "frames": 32,
+   "anker": [
+    105.4,
+    1306.5
+   ],
+   "groesse": [
+    556,
+    1056
+   ]
   }
  }
 }
