@@ -135,7 +135,7 @@
   "probleme": []
  },
  "auftraege/jura/2026-53_02_feuerwerk_polen.json": {
-  "dauer_s": 38.1,
+  "dauer_s": 37.6,
   "lufs": -14.1,
   "probleme": []
  },
@@ -150,18 +150,18 @@
   "probleme": []
  },
  "auftraege/jura/2026-53_05_raketen_balkon.json": {
-  "dauer_s": 51.9,
+  "dauer_s": 51.2,
   "lufs": -14.2,
   "probleme": []
  },
  "auftraege/jura/2026-53_06_silvesterparty_nachbar.json": {
-  "dauer_s": 35.5,
-  "lufs": -14.0,
+  "dauer_s": 35.6,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-53_07_auto_rakete_versicherung.json": {
-  "dauer_s": 39.8,
-  "lufs": -14.3,
+  "dauer_s": 39.4,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/jura/2026-53_08_neu_2027_teil2_sprit.json": {
@@ -170,7 +170,7 @@
   "probleme": []
  },
  "auftraege/jura/2026-53_09_raketenreste_aufraeumen.json": {
-  "dauer_s": 46.6,
+  "dauer_s": 46.0,
   "lufs": -14.1,
   "probleme": []
  },
@@ -180,12 +180,12 @@
   "probleme": []
  },
  "auftraege/jura/2026-53_11_katze_mietwohnung.json": {
-  "dauer_s": 41.3,
-  "lufs": -14.2,
+  "dauer_s": 43.4,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-53_12_fitnessstudio_kuendigen.json": {
-  "dauer_s": 50.4,
+  "dauer_s": 50.9,
   "lufs": -14.2,
   "probleme": []
  },
