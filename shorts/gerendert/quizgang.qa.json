@@ -150,7 +150,7 @@
   "probleme": []
  },
  "auftraege/quizgang/2026-53_01_hauptstaedte.json": {
-  "dauer_s": 41.6,
+  "dauer_s": 42.5,
   "lufs": -14.0,
   "probleme": []
  },
@@ -165,12 +165,12 @@
   "probleme": []
  },
  "auftraege/quizgang/2026-53_04_vierschanzentournee.json": {
-  "dauer_s": 43.3,
+  "dauer_s": 43.8,
   "lufs": -14.0,
   "probleme": []
  },
  "auftraege/quizgang/2026-53_05_was_ist_aelter.json": {
-  "dauer_s": 49.2,
+  "dauer_s": 48.0,
   "lufs": -14.0,
   "probleme": []
  },
@@ -200,13 +200,13 @@
   "probleme": []
  },
  "auftraege/quizgang/2026-53_11_gute_vorsaetze.json": {
-  "dauer_s": 42.7,
+  "dauer_s": 41.6,
   "lufs": -14.0,
   "probleme": []
  },
  "auftraege/quizgang/2026-53_12_darts_wm_teil5.json": {
-  "dauer_s": 44.9,
-  "lufs": -14.0,
+  "dauer_s": 41.8,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/quizgang/2026-53_13_heilige_drei_koenige.json": {
@@ -216,7 +216,7 @@
  },
  "auftraege/quizgang/2026-53_14_gta6_fans.json": {
   "dauer_s": 40.1,
-  "lufs": -14.1,
+  "lufs": -14.0,
   "probleme": []
  }
 }
