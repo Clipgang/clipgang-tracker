@@ -1,63 +1,63 @@
-# Clipgang Report – 26.12.2026 22:44 Uhr
+# Clipgang Report – 27.12.2026 06:38 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Fibii | [KI](https://www.twitch.tv/fibii/clip/PreciousCrackySalsifyFeelsBadMan-vGJSGfXmGnANq6MM) | 131 | 30s |
-| 2 | Trymacs | [stinger](https://www.twitch.tv/trymacs/clip/MoldyWildPicklesKeepo-ohxAWV4TEtmcTylt) | 55 | 30s |
-| 3 | miss_parabellum | [Jumpscare Alvan Ghost 🧟‍♂️👻](https://www.twitch.tv/miss_parabellum/clip/PowerfulUnusualLegTBCheesePull-9dQ3X-fUgdilS15a) | 45 | 30s |
-| 4 | Keido_29 | [Instent Karma 🤝💀](https://www.twitch.tv/keido_29/clip/PiercingIcyLampWoofer-JvnteOL4xPtAgv1z) | 36 | 6s |
-| 5 | knirpz | [Grand Theft Auto VI clip at 20m54s](https://www.twitch.tv/knirpz/clip/DepressedJazzyPenguinPlanking-m_fQshNRnOlc1Iea) | 35 | 30s |
-| 6 | Fibii | [hose ist icht so wichtig](https://www.twitch.tv/fibii/clip/DarlingEnjoyableEggplantAllenHuhu-Rfj4OEbw6oIElyov) | 34 | 30s |
-| 7 | iNoiizY | [Merry Christmas 🎄🎁 // !xmas !sale !scuf !AMD !yt !tiktok !insta !dc](https://www.twitch.tv/inoiizy/clip/DepressedRamshackleDiamondRalpherZ-Vo-P6UNLS1RuRQr9) | 30 | 30s |
-| 8 | mon_official | [Volle Breitseite aufs Fernglas](https://www.twitch.tv/mon_official/clip/BombasticOptimisticSwanTBTacoLeft-HlfH24QipEnX8jgN) | 27 | 28s |
-| 9 | Bumblebee_38 | [Charlie der Scheibenwischer](https://www.twitch.tv/bumblebee_38/clip/CaringHonorableWatermelonCoolStoryBob-55qoR0qo9xYtWzBY) | 25 | 60s |
-| 10 | miss_parabellum | [Jason‘s Trip mit Belzebub😈 Endgegner 👾](https://www.twitch.tv/miss_parabellum/clip/EvilPoorSnailCclamChamp-wIYCsr1VKwL4CDJh) | 23 | 26s |
-| 11 | LULNEY | [DUCKTALES TASCHENTÜCHER](https://www.twitch.tv/lulney/clip/CalmGoodCardKappaRoss-5vze4um5E5zEWIcF) | 22 | 24s |
-| 12 | Fibii | [wie oft Crasht sie](https://www.twitch.tv/fibii/clip/StylishHotShrewFrankerZ-kC50L1V_7hn4qI6A) | 21 | 60s |
-| 13 | Pole_203 | [OMG WTF](https://www.twitch.tv/pole_203/clip/DelightfulMiniatureGoldfishChefFrank-TFSqZhAKPJOr8a2y) | 21 | 21s |
-| 14 | KnirpzBanane | [ich versuch mal 7777](https://www.twitch.tv/knirpzbanane/clip/SweetAnnoyingNewtDeIlluminati-2_ospwV4ea22cKAY) | 20 | 24s |
-| 15 | Fibii | [bock auf gta](https://www.twitch.tv/fibii/clip/FlirtyViscousDogRitzMitz-TynQas5yhmOcG-VK) | 20 | 5s |
+| 1 | knirpz | [Grand Theft Auto VI clip at 20m54s](https://www.twitch.tv/knirpz/clip/DepressedJazzyPenguinPlanking-m_fQshNRnOlc1Iea) | 106 | 30s |
+| 2 | Fibii | [hose ist icht so wichtig](https://www.twitch.tv/fibii/clip/DarlingEnjoyableEggplantAllenHuhu-Rfj4OEbw6oIElyov) | 76 | 30s |
+| 3 | Trymacs | [stinger](https://www.twitch.tv/trymacs/clip/MoldyWildPicklesKeepo-ohxAWV4TEtmcTylt) | 72 | 30s |
+| 4 | Fibii | [wie oft Crasht sie](https://www.twitch.tv/fibii/clip/StylishHotShrewFrankerZ-kC50L1V_7hn4qI6A) | 47 | 60s |
+| 5 | Bumblebee_38 | [Charlie der Scheibenwischer](https://www.twitch.tv/bumblebee_38/clip/CaringHonorableWatermelonCoolStoryBob-55qoR0qo9xYtWzBY) | 42 | 60s |
+| 6 | knirpz | [auch maln bisschen sanfter GTA6](https://www.twitch.tv/knirpz/clip/PrettyRoundDuckPeteZarollTie-s6bTI-yVs4PgUPGw) | 41 | 7s |
+| 7 | serk_28 | [🌴 GTA VI – EASTER-EGG-JAGD IN VICE CITY! 👀🔎 GEHEIMNISSE, MYSTERIEN & VERSTECKTE ](https://www.twitch.tv/serk_28/clip/PiliableStylishClipzDoritosChip-HgQ73znYG_AeZE0E) | 41 | 30s |
+| 8 | Fibii | [bock auf gta](https://www.twitch.tv/fibii/clip/FlirtyViscousDogRitzMitz-TynQas5yhmOcG-VK) | 39 | 5s |
+| 9 | KnirpzBanane | [ich versuch mal 7777](https://www.twitch.tv/knirpzbanane/clip/SweetAnnoyingNewtDeIlluminati-2_ospwV4ea22cKAY) | 37 | 24s |
+| 10 | knirpz | ["auch mal bisschen sanfter"](https://www.twitch.tv/knirpz/clip/SincereFineDeerPeteZaroll-1KjGOdT41i5KpAmn) | 26 | 41s |
+| 11 | malinskaa | [Beste Jump](https://www.twitch.tv/malinskaa/clip/BoxyAbnegateDogPeteZarollTie-fSSQKscmkyllCTRK) | 26 | 10s |
+| 12 | Fibii | [Fibii GTA](https://www.twitch.tv/fibii/clip/VibrantBoxyClintmullinsVoteYea-cp9TzfLQ7D9ziD-b) | 26 | 60s |
+| 13 | serk_28 | [coco am lesen](https://www.twitch.tv/serk_28/clip/GlamorousWiseSquirrelBCWarrior-xB5laZKWpgXbV0_e) | 26 | 30s |
+| 14 | tom_brauch_geld | [er ist geflogen wie ein meister](https://www.twitch.tv/tom_brauch_geld/clip/CreativeCalmTofuTheTarFu-xC09q-A43yaTTTha) | 25 | 16s |
+| 15 | Vahnilly | [Hai!](https://www.twitch.tv/vahnilly/clip/MiniatureSoftGullBlargNaut-5rbqCRkDt5YRY-k0) | 24 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| RealMrMovement | 413 | GTA 6 HYPE 🚗🔥 |
-| SelfmadeTV | 272 | GTA Bruch Challenge wird mich nicht brechen! @anonym !kalender |
-| Herr_Currywurst | 270 | 🔥 MERRY WEIHNACHTS FINALATHON 🔥 Geilnachten Richtung JahresFinale 🥳 🍴  |
-| Vahnilly | 214 | CRISIM TLK & gayming ♥️ / !ahead |
-| fabiovamoz | 150 | 120 FPS + PC GRAFIK! / PRÄSIDENTEN VILLA EINNEHMEN und MILITÄR VERNICH |
-| Karagorni | 131 | GTA 6 ist Liebe !rog !socials !pc !rocketgames |
-| ayloschmeilo | 125 | 🎄 Weihnachts-GTAHHHHHHH - Tag 28 🎄 / !elbenwald !kofi !giveaway |
-| celiciious | 116 | Merry Crisis 🎅 Talkies & danach GTA VI 😎🏎️ - 2nd acc von @celi !social |
-| MaddlDaddl | 111 | GTA 6 - Ihr wolltet es - ihr bekommt es! 👀/ *NEUE KARTE*🎅 / !plan !lin |
-| budibros | 97 | Sollen wir es heute wagen? Ich bin noch nicht bereit! |
-| sarahley | 94 | [77% Story]🎄Merry Christmas / Vice City unsicher machen / !wishlist !d |
-| Zaiyana | 94 | Banken sollten auch mal was zurück geben! / Buch 4, Kap. 194 / !Advent |
-| Ina0fficial | 83 | Welches Ende erwartet uns?🎅🏼❄️ GTA6 Kapitel 5˖𓍢ִ໋❀ !clip !wishlist |
-| ElChr1sti4n | 71 | #26 / 91% / Der große Raubüberfall / !dc !socials !ära |
-| OzaruStones | 69 | Reactions Bei Nacht 🙌 Dokkan/Legends, YGO, GTA 6 🙌 Mario Kart/Smash ?? |
+| ChinPanZeee | 270 | Holla at me! / #11 / GTA VI // #Werbung !emp |
+| guirlyyy | 146 | 🌴ROAD TO PLATIN / 50/55 Trophys / NO TWITCHWERBUNG🌴🚗 |
+| MrsRoniTV | 25 | [24/7 VOD] Stream vom 20.11.26: 🩷 GTA VI LUCIA BABY 🩷 |
+| oni_theyokai | 16 | 🎄🎁 2. Weihnachtstag! Letzte Verlosung, Talk, Gaming uvm. 🎁🎄 / !dc !bef |
+| EzahHB | 15 | Heute GTA 6 weiter in der Sucht / 1 Follow = 3 Liegestütze 1 SUB = 10  |
+| BadSchnitzel | 13 | [GER/ENG] [18+] Hilfe, die schießen auf meine Panade / GTA 6 |
+| Metorex_ | 12 | 🏆Story Pushen🏆SUBATHON 2.0 - TAG 6🏆2 Jahre Daily Jubiläum🏆CUSTOM BADGE |
+| heloelqalban | 9 | ZACK BINIT WEG   dc  !tiktok |
+| RealDonEpi | 8 | [Grand Theft Auto 6]  [120 FPS] Willkommen in Vice City !!! Schaffen w |
+| CihansWelt | 5 | First Time GTA VI Der Anfang |
+| Pole_203 | 4 | [DROPS] (98%) COLLECTABLES & SIDE STUFF!!🥳🌴😶‍🌫️SUB = NAME AN GANGBILD🚀 |
+| lilsoftice | 3 | GTA 6 / 91% EASTEREGGS & KARAOKE // Wir singen dir ein Lied :) |
+| figge33 | 3 | GTA 6 PS5 Money Glitch |
+| xcataleya45x | 3 | GTA6 Road to A long Road |
+| patervixog | 2 | GTA VI  Vice Got a Price! |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Fibii | 218 | 5 | – | – |
-| miss_parabellum | 87 | 3 | – | – |
-| knirpz | 56 | 3 | – | – |
-| Trymacs | 55 | 1 | – | – |
-| LULNEY | 39 | 12 | – | – |
-| KnirpzBanane | 39 | 2 | – | – |
-| Keido_29 | 36 | 1 | – | – |
-| iNoiizY | 30 | 1 | – | – |
-| mon_official | 27 | 1 | – | – |
-| Bumblebee_38 | 25 | 1 | – | – |
-| Pole_203 | 21 | 1 | – | – |
-| JeffdeRipper22ttv | 21 | 5 | 12 | 1,75 |
-| Yankeeunit91 | 20 | 4 | 31 | 0,65 |
-| ChinPanZeee | 19 | 1 | – | – |
-| MaddlDaddl | 19 | 8 | 111 | 0,17 |
+| knirpz | 197 | 5 | – | – |
+| Fibii | 188 | 4 | – | – |
+| serk_28 | 145 | 7 | – | – |
+| Trymacs | 72 | 1 | – | – |
+| KnirpzBanane | 61 | 2 | – | – |
+| malinskaa | 58 | 3 | – | – |
+| Vahnilly | 45 | 2 | – | – |
+| Bumblebee_38 | 42 | 1 | – | – |
+| ChinPanZeee | 29 | 3 | 270 | 0,11 |
+| tom_brauch_geld | 25 | 1 | – | – |
+| LadyOnlyFails | 23 | 1 | – | – |
+| Ricardo_VSG | 20 | 1 | – | – |
+| XxGrinchixX | 20 | 20 | 1 | 20,0 |
+| MaddlDaddl | 19 | 8 | – | – |
+| simonliveonair | 18 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
