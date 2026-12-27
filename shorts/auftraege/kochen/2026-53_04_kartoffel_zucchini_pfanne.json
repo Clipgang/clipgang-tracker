@@ -5,7 +5,7 @@
   "titel_muster": "gericht_preis",
   "hook_art": "schock_zahl",
   "hook_varianten": [
-    "Kartoffel-Zucchini-Pfanne für 74 Cent",
+    "Kartoffel-Zucchini-Pfanne für 73 Cent",
     "Eine Pfanne, vier Portionen, kein Fleisch",
     "Rate mal, was Kartoffel-Zucchini-Pfanne kostet"
   ],
@@ -22,7 +22,7 @@
     "chip": "Gleich: der Preis pro Portion",
     "offen": "Rate mal, was die Kartoffel-Zucchini-Pfanne kostet.",
     "rehook": "Und jetzt der Preis:",
-    "zu": "74 Cent pro Portion",
+    "zu": "73 Cent pro Portion",
     "ende": "Morgen: Haferflocken-Pfannkuchen"
   },
   "teaser": "Morgen: Haferflocken-Pfannkuchen",
@@ -52,15 +52,15 @@
           "preis": 0.1
         },
         {
-          "name": "100 g Feta",
-          "preis": 0.75
+          "name": "100 g Hirtenkäse",
+          "preis": 0.72
         },
         {
           "name": "Öl, Paprika, Salz",
           "preis": 0.15
         }
       ],
-      "sprechen": "Ein Kilo Kartoffeln, ein halbes Kilo Zucchini, eine rote Zwiebel, etwas Feta und Gewürze."
+      "sprechen": "Ein Kilo Kartoffeln, ein halbes Kilo Zucchini, eine rote Zwiebel, etwas Hirtenkäse und Gewürze."
     },
     {
       "typ": "schritt",
@@ -80,30 +80,30 @@
       "typ": "schritt",
       "nr": 3,
       "bild": "feta crumbled vegetables",
-      "titel": "Feta drüber",
-      "sprechen": "Mit Paprika würzen und Feta drüberbröseln."
+      "titel": "Käse drüber",
+      "sprechen": "Mit Paprika würzen und Hirtenkäse drüberbröseln."
     },
     {
       "typ": "summe",
       "bild": "potato zucchini skillet",
-      "gesamt": 2.96,
-      "pro_portion": 0.74,
+      "gesamt": 2.93,
+      "pro_portion": 0.73,
       "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
-      "sprechen": "Und jetzt der Preis: Alles zusammen kostet zwei Euro sechsundneunzig. Das sind vierundsiebzig Cent pro Portion."
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet zwei Euro dreiundneunzig. Das sind dreiundsiebzig Cent pro Portion."
     },
     {
       "typ": "ende",
       "bild": "potato zucchini skillet",
-      "text": "Feta oder ohne?",
-      "sprechen": "Feta oder ohne? Schreib es in die Kommentare. Morgen: Haferflocken-Pfannkuchen."
+      "text": "Mit Käse oder ohne?",
+      "sprechen": "Mit Käse oder ohne? Schreib es in die Kommentare. Morgen: Haferflocken-Pfannkuchen."
     }
   ],
   "slot": "2026-12-29T17:00",
-  "erster_kommentar": "Feta oder ohne? Was kommt bei dir in die Pfanne? 🥔👇",
+  "erster_kommentar": "Mit Käse oder ohne? Was kommt bei dir in die Pfanne? 🥔👇",
   "thumbnail_sekunde": 1.2,
   "youtube": {
-    "titel": "Kartoffel-Zucchini-Pfanne für 74 Cent pro Portion 🍽️ #kochen #günstig",
-    "beschreibung": "Kartoffel-Zucchini-Pfanne: 2,96 € für 4 Portionen, 74 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "titel": "Kartoffel-Zucchini-Pfanne für 73 Cent pro Portion 🍽️ #kochen #günstig",
+    "beschreibung": "Kartoffel-Zucchini-Pfanne: 2,93 € für 4 Portionen, 73 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche). Hirtenkäse 250 g 1,79 € (Lidl Milbona, Pressemitteilung 28.01.2026 https://unternehmen.lidl.de/ ).\n\n#kochen #günstigkochen #kochenfürlau",
     "tags": [
       "kartoffelpfanne",
       "zucchini",

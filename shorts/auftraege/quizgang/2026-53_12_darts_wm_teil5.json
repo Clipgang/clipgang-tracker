@@ -7,55 +7,55 @@
   "titel_muster": "aussage_stufe5",
   "hook_art": "challenge",
   "hook_varianten": [
-    "Darts-WM Teil 5: Stufe 5 ist perfekt",
+    "Darts-WM Teil 5: Stufe 5 kennt kaum einer",
     "Morgen ist Finale: Bist du bereit?",
-    "Wie viele Pfeile braucht man für 501?"
+    "Wann war die allererste Darts-WM?"
   ],
   "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
   "stimme": true,
-  "hook": "Darts-WM Teil 5: Stufe 5 ist perfekt",
+  "hook": "Darts-WM Teil 5: Stufe 5 kennt kaum einer",
   "frage": "Darts Wm Teil5",
   "test": {
     "name": "laenge_kurz_vs_normal",
     "variante": "A"
   },
   "loops": {
-    "art": "stufe5_falle",
-    "chip": "Stufe 5 schafft fast keiner",
-    "offen": "Darts-WM Teil 5: Stufe 5 ist perfekt!",
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 kennt kaum einer",
+    "offen": "Darts-WM Teil 5: Stufe 5 kennt kaum einer!",
     "rehook": "Jetzt wird es schwer.",
-    "zu": "Stufe 5: 9",
+    "zu": "Stufe 5: 1978",
     "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare! Morgen ist Finale!"
   },
   "sprechen": {
     "hook": "Darts, Teil fünf!",
     "ansagen": [
-      "Stufe eins. Wo wird die Darts-WM gespielt?",
+      "Stufe eins. Wer ist der Titelverteidiger?",
       "Wie heißt der WM-Pokal?",
       "Wie viele Punkte bringt ein einzelner Pfeil höchstens?",
-      "Jetzt wird es schwer. Was ist das Maximum mit drei Pfeilen?",
-      "Stufe fünf! Wie viele Pfeile braucht man mindestens für fünfhunderteins?"
+      "Jetzt wird es schwer. Wie hoch hängt die Mitte der Scheibe?",
+      "Stufe fünf! Wann war die erste Darts-WM?"
     ],
     "antworten": [
-      "Im Ally Pally in London!",
+      "Luke Littler!",
       "Sid-Waddell-Trophäe!",
       "Sechzig!",
-      "Hundertachtzig!",
-      "Neun! Das heißt Nine-Darter, ein perfektes Leg."
+      "Einen Meter dreiundsiebzig!",
+      "Neunzehnhundertachtundsiebzig!"
     ],
     "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare! Morgen ist Finale!"
   },
   "fragen": [
     {
-      "frage": "Wo wird die Darts-WM gespielt?",
+      "frage": "Wer ist der Titelverteidiger?",
       "visual": {
         "typ": "bild",
         "suche": "dartboard close up",
-        "ersatz": "Wo?"
+        "ersatz": "Titelverteidiger?"
       },
-      "antwort": "Alexandra Palace",
-      "zusatz": "London",
-      "fakt": "Fans nennen die Halle nur Ally Pally."
+      "antwort": "Luke Littler",
+      "zusatz": "Weltmeister 2025 und 2026",
+      "fakt": "Er gewann die letzten beiden Weltmeistertitel."
     },
     {
       "frage": "Wie heißt der WM-Pokal?",
@@ -78,41 +78,44 @@
       "fakt": "Das Bull bringt nur fünfzig."
     },
     {
-      "frage": "Was ist das Maximum mit drei Pfeilen?",
+      "frage": "Wie hoch hängt die Mitte der Scheibe?",
       "visual": {
         "typ": "zahlenstrahl",
         "von": 100,
-        "bis": 200,
-        "einheit": "",
-        "text": "Maximum?"
+        "bis": 250,
+        "einheit": "cm",
+        "text": "Wie hoch?"
       },
-      "antwort": "180",
-      "zusatz": "3 × Triple 20",
-      "fakt": "Fans brüllen dann laut One hundred and eighty.",
+      "antwort": "1,73 m",
+      "zusatz": "Bull bis Boden",
+      "fakt": "Die Wurflinie ist zwei Meter siebenunddreißig entfernt.",
       "fakt_visual": {
         "typ": "balken",
         "werte": [
           [
-            "Maximum",
-            180
+            "Höhe Bull",
+            173
           ],
           [
-            "Höchstes Finish",
-            170
+            "Abstand Wurflinie",
+            237
           ]
         ],
-        "einheit": "Punkte"
+        "einheit": "cm"
       }
     },
     {
-      "frage": "Wie viele Pfeile braucht man mindestens für 501?",
+      "frage": "Wann war die erste Darts-WM?",
       "visual": {
-        "typ": "text",
-        "text": "501 = ? Pfeile"
+        "typ": "zahlenstrahl",
+        "von": 1960,
+        "bis": 2000,
+        "einheit": "",
+        "text": "Welches Jahr?"
       },
-      "antwort": "9",
-      "zusatz": "Nine-Darter",
-      "fakt": "Ein perfektes Leg heißt Nine-Darter."
+      "antwort": "1978",
+      "zusatz": "Nottingham",
+      "fakt": "Erster Weltmeister war der Waliser Leighton Rees."
     }
   ],
   "slot": "2027-01-02T18:30",
@@ -128,13 +131,13 @@
     ]
   },
   "youtube": {
-    "titel": "Darts-WM Teil 5: Stufe 5 ist das perfekte Leg 🎯 #darts #quiz",
-    "beschreibung": "Darts-WM Teil 5: Stufe 5 ist perfekt. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Darts-WM 11.12.2026–03.01.2027 im Alexandra Palace London, Finale So 03.01. (Sportschau Spielplan, 24.12.2026 https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html ); Sid-Waddell-Trophäe (PDC https://www.pdc.tv/ ); Punkte: Triple 20 = 60, Bull = 50, Maximum 180, höchstes Finish 170, 501 mit mindestens 9 Pfeilen (Nine-Darter) – Regeln des Steeldarts.\n\n#quiz #allgemeinwissen #professorclever",
+    "titel": "Darts-WM Teil 5: Stufe 5 kennt kaum einer 🎯 #darts #quiz",
+    "beschreibung": "Darts-WM Teil 5: Stufe 5 kennt kaum einer. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Darts-WM 11.12.2026–03.01.2027 im Alexandra Palace London, Finale So 03.01. (Sportschau Spielplan, 24.12.2026 https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html ); Sid-Waddell-Trophäe (PDC https://www.pdc.tv/ ); Titelverteidiger Luke Littler, Weltmeister 2025 und 2026 (Sky Sports, 03.01.2026 https://www.skysports.com/darts/news/12288/13489993/world-darts-championship-2026-luke-littler-thrashes-gian-van-veen-in-final-to-retain-title-at-alexandra-palace ); Punkte: Triple 20 = 60, Bull = 50 (Regeln des Steeldarts); Bull-Mitte 1,73 m über dem Boden, Wurflinie 2,37 m (Dartscheiben-Maße, Western Australia DLGSC https://dlgsc.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts ); erste Darts-WM 1978 in Nottingham, Sieger Leighton Rees aus Wales (https://en.wikipedia.org/wiki/1978_BDO_World_Darts_Championship ).\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "darts",
       "darts wm",
       "darts wm 2027",
-      "nine darter",
+      "luke littler",
       "quiz",
       "professor clever"
     ]

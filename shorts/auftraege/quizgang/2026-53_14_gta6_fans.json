@@ -33,14 +33,14 @@
       "Stufe eins. In welcher Stadt spielt GTA sechs?",
       "Wie heißt der Bundesstaat?",
       "Wie heißen die beiden Hauptfiguren?",
-      "Jetzt wird es schwer. Auf welcher echten Stadt basiert Vice City?",
+      "Jetzt wird es schwer. Wann erschien GTA sechs?",
       "Stufe fünf! Wann kam das erste GTA Vice City raus?"
     ],
     "antworten": [
       "Vice City!",
       "Leonida!",
       "Lucia und Jason!",
-      "Miami!",
+      "Neunzehnter November!",
       "Zweitausendzwei!"
     ],
     "ende": "Wie viele hattest du? Schreib deine Zahl!"
@@ -78,16 +78,14 @@
       "fakt": "Die beiden sind ein Paar."
     },
     {
-      "frage": "Auf welcher echten Stadt basiert Vice City?",
+      "frage": "Wann erschien GTA 6?",
       "visual": {
-        "typ": "entweder_oder",
-        "links": "Miami",
-        "rechts": "Orlando",
-        "text": "Miami oder Orlando?"
+        "typ": "text",
+        "text": "Erscheinungstag?"
       },
-      "antwort": "Miami",
-      "zusatz": "Florida",
-      "fakt": "Florida ist bekannt für Strände und Sümpfe."
+      "antwort": "19. November 2026",
+      "zusatz": "nach zwei Verschiebungen",
+      "fakt": "Vorher wurde der Start zweimal verschoben."
     },
     {
       "frage": "Wann kam GTA: Vice City raus?",
@@ -135,7 +133,7 @@
   },
   "youtube": {
     "titel": "GTA 6: Nur echte Fans schaffen 5 von 5 🌴 #gta6 #quiz",
-    "beschreibung": "GTA 6: Nur echte Fans schaffen 5 von 5. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Rockstar Games, Grand Theft Auto VI: Vice City im Bundesstaat Leonida, Hauptfiguren Lucia und Jason https://www.rockstargames.com/VI ; GTA III 2001, GTA: Vice City 2002, GTA: San Andreas 2004 (Rockstar Games https://www.rockstargames.com/games ). Vice City ist an Miami angelehnt, Leonida an Florida (Rockstar Newswire).\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "GTA 6: Nur echte Fans schaffen 5 von 5. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Rockstar Games, Grand Theft Auto VI: Vice City im Bundesstaat Leonida, Hauptfiguren Lucia und Jason https://www.rockstargames.com/VI ; GTA III 2001, GTA: Vice City 2002, GTA: San Andreas 2004 (Rockstar Games https://www.rockstargames.com/games ). Leonida ist an Florida angelehnt (Rockstar Newswire). Erscheinungstag 19.11.2026 nach Verschiebungen von 2025 auf 26.05.2026 und dann auf 19.11.2026 (TechRadar https://www.techradar.com/gaming/grand-theft-auto-6-delayed-again-but-itll-still-ship-in-2026 ; Boston Globe 20.11.2026 https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/ ).\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "gta 6",
       "gta vi",

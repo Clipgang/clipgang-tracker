@@ -1,0 +1,1440 @@
+{
+  "woche": "2026-53",
+  "erstellt": "2026-12-27 Agent 4 (Qualität)",
+  "hinweis": "Nur Videos in 'videos' werden hochgeladen. Entfernen per 'raus <kanal> <nr>'. kochen: Kanal noch nicht verbunden. quizgang 12 (Darts Teil 5) nur, wenn Teil 4 beim Mittwochs-Check >= 300 Aufrufe hat, sonst ersetzen.",
+  "videos": [
+    {
+      "kanal": "gymfakten",
+      "nr": "01",
+      "auftrag": "auftraege/gymfakten/2026-53_01_fruehstueck_teil5.json",
+      "slot": "2026-12-28T07:30",
+      "titel": "Frühstück Teil 5: Porridge mit Apfel in 2 Minuten 🥣 #frühstück #gesund",
+      "beschreibung": "Frühstück Teil 5: Porridge mit Apfel in 2 Minuten\n\nFrühstück Teil 5: Porridge mit Apfel in 2 Minuten. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Deutsche Gesellschaft für Ernährung: Richtwert mindestens 30 g Ballaststoffe pro Tag für Erwachsene https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/ und https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/faq/DGE-FAQ-Ballaststoffe-2021.pdf (60 g Haferflocken = 5,8 g Ballaststoffe) ; Haferflocken ca. 10 g Ballaststoffe pro 100 g (Bundeslebensmittelschlüssel, Nährwertangabe der Packung). Haferflocken XXL 1 kg 1,19 € bei Lidl ab 28.12.2026 (kaufDA) https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "porridge",
+        "frühstück",
+        "haferflocken",
+        "gesund frühstücken",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "01",
+      "auftrag": "auftraege/gehaltscheck/2026-53_01_mindestlohn_plus_monat.json",
+      "slot": "2026-12-28T08:30",
+      "titel": "Mindestlohn 2027: So viel mehr im Monat 💶 #mindestlohn #gehalt",
+      "beschreibung": "Mindestlohn ab Freitag: Wie viel mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Mindestlohn 14,60 € ab 01.01.2027 (13,90 € in 2026), Fünfte Mindestlohnanpassungsverordnung https://www.gesetze-im-internet.de/milov5/ ; Bundesregierung, Neuregelungen Januar 2027 https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604. Rechnung: (14,60 € − 13,90 €) × 40 h × 52 Wochen ÷ 12 = 121,33 € brutto pro Monat.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "mindestlohn 2027",
+        "14,60",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "01",
+      "auftrag": "auftraege/kochen/2026-53_01_zwiebelsuppe.json",
+      "slot": "2026-12-28T11:00",
+      "titel": "Zwiebelsuppe für 47 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Zwiebelsuppe: 1,88 € für 4 Portionen, 47 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "zwiebelsuppe",
+        "günstig kochen",
+        "suppe",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "02",
+      "auftrag": "auftraege/gehaltscheck/2026-53_02_schaetz_median_deutschland.json",
+      "slot": "2026-12-28T11:30",
+      "titel": "Schätz mal: Was verdient die Mitte in Deutschland? 📊 #gehalt #median",
+      "beschreibung": "Schätz mal: Was verdient die Mitte?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Bundesagentur für Arbeit, Entgelte 2025 (Presseinfo 27 vom 20.07.2026): Median Vollzeit 4.217 €, Männer 4.328 €, Frauen 4.019 €, unter 25 3.202 €, ab 55 4.362 €, ohne Berufsabschluss 3.133 €, mit Berufsabschluss 4.069 €, Akademiker 6.146 €; Hamburg 4.768 €, Baden-Württemberg 4.546 €, Hessen 4.530 €, Sachsen-Anhalt 3.563 €, Thüringen 3.508 €, Mecklenburg-Vorpommern 3.497 € https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "gehalt deutschland",
+        "median gehalt",
+        "durchschnittsgehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "02",
+      "auftrag": "auftraege/gymfakten/2026-53_02_challenge_tag8.json",
+      "slot": "2026-12-28T12:00",
+      "titel": "Tag 8 von 30: Hampelmann Level 2 💪 #fitness #challenge",
+      "beschreibung": "Tag 8 von 30: Hampelmann Level 2. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "hampelmann",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "01",
+      "auftrag": "auftraege/jura/2026-53_01_gutschein_auszahlen.json",
+      "slot": "2026-12-28T12:30",
+      "titel": "Gutschein bekommen: Muss der Laden auszahlen? 🎁 #recht #gutschein",
+      "beschreibung": "Gutschein bekommen, aber lieber Geld: Muss der Laden auszahlen?\n\nKein gesetzlicher Anspruch auf Barauszahlung eines Gutscheins; regelmäßige Verjährung drei Jahre ab Jahresende (§§ 195, 199 BGB); Rückzahlung u. a. bei Unmöglichkeit der Leistung (z. B. Geschäftsaufgabe). Verbraucherzentrale: https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-was-sie-beim-einloesen-beachten-sollten-13419\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "gutschein",
+        "gutschein auszahlen",
+        "verbraucherrecht",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "01",
+      "auftrag": "auftraege/quizgang/2026-53_01_hauptstaedte.json",
+      "slot": "2026-12-28T12:30",
+      "titel": "Hauptstädte: Stufe 5 ist eine fiese Falle 🌍 #erdkunde #quiz",
+      "beschreibung": "Hauptstädte: Stufe 5 ist eine Falle. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Australian Bureau of Statistics, Regional Population 2024-25, Stand 30.06.2025 (Sydney 5,64 Mio., Melbourne 5,44 Mio., Canberra 0,48 Mio.) https://www.abs.gov.au/media-centre/media-releases/capital-city-growth-slows ; Ankara Hauptstadt seit 13.10.1923, Brasília eingeweiht 21.04.1960 nach Baubeginn 1956 (Britannica https://www.britannica.com/place/Brasilia ); Schweiz: Bundesverfassung nennt keine Hauptstadt, Bern ist Bundesstadt (admin.ch https://www.admin.ch/gov/de/start/bundesrecht/bundesverfassung.html )\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "hauptstädte quiz",
+        "erdkunde",
+        "allgemeinwissen",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "02",
+      "auftrag": "auftraege/kochen/2026-53_02_champignon_nudeln.json",
+      "slot": "2026-12-28T17:00",
+      "titel": "Champignon-Rahm-Nudeln für 77 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Champignon-Rahm-Nudeln: 3,07 € für 4 Portionen, 77 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "champignon nudeln",
+        "schnelles essen",
+        "günstig kochen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "03",
+      "auftrag": "auftraege/gehaltscheck/2026-53_03_friseur.json",
+      "slot": "2026-12-28T17:30",
+      "titel": "Friseur: So viel verdient man wirklich 💶 #gehalt #beruf",
+      "beschreibung": "Was verdient eigentlich ein Friseur?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html · BIBB, Tarifliche Ausbildungsvergütungen 2025 (05.02.2026): Durchschnitt 1.209 € (+76 €, +6,7 %), öffentlicher Dienst 1.329 €, Hauswirtschaft 1.295 €, Industrie und Handel 1.266 €, Landwirtschaft 1.188 €, freie Berufe 1.098 €, Handwerk 1.093 €; Milchtechnologe/-in 1.463 €, Kaufmann/-frau für Versicherungen und Finanzanlagen 1.404 €, Friseur/-in 727 € https://www.bibb.de/dokumente/pdf/finalpmtariflicheausbildungsvergütungen.pdf\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "friseur gehalt",
+        "friseur",
+        "gehalt",
+        "was verdient",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "02",
+      "auftrag": "auftraege/jura/2026-53_02_feuerwerk_polen.json",
+      "slot": "2026-12-28T18:30",
+      "titel": "Feuerwerk aus Polen mitbringen: Ist das legal? 🧨 #recht #silvester",
+      "beschreibung": "Feuerwerk aus Polen mitbringen: Ist das legal? Die Strafe ist höher, als du denkst.\n\nCE-Kennzeichnung mit Nummer der Prüfstelle (z. B. 0589 = BAM) und Registriernummer, deutsche Gebrauchsanleitung; Einfuhr, Besitz und Abbrennen nicht zugelassener Pyrotechnik strafbar (Sprengstoffgesetz, bis drei Jahre); privat im Pkw höchstens 3 kg Netto-Explosivstoffmasse: echo24 (22.12.2026) https://www.echo24.de/leben/verbraucher/feuerwerksverkauf-silvester-2026-verkaufsstart-regeln-verbote-zr-94649978.html ; Verbraucherzentrale (16.12.2026) https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/silvesterfeuerwerk-was-ist-erlaubt-und-sicher-114630\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "feuerwerk polen",
+        "böller",
+        "silvester",
+        "sprengstoffgesetz",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "02",
+      "auftrag": "auftraege/quizgang/2026-53_02_harry_potter_teil3.json",
+      "slot": "2026-12-28T18:30",
+      "titel": "Harry Potter Teil 3: Stufe 5 schafft fast keiner ⚡ #harrypotter #quiz",
+      "beschreibung": "Harry Potter Teil 3: Stufe 5 schafft fast keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: J. K. Rowling, Harry-Potter-Romane (deutsche Ausgabe Carlsen): Fluffy und Harrys Geburtstag 31. Juli (Band 1), Krummbein und Peter Pettigrew (Band 3), Tom Vorlost Riddle / Anagramm „Ist Lord Voldemort“ (Band 2, Übersetzung Klaus Fritz). Rowlings Geburtstag 31.07.: https://www.britannica.com/biography/J-K-Rowling ; 7 Bücher, 8 Filme der Hauptreihe.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "harry potter",
+        "harry potter quiz",
+        "potterhead",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "03",
+      "auftrag": "auftraege/gymfakten/2026-53_03_challenge_tag9.json",
+      "slot": "2026-12-29T07:30",
+      "titel": "Tag 9 von 30: Ausfallschritt Level 2 💪 #fitness #challenge",
+      "beschreibung": "Tag 9 von 30: Ausfallschritt Level 2. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "ausfallschritt",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "04",
+      "auftrag": "auftraege/gehaltscheck/2026-53_04_berufskraftfahrer.json",
+      "slot": "2026-12-29T08:30",
+      "titel": "Berufskraftfahrer: So viel verdient man wirklich 💶 #gehalt #beruf",
+      "beschreibung": "Was verdient eigentlich ein Berufskraftfahrer?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026)\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "lkw fahrer gehalt",
+        "berufskraftfahrer",
+        "gehalt",
+        "was verdient",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "03",
+      "auftrag": "auftraege/kochen/2026-53_03_moehren_ingwer_suppe.json",
+      "slot": "2026-12-29T11:00",
+      "titel": "Möhren-Ingwer-Suppe für 45 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Möhren-Ingwer-Suppe: 1,81 € für 4 Portionen, 45 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "möhrensuppe",
+        "ingwer",
+        "leicht kochen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "05",
+      "auftrag": "auftraege/gehaltscheck/2026-53_05_top5_azubi_bereiche.json",
+      "slot": "2026-12-29T11:30",
+      "titel": "Azubi-Gehalt: Hier verdienst du am meisten 🧰 #ausbildung #gehalt",
+      "beschreibung": "Wo Azubis am meisten verdienen: Top 5\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: BIBB, Tarifliche Ausbildungsvergütungen 2025 (05.02.2026): Durchschnitt 1.209 € (+76 €, +6,7 %), öffentlicher Dienst 1.329 €, Hauswirtschaft 1.295 €, Industrie und Handel 1.266 €, Landwirtschaft 1.188 €, freie Berufe 1.098 €, Handwerk 1.093 €; Milchtechnologe/-in 1.463 €, Kaufmann/-frau für Versicherungen und Finanzanlagen 1.404 €, Friseur/-in 727 € https://www.bibb.de/dokumente/pdf/finalpmtariflicheausbildungsvergütungen.pdf\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "ausbildungsvergütung",
+        "azubi gehalt",
+        "ausbildung",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "04",
+      "auftrag": "auftraege/gymfakten/2026-53_04_66_tage_gewohnheit.json",
+      "slot": "2026-12-29T12:00",
+      "titel": "Im Schnitt 66 Tage bis zur neuen Gewohnheit 🎯 #vorsätze #fitness",
+      "beschreibung": "66 Tage bis zur Gewohnheit: der Trick für deinen Vorsatz\n\n66 Tage bis zur Gewohnheit: der Trick für deinen Vorsatz. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Lally P. et al., How are habits formed: Modelling habit formation in the real world, European Journal of Social Psychology 40(6):998–1009 (2010): Median 66 Tage bis zur Automatisierung (Spanne 18–254, 96 Teilnehmende, University College London), einzelne verpasste Tage ohne messbaren Einfluss https://doi.org/10.1002/ejsp.674 ; DAK/Forsa: 57 % nahmen sich für 2026 mehr Sport vor https://www.nordkurier.de/panorama/vorsaetze-der-deutschen-mehr-zeit-mit-familie-und-freunden-4226648\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "neujahrsvorsätze",
+        "gewohnheit",
+        "66 tage",
+        "motivation",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "03",
+      "auftrag": "auftraege/jura/2026-53_03_silvester_3_dinge.json",
+      "slot": "2026-12-29T12:30",
+      "titel": "3 Dinge, die an Silvester verboten sind 🧨 #recht #silvester",
+      "beschreibung": "3 Dinge, die an Silvester verboten sind. Nummer drei kennt fast keiner.\n\nVerkauf 29.–31.12.2026, Abbrennen von Kategorie F2 nur 31.12./01.01. (§ 22 1. SprengV); Abbrennverbot in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altenheimen sowie besonders brandempfindlichen Gebäuden wie Reet- und Fachwerkhäusern (§ 23 Abs. 1 1. SprengV https://www.gesetze-im-internet.de/sprengv_1/__23.html ); nicht konforme Pyrotechnik strafbar (Sprengstoffgesetz, bis drei Jahre): echo24 (22.12.2026) https://www.echo24.de/leben/verbraucher/feuerwerksverkauf-silvester-2026-verkaufsstart-regeln-verbote-zr-94649978.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "silvester",
+        "böller",
+        "feuerwerk regeln",
+        "verboten",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "03",
+      "auftrag": "auftraege/quizgang/2026-53_03_feuerwerk_farben.json",
+      "slot": "2026-12-29T12:30",
+      "titel": "Silvester-Feuerwerk: Stufe 5 weiß kaum einer 🎆 #silvester #quiz",
+      "beschreibung": "Silvester-Feuerwerk: Stufe 5 weiß kaum einer. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Flammenfarben: Strontium rot, Barium grün, Natrium gelb, Kupfer blau; Blau gilt als schwierigste Farbe (Royal Society of Chemistry, The chemistry of fireworks https://edu.rsc.org/feature/the-chemistry-of-fireworks/2020245.article ; American Chemical Society https://www.acs.org/pressroom/presspacs/2016/acs-presspac-june-29-2016/the-chemistry-of-fireworks.html ). Schallgeschwindigkeit in Luft rund 343 m/s bei 20 °C, Licht rund 300.000 km/s (Faktor ca. 870.000). 360 km/h = 100 m/s.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "feuerwerk",
+        "silvester",
+        "chemie",
+        "wissenschaft",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "04",
+      "auftrag": "auftraege/kochen/2026-53_04_kartoffel_zucchini_pfanne.json",
+      "slot": "2026-12-29T17:00",
+      "titel": "Kartoffel-Zucchini-Pfanne für 73 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Kartoffel-Zucchini-Pfanne: 2,93 € für 4 Portionen, 73 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche). Hirtenkäse 250 g 1,79 € (Lidl Milbona, Pressemitteilung 28.01.2026 https://unternehmen.lidl.de/ ).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "kartoffelpfanne",
+        "zucchini",
+        "vegetarisch",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "06",
+      "auftrag": "auftraege/gehaltscheck/2026-53_06_silvester_zuschlag.json",
+      "slot": "2026-12-29T17:30",
+      "titel": "Silvester und Neujahr arbeiten: Das ist steuerfrei 🎆 #gehalt #steuern",
+      "beschreibung": "Silvester arbeiten: Was ist steuerfrei?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: § 3b Einkommensteuergesetz: steuerfreie Zuschläge u. a. 31.12. ab 14 Uhr und gesetzliche Feiertage (1.1.) bis 125 % des Grundlohns, Nachtarbeit 25 % https://www.gesetze-im-internet.de/estg/__3b.html . Kein gesetzlicher Anspruch auf Zuschläge, nur aus Vertrag, Tarif oder Betriebsvereinbarung. Beispiel: 20 € × 125 % = 25 €.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "feiertagszuschlag",
+        "silvester arbeiten",
+        "steuerfrei",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "04",
+      "auftrag": "auftraege/jura/2026-53_04_neu_2027_teil1.json",
+      "slot": "2026-12-29T18:30",
+      "titel": "Neu ab Januar Teil 1: 3 Regeln für dein Geld 📅 #recht #2027",
+      "beschreibung": "Neu ab 2027, Teil 1: Mindestlohn, Minijob, Deutschlandticket\n\nBundesregierung, Was ist neu im Januar 2027? (22.12.2026) https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Haufe (14.12.2026) https://www.haufe.de/recht/die-wichtigsten-rechtlichen-neuerungen-2027_226_705490.html ; Mindestlohn 14,60 € ab 01.01.2027 (Fünfte Mindestlohnanpassungsverordnung https://www.gesetze-im-internet.de/milov5/ ); Minijob-Grenze 633 €; Deutschlandticket 66,80 € statt 63 €.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "neu ab 2027",
+        "mindestlohn 2027",
+        "minijob 2027",
+        "deutschlandticket",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "04",
+      "auftrag": "auftraege/quizgang/2026-53_04_vierschanzentournee.json",
+      "slot": "2026-12-29T18:30",
+      "titel": "Vierschanzentournee: Nur echte Fans schaffen 5 von 5 🎿 #ski #quiz",
+      "beschreibung": "Vierschanzentournee: Nur echte Fans schaffen 5 von 5. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Sportschau, Vierschanzentournee 2026/27: Zeitplan, Favoriten, Preisgeld (23.12.2026): Oberstdorf 28./29.12., Garmisch-Partenkirchen 01.01., Innsbruck 03.01., Bischofshofen 06.01.; erstmals Frauen an allen vier Orten (Flutlicht Bergisel ca. 4,8 Mio. €); Gesamtsieg 100.000 € (Männer), 30.000 € (Frauen); Rekord-Preisgeld 697.200 €; letzter deutscher Gesamtsieger Sven Hannawald 2002 https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html . Hannawald gewann 2001/02 als Erster alle vier Springen. Austragung in Deutschland und Österreich, erste Tournee 1952/53 (Sieger Sepp Bradl, Österreich), Rekordsieger Janne Ahonen (Finnland) mit 5 Gesamtsiegen (Four Hills Tournament, Wikipedia https://en.wikipedia.org/wiki/Four_Hills_Tournament ; vierschanzentournee.com https://www.vierschanzentournee.com/en/history/ ).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "vierschanzentournee",
+        "skispringen",
+        "oberstdorf",
+        "wintersport",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "05",
+      "auftrag": "auftraege/gymfakten/2026-53_05_challenge_tag10.json",
+      "slot": "2026-12-30T07:30",
+      "titel": "Tag 10 von 30: Liegestütz Level 2 💪 #fitness #challenge",
+      "beschreibung": "Tag 10 von 30: Liegestütz Level 2. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "liegestuetz",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "07",
+      "auftrag": "auftraege/gehaltscheck/2026-53_07_maurer.json",
+      "slot": "2026-12-30T08:30",
+      "titel": "Maurer: So viel verdient man wirklich 💶 #gehalt #beruf",
+      "beschreibung": "Was verdient eigentlich ein Maurer?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "maurer gehalt",
+        "handwerk",
+        "gehalt",
+        "was verdient",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "05",
+      "auftrag": "auftraege/kochen/2026-53_05_haferflocken_pfannkuchen.json",
+      "slot": "2026-12-30T11:00",
+      "titel": "Haferflocken-Pfannkuchen für 69 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Haferflocken-Pfannkuchen: 1,38 € für 2 Portionen, 69 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "haferflocken pfannkuchen",
+        "frühstück",
+        "gesund",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "08",
+      "auftrag": "auftraege/gehaltscheck/2026-53_08_deutschlandticket_arbeitszeit.json",
+      "slot": "2026-12-30T11:30",
+      "titel": "Deutschlandticket 66,80 €: So lange arbeitest du dafür 🚆 #gehalt",
+      "beschreibung": "Schätz mal: So lange arbeitest du fürs D-Ticket\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Deutschlandticket 66,80 € ab 01.01.2027 (vorher 63 €): Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Mindestlohn 14,60 € ab 01.01.2027 (13,90 € in 2026), Fünfte Mindestlohnanpassungsverordnung https://www.gesetze-im-internet.de/milov5/ ; Bundesregierung, Neuregelungen Januar 2027 https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604. Rechnung: 66,80 ÷ 14,60 = 4,58 h ≈ 4 h 35 min; 63,00 ÷ 13,90 = 4,53 h ≈ 4 h 32 min.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "deutschlandticket",
+        "66,80",
+        "mindestlohn",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "06",
+      "auftrag": "auftraege/gymfakten/2026-53_06_ausfallschritt_falsch.json",
+      "slot": "2026-12-30T12:00",
+      "titel": "Ausfallschritt: Der typische Fehler mit dem Knie 🦵 #gym #technik",
+      "beschreibung": "Ausfallschritt: So nicht!\n\nAusfallschritt: So nicht! Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Technik-Hinweise nach Trainingslehre: Knie in Verlängerung der Fußspitze, kein Einknicken nach innen (Valgus), Oberkörper aufrecht. ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "ausfallschritt",
+        "technik",
+        "beintraining",
+        "gym anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "05",
+      "auftrag": "auftraege/jura/2026-53_05_raketen_balkon.json",
+      "slot": "2026-12-30T12:30",
+      "titel": "Raketen vom Balkon zünden: Ist das legal? 🎆 #recht #silvester",
+      "beschreibung": "Raketen vom Balkon zünden: Legal? Ein Ort macht es sofort verboten.\n\nAbbrennen von F2 am 31.12./01.01. (§ 22 1. SprengV); Verbot in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altenheimen, Reet- und Fachwerkhäusern (§ 23 1. SprengV https://www.gesetze-im-internet.de/sprengv_1/__23.html ); kommunale Verbotszonen und Bußgeld bis 50.000 €: Joyn newstime (22.12.2026) https://newstime.joyn.de/themen/panorama/silvester2026-wann-beim-feuerwerk-ein-bussgeld-droht-233817 . Hausordnung/Mietvertrag können zusätzliche Regeln enthalten.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "silvester",
+        "balkon",
+        "raketen",
+        "mietrecht",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "05",
+      "auftrag": "auftraege/quizgang/2026-53_05_was_ist_aelter.json",
+      "slot": "2026-12-30T12:30",
+      "titel": "Dose oder Dosenöffner: Was ist älter? Stufe 5 ist fies 🦖 #quiz",
+      "beschreibung": "Was ist älter? Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Laufmaschine von Karl Drais 1817; älteste erhaltene Fotografie Niépce um 1826/27 (Britannica https://www.britannica.com/biography/Nicephore-Niepce ); Konservendose (Patent Peter Durand) 1810, erste Dosenöffner 1855 (Yeates) und 1858 (Warner), vorher Hammer und Meißel (Wikipedia Can opener https://en.wikipedia.org/wiki/Can_opener ); Eiffelturm eröffnet 31.03.1889, Nintendo gegründet 23.09.1889 als Spielkartenhersteller (Nintendo https://www.nintendo.co.jp/corporate/en/history/ ); Döbereiner-Feuerzeug mit Wasserstoff 1823 (https://en.wikipedia.org/wiki/D%C3%B6bereiner%27s_lamp ), Reibe-Streichholz von John Walker 1826/27 (https://en.wikipedia.org/wiki/John_Walker_(inventor) ); Stegosaurus war rund 80 Mio. Jahre ausgestorben, bevor Tyrannosaurus auftrat (USGS https://www.usgs.gov/faqs/did-all-dinosaurs-live-together-and-same-time ).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "was ist älter",
+        "erfindungen",
+        "dinosaurier",
+        "allgemeinwissen",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "06",
+      "auftrag": "auftraege/kochen/2026-53_06_nudelsalat_party.json",
+      "slot": "2026-12-30T17:00",
+      "titel": "Nudelsalat für die Party für 65 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Nudelsalat für die Party: 5,16 € für 8 Portionen, 65 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "nudelsalat",
+        "silvester",
+        "party essen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "09",
+      "auftrag": "auftraege/gehaltscheck/2026-53_09_bundeslaender_gehalt.json",
+      "slot": "2026-12-30T17:30",
+      "titel": "Gehalt nach Bundesland: Platz 1 verdient 1.271 € mehr 🗺️ #gehalt",
+      "beschreibung": "Gehalt nach Bundesland: Wer liegt vorn?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Bundesagentur für Arbeit, Entgelte 2025 (Presseinfo 27 vom 20.07.2026): Median Vollzeit 4.217 €, Männer 4.328 €, Frauen 4.019 €, unter 25 3.202 €, ab 55 4.362 €, ohne Berufsabschluss 3.133 €, mit Berufsabschluss 4.069 €, Akademiker 6.146 €; Hamburg 4.768 €, Baden-Württemberg 4.546 €, Hessen 4.530 €, Sachsen-Anhalt 3.563 €, Thüringen 3.508 €, Mecklenburg-Vorpommern 3.497 € https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen. Differenz Hamburg − Mecklenburg-Vorpommern = 1.271 €.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "gehalt bundesland",
+        "gehalt hamburg",
+        "ost west gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "06",
+      "auftrag": "auftraege/jura/2026-53_06_silvesterparty_nachbar.json",
+      "slot": "2026-12-30T18:30",
+      "titel": "Nachbar feiert Silvester bis 4 Uhr: Musst du das hinnehmen? 🥳 #recht",
+      "beschreibung": "Nachbar feiert Silvester bis vier Uhr: Musst du das hinnehmen? Die Antwort überrascht fast alle.\n\nNachtruhe (in der Regel 22–6 Uhr) nach den Landes-Immissionsschutzgesetzen bzw. Lärmschutzverordnungen der Länder; an Silvester gilt eine erweiterte Toleranzgrenze, aber keine feste Uhrzeit und kein Freibrief, das Gebot der Rücksichtnahme bleibt: Deutscher Mieterbund https://mieterbund.de/aktuelles/meldungen/silvesterparty-2/ . Bei Ruhestörung Ordnungsamt oder Polizei.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "silvester",
+        "nachbarn",
+        "lärm",
+        "nachtruhe",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "06",
+      "auftrag": "auftraege/quizgang/2026-53_06_emoji_games.json",
+      "slot": "2026-12-30T18:30",
+      "titel": "Erkennst du alle 5 Games an den Emojis? 🎮 #gaming #quiz",
+      "beschreibung": "Erkennst du alle 5 Games an den Emojis?. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Mario als „Jumpman“ in Donkey Kong 1981 (Nintendo https://www.nintendo.com/jp/corporate/history/ ); Minecraft über 300 Mio. verkauft (Mojang, Okt. 2023 https://www.minecraft.net/en-us/article/minecraft-surpasses-300-million-copies-sold ); GTA V über 200 Mio. (Take-Two, Geschäftsbericht 2024 https://ir.take2games.com/ ); Fortnite Battle Royale seit 26.09.2017 (Epic Games); EA Sports FC seit 2023, vorher FIFA (EA https://www.ea.com/de-de/games/ea-sports-fc ); GTA 6 spielt in Vice City im Bundesstaat Leonida (Rockstar Games, Trailer 1 https://www.rockstargames.com/VI ).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "emoji quiz",
+        "gaming",
+        "gta 6",
+        "minecraft",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "07",
+      "auftrag": "auftraege/gymfakten/2026-53_07_challenge_tag11.json",
+      "slot": "2026-12-31T07:30",
+      "titel": "Tag 11 von 30: Kniebeuge Level 3 💪 #fitness #challenge",
+      "beschreibung": "Tag 11 von 30: Kniebeuge Level 3. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "kniebeuge",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "10",
+      "auftrag": "auftraege/gehaltscheck/2026-53_10_altenpflege.json",
+      "slot": "2026-12-31T08:30",
+      "titel": "Altenpflegefachkraft: So viel verdient man wirklich 💶 #gehalt #beruf",
+      "beschreibung": "Was verdient eigentlich eine Altenpflegefachkraft?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026) · Pflege-Mindestlohn Fachkräfte 21,58 €/h ab 01.07.2027: 7. Pflegearbeitsbedingungenverordnung § 2 https://www.gesetze-im-internet.de/pflegearbbv_7/__2.html\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "altenpflege gehalt",
+        "pflege",
+        "gehalt",
+        "was verdient",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "07",
+      "auftrag": "auftraege/kochen/2026-53_07_partybroetchen.json",
+      "slot": "2026-12-31T11:00",
+      "titel": "Partybrötchen für 41 Cent pro Hälfte 🍽️ #kochen #günstig",
+      "beschreibung": "Partybrötchen: 5,78 € für 14 Hälften, 41 Cent pro Hälfte. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "partybrötchen",
+        "silvester",
+        "fingerfood",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "11",
+      "auftrag": "auftraege/gehaltscheck/2026-53_11_bbg_krankenkasse_2027.json",
+      "slot": "2026-12-31T11:30",
+      "titel": "Ab diesem Gehalt steigt dein Kassenbeitrag nicht mehr 🏥 #gehalt #2027",
+      "beschreibung": "Ab diesem Gehalt steigt dein Kassenbeitrag nicht mehr\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Beitragsbemessungsgrenze Kranken- und Pflegeversicherung 2027: 6.375 € pro Monat (2026: 5.812,50 €): Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Haufe https://www.haufe.de/recht/die-wichtigsten-rechtlichen-neuerungen-2027_226_705490.html\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "beitragsbemessungsgrenze 2027",
+        "krankenkasse",
+        "gehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "08",
+      "auftrag": "auftraege/gymfakten/2026-53_08_plank_falsch.json",
+      "slot": "2026-12-31T12:00",
+      "titel": "Plank: Der häufigste Fehler und so geht es richtig ⏱️ #gym #technik",
+      "beschreibung": "Plank: So nicht!\n\nPlank: So nicht! Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Technik-Hinweise nach Trainingslehre: Körper in einer Linie, keine durchhängende Hüfte (Hohlkreuz), Bauch und Gesäß angespannt; nur so lange halten, wie die Linie sauber bleibt. ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "plank",
+        "technik",
+        "bauchtraining",
+        "core",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "07",
+      "auftrag": "auftraege/jura/2026-53_07_auto_rakete_versicherung.json",
+      "slot": "2026-12-31T12:30",
+      "titel": "Rakete trifft dein Auto: Bleibst du auf dem Schaden sitzen? 🚗 #recht",
+      "beschreibung": "Rakete trifft dein Auto, keiner war es: Bleibst du auf dem Schaden sitzen?\n\nVerbraucherzentrale, Silvesterfeuerwerk (16.12.2026): unbeabsichtigte Schäden an Dritten über die Privathaftpflicht des Verursachers; Autoschaden durch Rakete bei unbekanntem Verursacher über die Teilkasko (Brand/Explosion), Vandalismus über die Vollkasko https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/silvesterfeuerwerk-was-ist-erlaubt-und-sicher-114630 . Teilkasko-Schäden führen in der Regel nicht zur Rückstufung (Versicherungsbedingungen prüfen).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "silvester",
+        "auto",
+        "teilkasko",
+        "versicherung",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "07",
+      "auftrag": "auftraege/quizgang/2026-53_07_berliner_krapfen.json",
+      "slot": "2026-12-31T12:30",
+      "titel": "Berliner oder Krapfen? Stufe 5 ist eine Falle 🍩 #silvester #quiz",
+      "beschreibung": "Berliner oder Krapfen? Stufe 5 ist eine Falle. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Regionale Namen Berliner/Pfannkuchen/Krapfen/Kreppel: Atlas zur deutschen Alltagssprache https://www.atlas-alltagssprache.de/ und Berliner Zeitung https://www.berliner-zeitung.de/article/warum-die-rede-vom-krapfen-so-kompliziert-ist-2184969 ; Silvester-Brauch Senf-Berliner: Deutschlandfunk Kultur. Kennedy-Rede 26.06.1963 vor dem Rathaus Schöneberg und Mythos „jelly doughnut“: Bundeszentrale für politische Bildung https://www.bpb.de/kurz-knapp/hintergrund-aktuell/162085/ich-bin-ein-berliner/.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "berliner",
+        "krapfen",
+        "pfannkuchen",
+        "silvester",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "08",
+      "auftrag": "auftraege/kochen/2026-53_08_kartoffelspalten_quark.json",
+      "slot": "2026-12-31T17:00",
+      "titel": "Kartoffelspalten mit Kräuterquark: 1,03 € pro Portion 🍽️ #kochen",
+      "beschreibung": "Kartoffelspalten mit Kräuterquark: 4,13 € für 4 Portionen, 1,03 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "kartoffelspalten",
+        "wedges",
+        "silvester snack",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "12",
+      "auftrag": "auftraege/gehaltscheck/2026-53_12_schaetz_unter_25.json",
+      "slot": "2026-12-31T17:30",
+      "titel": "Schätz mal: Was verdient man unter 25? 🎓 #gehalt #berufseinstieg",
+      "beschreibung": "Schätz mal: Was verdient man unter 25?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Bundesagentur für Arbeit, Entgelte 2025 (Presseinfo 27 vom 20.07.2026): Median Vollzeit 4.217 €, Männer 4.328 €, Frauen 4.019 €, unter 25 3.202 €, ab 55 4.362 €, ohne Berufsabschluss 3.133 €, mit Berufsabschluss 4.069 €, Akademiker 6.146 €; Hamburg 4.768 €, Baden-Württemberg 4.546 €, Hessen 4.530 €, Sachsen-Anhalt 3.563 €, Thüringen 3.508 €, Mecklenburg-Vorpommern 3.497 € https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "gehalt unter 25",
+        "berufseinstieg",
+        "einstiegsgehalt",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "08",
+      "auftrag": "auftraege/jura/2026-53_08_neu_2027_teil2_sprit.json",
+      "slot": "2026-12-31T18:30",
+      "titel": "Spritpreisdeckel ab Januar: Das ändert sich beim Tanken ⛽ #recht #2027",
+      "beschreibung": "Neu ab 2027, Teil 2: Spritpreisdeckel und Tankrabatt\n\nSpritpreisdeckel ab 06.01.2027, erster Höchstpreis am 05.01. veröffentlicht, Berechnung montags bis freitags (Freitagspreis gilt auch am Wochenende) durch die Markttransparenzstelle beim Bundeskartellamt, Autobahn-Aufschlag 35 ct, Tankrabatt (ca. 17 ct/l) endet Ende Dezember: Berliner Zeitung (16.12.2026) https://www.berliner-zeitung.de/article/spritpreisdeckel-startet-am-6-januar-2027-10708792 ; Stuttgarter Zeitung (02.12.2026) https://www.stuttgarter-zeitung.de/wirtschaft/spritpreisdeckel-2027-wo-autofahrer-den-erlaubten-hoechstpreis-nachschauen-koennen-79810329.html ; Bundesregierung, Spritpreisdeckel beschlossen https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/spritpreisdeckel-beschlossen-2463468 ; Höchstpreise auf https://www.bundeskartellamt.de/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "spritpreisdeckel",
+        "tanken",
+        "benzinpreis",
+        "neu ab 2027",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "08",
+      "auftrag": "auftraege/quizgang/2026-53_08_emoji_disney.json",
+      "slot": "2026-12-31T18:30",
+      "titel": "Erkennst du alle 5 Disney-Filme an den Emojis? 🐭 #disney #quiz",
+      "beschreibung": "Erkennst du alle 5 Disney-Filme an den Emojis?. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Der König der Löwen 1994, Die Eiskönigin 2013, Findet Nemo 2003, Oben 2009, Steamboat Willie 18.11.1928 (Disney https://d23.com/ ); Steamboat Willie seit 01.01.2024 in den USA gemeinfrei (Duke Center for the Study of the Public Domain https://web.law.duke.edu/cspd/publicdomainday/2024/ ).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "emoji quiz",
+        "disney",
+        "filme",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "09",
+      "auftrag": "auftraege/gymfakten/2026-53_09_challenge_tag12.json",
+      "slot": "2027-01-01T07:30",
+      "titel": "Tag 12 von 30: Plank Level 3 💪 #fitness #challenge",
+      "beschreibung": "Tag 12 von 30: Plank Level 3. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "plank",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "13",
+      "auftrag": "auftraege/gehaltscheck/2026-53_13_elektroinstallateur.json",
+      "slot": "2027-01-01T08:30",
+      "titel": "Elektroinstallateur: So viel verdient man wirklich 💶 #gehalt #beruf",
+      "beschreibung": "Was verdient eigentlich ein Elektroinstallateur?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026) · Meister/Techniker Durchschnitt 5.405 €: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "elektriker gehalt",
+        "elektroinstallateur",
+        "gehalt",
+        "was verdient",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "09",
+      "auftrag": "auftraege/kochen/2026-53_09_bauernfruehstueck_reste.json",
+      "slot": "2027-01-01T11:00",
+      "titel": "Bauernfrühstück aus Resten: 72 Cent pro Portion 🍽️ #kochen",
+      "beschreibung": "Bauernfrühstück aus Resten: 2,87 € für 4 Portionen, 72 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "bauernfrühstück",
+        "reste",
+        "neujahr",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "14",
+      "auftrag": "auftraege/gehaltscheck/2026-53_14_schaetz_azubi_schnitt.json",
+      "slot": "2027-01-01T11:30",
+      "titel": "Schätz mal: Was verdienen Azubis im Schnitt? 🧰 #ausbildung #gehalt",
+      "beschreibung": "Schätz mal: Was verdienen Azubis?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: BIBB, Tarifliche Ausbildungsvergütungen 2025 (05.02.2026): Durchschnitt 1.209 € (+76 €, +6,7 %), öffentlicher Dienst 1.329 €, Hauswirtschaft 1.295 €, Industrie und Handel 1.266 €, Landwirtschaft 1.188 €, freie Berufe 1.098 €, Handwerk 1.093 €; Milchtechnologe/-in 1.463 €, Kaufmann/-frau für Versicherungen und Finanzanlagen 1.404 €, Friseur/-in 727 € https://www.bibb.de/dokumente/pdf/finalpmtariflicheausbildungsvergütungen.pdf\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "azubi gehalt",
+        "ausbildungsvergütung 2025",
+        "ausbildung",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "10",
+      "auftrag": "auftraege/gymfakten/2026-53_10_neujahr_wach_werden.json",
+      "slot": "2027-01-01T12:00",
+      "titel": "Neujahr: Eine Minute mitmachen und wacher werden 🌅 #neujahr #fitness",
+      "beschreibung": "Neujahr: eine Minute mitmachen und wacher werden\n\nNeujahr: eine Minute mitmachen und wacher werden. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "neujahr",
+        "morgenroutine",
+        "mitmachen",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "09",
+      "auftrag": "auftraege/jura/2026-53_09_raketenreste_aufraeumen.json",
+      "slot": "2027-01-01T12:30",
+      "titel": "Raketenreste vor deiner Tür: Wer muss aufräumen? 🧹 #recht #neujahr",
+      "beschreibung": "Raketenreste vor deiner Tür: Wer muss aufräumen? Die Antwort überrascht fast alle.\n\nAbgebrannte Feuerwerksreste in den Restmüll, Blindgänger als Sonderabfall zum Wertstoffhof, nie erneut zünden: Umweltbundesamt https://www.umweltbundesamt.de/service/uba-fragen/wie-entsorge-ich-feuerwerksreste-abgebrannte ; Verbraucherzentrale (16.12.2026) https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/silvesterfeuerwerk-was-ist-erlaubt-und-sicher-114630 ; grundsätzlich räumt der Verursacher auf, Gehweg-Reinigung durch Anlieger auch bei fremdem Müll: R+V (22.12.2026) https://www.ruv.de/newsroom/infocenter/silvester-beseitigung-abfall ; Reinigungspflicht des Verursachers und Gehweg-Reinigungspflicht der Anlieger nach den Straßenreinigungssatzungen der Gemeinden (z. B. Berlin, Straßenreinigungsgesetz).\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "silvester",
+        "neujahr",
+        "aufräumen",
+        "nachbarn",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "09",
+      "auftrag": "auftraege/quizgang/2026-53_09_2027_in_zahlen.json",
+      "slot": "2027-01-01T12:30",
+      "titel": "Frohes 2027! Stufe 5 weiß fast keiner 🎉 #neujahr #quiz",
+      "beschreibung": "Frohes 2027! Stufe 5 weiß fast keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Kalender: 01.01.2027 und 31.12.2027 sind Freitage, 2027 hat 365 Tage, 2028 ist Schaltjahr (timeanddate.de https://www.timeanddate.de/kalender/?year=2027&country=1 ); Chinesisches Neujahr 06.02.2027, Jahr der Ziege (timeanddate https://www.timeanddate.com/holidays/china/spring-festival ); 2027 und 2029 sind Primzahlen (eigene Rechnung: kein Teiler bis 45).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "2027",
+        "neujahr",
+        "zahlen",
+        "mathe",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "10",
+      "auftrag": "auftraege/kochen/2026-53_10_kartoffelsuppe_neujahr.json",
+      "slot": "2027-01-01T17:00",
+      "titel": "Kartoffelsuppe für 51 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Kartoffelsuppe: 2,02 € für 4 Portionen, 51 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "kartoffelsuppe",
+        "familie",
+        "günstig kochen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "15",
+      "auftrag": "auftraege/gehaltscheck/2026-53_15_midijob_uebergangsbereich.json",
+      "slot": "2027-01-01T17:30",
+      "titel": "Midijob: Weniger Abgaben bis 2.000 € im Monat 💡 #minijob #gehalt",
+      "beschreibung": "Midijob: Weniger Abgaben bis 2.000 €\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Minijob-Grenze 633 € ab 01.01.2027, Midijob ab 633,01 €: Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Übergangsbereich bis 2.000 € mit reduzierten Arbeitnehmerbeiträgen und vollen Rentenansprüchen (§ 20 Abs. 2 SGB IV https://www.gesetze-im-internet.de/sgb_4/__20.html ; Minijob-Zentrale https://www.minijob-zentrale.de/ ).\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "midijob",
+        "übergangsbereich",
+        "minijob 2027",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "10",
+      "auftrag": "auftraege/jura/2026-53_10_attest_ab_tag.json",
+      "slot": "2027-01-01T18:30",
+      "titel": "Attest erst ab Tag 3? Stimmt nicht! 🤒 #arbeitsrecht #recht",
+      "beschreibung": "Krank nach Silvester: Ein Attest brauchst du erst ab Tag drei. Mythos oder Wahrheit?\n\n§ 5 Abs. 1 Entgeltfortzahlungsgesetz: Arbeitsunfähigkeit unverzüglich melden; ärztliche Feststellung bei mehr als drei Kalendertagen spätestens am darauffolgenden Arbeitstag; Arbeitgeber darf sie früher verlangen https://www.gesetze-im-internet.de/entgfg/__5.html ; seit 2023 elektronische AU (eAU), der Arbeitgeber ruft sie bei der Krankenkasse ab.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "krankmeldung",
+        "attest",
+        "arbeitsrecht",
+        "krank",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "10",
+      "auftrag": "auftraege/quizgang/2026-53_10_logos_marken.json",
+      "slot": "2027-01-01T18:30",
+      "titel": "Logo-Quiz: Stufe 5 hast du nie gesehen 👀 #logos #quiz",
+      "beschreibung": "Logo-Quiz: Stufe 5 hast du nie gesehen. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Apple-Logo 1977 von Rob Janoff, Biss gegen Verwechslung mit Kirsche (Interview, Creative Bits https://creativebits.org/interview/interview_rob_janoff_designer_apple_logo/ ); Lacoste-Krokodil nach René Lacostes Spitznamen (Lacoste https://www.lacoste.com/de/lacoste/heritage.html ); Starbucks-Sirene mit zwei Schwänzen aus der griechischen Mythologie (Starbucks https://about.starbucks.com/history/the-story-of-the-siren/ ); Google-Logo: G blau, o rot, o gelb, g blau, l grün, e rot; Toblerone: Bär im Berg steht für Bern (BBC https://www.bbc.com/news/world-europe-65176938 ). Logos werden nur beschrieben, nicht gezeigt.\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "logo quiz",
+        "marken",
+        "allgemeinwissen",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "11",
+      "auftrag": "auftraege/gymfakten/2026-53_11_challenge_tag13.json",
+      "slot": "2027-01-02T07:30",
+      "titel": "Tag 13 von 30: Kombi: Kniebeuge + Hampelmann 💪 #fitness #challenge",
+      "beschreibung": "Tag 13 von 30: Kombi: Kniebeuge + Hampelmann. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "kniebeuge",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "16",
+      "auftrag": "auftraege/gehaltscheck/2026-53_16_werkzeugmechaniker.json",
+      "slot": "2027-01-02T08:30",
+      "titel": "Werkzeugmechaniker: So viel verdient man wirklich 💶 #gehalt #beruf",
+      "beschreibung": "Was verdient eigentlich ein Werkzeugmechaniker?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "werkzeugmechaniker gehalt",
+        "industrie",
+        "gehalt",
+        "was verdient",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "11",
+      "auftrag": "auftraege/kochen/2026-53_11_gebratener_reis.json",
+      "slot": "2027-01-02T11:00",
+      "titel": "Gebratener Reis mit Gemüse: 46 Cent pro Portion 🍽️ #kochen",
+      "beschreibung": "Gebratener Reis mit Gemüse: 1,84 € für 4 Portionen, 46 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche). Reis: Parboiled 1 kg 1,39 € (Aldi/Lidl seit 02.01.2026 https://www.kaufda.de/insights/diese-grundnahrungsmittel-werden-zum-neuen-jahr-guenstiger/ ). Gekochten Reis schnell abkühlen und innerhalb eines Tages verbrauchen (Verbraucherzentrale).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "gebratener reis",
+        "reste",
+        "schnell",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "17",
+      "auftrag": "auftraege/gehaltscheck/2026-53_17_meister_vs_bachelor.json",
+      "slot": "2027-01-02T11:30",
+      "titel": "Meister schlägt Bachelor: Welcher Abschluss bringt mehr? 🎓 #gehalt",
+      "beschreibung": "Welcher Abschluss bringt am meisten?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html. Durchschnittswerte über alle Berufe und Altersgruppen, keine Garantie für den Einzelfall.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "meister oder bachelor",
+        "abschluss gehalt",
+        "studium",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "11",
+      "auftrag": "auftraege/jura/2026-53_11_katze_mietwohnung.json",
+      "slot": "2027-01-02T12:30",
+      "titel": "Vermieter verbietet Katzen: Ist das legal? 🐈 #mietrecht #recht",
+      "beschreibung": "Vermieter verbietet Katzen im Mietvertrag: Legal? Ein Satz ist oft unwirksam.\n\nBGH, Urteil vom 20.03.2013, VIII ZR 168/12: generelles Verbot von Hunde- und Katzenhaltung in AGB unwirksam, Abwägung im Einzelfall; Kleintiere erlaubt https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&Datum=2013-3-20&nr=63580&pos=0&anz=1 ; Mieterbund https://www.mieterbund.de/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "mietrecht",
+        "haustiere",
+        "katze",
+        "vermieter",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "11",
+      "auftrag": "auftraege/quizgang/2026-53_11_gute_vorsaetze.json",
+      "slot": "2027-01-02T12:30",
+      "titel": "Gute Vorsätze: Stufe 5 glaubt dir keiner 🎯 #vorsätze #quiz",
+      "beschreibung": "Gute Vorsätze: Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: DAK-Gesundheit / Forsa, Umfrage Gute Vorsätze für 2026 (1.002 Befragte, 19.–21.11.2025; dpa/Nordkurier 29.12.2025): mehr Zeit mit Familie und Freunden 62 %, Stress vermeiden 61 %, mehr Sport 57 %, gesünder essen 52 %; 63 % der 14- bis 29-Jährigen haben Vorsätze (alle Altersgruppen: weniger); 63 % (fast zwei Drittel) hielten die Vorsätze des Vorjahres länger als drei Monate (höchster Wert seit 15 Jahren, DAK-Pressemitteilung 29.12.2025) https://www.nordkurier.de/panorama/vorsaetze-der-deutschen-mehr-zeit-mit-familie-und-freunden-4226648 ; DAK https://www.dak.de/presse/bundesthemen/umfragen-studien/gute-vorsaetze-bei-jungen-menschen-im-trend_154232\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "gute vorsätze",
+        "neujahr",
+        "umfrage",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "L1",
+      "auftrag": "auftraege/gehaltscheck/2026-53_L1_10_ausbildungsberufe.json",
+      "slot": "2027-01-02T17:00",
+      "titel": "10 Ausbildungsberufe im Gehalts-Check: in der Ausbildung und danach",
+      "beschreibung": "Was bekommst du in der Ausbildung, und was verdienst du danach? Zehn Ausbildungsberufe im Ranking, Platz 1 zum Schluss.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026). Werte: Berufskraftfahrer/-in 3.196 €, Kfz-Mechatroniker/-in 3.755 €, Elektroinstallateur/-in 3.935 €, Mechatroniker/-in 4.105 €, Erzieher/-in 4.314 €, Altenpflege (Fachkraft) 4.438 €, Elektroniker/-in IT 4.568 €, Gesundheits- und Krankenpflege (Fachkraft) 4.587 €, Softwareentwicklung Fachkraft 4.612 € / Experte 6.301 €, Bankkaufleute 5.980 €. · BIBB, Tarifliche Ausbildungsvergütungen 2025 (05.02.2026): Durchschnitt 1.209 € (+76 €, +6,7 %), öffentlicher Dienst 1.329 €, Hauswirtschaft 1.295 €, Industrie und Handel 1.266 €, Landwirtschaft 1.188 €, freie Berufe 1.098 €, Handwerk 1.093 €; Milchtechnologe/-in 1.463 €, Kaufmann/-frau für Versicherungen und Finanzanlagen 1.404 €, Friseur/-in 727 € https://www.bibb.de/dokumente/pdf/finalpmtariflicheausbildungsvergütungen.pdf · Durchschnitt nach Abschluss: ohne 3.432 €, Ausbildung 4.125 €, Bachelor 5.289 €, Meister/Techniker 5.405 €, Master 7.019 € (Destatis, 25.03.2026) https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html · Regionen: Ausbildungsvergütung BW 1.257 €, Hamburg 1.224 €, Rheinland-Pfalz 1.186 €, NRW 1.185 € (BIBB); Median Hamburg 4.768 €, Mecklenburg-Vorpommern 3.497 € (BA 20.07.2026) · Pflege-Mindestlohn Fachkräfte 21,58 €/h ab 01.07.2027 (7. PflegeArbbV § 2) https://www.gesetze-im-internet.de/pflegearbbv_7/__2.html\nAuswahl von 10 Berufen, keine Rangliste aller Berufe.\n\n#gehalt #ausbildung #lohnlogik",
+      "tags": [
+        "ausbildung gehalt",
+        "ausbildungsvergütung",
+        "beste ausbildungsberufe",
+        "gehalt",
+        "lohn logik"
+      ],
+      "lang": true
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "L1",
+      "auftrag": "auftraege/gymfakten/2026-53_L1_neustart_10_min.json",
+      "slot": "2027-01-02T17:00",
+      "titel": "Neustart nach den Feiertagen: 10 Minuten für Einsteiger zum Mitmachen",
+      "beschreibung": "Wieder anfangen oder zum ersten Mal: zehn Minuten ohne Geräte und ohne Springen, mit Stuhl und Wand. Am Ende: dein Plan für vier Wochen.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): 150–300 Minuten moderate Bewegung pro Woche, an zwei Tagen Muskelkräftigung, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · Lally P. et al., European Journal of Social Psychology 40(6):998–1009 (2010): Median 66 Tage bis zur Gewohnheit, einzelne verpasste Tage ohne messbaren Einfluss https://doi.org/10.1002/ejsp.674 · Dehnen beugt Muskelkater nicht nennenswert vor, darum im Video nur zum Runterkommen: Herbert et al., Cochrane Review CD004577 (2011) https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004577.pub3/information · Der 4-Wochen-Plan ist ein Vorschlag von FITWISE, keine Studie.\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #workout #fitwise",
+      "tags": [
+        "workout anfänger",
+        "10 minuten workout",
+        "neustart",
+        "ohne geräte",
+        "fitwise"
+      ],
+      "lang": true
+    },
+    {
+      "kanal": "jura",
+      "nr": "L1",
+      "auftrag": "auftraege/jura/2026-53_L1_8_faelle_miete.json",
+      "slot": "2027-01-02T17:00",
+      "titel": "8 Fälle rund um die Miete: Bei Fall 8 liegen fast alle falsch",
+      "beschreibung": "Acht Fälle rund um deine Mietwohnung: Besuch, Katze, Balkon, Kaution, Streichen und Heizung. Spiel mit und zähl deine Punkte. Allgemeine Information, keine Rechtsberatung.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nQuellen:\nBetreten der Wohnung nur mit Anlass und Ankündigung: Deutscher Mieterbund https://www.mieterbund.de/ . Tierhaltung: BGH, 20.03.2013, VIII ZR 168/12. Aufnahme Dritter: § 540, § 553 BGB https://www.gesetze-im-internet.de/bgb/__553.html . Rauchen auf dem Balkon: BGH, 16.01.2015, V ZR 110/14 https://www.berliner-mieterverein.de/recht/bgh/rauchen-auf-dem-balkon/ . Grillen: Mietvertrag/Hausordnung, Einzelfallrechtsprechung. Schönheitsreparaturen bei unrenoviert übergebener Wohnung: BGH, 18.03.2015, VIII ZR 185/14. Kaution max. drei Nettokaltmieten, drei Raten, getrennte Anlage: § 551 BGB https://www.gesetze-im-internet.de/bgb/__551.html . Mietminderung und Mängelanzeige: §§ 536, 536c BGB https://www.gesetze-im-internet.de/bgb/__536c.html\n\n#recht #mietrecht #duhastrecht",
+      "tags": [
+        "mietrecht",
+        "mieter",
+        "vermieter",
+        "kaution",
+        "ist das legal",
+        "du hast recht"
+      ],
+      "lang": true
+    },
+    {
+      "kanal": "kochen",
+      "nr": "L1",
+      "auftrag": "auftraege/kochen/2026-53_L1_meal_prep_5_mittagessen.json",
+      "slot": "2027-01-02T17:00",
+      "titel": "Meal Prep: 5 Mittagessen für 7,63 € in 1 Stunde",
+      "beschreibung": "Eine Stunde am Sonntag, fünf Mittagessen für die Woche: Ofengemüse, Bowl, gebratener Reis, Suppe und Omelett. Gesamtpreis 7,63 €.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nRechnung: Möhren 1 kg 1,11 € + Kartoffeln 1 kg 1,16 € + Zucchini 500 g 0,80 € + 2 rote Zwiebeln 0,20 € + Reis 300 g 0,42 € + 6 Eier ca. 1,50 € + Kräuterquark (Milram Frühlingsquark) 379 g 1,99 € + Öl, Gewürze, Brühe 0,45 € = 7,63 €.\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche). Reis: Parboiled 1 kg 1,39 € (Aldi/Lidl seit 02.01.2026 https://www.kaufda.de/insights/diese-grundnahrungsmittel-werden-zum-neuen-jahr-guenstiger/ ). Eier 10 Stück 2,49 € (Aldi Nord seit Januar 2026, topagrar).\nAufbewahrung: Gekochtes 2–3 Tage im Kühlschrank, Rest einfrieren (Bundeszentrum für Ernährung https://www.bzfe.de/ ).\n\n#kochen #mealprep #kochenfürlau",
+      "tags": [
+        "meal prep",
+        "günstig kochen",
+        "mittagessen arbeit",
+        "wochenplan",
+        "kochen für lau"
+      ],
+      "lang": true
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "12",
+      "auftrag": "auftraege/quizgang/2026-53_12_darts_wm_teil5.json",
+      "slot": "2027-01-02T18:30",
+      "titel": "Darts-WM Teil 5: Stufe 5 kennt kaum einer 🎯 #darts #quiz",
+      "beschreibung": "Darts-WM Teil 5: Stufe 5 kennt kaum einer. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Darts-WM 11.12.2026–03.01.2027 im Alexandra Palace London, Finale So 03.01. (Sportschau Spielplan, 24.12.2026 https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html ); Sid-Waddell-Trophäe (PDC https://www.pdc.tv/ ); Titelverteidiger Luke Littler, Weltmeister 2025 und 2026 (Sky Sports, 03.01.2026 https://www.skysports.com/darts/news/12288/13489993/world-darts-championship-2026-luke-littler-thrashes-gian-van-veen-in-final-to-retain-title-at-alexandra-palace ); Punkte: Triple 20 = 60, Bull = 50 (Regeln des Steeldarts); Bull-Mitte 1,73 m über dem Boden, Wurflinie 2,37 m (Dartscheiben-Maße, Western Australia DLGSC https://dlgsc.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts ); erste Darts-WM 1978 in Nottingham, Sieger Leighton Rees aus Wales (https://en.wikipedia.org/wiki/1978_BDO_World_Darts_Championship ).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "darts",
+        "darts wm",
+        "darts wm 2027",
+        "luke littler",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "12",
+      "auftrag": "auftraege/gymfakten/2026-53_12_challenge_tag14.json",
+      "slot": "2027-01-03T07:30",
+      "titel": "Tag 14 von 30: Der Test: 1 Minute Kniebeugen 💪 #fitness #challenge",
+      "beschreibung": "Tag 14 von 30: Der Test: 1 Minute Kniebeugen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "30 tage challenge",
+        "workout zuhause",
+        "kniebeuge",
+        "fitness anfänger",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "18",
+      "auftrag": "auftraege/gehaltscheck/2026-53_18_homeoffice_pauschale.json",
+      "slot": "2027-01-03T08:30",
+      "titel": "Homeoffice-Pauschale: Bis zu 1.260 € absetzen 🏠 #steuern #gehalt",
+      "beschreibung": "Homeoffice: 1.260 € ohne Beleg absetzen\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Homeoffice-Pauschale 6 € pro Tag, höchstens 1.260 € im Jahr (§ 4 Abs. 5 Satz 1 Nr. 6c EStG https://www.gesetze-im-internet.de/estg/__4.html ); Arbeitnehmer-Pauschbetrag 1.230 € (§ 9a Satz 1 Nr. 1 Buchst. a EStG https://www.gesetze-im-internet.de/estg/__9a.html ) für die Steuererklärung 2026.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "homeoffice pauschale",
+        "steuererklärung",
+        "werbungskosten",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "12",
+      "auftrag": "auftraege/kochen/2026-53_12_linsen_bolognese.json",
+      "slot": "2027-01-03T11:00",
+      "titel": "Linsen-Bolognese für 61 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Linsen-Bolognese: 2,44 € für 4 Portionen, 61 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "linsen bolognese",
+        "vegan",
+        "günstig kochen",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "19",
+      "auftrag": "auftraege/gehaltscheck/2026-53_19_schaetz_master_plus.json",
+      "slot": "2027-01-03T11:30",
+      "titel": "Schätz mal: Was bringt der Master mehr als der Bachelor? 🎓 #studium",
+      "beschreibung": "Schätz mal: Was bringt der Master mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html. Rechnung: 7.019 € − 5.289 € = 1.730 €.\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "master gehalt",
+        "bachelor gehalt",
+        "studium lohnt sich",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gymfakten",
+      "nr": "13",
+      "auftrag": "auftraege/gymfakten/2026-53_13_huefte_loesen.json",
+      "slot": "2027-01-03T12:00",
+      "titel": "Hüfte steif vom Sitzen? 2 Minuten mitmachen 🧘 #hüfte #mobility",
+      "beschreibung": "Hüfte steif vom Sitzen? 2 Minuten mitmachen\n\nHüfte steif vom Sitzen? 2 Minuten mitmachen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 (Empfehlung: Sitzzeit begrenzen und durch Bewegung jeder Intensität ersetzen)\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+      "tags": [
+        "hüfte dehnen",
+        "mobility",
+        "sitzen",
+        "mitmachen",
+        "fitwise"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "12",
+      "auftrag": "auftraege/jura/2026-53_12_fitnessstudio_kuendigen.json",
+      "slot": "2027-01-03T12:30",
+      "titel": "Fitnessstudio kündigen: Hängst du wieder ein Jahr drin? 💪 #recht",
+      "beschreibung": "Fitnessstudio nach einem Jahr kündigen: Hängst du wieder ein Jahr drin? Die Antwort überrascht fast alle.\n\nGesetz für faire Verbraucherverträge: für Verträge ab 01.03.2022 stillschweigende Verlängerung nur auf unbestimmte Zeit mit Kündigungsfrist von höchstens einem Monat (§ 309 Nr. 9 BGB https://www.gesetze-im-internet.de/bgb/__309.html ), Erstlaufzeit höchstens zwei Jahre; Kündigungsbutton bei Online-Verträgen seit 01.07.2022 (§ 312k BGB https://www.gesetze-im-internet.de/bgb/__312k.html ); Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudio-diese-rechte-haben-sie-als-mitglied-5779\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "fitnessstudio kündigen",
+        "vertrag",
+        "neujahrsvorsatz",
+        "verbraucherrecht",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "13",
+      "auftrag": "auftraege/quizgang/2026-53_13_heilige_drei_koenige.json",
+      "slot": "2027-01-03T12:30",
+      "titel": "Heilige Drei Könige: Stufe 5 kennt kaum einer 👑 #feiertag #quiz",
+      "beschreibung": "Heilige Drei Könige: Stufe 5 kennt kaum einer. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Sternsinger / Kindermissionswerk: Segen 20*C+M+B+27 = Christus mansionem benedicat, Spenden für Kinder https://www.sternsinger.de/sternsingen/ ; Matthäus 2: Gold, Weihrauch, Myrrhe, keine Namen und keine Zahl der Weisen; Feiertag 06.01. in Baden-Württemberg, Bayern, Sachsen-Anhalt (3 von 16 Ländern ≈ 19 %) und ganz Österreich (Bundesministerium des Innern, Feiertage https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html ).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "heilige drei könige",
+        "sternsinger",
+        "feiertag",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "kochen",
+      "nr": "13",
+      "auftrag": "auftraege/kochen/2026-53_13_kaiserschmarrn.json",
+      "slot": "2027-01-03T17:00",
+      "titel": "Kaiserschmarrn für 52 Cent pro Portion 🍽️ #kochen #günstig",
+      "beschreibung": "Kaiserschmarrn: 2,07 € für 4 Portionen, 52 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche). Weizenmehl 405 1 kg 0,59 € (Discounter-Normalpreis, Dezember 2026).\n\n#kochen #günstigkochen #kochenfürlau",
+      "tags": [
+        "kaiserschmarrn",
+        "süß",
+        "familie",
+        "kochen für lau"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "gehaltscheck",
+      "nr": "20",
+      "auftrag": "auftraege/gehaltscheck/2026-53_20_mechatroniker.json",
+      "slot": "2027-01-03T17:30",
+      "titel": "Mechatroniker: So viel verdient man wirklich 💶 #gehalt #beruf",
+      "beschreibung": "Was verdient eigentlich ein Mechatroniker?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026)\n\n#gehalt #beruf #lohnlogik",
+      "tags": [
+        "mechatroniker gehalt",
+        "industrie",
+        "gehalt",
+        "was verdient",
+        "lohn logik"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "A"
+      }
+    },
+    {
+      "kanal": "jura",
+      "nr": "13",
+      "auftrag": "auftraege/jura/2026-53_13_neu_2027_teil3.json",
+      "slot": "2027-01-03T18:30",
+      "titel": "Neu ab 2027 Teil 3: Diese Frist läuft im Januar ab 🪪 #recht #2027",
+      "beschreibung": "Neu ab 2027, Teil 3: Führerschein-Frist, Strom, Akkus\n\nPflichtumtausch Kartenführerscheine ausgestellt 2002–2004 bis 19.01.2027 (Anlage 8e FeV), Verwarnungsgeld 10 €: Bundesregierung, FAQ Führerschein-Umtausch https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574 ; Stromsteuer für alle auf EU-Mindestmaß, befristet 01.01.–31.12.2027, Bundesrat hat am 18.12.2026 zugestimmt: Stuttgarter Zeitung https://www.stuttgarter-zeitung.de/politik/hart-erkaempfter-kompromiss-bundesrat-billigt-stromsteuersenkung-fuer-alle-79873786.html ; EU-Batterieverordnung (EU) 2023/1542 Art. 11: austauschbare Gerätebatterien in neu in Verkehr gebrachten Geräten ab 18.02.2027 https://eur-lex.europa.eu/eli/reg/2023/1542/oj ; für Smartphones und Tablets gilt vorrangig die Ökodesign-Verordnung (EU) 2023/1670, Akkutausch durch Fachbetriebe kann genügen: borncity (09.12.2026) https://borncity.com/news/eu-akkuvorgaben-ab-2027-warum-smartphone-akkus-nicht-selbst-wechselbar-sein-muessen/ ; channelpartner https://www.channelpartner.de/article/4256226/plicht-zu-austauschbaren-akkus-ab-2027-was-handler-jetzt-klaren-sollten.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "tags": [
+        "neu ab 2027",
+        "führerschein umtauschen",
+        "stromsteuer",
+        "handy akku",
+        "recht"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    },
+    {
+      "kanal": "quizgang",
+      "nr": "14",
+      "auftrag": "auftraege/quizgang/2026-53_14_gta6_fans.json",
+      "slot": "2027-01-03T18:30",
+      "titel": "GTA 6: Nur echte Fans schaffen 5 von 5 🌴 #gta6 #quiz",
+      "beschreibung": "GTA 6: Nur echte Fans schaffen 5 von 5. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Rockstar Games, Grand Theft Auto VI: Vice City im Bundesstaat Leonida, Hauptfiguren Lucia und Jason https://www.rockstargames.com/VI ; GTA III 2001, GTA: Vice City 2002, GTA: San Andreas 2004 (Rockstar Games https://www.rockstargames.com/games ). Leonida ist an Florida angelehnt (Rockstar Newswire). Erscheinungstag 19.11.2026 nach Verschiebungen von 2025 auf 26.05.2026 und dann auf 19.11.2026 (TechRadar https://www.techradar.com/gaming/grand-theft-auto-6-delayed-again-but-itll-still-ship-in-2026 ; Boston Globe 20.11.2026 https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/ ).\n\n#quiz #allgemeinwissen #professorclever",
+      "tags": [
+        "gta 6",
+        "gta vi",
+        "vice city",
+        "gaming quiz",
+        "quiz",
+        "professor clever"
+      ],
+      "test": {
+        "name": "laenge_kurz_vs_normal",
+        "variante": "B"
+      }
+    }
+  ]
+}

@@ -54,23 +54,23 @@
     "art": "fehler_nr3",
     "chip": "Gleich: Fehler Nummer drei",
     "chip_bis": "punkt:3",
-    "offen": "Zwei Wochen geschafft, und heute siehst du, wie viel stärker du bist.",
+    "offen": "Zwei Wochen geschafft. An Tag eins waren zehn Kniebeugen die Aufgabe, heute machst du den Test.",
     "rehook": "Fehler drei:",
     "zu": "Fehler drei vermieden, Übung geschafft",
     "ende": "Morgen: Tag 15 – Woche drei startet"
   },
   "teaser": "Morgen: Tag 15 – Woche drei startet",
-  "ende": "Schreib mir: Tag 14, geschafft!",
+  "ende": "Schreib mir deine Zahl: Tag 14, geschafft!",
   "stimme": true,
   "sprechen": {
-    "hook": "Tag vierzehn von dreißig. Zwei Wochen geschafft, und heute siehst du, wie viel stärker du bist.",
+    "hook": "Tag vierzehn von dreißig. Zwei Wochen geschafft. An Tag eins waren zehn Kniebeugen die Aufgabe, heute testest du, wie viele du in einer Minute schaffst.",
     "punkte": [
       "Heute machst du eine Minute so viele saubere Kniebeugen wie möglich.",
       "Zähl laut mit.",
       "Fehler drei: halbe Wiederholungen. Nur ganze zählen."
     ],
-    "uebung": "Eine Minute, so viele wie du schaffst. Los geht's. Noch dreißig Sekunden. Noch zehn. Fünf, vier, drei, zwei, eins. Stopp! Merk dir deine Zahl.",
-    "ende": "Mach das heute. Schreib mir: Tag vierzehn, geschafft! Und abonnier, damit du keinen Tag verpasst. Morgen kommt Tag fünfzehn: Woche drei startet.",
+    "uebung": "Eine Minute, so viele saubere wie du schaffst. Los geht's. Noch dreißig Sekunden. Noch zehn. Fünf, vier, drei, zwei, eins. Stopp! Mehr als zehn? Dann siehst du, wie weit du schon gekommen bist. Merk dir deine Zahl.",
+    "ende": "Mach das heute. Schreib mir deine Zahl: Tag vierzehn, geschafft! Und abonnier, damit du keinen Tag verpasst. Morgen kommt Tag fünfzehn: Woche drei startet.",
     "studie": "Die Weltgesundheitsorganisation empfiehlt: an mindestens zwei Tagen pro Woche etwas für die Muskeln tun. Mit dieser Challenge schaffst du das locker."
   },
   "erster_kommentar": "Tag 14 geschafft? Schreib „✅ Tag 14“ in die Kommentare – wir zählen zusammen! 💪",

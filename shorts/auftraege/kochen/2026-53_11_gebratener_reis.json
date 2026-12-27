@@ -5,7 +5,7 @@
   "titel_muster": "gericht_preis",
   "hook_art": "schock_zahl",
   "hook_varianten": [
-    "Gebratener Reis mit Gemüse für 43 Cent",
+    "Gebratener Reis mit Gemüse für 46 Cent",
     "Gebratener Reis wie beim Asia-Imbiss, aus dem, was noch im Kühlschrank liegt",
     "Rate mal, was Gebratener Reis mit Gemüse kostet"
   ],
@@ -22,7 +22,7 @@
     "chip": "Gleich: der Preis pro Portion",
     "offen": "Rate mal, was die Portion kostet.",
     "rehook": "Und jetzt der Preis:",
-    "zu": "43 Cent pro Portion",
+    "zu": "46 Cent pro Portion",
     "ende": "Morgen: Linsen-Bolognese"
   },
   "teaser": "Morgen: Linsen-Bolognese",
@@ -41,7 +41,7 @@
       "liste": [
         {
           "name": "300 g Reis",
-          "preis": 0.3
+          "preis": 0.42
         },
         {
           "name": "2 Möhren",
@@ -67,22 +67,22 @@
       "nr": 1,
       "bild": "cooked rice bowl",
       "titel": "Reis vorbereiten",
-      "sprechen": "Reis kochen und abkühlen lassen. Vom Vortag wird er am besten."
+      "sprechen": "Reis kochen, schnell abkühlen lassen und ab in den Kühlschrank. Am nächsten Tag lässt er sich am besten braten."
     },
     {
       "typ": "schritt",
       "nr": 2,
       "bild": "fried rice egg wok",
       "titel": "Alles zusammen",
-      "sprechen": "Reis dazu, Eier unterrühren, mit Sojasoße würzen."
+      "sprechen": "Zwiebel, Möhren und Zucchini anbraten, Reis dazu und richtig heiß braten. Eier unterrühren, bis sie durch sind, mit Sojasoße würzen."
     },
     {
       "typ": "summe",
       "bild": "fried rice vegetables egg",
-      "gesamt": 1.72,
-      "pro_portion": 0.43,
+      "gesamt": 1.84,
+      "pro_portion": 0.46,
       "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
-      "sprechen": "Und jetzt der Preis: Alles zusammen kostet ein Euro zweiundsiebzig. Das sind dreiundvierzig Cent pro Portion."
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet ein Euro vierundachtzig. Das sind sechsundvierzig Cent pro Portion."
     },
     {
       "typ": "ende",
@@ -95,8 +95,8 @@
   "erster_kommentar": "Was kommt bei dir in den gebratenen Reis? 🍚👇",
   "thumbnail_sekunde": 1.2,
   "youtube": {
-    "titel": "Gebratener Reis mit Gemüse: 43 Cent pro Portion 🍽️ #kochen",
-    "beschreibung": "Gebratener Reis mit Gemüse: 1,72 € für 4 Portionen, 43 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "titel": "Gebratener Reis mit Gemüse: 46 Cent pro Portion 🍽️ #kochen",
+    "beschreibung": "Gebratener Reis mit Gemüse: 1,84 € für 4 Portionen, 46 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche). Reis: Parboiled 1 kg 1,39 € (Aldi/Lidl seit 02.01.2026 https://www.kaufda.de/insights/diese-grundnahrungsmittel-werden-zum-neuen-jahr-guenstiger/ ). Gekochten Reis schnell abkühlen und innerhalb eines Tages verbrauchen (Verbraucherzentrale).\n\n#kochen #günstigkochen #kochenfürlau",
     "tags": [
       "gebratener reis",
       "reste",

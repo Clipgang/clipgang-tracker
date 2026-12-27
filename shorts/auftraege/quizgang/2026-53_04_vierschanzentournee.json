@@ -30,32 +30,32 @@
   "sprechen": {
     "hook": "Heute: Skispringen!",
     "ansagen": [
-      "Stufe eins. Wo startet die Vierschanzentournee?",
+      "Stufe eins. In welchen zwei Ländern wird gesprungen?",
       "Wo springen sie an Neujahr?",
       "Wer war der letzte deutsche Gesamtsieger?",
-      "Jetzt wird es schwer. Was gibt es dieses Jahr zum ersten Mal?",
+      "Jetzt wird es schwer. Wer ist der Rekordsieger?",
       "Stufe fünf! Wie viel Preisgeld bekommt der Gesamtsieger?"
     ],
     "antworten": [
-      "Oberstdorf!",
+      "Deutschland und Österreich!",
       "Garmisch-Partenkirchen!",
       "Sven Hannawald!",
-      "Die Frauen springen an allen vier Orten!",
+      "Janne Ahonen! Fünfmal.",
       "Hunderttausend Euro! Bei den Frauen sind es dreißigtausend."
     ],
     "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
   },
   "fragen": [
     {
-      "frage": "Wo startet die Vierschanzentournee?",
+      "frage": "In welchen zwei Ländern wird gesprungen?",
       "visual": {
         "typ": "bild",
         "suche": "ski jumping hill winter",
-        "ersatz": "Start?"
+        "ersatz": "Welche Länder?"
       },
-      "antwort": "Oberstdorf",
-      "zusatz": "im Allgäu",
-      "fakt": "Oberstdorf liegt ganz im Süden des Allgäus."
+      "antwort": "Deutschland und Österreich",
+      "zusatz": "je zwei Schanzen",
+      "fakt": "Die erste Tournee gewann der Österreicher Sepp Bradl."
     },
     {
       "frage": "Wo ist das Neujahrsspringen?",
@@ -78,14 +78,14 @@
       "fakt": "Er gewann damals als Erster alle vier Springen."
     },
     {
-      "frage": "Was gibt es diesmal zum ersten Mal?",
+      "frage": "Wer ist Rekordsieger der Vierschanzentournee?",
       "visual": {
         "typ": "text",
-        "text": "Zum ersten Mal?"
+        "text": "Rekordsieger?"
       },
-      "antwort": "Frauen an allen vier Orten",
-      "zusatz": "Premiere",
-      "fakt": "Für Innsbruck brauchte es dafür neues Flutlicht."
+      "antwort": "Janne Ahonen",
+      "zusatz": "5 Gesamtsiege",
+      "fakt": "Der Finne gewann die Tournee fünfmal."
     },
     {
       "frage": "Wie viel Preisgeld bekommt der Gesamtsieger?",
@@ -129,7 +129,7 @@
   },
   "youtube": {
     "titel": "Vierschanzentournee: Nur echte Fans schaffen 5 von 5 🎿 #ski #quiz",
-    "beschreibung": "Vierschanzentournee: Nur echte Fans schaffen 5 von 5. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Sportschau, Vierschanzentournee 2026/27: Zeitplan, Favoriten, Preisgeld (23.12.2026): Oberstdorf 28./29.12., Garmisch-Partenkirchen 01.01., Innsbruck 03.01., Bischofshofen 06.01.; erstmals Frauen an allen vier Orten (Flutlicht Bergisel ca. 4,8 Mio. €); Gesamtsieg 100.000 € (Männer), 30.000 € (Frauen); Rekord-Preisgeld 697.200 €; letzter deutscher Gesamtsieger Sven Hannawald 2002 https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html . Hannawald gewann 2001/02 als Erster alle vier Springen.\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Vierschanzentournee: Nur echte Fans schaffen 5 von 5. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Sportschau, Vierschanzentournee 2026/27: Zeitplan, Favoriten, Preisgeld (23.12.2026): Oberstdorf 28./29.12., Garmisch-Partenkirchen 01.01., Innsbruck 03.01., Bischofshofen 06.01.; erstmals Frauen an allen vier Orten (Flutlicht Bergisel ca. 4,8 Mio. €); Gesamtsieg 100.000 € (Männer), 30.000 € (Frauen); Rekord-Preisgeld 697.200 €; letzter deutscher Gesamtsieger Sven Hannawald 2002 https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html . Hannawald gewann 2001/02 als Erster alle vier Springen. Austragung in Deutschland und Österreich, erste Tournee 1952/53 (Sieger Sepp Bradl, Österreich), Rekordsieger Janne Ahonen (Finnland) mit 5 Gesamtsiegen (Four Hills Tournament, Wikipedia https://en.wikipedia.org/wiki/Four_Hills_Tournament ; vierschanzentournee.com https://www.vierschanzentournee.com/en/history/ ).\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "vierschanzentournee",
       "skispringen",

@@ -24,7 +24,7 @@
     "chip": "Stufe 5 glaubt dir keiner",
     "offen": "Gute Vorsätze: Stufe 5 glaubt dir keiner!",
     "rehook": "Jetzt wird es schwer.",
-    "zu": "Stufe 5: zwei Drittel",
+    "zu": "Stufe 5: fast zwei Drittel",
     "ende": "Wie viele hattest du? Schreib deine Zahl!"
   },
   "sprechen": {
@@ -33,15 +33,15 @@
       "Stufe eins. Welcher Vorsatz war zuletzt auf Platz eins?",
       "Wie viel Prozent wollten Stress vermeiden?",
       "Und wie viele wollten mehr Sport?",
-      "Jetzt wird es schwer. Wie viele hatten gar keinen Vorsatz?",
+      "Jetzt wird es schwer. Wie viele Junge haben Vorsätze?",
       "Stufe fünf! Wie viele hielten ihre Vorsätze länger als drei Monate?"
     ],
     "antworten": [
       "Mehr Zeit mit Familie und Freunden!",
       "Einundsechzig Prozent!",
       "Siebenundfünfzig Prozent!",
-      "Einundvierzig Prozent!",
-      "Zwei Drittel!"
+      "Dreiundsechzig Prozent!",
+      "Fast zwei Drittel!"
     ],
     "ende": "Wie viele hattest du? Schreib deine Zahl!"
   },
@@ -88,17 +88,17 @@
       "fakt": "Ein Jahr davor waren es noch mehr."
     },
     {
-      "frage": "Wie viele hatten gar keinen Vorsatz?",
+      "frage": "Wie viele Junge haben Vorsätze?",
       "visual": {
         "typ": "zahlenstrahl",
         "von": 0,
         "bis": 100,
         "einheit": "%",
-        "text": "Ohne Vorsatz?"
+        "text": "Junge mit Vorsatz?"
       },
-      "antwort": "41",
-      "zusatz": "41 Prozent",
-      "fakt": "Junge Leute nehmen sich häufiger etwas vor."
+      "antwort": "63 %",
+      "zusatz": "14 bis 29 Jahre",
+      "fakt": "Über alle Altersgruppen sind es weniger."
     },
     {
       "frage": "Wie viele hielten länger als drei Monate durch?",
@@ -106,8 +106,8 @@
         "typ": "kreis",
         "werte": []
       },
-      "antwort": "zwei Drittel",
-      "zusatz": "Rekord",
+      "antwort": "fast zwei Drittel",
+      "zusatz": "Rekord seit 15 Jahren",
       "fakt": "So viele wie seit fünfzehn Jahren nicht.",
       "fakt_visual": {
         "typ": "balken",
@@ -147,7 +147,7 @@
   },
   "youtube": {
     "titel": "Gute Vorsätze: Stufe 5 glaubt dir keiner 🎯 #vorsätze #quiz",
-    "beschreibung": "Gute Vorsätze: Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: DAK-Gesundheit / Forsa, Umfrage Gute Vorsätze für 2026 (1.002 Befragte, 19.–21.11.2025; dpa/Nordkurier 29.12.2025): mehr Zeit mit Familie und Freunden 62 %, Stress vermeiden 61 %, mehr Sport 57 %, gesünder essen 52 %, 41 % ohne Vorsatz; zwei Drittel hielten die Vorsätze des Vorjahres länger als drei Monate (höchster Wert seit 15 Jahren) https://www.nordkurier.de/panorama/vorsaetze-der-deutschen-mehr-zeit-mit-familie-und-freunden-4226648 ; DAK https://www.dak.de/presse/bundesthemen/umfragen-studien/gute-vorsaetze-bei-jungen-menschen-im-trend_154232\n\n#quiz #allgemeinwissen #professorclever",
+    "beschreibung": "Gute Vorsätze: Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: DAK-Gesundheit / Forsa, Umfrage Gute Vorsätze für 2026 (1.002 Befragte, 19.–21.11.2025; dpa/Nordkurier 29.12.2025): mehr Zeit mit Familie und Freunden 62 %, Stress vermeiden 61 %, mehr Sport 57 %, gesünder essen 52 %; 63 % der 14- bis 29-Jährigen haben Vorsätze (alle Altersgruppen: weniger); 63 % (fast zwei Drittel) hielten die Vorsätze des Vorjahres länger als drei Monate (höchster Wert seit 15 Jahren, DAK-Pressemitteilung 29.12.2025) https://www.nordkurier.de/panorama/vorsaetze-der-deutschen-mehr-zeit-mit-familie-und-freunden-4226648 ; DAK https://www.dak.de/presse/bundesthemen/umfragen-studien/gute-vorsaetze-bei-jungen-menschen-im-trend_154232\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "gute vorsätze",
       "neujahr",

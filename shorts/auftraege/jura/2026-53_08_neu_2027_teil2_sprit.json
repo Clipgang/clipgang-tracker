@@ -21,7 +21,7 @@
     {
       "datum": "06.01.2027",
       "titel": "Spritpreisdeckel",
-      "text": "Höchstpreis werktags"
+      "text": "Höchstpreis Mo–Fr"
     },
     {
       "datum": "06.01.2027",
@@ -43,10 +43,10 @@
     "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
     "punkte": [
       "Erstens: Heute endet der Tankrabatt. Ab morgen kann Sprit also erst mal teurer werden.",
-      "Zweitens: Ab dem sechsten Januar legt das Bundeskartellamt an jedem Werktag einen Höchstpreis fest. Billiger dürfen Tankstellen immer.",
+      "Zweitens: Ab dem sechsten Januar legt das Bundeskartellamt montags bis freitags einen Höchstpreis fest. Billiger dürfen Tankstellen immer.",
       "Und jetzt Nummer drei: An der Autobahn darf es bis zu fünfunddreißig Cent mehr kosten als der Höchstpreis."
     ],
-    "ende": "Tankst du an der Autobahn? Schreib es in die Kommentare. Teil drei: Führerschein, Handy-Akku, Strom."
+    "ende": "Tankst du an der Autobahn? Schreib es in die Kommentare. Teil drei: Führerschein, Strom, Akkus."
   },
   "stimme": true,
   "slot": "2026-12-31T18:30",
@@ -59,7 +59,7 @@
     "offen": "Und Nummer drei betrifft jede Autobahn-Tankstelle.",
     "rehook": "Und jetzt Nummer drei.",
     "zu": "Autobahn bis fünfunddreißig Cent über dem Höchstpreis",
-    "ende": "Teil drei: Führerschein, Handy-Akku, Strom."
+    "ende": "Teil drei: Führerschein, Strom, Akkus."
   },
   "dopamin": {
     "belohnungen": [
@@ -73,7 +73,7 @@
   "thumbnail_sekunde": 1.6,
   "youtube": {
     "titel": "Spritpreisdeckel ab Januar: Das ändert sich beim Tanken ⛽ #recht #2027",
-    "beschreibung": "Neu ab 2027, Teil 2: Spritpreisdeckel und Tankrabatt\n\nSpritpreisdeckel ab 06.01.2027, erster Höchstpreis am 05.01. veröffentlicht, werktägliche Berechnung durch die Markttransparenzstelle beim Bundeskartellamt, Autobahn-Aufschlag 35 ct, Tankrabatt (ca. 17 ct/l) endet Ende Dezember: Berliner Zeitung (16.12.2026) https://www.berliner-zeitung.de/article/spritpreisdeckel-startet-am-6-januar-2027-10708792 ; Stuttgarter Zeitung (02.12.2026) https://www.stuttgarter-zeitung.de/wirtschaft/spritpreisdeckel-2027-wo-autofahrer-den-erlaubten-hoechstpreis-nachschauen-koennen-79810329.html ; Höchstpreise auf https://www.bundeskartellamt.de/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "beschreibung": "Neu ab 2027, Teil 2: Spritpreisdeckel und Tankrabatt\n\nSpritpreisdeckel ab 06.01.2027, erster Höchstpreis am 05.01. veröffentlicht, Berechnung montags bis freitags (Freitagspreis gilt auch am Wochenende) durch die Markttransparenzstelle beim Bundeskartellamt, Autobahn-Aufschlag 35 ct, Tankrabatt (ca. 17 ct/l) endet Ende Dezember: Berliner Zeitung (16.12.2026) https://www.berliner-zeitung.de/article/spritpreisdeckel-startet-am-6-januar-2027-10708792 ; Stuttgarter Zeitung (02.12.2026) https://www.stuttgarter-zeitung.de/wirtschaft/spritpreisdeckel-2027-wo-autofahrer-den-erlaubten-hoechstpreis-nachschauen-koennen-79810329.html ; Bundesregierung, Spritpreisdeckel beschlossen https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/spritpreisdeckel-beschlossen-2463468 ; Höchstpreise auf https://www.bundeskartellamt.de/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
     "tags": [
       "spritpreisdeckel",
       "tanken",

@@ -6,7 +6,7 @@
   "hook_art": "frage",
   "hook_varianten": [
     "Silvester arbeiten: Was ist steuerfrei?",
-    "Neujahr arbeiten lohnt sich doppelt",
+    "Neujahr arbeiten: Zuschlag bleibt steuerfrei",
     "125 % Zuschlag ohne Steuer"
   ],
   "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
@@ -22,7 +22,7 @@
     "chip": "Gleich: was steuerfrei bleibt",
     "chip_bis": 3,
     "offen": "Du arbeitest an Silvester oder Neujahr? Dann kann ein Teil deines Lohns steuerfrei sein.",
-    "rehook": "Und an Neujahr wird es richtig viel.",
+    "rehook": "Und an Neujahr gilt das sogar den ganzen Tag.",
     "zu": "125 % Zuschlag steuerfrei",
     "ende": "Morgen: Was verdient ein Maurer?"
   },
@@ -52,7 +52,7 @@
       "frage": "steuerfreier Zuschlag:",
       "wert": 125,
       "unter": "vom Grundlohn",
-      "sprechen": "Und an Neujahr wird es richtig viel. Der ganze Feiertag: wieder bis hundertfünfundzwanzig Prozent.",
+      "sprechen": "Und an Neujahr gilt das sogar den ganzen Tag: wieder bis hundertfünfundzwanzig Prozent.",
       "einheit": "%",
       "farbe": "#22c55e"
     },
@@ -60,10 +60,10 @@
       "typ": "zahl",
       "dauer": 3.6,
       "label": "BEISPIEL: 20 € STUNDENLOHN",
-      "frage": "Zuschlag pro Stunde:",
+      "frage": "Zuschlag pro Stunde bis:",
       "wert": 25,
       "unter": "Euro, steuerfrei",
-      "sprechen": "Bei zwanzig Euro Stundenlohn sind das fünfundzwanzig Euro Zuschlag pro Stunde, ohne Steuer."
+      "sprechen": "Bei zwanzig Euro Stundenlohn können so bis zu fünfundzwanzig Euro Zuschlag pro Stunde steuerfrei sein. Aber nur, wenn dein Arbeitgeber den Zuschlag auch zahlt."
     },
     {
       "typ": "ende",

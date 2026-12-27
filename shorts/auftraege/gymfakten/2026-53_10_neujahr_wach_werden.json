@@ -16,10 +16,10 @@
     "loops"
   ],
   "kulisse": "schlafzimmer",
-  "frage": "Neujahr: 2 Minuten mitmachen, dann bist du wach",
+  "frage": "Neujahr: eine Minute mitmachen und wacher werden",
   "punkte": [
-    "Tief atmen am offenen Fenster",
-    "Locker auf der Stelle gehen"
+    "Danach tief atmen am offenen Fenster",
+    "Bewegung weckt: locker gehen"
   ],
   "bilder": [
     "mond",
@@ -42,30 +42,30 @@
   },
   "loops": {
     "art": "uebung3_wirkt",
-    "chip": "Gleich: die Übung, die richtig weckt",
+    "chip": "Gleich: was am meisten weckt",
     "chip_bis": "punkt:2",
-    "offen": "Die letzte Übung weckt am meisten.",
-    "rehook": "Und die Übung, die richtig weckt:",
+    "offen": "Und gleich sage ich dir, was am meisten weckt.",
+    "rehook": "Und was am meisten weckt:",
     "zu": "Auf der Stelle gehen bringt den Kreislauf in Schwung",
     "ende": "nahtlos zum Anfang: Und wenn du gleich wieder auf dem Sofa versinkst:"
   },
   "ende": "Und jetzt ein großes Glas Wasser",
   "stimme": true,
   "sprechen": {
-    "hook": "Frohes neues Jahr! Lange Nacht gehabt? Mach zwei Minuten mit mir, und du bist wach. Die letzte Übung weckt am meisten.",
+    "hook": "Frohes neues Jahr! Lange Nacht gehabt? Mach eine Minute mit mir, danach fühlst du dich wacher. Und gleich sage ich dir, was am meisten weckt.",
     "punkte": [
-      "Erst Fenster auf und fünfmal tief ein- und ausatmen.",
-      "Und die Übung, die richtig weckt: dreißig Sekunden locker auf der Stelle gehen."
+      "Danach Fenster auf und fünfmal tief ein- und ausatmen.",
+      "Und was am meisten weckt: Bewegung. Das lockere Gehen von eben bringt den Kreislauf in Schwung."
     ],
-    "uebung": "Komm, dreißig Sekunden gehen wir zusammen. Arme mitschwingen. Noch zehn. Fünf, vier, drei, zwei, eins.",
+    "uebung": "Komm, wir gehen dreißig Sekunden zusammen auf der Stelle. Arme mitschwingen. Noch zehn. Fünf, vier, drei, zwei, eins.",
     "ende": "Und jetzt ein großes Glas Wasser. Wie war deine Silvesternacht? Und wenn du gleich wieder auf dem Sofa versinkst:"
   },
   "erster_kommentar": "Wie war deine Silvesternacht: Party oder Sofa? 🎉👇",
   "thumbnail_sekunde": 1.2,
   "slot": "2027-01-01T12:00",
   "youtube": {
-    "titel": "Neujahr: 2 Minuten mitmachen und du bist wach 🌅 #neujahr #fitness",
-    "beschreibung": "Neujahr: 2 Minuten mitmachen, dann bist du wach\n\nNeujahr: 2 Minuten mitmachen, dann bist du wach. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "titel": "Neujahr: Eine Minute mitmachen und wacher werden 🌅 #neujahr #fitness",
+    "beschreibung": "Neujahr: eine Minute mitmachen und wacher werden\n\nNeujahr: eine Minute mitmachen und wacher werden. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
     "tags": [
       "neujahr",
       "morgenroutine",

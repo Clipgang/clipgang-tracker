@@ -27,7 +27,7 @@
     "art": "gesamtpreis",
     "offen": "Was die ganze Woche kostet, zeige ich dir am Ende.",
     "rehook": "Halbzeit. Und jetzt kommt der Trick, der die Reste-Woche rettet",
-    "zu": "Sieben Euro einundfünfzig für fünf Mittagessen",
+    "zu": "Sieben Euro dreiundsechzig für fünf Mittagessen",
     "ende": "Nächste Folge: Wochenplan für Familien"
   },
   "kapitel": [
@@ -47,7 +47,7 @@
     {
       "titel": "Der Einkauf",
       "sprechen": [
-        "Du brauchst ein Kilo Möhren, die gibt es diese Woche für einen Euro elf. Ein Kilo Kartoffeln für einen Euro sechzehn. Ein halbes Kilo Zucchini für achtzig Cent. Zwei rote Zwiebeln für zwanzig Cent. Dazu dreihundert Gramm Reis für dreißig Cent, sechs Eier für rund einen Euro fünfzig, und einen Becher Kräuterquark für einen Euro neunundneunzig.",
+        "Du brauchst ein Kilo Möhren, die gibt es diese Woche für einen Euro elf. Ein Kilo Kartoffeln für einen Euro sechzehn. Ein halbes Kilo Zucchini für achtzig Cent. Zwei rote Zwiebeln für zwanzig Cent. Dazu dreihundert Gramm Reis für zweiundvierzig Cent, sechs Eier für rund einen Euro fünfzig, und einen Becher Kräuterquark für einen Euro neunundneunzig.",
         "Plus Dinge, die meist schon da sind: Öl, Salz, Paprika und ein Brühwürfel. Die rechne ich mit fünfundvierzig Cent ein. Und ein Tipp: Kauf die Möhren und Zwiebeln im Angebot, die halten im Kühlschrank locker die ganze Woche.",
         "Und jetzt kommt die eine Stunde am Sonntag."
       ],
@@ -62,8 +62,8 @@
       "titel": "Sonntag: eine Stunde vorbereiten",
       "sprechen": [
         "Ofen auf zweihundert Grad. Kartoffeln, Möhren, Zucchini und Zwiebeln in mundgerechte Stücke schneiden, mit Öl, Salz und Paprika mischen und auf zwei Bleche verteilen. Vierzig Minuten backen, nach der Hälfte einmal wenden.",
-        "Währenddessen kochst du den Reis und vier der Eier, acht bis neun Minuten, dann kalt abschrecken. Wenn alles abgekühlt ist, kommt es in Dosen. Wichtig: Erst abkühlen lassen, dann Deckel drauf und ab in den Kühlschrank.",
-        "Gekochtes hält im Kühlschrank etwa zwei bis drei Tage. Darum frierst du zwei Portionen Ofengemüse gleich ein. Die holst du am Mittwochabend raus. Und jetzt die fünf Tage."
+        "Währenddessen kochst du den Reis und zwei der Eier, acht bis neun Minuten, dann kalt abschrecken. Wenn alles abgekühlt ist, kommt es in Dosen. Wichtig: Erst abkühlen lassen, dann Deckel drauf und ab in den Kühlschrank.",
+        "Gekochtes hält im Kühlschrank etwa zwei bis drei Tage, gekochter Reis nur einen Tag. Darum frierst du die zweite Portion Reis und zwei Portionen Ofengemüse gleich ein. Den Reis legst du am Dienstagabend in den Kühlschrank, das Gemüse am Mittwochabend. Und jetzt die fünf Tage."
       ],
       "szenen": [
         {
@@ -75,39 +75,39 @@
     {
       "titel": "Montag: Ofengemüse mit Reis",
       "sprechen": [
-        "Montag: Ofengemüse mit Reis. Einfach eine Portion Gemüse und eine Portion Reis in die Dose, zwei Minuten in die Mikrowelle. Ein Klecks Kräuterquark drauf, fertig.",
+        "Montag: Ofengemüse mit Reis. Einfach eine Portion Gemüse und eine Portion Reis in die Dose, in der Mikrowelle erhitzen, bis alles dampft. Ein Klecks Kräuterquark drauf, fertig.",
         "Das ist das einfachste Mittagessen der Woche, und es macht richtig satt. Der Quark macht es frisch, das Gemüse ist vom Backen leicht süß. Variante: Wer es schärfer mag, rührt etwas Chili oder Curry in den Quark. Das kostet fast nichts und macht aus demselben Gericht etwas ganz anderes. Morgen kommt dasselbe Gemüse, aber du wirst es kaum wiedererkennen."
       ],
       "szenen": [
         {
           "bild": "roasted vegetables rice bowl",
-          "preis": 1.5
+          "preis": 1.53
         }
       ]
     },
     {
       "titel": "Dienstag: Kartoffel-Bowl mit Ei",
       "sprechen": [
-        "Dienstag: Kartoffel-Bowl mit Ei. Ofenkartoffeln und Möhren in die Schüssel, ein hart gekochtes Ei in Scheiben drauf und ein großer Löffel Kräuterquark.",
+        "Dienstag: Kartoffel-Bowl mit Ei. Ofenkartoffeln und Möhren in die Schüssel, zwei hart gekochte Eier in Scheiben drauf und ein großer Löffel Kräuterquark.",
         "Kalt schmeckt das wie ein warmer Kartoffelsalat ohne Mayo, warm wie ein Bauernteller. Beides geht. Variante: Ein paar Gewürzgurken oder ein Spritzer Essig dazu, dann wird es noch frischer. Und Mittwoch wird es asiatisch."
       ],
       "szenen": [
         {
           "bild": "potato bowl boiled egg",
-          "preis": 1.5
+          "preis": 1.53
         }
       ]
     },
     {
       "titel": "Mittwoch: Gebratener Reis",
       "sprechen": [
-        "Mittwoch: gebratener Reis. Halbzeit. Und jetzt kommt der Trick, der die Reste-Woche rettet: Reis vom Sonntag lässt sich am besten braten, weil er schon etwas trocken ist.",
-        "Reis und klein geschnittenes Ofengemüse in der Pfanne kurz scharf anbraten, ein Ei darüber schlagen und unterrühren, mit etwas Salz oder Sojasoße würzen. Das dauert am Morgen fünf Minuten, oder du machst es am Abend vorher. Variante: Statt Ei geht auch ein Rest Hähnchen oder Tofu. Und denk heute daran, die eingefrorenen Portionen in den Kühlschrank zu legen, damit sie bis morgen auftauen."
+        "Mittwoch: gebratener Reis. Halbzeit. Und jetzt kommt der Trick, der die Reste-Woche rettet: Der aufgetaute Reis vom Sonntag lässt sich am besten braten, weil er schon etwas trocken ist.",
+        "Reis und klein geschnittenes Ofengemüse in der Pfanne richtig heiß anbraten, ein Ei darüber schlagen und unterrühren, bis es durch ist, mit etwas Salz oder Sojasoße würzen. Das dauert am Morgen fünf Minuten. Variante: Statt Ei geht auch ein Rest Hähnchen oder Tofu. Und denk heute daran, die eingefrorenen Gemüseportionen in den Kühlschrank zu legen, damit sie bis morgen auftauen."
       ],
       "szenen": [
         {
           "bild": "fried rice egg vegetables",
-          "preis": 1.5
+          "preis": 1.53
         }
       ]
     },
@@ -120,20 +120,20 @@
       "szenen": [
         {
           "bild": "carrot potato soup bowl",
-          "preis": 1.5
+          "preis": 1.53
         }
       ]
     },
     {
       "titel": "Freitag: Reste-Omelett",
       "sprechen": [
-        "Freitag: Reste-Omelett. Die letzte Portion Gemüse und die zwei übrigen Eier. Eier verquirlen, Gemüse in die Pfanne, Eier drüber, bei kleiner Hitze stocken lassen.",
+        "Freitag: Reste-Omelett. Die letzte Portion Gemüse und die drei übrigen Eier. Eier verquirlen, Gemüse in die Pfanne, Eier drüber, bei kleiner Hitze vollständig stocken lassen.",
         "Kalt in Stücke geschnitten ist das wie eine spanische Tortilla und passt perfekt in die Brotdose. Damit ist alles aufgebraucht, nichts landet im Müll."
       ],
       "szenen": [
         {
           "bild": "vegetable omelette pan",
-          "preis": 1.5
+          "preis": 1.53
         }
       ]
     },
@@ -141,7 +141,7 @@
       "titel": "Dosen, Kühlschrank, Sicherheit",
       "sprechen": [
         "Ein paar Regeln, damit die Woche sicher bleibt. Erstens: Alles vollständig abkühlen lassen, bevor der Deckel draufkommt, aber nicht stundenlang auf dem Herd stehen lassen. Am besten innerhalb von zwei Stunden in den Kühlschrank.",
-        "Zweitens: Reis ist empfindlich. Gekochten Reis kühl lagern und beim Aufwärmen richtig heiß machen, bis er dampft. Drittens: Gekochtes hält im Kühlschrank etwa zwei bis drei Tage. Darum frieren wir die Portionen für Donnerstag und Freitag ein. Und viertens: Glasdosen mit Deckel gehen in die Mikrowelle und halten ewig. Alte Eisdosen gehen zur Not auch.",
+        "Zweitens: Reis ist empfindlich. Gekochten Reis schnell abkühlen, spätestens am nächsten Tag essen oder einfrieren und beim Aufwärmen richtig heiß machen, bis er dampft. Drittens: Gekochtes hält im Kühlschrank etwa zwei bis drei Tage. Darum frieren wir den Reis für Mittwoch und das Gemüse für Donnerstag und Freitag ein. Und viertens: Glasdosen mit Deckel gehen in die Mikrowelle und halten ewig. Alte Eisdosen gehen zur Not auch.",
         "Und jetzt der Moment, auf den du gewartet hast."
       ],
       "szenen": [
@@ -154,13 +154,13 @@
     {
       "titel": "Was die Woche kostet",
       "sprechen": [
-        "Und jetzt der Preis für die ganze Woche. Möhren einen Euro elf, Kartoffeln einen Euro sechzehn, Zucchini achtzig Cent, Zwiebeln zwanzig Cent, Reis dreißig Cent, Eier rund einen Euro fünfzig, Kräuterquark einen Euro neunundneunzig, dazu fünfundvierzig Cent für Öl, Gewürze und Brühe.",
-        "Zusammen sind das sieben Euro einundfünfzig für fünf Mittagessen. Ein Euro fünfzig pro Tag. Zum Vergleich: Allein ein belegtes Brötchen beim Bäcker kostet oft schon mehr. Bei zweihundert Arbeitstagen im Jahr ist das ein großer Unterschied."
+        "Und jetzt der Preis für die ganze Woche. Möhren einen Euro elf, Kartoffeln einen Euro sechzehn, Zucchini achtzig Cent, Zwiebeln zwanzig Cent, Reis zweiundvierzig Cent, Eier rund einen Euro fünfzig, Kräuterquark einen Euro neunundneunzig, dazu fünfundvierzig Cent für Öl, Gewürze und Brühe.",
+        "Zusammen sind das sieben Euro dreiundsechzig für fünf Mittagessen. Gut ein Euro fünfzig pro Tag. Zum Vergleich: Allein ein belegtes Brötchen beim Bäcker kostet oft schon mehr. Bei zweihundert Arbeitstagen im Jahr ist das ein großer Unterschied."
       ],
       "szenen": [
         {
           "bild": "meal prep five boxes",
-          "sticker": "7,51 € / Woche"
+          "sticker": "7,63 € / Woche"
         }
       ]
     },
@@ -180,8 +180,8 @@
   ],
   "erster_kommentar": "Welchen der 5 Tage kochst du nach? Und was nimmst du sonst mit zur Arbeit? 🥡👇",
   "youtube": {
-    "titel": "Meal Prep: 5 Mittagessen für 7,51 € in 1 Stunde",
-    "beschreibung": "Eine Stunde am Sonntag, fünf Mittagessen für die Woche: Ofengemüse, Bowl, gebratener Reis, Suppe und Omelett. Gesamtpreis 7,51 €.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nRechnung: Möhren 1 kg 1,11 € + Kartoffeln 1 kg 1,16 € + Zucchini 500 g 0,80 € + 2 rote Zwiebeln 0,20 € + Reis 300 g 0,30 € + 6 Eier ca. 1,50 € + Kräuterquark 379 g 1,99 € + Öl, Gewürze, Brühe 0,45 € = 7,51 €.\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\nAufbewahrung: Gekochtes 2–3 Tage im Kühlschrank, Rest einfrieren (Bundeszentrum für Ernährung https://www.bzfe.de/ ).\n\n#kochen #mealprep #kochenfürlau",
+    "titel": "Meal Prep: 5 Mittagessen für 7,63 € in 1 Stunde",
+    "beschreibung": "Eine Stunde am Sonntag, fünf Mittagessen für die Woche: Ofengemüse, Bowl, gebratener Reis, Suppe und Omelett. Gesamtpreis 7,63 €.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nRechnung: Möhren 1 kg 1,11 € + Kartoffeln 1 kg 1,16 € + Zucchini 500 g 0,80 € + 2 rote Zwiebeln 0,20 € + Reis 300 g 0,42 € + 6 Eier ca. 1,50 € + Kräuterquark (Milram Frühlingsquark) 379 g 1,99 € + Öl, Gewürze, Brühe 0,45 € = 7,63 €.\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark (Milram Frühlingsquark) 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche). Reis: Parboiled 1 kg 1,39 € (Aldi/Lidl seit 02.01.2026 https://www.kaufda.de/insights/diese-grundnahrungsmittel-werden-zum-neuen-jahr-guenstiger/ ). Eier 10 Stück 2,49 € (Aldi Nord seit Januar 2026, topagrar).\nAufbewahrung: Gekochtes 2–3 Tage im Kühlschrank, Rest einfrieren (Bundeszentrum für Ernährung https://www.bzfe.de/ ).\n\n#kochen #mealprep #kochenfürlau",
     "tags": [
       "meal prep",
       "günstig kochen",

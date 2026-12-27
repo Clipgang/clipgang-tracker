@@ -8,7 +8,7 @@
   "hook_art": "challenge",
   "hook_varianten": [
     "Was ist älter? Stufe 5 glaubt dir keiner",
-    "Haie oder Bäume: Was war zuerst da?",
+    "Dose oder Dosenöffner: Was war zuerst?",
     "Was ist älter: Nintendo oder der Eiffelturm?"
   ],
   "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
@@ -24,24 +24,24 @@
     "chip": "Stufe 5 glaubt dir keiner",
     "offen": "Was ist älter? Stufe 5 glaubt dir keiner!",
     "rehook": "Jetzt wird es schwer.",
-    "zu": "Stufe 5: Haie",
+    "zu": "Stufe 5: Stegosaurus",
     "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
   },
   "sprechen": {
     "hook": "Was ist älter?",
     "ansagen": [
       "Stufe eins. Was ist älter: das Laufrad oder das erste Foto?",
-      "Was ist älter: die Uni Oxford oder das Reich der Azteken?",
+      "Was ist älter: die Dose oder der Dosenöffner?",
       "Was gab es zuerst: Nintendo oder den Eiffelturm?",
-      "Jetzt wird es schwer. Was war zuerst: die Cheops-Pyramide oder das Ende der Mammuts?",
-      "Stufe fünf ist eine Falle! Was gibt es länger: Haie oder Bäume?"
+      "Jetzt wird es schwer. Was war zuerst: Feuerzeug oder Streichholz?",
+      "Stufe fünf ist eine Falle! Wer lebte früher: Stegosaurus oder Tyrannosaurus?"
     ],
     "antworten": [
       "Das Laufrad!",
-      "Oxford!",
+      "Die Dose!",
       "Der Eiffelturm, ganz knapp!",
-      "Die Pyramide!",
-      "Haie! Sie sind rund sechzig Millionen Jahre älter als Bäume."
+      "Das Feuerzeug!",
+      "Der Stegosaurus! Rund achtzig Millionen Jahre früher."
     ],
     "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
   },
@@ -59,16 +59,16 @@
       "fakt": "Das erste erhaltene Foto entstand um achtzehnhundertsechsundzwanzig."
     },
     {
-      "frage": "Was ist älter: Oxford oder die Azteken?",
+      "frage": "Was ist älter: Dose oder Dosenöffner?",
       "visual": {
         "typ": "entweder_oder",
-        "links": "Oxford",
-        "rechts": "Azteken",
-        "text": "Oxford oder Azteken?"
+        "links": "Dose",
+        "rechts": "Dosenöffner",
+        "text": "Dose oder Öffner?"
       },
-      "antwort": "Oxford",
-      "zusatz": "Lehre ab 1096",
-      "fakt": "In Oxford wurde schon um zehnhundertsechsundneunzig gelehrt."
+      "antwort": "Dose",
+      "zusatz": "1810 / 1855",
+      "fakt": "Vorher öffnete man Dosen mit Hammer und Meißel."
     },
     {
       "frage": "Was gab es zuerst: Nintendo oder Eiffelturm?",
@@ -83,47 +83,47 @@
       "fakt": "Nintendo verkaufte zuerst Spielkarten."
     },
     {
-      "frage": "Was war zuerst: Cheops-Pyramide oder Ende der Mammuts?",
+      "frage": "Was war zuerst: Feuerzeug oder Streichholz?",
       "visual": {
         "typ": "entweder_oder",
-        "links": "Pyramide",
-        "rechts": "Mammuts",
-        "text": "Pyramide oder Mammuts?"
+        "links": "Feuerzeug",
+        "rechts": "Streichholz",
+        "text": "Feuerzeug oder Streichholz?"
       },
-      "antwort": "Pyramide",
-      "zusatz": "letzte Mammuts bis ca. 2000 v. Chr.",
-      "fakt": "Die letzten Mammuts lebten auf einer Insel vor Sibirien."
+      "antwort": "Feuerzeug",
+      "zusatz": "1823 / 1826",
+      "fakt": "Das erste Feuerzeug zündete Wasserstoff an."
     },
     {
-      "frage": "Was gibt es länger: Haie oder Bäume?",
+      "frage": "Wer lebte früher: Stegosaurus oder Tyrannosaurus?",
       "visual": {
         "typ": "entweder_oder",
-        "links": "Haie",
-        "rechts": "Bäume",
-        "text": "Haie oder Bäume?"
+        "links": "Stegosaurus",
+        "rechts": "T. rex",
+        "text": "Stegosaurus oder T. rex?"
       },
-      "antwort": "Haie",
-      "zusatz": "ca. 450 Mio. Jahre",
-      "fakt": "Haie schwammen schon vor den ersten Bäumen.",
+      "antwort": "Stegosaurus",
+      "zusatz": "ca. 80 Mio. Jahre früher",
+      "fakt": "Der Tyrannosaurus lebte uns näher als dem Stegosaurus.",
       "fakt_visual": {
         "typ": "balken",
         "werte": [
           [
-            "Haie",
-            450
+            "Stegosaurus",
+            150
           ],
           [
-            "Bäume",
-            390
+            "T. rex",
+            67
           ]
         ],
-        "einheit": "Mio. Jahre"
+        "einheit": "Mio. Jahre her"
       }
     }
   ],
   "slot": "2026-12-30T12:30",
   "ende": "Wie viele hattest du?",
-  "erster_kommentar": "Wie viele hattest du? Und welches Paar hat dich am meisten überrascht? 🦈👇",
+  "erster_kommentar": "Wie viele hattest du? Und welches Paar hat dich am meisten überrascht? 🦖👇",
   "thumbnail_sekunde": 1.6,
   "dopamin": {
     "fortschritt": "Stufe x/5",
@@ -134,11 +134,12 @@
     ]
   },
   "youtube": {
-    "titel": "Was ist älter? Stufe 5 glaubt dir keiner 🦈 #geschichte #quiz",
-    "beschreibung": "Was ist älter? Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Laufmaschine von Karl Drais 1817; älteste erhaltene Fotografie Niépce um 1826/27 (Britannica https://www.britannica.com/biography/Nicephore-Niepce ); Lehre in Oxford ab 1096, Gründung Tenochtitlan 1325 (University of Oxford https://www.ox.ac.uk/about/organisation/history ); Eiffelturm eröffnet 31.03.1889, Nintendo gegründet 23.09.1889 als Spielkartenhersteller (Nintendo https://www.nintendo.co.jp/corporate/en/history/ ); Cheops-Pyramide um 2560 v. Chr., letzte Mammuts auf der Wrangelinsel bis vor ca. 4.000 Jahren (Natural History Museum https://www.nhm.ac.uk/discover/news/2023/june/mammoths-wrangel-island.html ); älteste Haie ca. 450 Mio. Jahre, erste Bäume ca. 385–390 Mio. Jahre (Smithsonian Ocean https://ocean.si.edu/ocean-life/sharks-rays/evolution-sharks ).\n\n#quiz #allgemeinwissen #professorclever",
+    "titel": "Dose oder Dosenöffner: Was ist älter? Stufe 5 ist fies 🦖 #quiz",
+    "beschreibung": "Was ist älter? Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Laufmaschine von Karl Drais 1817; älteste erhaltene Fotografie Niépce um 1826/27 (Britannica https://www.britannica.com/biography/Nicephore-Niepce ); Konservendose (Patent Peter Durand) 1810, erste Dosenöffner 1855 (Yeates) und 1858 (Warner), vorher Hammer und Meißel (Wikipedia Can opener https://en.wikipedia.org/wiki/Can_opener ); Eiffelturm eröffnet 31.03.1889, Nintendo gegründet 23.09.1889 als Spielkartenhersteller (Nintendo https://www.nintendo.co.jp/corporate/en/history/ ); Döbereiner-Feuerzeug mit Wasserstoff 1823 (https://en.wikipedia.org/wiki/D%C3%B6bereiner%27s_lamp ), Reibe-Streichholz von John Walker 1826/27 (https://en.wikipedia.org/wiki/John_Walker_(inventor) ); Stegosaurus war rund 80 Mio. Jahre ausgestorben, bevor Tyrannosaurus auftrat (USGS https://www.usgs.gov/faqs/did-all-dinosaurs-live-together-and-same-time ).\n\n#quiz #allgemeinwissen #professorclever",
     "tags": [
       "was ist älter",
-      "geschichte quiz",
+      "erfindungen",
+      "dinosaurier",
       "allgemeinwissen",
       "quiz",
       "professor clever"

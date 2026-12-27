@@ -40,8 +40,8 @@
     "fehler": "Hüfte hängt durch"
   },
   "studie": {
-    "quelle": "ACSM 2026",
-    "aussage": "Technik vor Dauer."
+    "quelle": "Trainingslehre",
+    "aussage": "Halten, solange die Linie sauber bleibt."
   },
   "test": {
     "name": "laenge_kurz_vs_normal",
@@ -61,7 +61,7 @@
   "sprechen": {
     "hook": "Du hältst die Plank eine ganze Minute, aber vielleicht falsch. Erst siehst du den häufigsten Fehler, dann die richtige Version.",
     "punkte": [
-      "So nicht: Die Hüfte hängt durch, das spürst du im unteren Rücken.",
+      "So nicht: Die Hüfte hängt durch, das kann im unteren Rücken ziehen.",
       "So ist es richtig: Dein Körper ist eine Linie, der Bauch ist fest.",
       "Und lieber zwanzig saubere Sekunden als eine schiefe Minute."
     ],
@@ -73,8 +73,8 @@
   "thumbnail_sekunde": 1.2,
   "slot": "2026-12-31T12:00",
   "youtube": {
-    "titel": "Plank: Dieser Fehler macht die Übung wertlos ⏱️ #gym #technik",
-    "beschreibung": "Plank: So nicht!\n\nPlank: So nicht!. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Technik-Hinweise nach Trainingslehre: Körper in einer Linie, keine durchhängende Hüfte (Hohlkreuz), Bauch und Gesäß angespannt. ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "titel": "Plank: Der häufigste Fehler und so geht es richtig ⏱️ #gym #technik",
+    "beschreibung": "Plank: So nicht!\n\nPlank: So nicht! Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Technik-Hinweise nach Trainingslehre: Körper in einer Linie, keine durchhängende Hüfte (Hohlkreuz), Bauch und Gesäß angespannt; nur so lange halten, wie die Linie sauber bleibt. ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
     "tags": [
       "plank",
       "technik",

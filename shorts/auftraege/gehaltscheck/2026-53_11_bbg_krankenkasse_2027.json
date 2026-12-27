@@ -5,7 +5,7 @@
   "titel_muster": "ab_diesem_gehalt",
   "hook_art": "schock_zahl",
   "hook_varianten": [
-    "Ab diesem Gehalt zahlst du nicht mehr Krankenkasse",
+    "Ab diesem Gehalt steigt dein Kassenbeitrag nicht mehr",
     "Diese Grenze steigt morgen um 562 €",
     "Gutverdiener zahlen ab Januar mehr"
   ],
@@ -31,7 +31,7 @@
     {
       "typ": "hook",
       "dauer": 2.4,
-      "text": "Ab diesem Gehalt zahlst du nicht mehr Krankenkasse",
+      "text": "Ab diesem Gehalt steigt dein Kassenbeitrag nicht mehr",
       "groesse": 92,
       "sprechen": "Ab diesem Gehalt steigt dein Krankenkassenbeitrag nicht mehr. Und ab morgen liegt die Grenze höher. Schätz mal wo."
     },
@@ -84,7 +84,7 @@
   "thumbnail_sekunde": 1.2,
   "youtube": {
     "titel": "Ab diesem Gehalt steigt dein Kassenbeitrag nicht mehr 🏥 #gehalt #2027",
-    "beschreibung": "Ab diesem Gehalt zahlst du nicht mehr Krankenkasse\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Beitragsbemessungsgrenze Kranken- und Pflegeversicherung 2027: 6.375 € pro Monat (2026: 5.812,50 €): Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Haufe https://www.haufe.de/recht/die-wichtigsten-rechtlichen-neuerungen-2027_226_705490.html\n\n#gehalt #beruf #lohnlogik",
+    "beschreibung": "Ab diesem Gehalt steigt dein Kassenbeitrag nicht mehr\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Beitragsbemessungsgrenze Kranken- und Pflegeversicherung 2027: 6.375 € pro Monat (2026: 5.812,50 €): Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Haufe https://www.haufe.de/recht/die-wichtigsten-rechtlichen-neuerungen-2027_226_705490.html\n\n#gehalt #beruf #lohnlogik",
     "tags": [
       "beitragsbemessungsgrenze 2027",
       "krankenkasse",
