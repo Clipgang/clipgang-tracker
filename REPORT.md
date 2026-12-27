@@ -1,63 +1,63 @@
-# Clipgang Report – 27.12.2026 06:38 Uhr
+# Clipgang Report – 27.12.2026 20:41 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | knirpz | [Grand Theft Auto VI clip at 20m54s](https://www.twitch.tv/knirpz/clip/DepressedJazzyPenguinPlanking-m_fQshNRnOlc1Iea) | 106 | 30s |
-| 2 | Fibii | [hose ist icht so wichtig](https://www.twitch.tv/fibii/clip/DarlingEnjoyableEggplantAllenHuhu-Rfj4OEbw6oIElyov) | 76 | 30s |
-| 3 | Trymacs | [stinger](https://www.twitch.tv/trymacs/clip/MoldyWildPicklesKeepo-ohxAWV4TEtmcTylt) | 72 | 30s |
-| 4 | Fibii | [wie oft Crasht sie](https://www.twitch.tv/fibii/clip/StylishHotShrewFrankerZ-kC50L1V_7hn4qI6A) | 47 | 60s |
-| 5 | Bumblebee_38 | [Charlie der Scheibenwischer](https://www.twitch.tv/bumblebee_38/clip/CaringHonorableWatermelonCoolStoryBob-55qoR0qo9xYtWzBY) | 42 | 60s |
-| 6 | knirpz | [auch maln bisschen sanfter GTA6](https://www.twitch.tv/knirpz/clip/PrettyRoundDuckPeteZarollTie-s6bTI-yVs4PgUPGw) | 41 | 7s |
-| 7 | serk_28 | [🌴 GTA VI – EASTER-EGG-JAGD IN VICE CITY! 👀🔎 GEHEIMNISSE, MYSTERIEN & VERSTECKTE ](https://www.twitch.tv/serk_28/clip/PiliableStylishClipzDoritosChip-HgQ73znYG_AeZE0E) | 41 | 30s |
-| 8 | Fibii | [bock auf gta](https://www.twitch.tv/fibii/clip/FlirtyViscousDogRitzMitz-TynQas5yhmOcG-VK) | 39 | 5s |
-| 9 | KnirpzBanane | [ich versuch mal 7777](https://www.twitch.tv/knirpzbanane/clip/SweetAnnoyingNewtDeIlluminati-2_ospwV4ea22cKAY) | 37 | 24s |
-| 10 | knirpz | ["auch mal bisschen sanfter"](https://www.twitch.tv/knirpz/clip/SincereFineDeerPeteZaroll-1KjGOdT41i5KpAmn) | 26 | 41s |
-| 11 | malinskaa | [Beste Jump](https://www.twitch.tv/malinskaa/clip/BoxyAbnegateDogPeteZarollTie-fSSQKscmkyllCTRK) | 26 | 10s |
-| 12 | Fibii | [Fibii GTA](https://www.twitch.tv/fibii/clip/VibrantBoxyClintmullinsVoteYea-cp9TzfLQ7D9ziD-b) | 26 | 60s |
-| 13 | serk_28 | [coco am lesen](https://www.twitch.tv/serk_28/clip/GlamorousWiseSquirrelBCWarrior-xB5laZKWpgXbV0_e) | 26 | 30s |
-| 14 | tom_brauch_geld | [er ist geflogen wie ein meister](https://www.twitch.tv/tom_brauch_geld/clip/CreativeCalmTofuTheTarFu-xC09q-A43yaTTTha) | 25 | 16s |
-| 15 | Vahnilly | [Hai!](https://www.twitch.tv/vahnilly/clip/MiniatureSoftGullBlargNaut-5rbqCRkDt5YRY-k0) | 24 | 30s |
+| 1 | serk_28 | [🌴 GTA VI – EASTER-EGG-JAGD IN VICE CITY! 👀🔎 GEHEIMNISSE, MYSTERIEN & VERSTECKTE ](https://www.twitch.tv/serk_28/clip/PiliableStylishClipzDoritosChip-HgQ73znYG_AeZE0E) | 142 | 30s |
+| 2 | Karagorni | [shtylla](https://www.twitch.tv/karagorni/clip/UninterestedTallMelonCoolCat-wCvRfHvmUCef2GGH) | 131 | 30s |
+| 3 | knirpz | [auch maln bisschen sanfter GTA6](https://www.twitch.tv/knirpz/clip/PrettyRoundDuckPeteZarollTie-s6bTI-yVs4PgUPGw) | 96 | 7s |
+| 4 | serk_28 | [coco am lesen](https://www.twitch.tv/serk_28/clip/GlamorousWiseSquirrelBCWarrior-xB5laZKWpgXbV0_e) | 86 | 30s |
+| 5 | knirpz | [der Leiter-Trick](https://www.twitch.tv/knirpz/clip/FrozenCoweringPeachStrawBeary-ktHmH6sS92yCzegq) | 64 | 22s |
+| 6 | Vahnilly | [Hai!](https://www.twitch.tv/vahnilly/clip/MiniatureSoftGullBlargNaut-5rbqCRkDt5YRY-k0) | 52 | 30s |
+| 7 | knirpz | ["auch mal bisschen sanfter"](https://www.twitch.tv/knirpz/clip/SincereFineDeerPeteZaroll-1KjGOdT41i5KpAmn) | 49 | 41s |
+| 8 | serk_28 | [🌴 GTA VI – EASTER-EGG-JAGD IN VICE CITY! 👀🔎 GEHEIMNISSE, MYSTERIEN & VERSTECKTE ](https://www.twitch.tv/serk_28/clip/NurturingAggressiveZebraAMPEnergyCherry-3ZVY7QqogH5FS_ZZ) | 48 | 30s |
+| 9 | Meloonie | [Echsen Weitwurf](https://www.twitch.tv/meloonie/clip/AmazonianCuriousClipsdadTheRinger-9Okz9nd1aNn2CXRK) | 47 | 17s |
+| 10 | serk_28 | [🔥 GTA VI – EASTER-EGG-JAGD IN VICE CITY! 👀💀 KRANKE ENTDECKUNGEN, GEHEIMNISSE & M](https://www.twitch.tv/serk_28/clip/VainLaconicDonkeyMoreCowbell-iMcDwaMmQKdtt2gP) | 45 | 30s |
+| 11 | Dili | [WTF ist passiert](https://www.twitch.tv/dili/clip/PowerfulExquisiteFlyVoteNay-37JCMx22aYpDlm4L) | 44 | 20s |
+| 12 | serk_28 | [🔥 GTA VI – EASTER-EGG-JAGD IN VICE CITY! 👀💀 KRANKE ENTDECKUNGEN, GEHEIMNISSE & M](https://www.twitch.tv/serk_28/clip/GrotesquePoorChimpanzeePipeHype-M2GWtPrt-XzfAkuK) | 44 | 30s |
+| 13 | Vahnilly | [Lillys Versprechen](https://www.twitch.tv/vahnilly/clip/EncouragingTenuousAntelopeNinjaGrumpy-tATnrNjaMuvfox4-) | 36 | 34s |
+| 14 | serk_28 | [🌴 GTA VI – EASTER-EGG-JAGD IN VICE CITY! 👀🔎 GEHEIMNISSE, MYSTERIEN & VERSTECKTE ](https://www.twitch.tv/serk_28/clip/CaringThoughtfulKleeOpieOP-NwUTMFNr1_avwkyz) | 35 | 30s |
+| 15 | Zaiyana | [Niemand entkommt Zaiyanas judgement](https://www.twitch.tv/zaiyana/clip/RespectfulSuccessfulJuiceKappa-pngjZ3_KWnn1GC9P) | 34 | 55s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| ChinPanZeee | 270 | Holla at me! / #11 / GTA VI // #Werbung !emp |
-| guirlyyy | 146 | 🌴ROAD TO PLATIN / 50/55 Trophys / NO TWITCHWERBUNG🌴🚗 |
-| MrsRoniTV | 25 | [24/7 VOD] Stream vom 20.11.26: 🩷 GTA VI LUCIA BABY 🩷 |
-| oni_theyokai | 16 | 🎄🎁 2. Weihnachtstag! Letzte Verlosung, Talk, Gaming uvm. 🎁🎄 / !dc !bef |
-| EzahHB | 15 | Heute GTA 6 weiter in der Sucht / 1 Follow = 3 Liegestütze 1 SUB = 10  |
-| BadSchnitzel | 13 | [GER/ENG] [18+] Hilfe, die schießen auf meine Panade / GTA 6 |
-| Metorex_ | 12 | 🏆Story Pushen🏆SUBATHON 2.0 - TAG 6🏆2 Jahre Daily Jubiläum🏆CUSTOM BADGE |
-| heloelqalban | 9 | ZACK BINIT WEG   dc  !tiktok |
-| RealDonEpi | 8 | [Grand Theft Auto 6]  [120 FPS] Willkommen in Vice City !!! Schaffen w |
-| CihansWelt | 5 | First Time GTA VI Der Anfang |
-| Pole_203 | 4 | [DROPS] (98%) COLLECTABLES & SIDE STUFF!!🥳🌴😶‍🌫️SUB = NAME AN GANGBILD🚀 |
-| lilsoftice | 3 | GTA 6 / 91% EASTEREGGS & KARAOKE // Wir singen dir ein Lied :) |
-| figge33 | 3 | GTA 6 PS5 Money Glitch |
-| xcataleya45x | 3 | GTA6 Road to A long Road |
-| patervixog | 2 | GTA VI  Vice Got a Price! |
+| Herr_Currywurst | 241 | 🔥 MERRY JAHRES GTA6 FINALATHON 🔥 Geilnachten Richtung JahresFinale 🥳 🍴 |
+| ipanema__ | 176 | Letzter Stream des Jahres! / GTA VI Kapitel 3 55% [Tag 25/ PS5Pro] |
+| Okisebi | 148 | 🔴 6 Sterne überleben ohne Auto?! |
+| nino_ohne_meinung | 142 | 🚨Das erste mal Startelf für Nino Jr.🚨kann ich mich beweisen bevor die  |
+| TAURIN_TAURIN | 110 | Immer noch Traumhaft (Werbung) |
+| ayloschmeilo | 104 | 💜 GTAHHHHHHH - Tag 29 💜 / !elbenwald !kofi |
+| fabiovamoz | 76 | 120 FPS + PC GRAFIK! / PRÄSIDENTEN VILLA EINNEHMEN und MILITÄR VERNICH |
+| PaterJudas | 74 | [STORYLINE] Harald Geier - Das Team hat GEKOCHT! / !server / !clip  /  |
+| Pueppili454 | 73 | Moin aus`m Sauerland 🤗💯 |
+| kiqzyx_ | 57 | wir sehen uns in Vice City! / Chapter 4 / !SPotion !socials !NClip |
+| Shawlika | 55 | 🔴Wie war euer Weihnachten??? 🔴 !discord !insta !tiktok !wishlist! |
+| Longmaron | 49 | 🎄 [21] 100% bis Sommer 27 💗 PS5 PRO mit GTA 6 - GOTY 26❗dc❗armbeuge |
+| vTakeru | 47 | 💤VICE IN MY PO💤/ !wishlist |
+| ItsLyxna | 45 | 🌴 Wir beenden Kapitel 4 🥲🌴 / !socials !discord |
+| Comeganic | 43 | 🔴🔴 Ganic der Gauner macht Gauner-Sachen / GTA 6  [18+] !senchii  !nyft |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| knirpz | 197 | 5 | – | – |
-| Fibii | 188 | 4 | – | – |
-| serk_28 | 145 | 7 | – | – |
-| Trymacs | 72 | 1 | – | – |
-| KnirpzBanane | 61 | 2 | – | – |
-| malinskaa | 58 | 3 | – | – |
-| Vahnilly | 45 | 2 | – | – |
-| Bumblebee_38 | 42 | 1 | – | – |
-| ChinPanZeee | 29 | 3 | 270 | 0,11 |
-| tom_brauch_geld | 25 | 1 | – | – |
-| LadyOnlyFails | 23 | 1 | – | – |
-| Ricardo_VSG | 20 | 1 | – | – |
-| XxGrinchixX | 20 | 20 | 1 | 20,0 |
-| MaddlDaddl | 19 | 8 | – | – |
-| simonliveonair | 18 | 1 | – | – |
+| serk_28 | 513 | 11 | – | – |
+| knirpz | 237 | 4 | – | – |
+| Karagorni | 158 | 5 | – | – |
+| Vahnilly | 88 | 2 | – | – |
+| SelfmadeTV | 66 | 2 | – | – |
+| Dili | 61 | 2 | – | – |
+| Zaiyana | 53 | 2 | – | – |
+| Meloonie | 47 | 1 | – | – |
+| CSYON | 28 | 1 | – | – |
+| tom_brauch_geld | 28 | 1 | – | – |
+| AlpiCtg | 27 | 5 | 6 | 4,5 |
+| celiciious | 26 | 1 | – | – |
+| ChinPanZeee | 25 | 2 | – | – |
+| Ina0fficial | 24 | 1 | – | – |
+| Einweggrill90 | 22 | 8 | 9 | 2,44 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
