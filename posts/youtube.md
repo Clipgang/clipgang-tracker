@@ -85,3 +85,4 @@
 | 26.12. 08:06 | 26.12. 19:30 | Bauernprotest in Vice City – mit dem Traktor 🚜 #gta6 #shorts | https://youtube.com/shorts/REsyKyPqINo | private, uploaded |
 | 27.12. 08:02 | 27.12. 12:30 | Der beste Jump in GTA 6? 🪂 #gta6 #shorts | https://youtube.com/shorts/5M91UW9whIQ | private, uploaded |
 | 27.12. 08:04 | 27.12. 16:30 | Warum ist mein Auto geschlagnahmt?! 😤 #gta6 #shorts | https://youtube.com/shorts/KYO3WJkv-Ag | private, uploaded |
+| 27.12. 08:06 | 27.12. 19:30 | Ganz entspannt Motorrad fahren in GTA 6… 😳 #gta6 #shorts | https://youtube.com/shorts/ewoAB-UcFfY | private, uploaded |
