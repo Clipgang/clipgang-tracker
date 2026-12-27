@@ -24,13 +24,17 @@ Alle 73 Shorts ohne Fehler gerendert, Standbilder aller neuen Szenen angesehen (
 | Lauf | Ergebnis |
 |---|---|
 | 08:56 UTC (Regie-Push) | alle Kanäle durchgelaufen (success), jura/gymfakten mit Ersatzbild bei den neuen Szenen |
-| 12:01 UTC (per Hand nach Bau) | quizgang 14, gehaltscheck 21, kochen 14, jura 14 (inkl. langes Video 6,6 Min.): **0 Fehler, 0 QA-Probleme**, Lautheit −14,0 bis −14,7 LUFS, Kurzvideos 27,8–51,9 s. gymfakten: Stand beim Schreiben noch in Arbeit (langes Video), siehe Nachtrag |
+| 12:01 UTC (per Hand nach Bau) | quizgang 14, gehaltscheck 21, kochen 14, jura 14 (inkl. langes Video 6,6 Min.): **0 Fehler, 0 QA-Probleme**, Lautheit −14,0 bis −14,7 LUFS, Kurzvideos 27,8–51,9 s. gymfakten: 13 Shorts ohne Fehler, aber das lange Video scheiterte nach ca. 1 Std. (siehe unten) |
+| 13:15 UTC (nach Fix in `lang.py`) | gymfakten langes Video „Neustart nach den Feiertagen“ gerendert: **9,9 Min.**, −15,0 LUFS, 0 QA-Probleme, 0 Fehler. Renderzeit des Jobs ca. 66 Min. (Sprachsynthese + 18.000 Frames) |
+
+## Fehler beim langen FITWISE-Video (behoben)
+`lang.py` stürzte in der Statistik-Karte ab (`AttributeError: 'list' object has no attribute 'get'`): der Auftrag liefert `statistik.werte` als Listen `[Label, Wert, Einheit]`, der Renderer erwartete Dicts. `lang.py` nimmt jetzt beide Formen. Beim Standbildtest (`SHORTS_LANG_STILLS=…`, lokal ohne Stimme, 21 Bilder) zusätzlich gefunden und behoben: Der Timer-Ring überdeckte die zweite Titelzeile („Gehen auf der Stelle“, „Kniebeuge zum Stuhl“); er sitzt jetzt unter dem Titel (Ring etwas kleiner). Tipp für Agent 2: `werte` bitte künftig als Dicts `{"label", "wert", "einheit"}` schreiben (wie in den Kurzvideos).
 
 ## Für Agent 4 (Qualität)
 1. FITWISE 06 „Ausfallschritt“: Falsch-Phase ansehen (Knie nach innen, rotes Shirt) und prüfen, dass die Animation zum Text „Knie knickt nach innen“ passt.
 2. jura 05 (51,2 s) und 12 (50,9 s) sind lang, aber unter 60 s. Szene 02 „Grenze/Polen“ und 07 „Auto/Rakete“ prüfen: bei 02 steht „Nur 3 Kisten!“ in der Sprechblase, das ist Spielhandlung, keine Rechtsaussage.
 3. Fotos in Quiz, Kochen und FITWISE nur auf GitHub sichtbar: Stichproben aus dem Lager ansehen.
-4. Lange Videos: jura 6,6 Min. (Ziel ≥ 6 erreicht). Kochen, Lohn LOGIK und FITWISE-Länge bitte beim Ansehen notieren.
+4. Lange Videos: jura 6,6 Min., FITWISE 9,9 Min. (Ziel erreicht); Kochen 5,8 Min. und Lohn LOGIK 7,4 Min. (Kochen unter 6 Min., im Mittwochs-Check melden). FITWISE-Timer: „Noch dreißig Sekunden“ soll bei 30 s Rest kommen.
 
 ## Offene Punkte
 - Kommentartexte in `shorts/statistik/<kanal>.json`.
