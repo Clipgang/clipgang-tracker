@@ -75,18 +75,18 @@
   "probleme": []
  },
  "auftraege/kochen/2026-53_02_champignon_nudeln.json": {
-  "dauer_s": 29.3,
-  "lufs": -14.3,
+  "dauer_s": 31.5,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/kochen/2026-53_03_moehren_ingwer_suppe.json": {
-  "dauer_s": 31.3,
+  "dauer_s": 36.8,
   "lufs": -14.1,
   "probleme": []
  },
  "auftraege/kochen/2026-53_04_kartoffel_zucchini_pfanne.json": {
-  "dauer_s": 37.0,
-  "lufs": -14.2,
+  "dauer_s": 37.7,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/kochen/2026-53_05_haferflocken_pfannkuchen.json": {
@@ -95,12 +95,12 @@
   "probleme": []
  },
  "auftraege/kochen/2026-53_06_nudelsalat_party.json": {
-  "dauer_s": 31.5,
+  "dauer_s": 31.1,
   "lufs": -14.2,
   "probleme": []
  },
  "auftraege/kochen/2026-53_07_partybroetchen.json": {
-  "dauer_s": 27.8,
+  "dauer_s": 29.2,
   "lufs": -14.3,
   "probleme": []
  },
@@ -115,13 +115,13 @@
   "probleme": []
  },
  "auftraege/kochen/2026-53_10_kartoffelsuppe_neujahr.json": {
-  "dauer_s": 32.3,
-  "lufs": -14.1,
+  "dauer_s": 35.4,
+  "lufs": -14.3,
   "probleme": []
  },
  "auftraege/kochen/2026-53_11_gebratener_reis.json": {
-  "dauer_s": 30.8,
-  "lufs": -14.0,
+  "dauer_s": 39.3,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/kochen/2026-53_12_linsen_bolognese.json": {
@@ -130,12 +130,12 @@
   "probleme": []
  },
  "auftraege/kochen/2026-53_13_kaiserschmarrn.json": {
-  "dauer_s": 29.8,
-  "lufs": -14.1,
+  "dauer_s": 35.7,
+  "lufs": -14.2,
   "probleme": []
  },
  "auftraege/kochen/2026-53_L1_meal_prep_5_mittagessen.json": {
-  "dauer_s": 348.5,
+  "dauer_s": 364.5,
   "lufs": -14.2,
   "probleme": []
  }

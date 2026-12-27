@@ -1,9 +1,0 @@
-auftraege/kochen/2026-53_02_champignon_nudeln.json
-auftraege/kochen/2026-53_03_moehren_ingwer_suppe.json
-auftraege/kochen/2026-53_04_kartoffel_zucchini_pfanne.json
-auftraege/kochen/2026-53_06_nudelsalat_party.json
-auftraege/kochen/2026-53_07_partybroetchen.json
-auftraege/kochen/2026-53_10_kartoffelsuppe_neujahr.json
-auftraege/kochen/2026-53_11_gebratener_reis.json
-auftraege/kochen/2026-53_13_kaiserschmarrn.json
-auftraege/kochen/2026-53_L1_meal_prep_5_mittagessen.json
