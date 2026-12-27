@@ -1,0 +1,142 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Sport",
+  "reihe": "Darts-WM",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Darts-WM Teil 5: Stufe 5 ist perfekt",
+    "Morgen ist Finale: Bist du bereit?",
+    "Wie viele Pfeile braucht man für 501?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Darts-WM Teil 5: Stufe 5 ist perfekt",
+  "frage": "Darts Wm Teil5",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "stufe5_falle",
+    "chip": "Stufe 5 schafft fast keiner",
+    "offen": "Darts-WM Teil 5: Stufe 5 ist perfekt!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: 9",
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare! Morgen ist Finale!"
+  },
+  "sprechen": {
+    "hook": "Darts, Teil fünf!",
+    "ansagen": [
+      "Stufe eins. Wo wird die Darts-WM gespielt?",
+      "Wie heißt der WM-Pokal?",
+      "Wie viele Punkte bringt ein einzelner Pfeil höchstens?",
+      "Jetzt wird es schwer. Was ist das Maximum mit drei Pfeilen?",
+      "Stufe fünf! Wie viele Pfeile braucht man mindestens für fünfhunderteins?"
+    ],
+    "antworten": [
+      "Im Ally Pally in London!",
+      "Sid-Waddell-Trophäe!",
+      "Sechzig!",
+      "Hundertachtzig!",
+      "Neun! Das heißt Nine-Darter, ein perfektes Leg."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare! Morgen ist Finale!"
+  },
+  "fragen": [
+    {
+      "frage": "Wo wird die Darts-WM gespielt?",
+      "visual": {
+        "typ": "bild",
+        "suche": "dartboard close up",
+        "ersatz": "Wo?"
+      },
+      "antwort": "Alexandra Palace",
+      "zusatz": "London",
+      "fakt": "Fans nennen die Halle nur Ally Pally."
+    },
+    {
+      "frage": "Wie heißt der WM-Pokal?",
+      "visual": {
+        "typ": "text",
+        "text": "Der Pokal heißt …"
+      },
+      "antwort": "Sid-Waddell-Trophäe",
+      "zusatz": "Kommentator",
+      "fakt": "Sid Waddell war die Stimme des Darts."
+    },
+    {
+      "frage": "Wie viele Punkte bringt ein Pfeil höchstens?",
+      "visual": {
+        "typ": "text",
+        "text": "1 Pfeil = ?"
+      },
+      "antwort": "60",
+      "zusatz": "Triple 20",
+      "fakt": "Das Bull bringt nur fünfzig."
+    },
+    {
+      "frage": "Was ist das Maximum mit drei Pfeilen?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 100,
+        "bis": 200,
+        "einheit": "",
+        "text": "Maximum?"
+      },
+      "antwort": "180",
+      "zusatz": "3 × Triple 20",
+      "fakt": "Fans brüllen dann laut One hundred and eighty.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Maximum",
+            180
+          ],
+          [
+            "Höchstes Finish",
+            170
+          ]
+        ],
+        "einheit": "Punkte"
+      }
+    },
+    {
+      "frage": "Wie viele Pfeile braucht man mindestens für 501?",
+      "visual": {
+        "typ": "text",
+        "text": "501 = ? Pfeile"
+      },
+      "antwort": "9",
+      "zusatz": "Nine-Darter",
+      "fakt": "Ein perfektes Leg heißt Nine-Darter."
+    }
+  ],
+  "slot": "2027-01-02T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und wer wird morgen Weltmeister? 🎯👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Darts-WM Teil 5: Stufe 5 ist das perfekte Leg 🎯 #darts #quiz",
+    "beschreibung": "Darts-WM Teil 5: Stufe 5 ist perfekt. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Darts-WM 11.12.2026–03.01.2027 im Alexandra Palace London, Finale So 03.01. (Sportschau Spielplan, 24.12.2026 https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html ); Sid-Waddell-Trophäe (PDC https://www.pdc.tv/ ); Punkte: Triple 20 = 60, Bull = 50, Maximum 180, höchstes Finish 170, 501 mit mindestens 9 Pfeilen (Nine-Darter) – Regeln des Steeldarts.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "darts",
+      "darts wm",
+      "darts wm 2027",
+      "nine darter",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

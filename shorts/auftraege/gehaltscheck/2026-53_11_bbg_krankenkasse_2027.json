@@ -1,0 +1,95 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "news",
+  "reihe": "Lohn-News",
+  "titel_muster": "ab_diesem_gehalt",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Ab diesem Gehalt zahlst du nicht mehr Krankenkasse",
+    "Diese Grenze steigt morgen um 562 €",
+    "Gutverdiener zahlen ab Januar mehr"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Beitragsbemessungsgrenze KV 2027",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die neue Grenze",
+    "chip_bis": 2,
+    "offen": "Ab diesem Gehalt steigt dein Krankenkassenbeitrag nicht mehr. Und ab morgen liegt die Grenze höher.",
+    "rehook": "Und jetzt das Neue ab morgen.",
+    "zu": "6.375 € pro Monat",
+    "ende": "Gleich: Was verdient man unter 25?"
+  },
+  "teaser": "Gleich: Was verdient man unter 25?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Ab diesem Gehalt zahlst du nicht mehr Krankenkasse",
+      "groesse": 92,
+      "sprechen": "Ab diesem Gehalt steigt dein Krankenkassenbeitrag nicht mehr. Und ab morgen liegt die Grenze höher. Schätz mal wo."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Drei Sekunden. Schreib deinen Tipp in die Kommentare. Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "BEITRAGSBEMESSUNGSGRENZE 2026",
+      "frage": "Bisher:",
+      "wert": 5812.5,
+      "unter": "brutto pro Monat",
+      "sprechen": "Bisher waren es fünftausendachthundertzwölf Euro fünfzig im Monat. Und jetzt das Neue ab morgen.",
+      "nachkomma": 2
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "AB 1. JANUAR 2027",
+      "frage": "Neue Grenze:",
+      "wert": 6375,
+      "unter": "brutto pro Monat",
+      "sprechen": "Ab Januar sind es sechstausenddreihundertfünfundsiebzig Euro. Alles darüber ist beitragsfrei für die Krankenkasse.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 110,
+      "unter": "Gutverdiener zahlen mehr",
+      "sprechen": "Der Haken: Wer über der alten Grenze verdient, zahlt ab Januar mehr Beitrag."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Hast du das gewusst?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Hast du das gewusst? Schreib es in die Kommentare. Gleich: Was verdient man unter fünfundzwanzig."
+    }
+  ],
+  "slot": "2026-12-31T11:30",
+  "erster_kommentar": "Wusstest du, dass es diese Grenze gibt? 🏥👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Ab diesem Gehalt steigt dein Kassenbeitrag nicht mehr 🏥 #gehalt #2027",
+    "beschreibung": "Ab diesem Gehalt zahlst du nicht mehr Krankenkasse\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Beitragsbemessungsgrenze Kranken- und Pflegeversicherung 2027: 6.375 € pro Monat (2026: 5.812,50 €): Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Haufe https://www.haufe.de/recht/die-wichtigsten-rechtlichen-neuerungen-2027_226_705490.html\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "beitragsbemessungsgrenze 2027",
+      "krankenkasse",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

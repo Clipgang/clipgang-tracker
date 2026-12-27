@@ -1,0 +1,139 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Zahlen",
+  "reihe": "Aktuell",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Frohes 2027! Stufe 5 weiß fast keiner",
+    "Diese Zahl ist besonders: 2027",
+    "Was du über 2027 noch nicht weißt"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Frohes 2027! Stufe 5 weiß fast keiner",
+  "frage": "2027 In Zahlen",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 weiß fast keiner",
+    "offen": "Frohes 2027! Stufe 5 weiß fast keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Primzahl",
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "sprechen": {
+    "hook": "Frohes neues Jahr!",
+    "ansagen": [
+      "Stufe eins. Auf welchen Wochentag fiel Neujahr?",
+      "Wie viele Tage hat dieses Jahr?",
+      "Wie schreibt man das Jahr in römischen Zahlen?",
+      "Jetzt wird es schwer. Welches Tier ist im chinesischen Kalender dran?",
+      "Stufe fünf! Was ist besonders an der Zahl zweitausendsiebenundzwanzig?"
+    ],
+    "antworten": [
+      "Freitag!",
+      "Dreihundertfünfundsechzig! Kein Schaltjahr.",
+      "M M X X V I I!",
+      "Die Ziege!",
+      "Sie ist eine Primzahl! Die nächste ist zweitausendneunundzwanzig."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "fragen": [
+    {
+      "frage": "Auf welchen Wochentag fiel Neujahr?",
+      "visual": {
+        "typ": "text",
+        "text": "1.1.2027 = ?"
+      },
+      "antwort": "Freitag",
+      "zusatz": "und Silvester auch",
+      "fakt": "Auch Silvester zweitausendsiebenundzwanzig ist ein Freitag."
+    },
+    {
+      "frage": "Wie viele Tage hat dieses Jahr?",
+      "visual": {
+        "typ": "text",
+        "text": "365 oder 366?"
+      },
+      "antwort": "365",
+      "zusatz": "kein Schaltjahr",
+      "fakt": "Das nächste Schaltjahr ist zweitausendachtundzwanzig.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "2027",
+            365
+          ],
+          [
+            "2028",
+            366
+          ]
+        ],
+        "einheit": "Tage"
+      }
+    },
+    {
+      "frage": "Wie schreibt man 2027 römisch?",
+      "visual": {
+        "typ": "text",
+        "text": "2027 = ?"
+      },
+      "antwort": "MMXXVII",
+      "zusatz": "M = 1000",
+      "fakt": "M steht für tausend, X für zehn."
+    },
+    {
+      "frage": "Welches Tier ist im chinesischen Kalender dran?",
+      "visual": {
+        "typ": "bild",
+        "suche": "goat portrait",
+        "ersatz": "Tier?"
+      },
+      "antwort": "Ziege",
+      "zusatz": "ab 6. Februar",
+      "fakt": "Das chinesische Neujahr ist am sechsten Februar."
+    },
+    {
+      "frage": "Was ist besonders an der Zahl 2027?",
+      "visual": {
+        "typ": "text",
+        "text": "2027 = ?"
+      },
+      "antwort": "Primzahl",
+      "zusatz": "nur durch 1 und sich selbst",
+      "fakt": "Die nächste Primzahl-Jahreszahl ist zweitausendneunundzwanzig."
+    }
+  ],
+  "slot": "2027-01-01T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und was ist dein Vorsatz für 2027? 🎉👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Frohes 2027! Stufe 5 weiß fast keiner 🎉 #neujahr #quiz",
+    "beschreibung": "Frohes 2027! Stufe 5 weiß fast keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Kalender: 01.01.2027 und 31.12.2027 sind Freitage, 2027 hat 365 Tage, 2028 ist Schaltjahr (timeanddate.de https://www.timeanddate.de/kalender/?year=2027&country=1 ); Chinesisches Neujahr 06.02.2027, Jahr der Ziege (timeanddate https://www.timeanddate.com/holidays/china/spring-festival ); 2027 und 2029 sind Primzahlen (eigene Rechnung: kein Teiler bis 45).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "2027",
+      "neujahr",
+      "zahlen",
+      "mathe",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Wissenschaft",
+  "reihe": "Aktuell",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Silvester-Feuerwerk: Stufe 5 weiß kaum einer",
+    "Warum leuchtet Feuerwerk bunt?",
+    "Welches Metall macht Raketen rot?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Silvester-Feuerwerk: Stufe 5 weiß kaum einer",
+  "frage": "Feuerwerk Farben",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 weiß kaum einer",
+    "offen": "Silvester-Feuerwerk: Stufe 5 weiß kaum einer!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: 343",
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "sprechen": {
+    "hook": "Heute: Feuerwerk!",
+    "ansagen": [
+      "Stufe eins. Welcher Stoff färbt Feuerwerk rot?",
+      "Und welcher macht es grün?",
+      "Welches Element leuchtet gelb?",
+      "Jetzt wird es schwer. Welcher Stoff macht Feuerwerk blau?",
+      "Stufe fünf! Wie viele Meter schafft der Knall pro Sekunde?"
+    ],
+    "antworten": [
+      "Strontium!",
+      "Barium!",
+      "Natrium!",
+      "Kupfer!",
+      "Rund dreihundertvierzig Meter!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "fragen": [
+    {
+      "frage": "Welcher Stoff färbt Feuerwerk rot?",
+      "visual": {
+        "typ": "bild",
+        "suche": "red fireworks night",
+        "ersatz": "Rot?"
+      },
+      "antwort": "Strontium",
+      "zusatz": "Strontium-Salze",
+      "fakt": "Strontium-Salze färben die Flamme kräftig rot."
+    },
+    {
+      "frage": "Welcher Stoff macht Feuerwerk grün?",
+      "visual": {
+        "typ": "text",
+        "text": "Grün = ?"
+      },
+      "antwort": "Barium",
+      "zusatz": "Barium-Salze",
+      "fakt": "Barium leuchtet in der Flamme grün."
+    },
+    {
+      "frage": "Welches Element leuchtet gelb?",
+      "visual": {
+        "typ": "text",
+        "text": "Gelb = ?"
+      },
+      "antwort": "Natrium",
+      "zusatz": "wie Kochsalz",
+      "fakt": "Natrium steckt auch im Kochsalz."
+    },
+    {
+      "frage": "Welcher Stoff macht Feuerwerk blau?",
+      "visual": {
+        "typ": "text",
+        "text": "Blau = ?"
+      },
+      "antwort": "Kupfer",
+      "zusatz": "am schwersten",
+      "fakt": "Blau gilt als die schwierigste Feuerwerksfarbe."
+    },
+    {
+      "frage": "Wie viele Meter legt der Knall pro Sekunde zurück?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 0,
+        "bis": 1000,
+        "einheit": "m",
+        "text": "Meter pro Sekunde?"
+      },
+      "antwort": "343",
+      "zusatz": "bei 20 Grad",
+      "fakt": "Darum siehst du den Blitz vor dem Knall.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Formel-1-Auto",
+            100
+          ],
+          [
+            "Schall",
+            343
+          ]
+        ],
+        "einheit": "m pro Sekunde"
+      }
+    }
+  ],
+  "slot": "2026-12-29T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und welche Farbe ist bei dir die schönste Rakete? 🎆👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Silvester-Feuerwerk: Stufe 5 weiß kaum einer 🎆 #silvester #quiz",
+    "beschreibung": "Silvester-Feuerwerk: Stufe 5 weiß kaum einer. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Flammenfarben: Strontium rot, Barium grün, Natrium gelb, Kupfer blau; Blau gilt als schwierigste Farbe (Royal Society of Chemistry, The chemistry of fireworks https://edu.rsc.org/feature/the-chemistry-of-fireworks/2020245.article ; American Chemical Society https://www.acs.org/pressroom/presspacs/2016/acs-presspac-june-29-2016/the-chemistry-of-fireworks.html ). Schallgeschwindigkeit in Luft rund 343 m/s bei 20 °C, Licht rund 300.000 km/s (Faktor ca. 870.000). 360 km/h = 100 m/s.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "feuerwerk",
+      "silvester",
+      "chemie",
+      "wissenschaft",
+      "quiz",
+      "professor clever"
+    ]
+  },
+  "kurz": true
+}

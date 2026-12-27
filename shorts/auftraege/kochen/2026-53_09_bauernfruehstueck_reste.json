@@ -1,0 +1,114 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Reste retten",
+  "titel_muster": "gericht_preis",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Bauernfrühstück aus Resten für 72 Cent",
+    "Neujahrsmorgen, Kartoffeln vom Raclette übrig? Daraus wird ein Bauernfrühstück",
+    "Rate mal, was Bauernfrühstück aus Resten kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was es kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "72 Cent pro Portion",
+    "ende": "Heute Abend: Kartoffelsuppe"
+  },
+  "teaser": "Heute Abend: Kartoffelsuppe",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "farmers breakfast potatoes eggs",
+      "titel": "Bauernfrühstück aus Resten",
+      "sticker": "? € pro Portion",
+      "sprechen": "Neujahrsmorgen, Kartoffeln vom Raclette übrig? Daraus wird ein Bauernfrühstück. Rate mal, was es kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "bacon onion frying",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "500 g gekochte Kartoffeln",
+          "preis": 0.58
+        },
+        {
+          "name": "4 Eier",
+          "preis": 0.99
+        },
+        {
+          "name": "100 g Bacon",
+          "preis": 1.0
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.1
+        },
+        {
+          "name": "Schnittlauch",
+          "preis": 0.2
+        }
+      ],
+      "sprechen": "Gekochte Kartoffeln vom Vortag, vier Eier, Bacon, eine Zwiebel und Schnittlauch."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "bacon onion frying",
+      "titel": "Anbraten",
+      "sprechen": "Bacon und Zwiebel in der Pfanne anbraten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "fried potato slices",
+      "titel": "Kartoffeln dazu",
+      "sprechen": "Kartoffeln in Scheiben dazu und knusprig braten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "eggs over potatoes pan",
+      "titel": "Eier drüber",
+      "sprechen": "Verquirlte Eier drübergießen, stocken lassen, Schnittlauch drauf."
+    },
+    {
+      "typ": "summe",
+      "bild": "farmers breakfast potatoes eggs",
+      "gesamt": 2.87,
+      "pro_portion": 0.72,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet zwei Euro siebenundachtzig. Das sind zweiundsiebzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "farmers breakfast potatoes eggs",
+      "text": "Was war bei dir nach Silvester übrig?",
+      "sprechen": "Was war bei dir nach Silvester übrig? Schreib es in die Kommentare. Heute Abend: Kartoffelsuppe."
+    }
+  ],
+  "slot": "2027-01-01T11:00",
+  "erster_kommentar": "Was war bei dir nach Silvester übrig? 🍳👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Bauernfrühstück aus Resten: 72 Cent pro Portion 🍽️ #kochen",
+    "beschreibung": "Bauernfrühstück aus Resten: 2,87 € für 4 Portionen, 72 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "bauernfrühstück",
+      "reste",
+      "neujahr",
+      "kochen für lau"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Gym-Basics richtig",
+  "titel_muster": "so_nicht",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Ausfallschritt: So nicht!",
+    "Diesen Fehler sieht man in jedem Studio",
+    "Dein Knie verrät den Fehler sofort"
+  ],
+  "hook_wahl": "Variante 1: Nutzwert + konkrete Zahl/Situation (Regel 5)",
+  "bausteine": [
+    "uebung",
+    "bilder",
+    "loops"
+  ],
+  "kulisse": "gym",
+  "frage": "Ausfallschritt: So nicht!",
+  "punkte": [
+    "Knie knickt nach innen: Nein",
+    "Knie zeigt in Richtung Zehen"
+  ],
+  "bilder": [
+    "schuh",
+    "blitz",
+    "uhr"
+  ],
+  "uebung": {
+    "animation": "ausfallschritt",
+    "titel": "Ausfallschritt richtig",
+    "checks": [
+      "Knie über dem Fuß",
+      "Oberkörper aufrecht",
+      "hinten fast Boden"
+    ],
+    "wdh": 6,
+    "falsch": "ausfallschritt_falsch",
+    "fehler": "Knie knickt nach innen"
+  },
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "fehler_nr1",
+    "chip": "Gleich: der Fehler Nummer eins",
+    "chip_bis": "punkt:2",
+    "offen": "Erst siehst du ihn, dann die richtige Version.",
+    "rehook": "So ist es richtig:",
+    "zu": "Knie zeigt in Richtung Zehen",
+    "ende": "nahtlos zum Anfang: Und wenn du morgen wieder im Spiegel schaust, achte auf das Knie:"
+  },
+  "ende": "Mach heute sechs saubere Ausfallschritte",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Letzte Woche versprochen, heute ist er dran: Beim Ausfallschritt macht fast jeder diesen einen Fehler. Erst siehst du ihn, dann die richtige Version.",
+    "punkte": [
+      "So nicht: Das vordere Knie knickt nach innen.",
+      "So ist es richtig: Das Knie zeigt in Richtung Zehen und bleibt über dem Fuß."
+    ],
+    "uebung": "Jetzt mit mir, drei pro Seite. Eins, zwei, drei. Seite wechseln. Eins, zwei, drei.",
+    "ende": "Mach heute sechs saubere Ausfallschritte. Welche Übung soll ich als Nächstes korrigieren? Und wenn du morgen wieder im Spiegel schaust, achte auf das Knie:"
+  },
+  "erster_kommentar": "Welche Übung soll ich als Nächstes korrigieren? Schreib sie rein! 🦵👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-30T12:00",
+  "youtube": {
+    "titel": "Ausfallschritt: Diesen Fehler machen fast alle 🦵 #gym #technik",
+    "beschreibung": "Ausfallschritt: So nicht!\n\nAusfallschritt: So nicht!. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Technik-Hinweise nach Trainingslehre: Knie in Verlängerung der Fußspitze, kein Einknicken nach innen (Valgus), Oberkörper aufrecht. ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "ausfallschritt",
+      "technik",
+      "beintraining",
+      "gym anfänger",
+      "fitwise"
+    ]
+  },
+  "kurz": true
+}

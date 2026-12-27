@@ -1,0 +1,74 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "silvesterparty",
+  "szene_ersatz": "weihnachtsfeier",
+  "reihe": "Nachbarn",
+  "titel_muster": "frage_muss_ich",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Nachbar feiert Silvester bis 4 Uhr: Musst du das hinnehmen?",
+    "Silvesterparty nebenan: Wie lange darf es laut sein?",
+    "Ab dieser Uhrzeit darfst du dich beschweren"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Nachbar feiert Silvester bis vier Uhr: Musst du das hinnehmen? Die Antwort überrascht fast alle.",
+  "optionen": [
+    "A: Ja, die ganze Nacht",
+    "B: Nur rund um Mitternacht"
+  ],
+  "szene_text": "\"Es ist doch Silvester!\"",
+  "urteil": "B: Nur rund um Mitternacht",
+  "norm": "Landes-Immissionsschutzgesetze, Hausordnung",
+  "punkte": [
+    "Mitternacht: Lärm ist normal",
+    "Bis 4 Uhr: Beschwerde ok"
+  ],
+  "ende": "Feierst du zu Hause oder auswärts?",
+  "sprechen": {
+    "hook": "Dein Nachbar feiert Silvester bis vier Uhr morgens. Musst du das hinnehmen? Die Antwort überrascht fast alle.",
+    "szene": "Er ruft durch die Wand: Es ist doch Silvester!",
+    "abstimmung": "A oder B? Tipp jetzt.",
+    "urteil": "Die Antwort ist B! Aber es gibt eine Grenze.",
+    "punkte": [
+      "Rund um Mitternacht gehört Lärm an Silvester dazu. Das musst du hinnehmen.",
+      "Feiert er also bis vier Uhr mit lauter Musik, darfst du dich beschweren. Erst klingeln, dann notfalls das Ordnungsamt."
+    ],
+    "ende": "Feierst du zu Hause oder auswärts? Und wenn es um vier Uhr immer noch wummert, fragst du dich:"
+  },
+  "stimme": true,
+  "slot": "2026-12-30T18:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "antwort_ueberrascht",
+    "offen": "Musst du das hinnehmen? Die Antwort überrascht fast alle.",
+    "rehook": "Aber es gibt eine Grenze.",
+    "zu": "Nur rund um Mitternacht, nicht die ganze Nacht",
+    "ende": "nahtlos zum Anfang: Und wenn es um vier Uhr immer noch wummert, fragst du dich:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Wie lange feiert ihr an Silvester: bis eins oder bis zum Frühstück? 🥳👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Nachbar feiert Silvester bis 4 Uhr: Musst du das hinnehmen? 🥳 #recht",
+    "beschreibung": "Nachbar feiert Silvester bis vier Uhr: Musst du das hinnehmen? Die Antwort überrascht fast alle.\n\nNachtruhe (in der Regel 22–6 Uhr) nach den Landes-Immissionsschutzgesetzen bzw. Lärmschutzverordnungen der Länder, keine allgemeine Ausnahme für Silvester; Feiern und Feuerwerk rund um Mitternacht gelten als üblich (sozialadäquat). Überblick: Verbraucherzentrale/Mieterbund-Ratgeber, z. B. https://www.mieterbund.de/ . Bei Ruhestörung Ordnungsamt oder Polizei.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "silvester",
+      "nachbarn",
+      "lärm",
+      "nachtruhe",
+      "recht"
+    ]
+  },
+  "kurz": true
+}

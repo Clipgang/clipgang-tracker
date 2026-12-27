@@ -1,0 +1,84 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 13 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 13 von 30: Kombi: Kniebeuge + Hampelmann",
+    "Jeden Tag 1 Minute fitter – Tag 13",
+    "Tag 13: Fehler 3 macht fast jeder"
+  ],
+  "hook_wahl": "Variante 1: Serien-Titel mit Folgennummer (Wiedererkennung, Abo-Grund)",
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "park",
+  "frage": "Tag 13 von 30: Kombi: Kniebeuge + Hampelmann",
+  "punkte": [
+    "Heute die erste Kombi: dreißig Sekunden Kniebeugen, dann dreißig Sekunden Hampelmann",
+    "Fehler drei: zu schnell werden. Lieber sauber als hektisch"
+  ],
+  "bilder": [
+    "flamme",
+    "schuh",
+    "herz"
+  ],
+  "uebung": {
+    "animation": "kniebeuge",
+    "titel": "Kombi: Kniebeuge + Hampelmann",
+    "checks": [
+      "30 s Kniebeuge",
+      "30 s Hampelmann",
+      "ohne Pause"
+    ],
+    "sekunden": 60
+  },
+  "tag": 13,
+  "tage": 30,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:2",
+    "offen": "Heute zum ersten Mal zwei Übungen hintereinander.",
+    "rehook": "Fehler drei:",
+    "zu": "Fehler drei vermieden, Übung geschafft",
+    "ende": "Morgen: Tag 14 – der große Test"
+  },
+  "teaser": "Morgen: Tag 14 – der große Test",
+  "ende": "Schreib mir: Tag 13, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag dreizehn von dreißig. Heute zum ersten Mal zwei Übungen hintereinander.",
+    "punkte": [
+      "Heute die erste Kombi: dreißig Sekunden Kniebeugen, dann dreißig Sekunden Hampelmann.",
+      "Fehler drei: zu schnell werden. Lieber sauber als hektisch."
+    ],
+    "uebung": "Dreißig Sekunden Kniebeugen. Los geht's. Noch zehn. Jetzt Hampelmann, dreißig Sekunden. Noch zehn. Fünf, vier, drei, zwei, eins. Die erste Kombi sitzt!",
+    "ende": "Schreib mir: Tag dreizehn, geschafft! Morgen kommt Tag vierzehn: der große Test."
+  },
+  "erster_kommentar": "Tag 13 geschafft? Schreib „✅ Tag 13“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2027-01-02T07:30",
+  "youtube": {
+    "titel": "Tag 13 von 30: Kombi: Kniebeuge + Hampelmann 💪 #fitness #challenge",
+    "beschreibung": "Tag 13 von 30: Kombi: Kniebeuge + Hampelmann. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "kniebeuge",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  },
+  "kurz": true
+}

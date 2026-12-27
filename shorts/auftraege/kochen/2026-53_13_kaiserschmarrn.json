@@ -1,0 +1,108 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Für die ganze Familie",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Kaiserschmarrn für 51 Cent",
+    "Kaiserschmarrn wie auf der Skihütte, nur ohne Hütten-Preis",
+    "Rate mal, was Kaiserschmarrn kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was die Portion kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "51 Cent pro Portion",
+    "ende": "Morgen: Wochenstart für unter 1 €"
+  },
+  "teaser": "Morgen: Wochenstart für unter 1 €",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "kaiserschmarrn powdered sugar",
+      "titel": "Kaiserschmarrn",
+      "sticker": "? € pro Portion",
+      "sprechen": "Kaiserschmarrn wie auf der Skihütte, nur ohne Hütten-Preis. Rate mal, was die Portion kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "pancake batter whisk",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "200 g Mehl",
+          "preis": 0.1
+        },
+        {
+          "name": "4 Eier",
+          "preis": 0.99
+        },
+        {
+          "name": "300 ml Milch",
+          "preis": 0.35
+        },
+        {
+          "name": "20 g Butter + Zucker",
+          "preis": 0.11
+        },
+        {
+          "name": "halbes Glas Apfelmus",
+          "preis": 0.5
+        }
+      ],
+      "sprechen": "Mehl, vier Eier, Milch, etwas Butter und Zucker, und Apfelmus dazu."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "pancake batter whisk",
+      "titel": "Teig",
+      "sprechen": "Mehl, Eigelb und Milch verrühren, Eiweiß steif schlagen und unterheben."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "torn pancake pieces",
+      "titel": "Zerreißen",
+      "sprechen": "Mit zwei Gabeln in Stücke reißen, Zucker drüber, kurz karamellisieren."
+    },
+    {
+      "typ": "summe",
+      "bild": "kaiserschmarrn powdered sugar",
+      "gesamt": 2.05,
+      "pro_portion": 0.51,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet zwei Euro fünf. Das sind einundfünfzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "kaiserschmarrn powdered sugar",
+      "text": "Kaiserschmarrn: mit Rosinen oder ohne?",
+      "sprechen": "Morgen geht es weiter, wieder unter einem Euro."
+    }
+  ],
+  "slot": "2027-01-03T17:00",
+  "erster_kommentar": "Kaiserschmarrn: mit Rosinen oder ohne? 🍂👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Kaiserschmarrn für 51 Cent pro Portion 🍽️ #kochen #günstig",
+    "beschreibung": "Kaiserschmarrn: 2,05 € für 4 Portionen, 51 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "kaiserschmarrn",
+      "süß",
+      "familie",
+      "kochen für lau"
+    ]
+  },
+  "kurz": true
+}

@@ -1,0 +1,142 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Marken",
+  "reihe": "Logo-Quiz",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Logo-Quiz: Stufe 5 hast du nie gesehen",
+    "In diesem Logo steckt ein Tier",
+    "Kennst du diese Logos wirklich?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Logo-Quiz: Stufe 5 hast du nie gesehen",
+  "frage": "Logos Marken",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "stufe5_falle",
+    "chip": "Stufe 5 hast du nie gesehen",
+    "offen": "Logo-Quiz: Stufe 5 hast du nie gesehen!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Bär",
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "sprechen": {
+    "hook": "Heute: Logos!",
+    "ansagen": [
+      "Stufe eins. Welche Marke hat einen angebissenen Apfel?",
+      "Welches Tier ist im Lacoste-Logo?",
+      "Wer ist im Starbucks-Logo?",
+      "Jetzt wird es schwer. Wie viele Buchstaben im Google-Logo sind blau?",
+      "Stufe fünf! Welches Tier ist im Toblerone-Berg versteckt?"
+    ],
+    "antworten": [
+      "Apple!",
+      "Ein Krokodil!",
+      "Eine Sirene!",
+      "Zwei!",
+      "Ein Bär!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "fragen": [
+    {
+      "frage": "Welche Marke hat einen angebissenen Apfel?",
+      "visual": {
+        "typ": "text",
+        "text": "🍏 angebissen"
+      },
+      "antwort": "Apple",
+      "zusatz": "seit 1977",
+      "fakt": "Der Biss zeigt: Das ist ein Apfel, keine Kirsche."
+    },
+    {
+      "frage": "Welches Tier ist im Lacoste-Logo?",
+      "visual": {
+        "typ": "bild",
+        "suche": "crocodile",
+        "ersatz": "Tier?"
+      },
+      "antwort": "Krokodil",
+      "zusatz": "Spitzname",
+      "fakt": "René Lacoste hatte den Spitznamen Krokodil."
+    },
+    {
+      "frage": "Wer ist im Starbucks-Logo?",
+      "visual": {
+        "typ": "text",
+        "text": "Grün, rund, mit Krone"
+      },
+      "antwort": "Sirene",
+      "zusatz": "zwei Schwänze",
+      "fakt": "Die Figur stammt aus der griechischen Sage."
+    },
+    {
+      "frage": "Wie viele Buchstaben im Google-Logo sind blau?",
+      "visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Blau",
+            33
+          ],
+          [
+            "Rot",
+            33
+          ],
+          [
+            "Gelb",
+            17
+          ],
+          [
+            "Grün",
+            17
+          ]
+        ]
+      },
+      "antwort": "2",
+      "zusatz": "G und g",
+      "fakt": "Rot sind ebenfalls zwei Buchstaben."
+    },
+    {
+      "frage": "Welches Tier steckt im Toblerone-Berg?",
+      "visual": {
+        "typ": "text",
+        "text": "Schau genau hin"
+      },
+      "antwort": "Bär",
+      "zusatz": "Bern",
+      "fakt": "Der Bär steht für Bern, die Heimat der Schokolade."
+    }
+  ],
+  "slot": "2027-01-01T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Hattest du den Bären schon mal gesehen? 🐻👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Logo-Quiz: Stufe 5 hast du nie gesehen 👀 #logos #quiz",
+    "beschreibung": "Logo-Quiz: Stufe 5 hast du nie gesehen. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Apple-Logo 1977 von Rob Janoff, Biss gegen Verwechslung mit Kirsche (Interview, Creative Bits https://creativebits.org/interview/interview_rob_janoff_designer_apple_logo/ ); Lacoste-Krokodil nach René Lacostes Spitznamen (Lacoste https://www.lacoste.com/de/lacoste/heritage.html ); Starbucks-Sirene mit zwei Schwänzen (Starbucks https://stories.starbucks.com/stories/2011/the-siren-starbucks-logo/ ); Google-Logo: G blau, o rot, o gelb, g blau, l grün, e rot; Toblerone: Bär im Berg steht für Bern (BBC https://www.bbc.com/news/world-europe-65176938 ). Logos werden nur beschrieben, nicht gezeigt.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "logo quiz",
+      "marken",
+      "allgemeinwissen",
+      "quiz",
+      "professor clever"
+    ]
+  },
+  "kurz": true
+}

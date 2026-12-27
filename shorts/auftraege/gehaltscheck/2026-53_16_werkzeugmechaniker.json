@@ -1,0 +1,100 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "beruf_raten",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "was_verdient",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Was verdient eigentlich ein Werkzeugmechaniker?",
+    "Werkzeugmechaniker: über oder unter 4000 €?",
+    "So viel verdient ein Werkzeugmechaniker wirklich"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: Destatis, Durchschnitt Vollzeit April 2025",
+  "folge": "Folge 11",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: über oder unter viertausend Euro brutto im Monat?",
+    "rehook": "Und jetzt der Vergleich:",
+    "zu": "4179 € Durchschnitt",
+    "ende": "Gleich: Meister oder Bachelor?"
+  },
+  "teaser": "Gleich: Meister oder Bachelor?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Was verdient eigentlich ein Werkzeugmechaniker?",
+      "groesse": 92,
+      "sprechen": "Was verdient eigentlich ein Werkzeugmechaniker? Schätz mal: über oder unter viertausend Euro brutto im Monat?"
+    },
+    {
+      "typ": "text",
+      "dauer": 2.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Dein Tipp? Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "WERKZEUGMECHANIKER, VOLLZEIT",
+      "frage": "Durchschnitt brutto:",
+      "wert": 4179,
+      "unter": "pro Monat",
+      "sprechen": "Die Antwort: viertausendeinhundertneunundsiebzig Euro brutto im Monat. Das ist der Durchschnitt. Also über viertausend.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Im Vergleich",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Werkzeugmechaniker",
+          "wert": 4179,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Alle mit Ausbildung",
+          "wert": 4125,
+          "farbe": "#64748b"
+        }
+      ],
+      "fuss": "Durchschnitt brutto im Monat",
+      "sprechen": "Und jetzt der Vergleich: Der Schnitt aller Leute mit Ausbildung liegt bei viertausendeinhundertfünfundzwanzig Euro. Ein Werkzeugmechaniker liegt also vierundfünfzig Euro darüber."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Was hattest du getippt?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Was hattest du getippt? Schreib es in die Kommentare. Gleich: Meister oder Bachelor."
+    }
+  ],
+  "slot": "2027-01-02T08:30",
+  "erster_kommentar": "Was hättest du getippt? Und welchen Beruf soll ich als Nächstes checken? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Werkzeugmechaniker: So viel verdient man wirklich 💶 #gehalt #beruf",
+    "beschreibung": "Was verdient eigentlich ein Werkzeugmechaniker?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "werkzeugmechaniker gehalt",
+      "industrie",
+      "gehalt",
+      "was verdient",
+      "lohn logik"
+    ]
+  },
+  "kurz": true
+}

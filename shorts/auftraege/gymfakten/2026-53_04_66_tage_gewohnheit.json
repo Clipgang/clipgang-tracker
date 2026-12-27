@@ -1,0 +1,104 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Alltags-Hack",
+  "titel_muster": "zahl_im_titel",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "66 Tage: So lange dauert eine neue Gewohnheit",
+    "Warum fast alle im Februar aufhören",
+    "Ein Tag Pause ist egal – das hier nicht"
+  ],
+  "hook_wahl": "Variante 1: Nutzwert + konkrete Zahl/Situation (Regel 5)",
+  "bausteine": [
+    "uebung",
+    "statistik",
+    "bilder",
+    "loops"
+  ],
+  "kulisse": "schlafzimmer",
+  "frage": "66 Tage bis zur Gewohnheit: der Trick für deinen Vorsatz",
+  "punkte": [
+    "Im Schnitt 66 Tage bis zur Gewohnheit",
+    "Ein Tag Pause macht nichts kaputt",
+    "Trick: an eine feste Gewohnheit koppeln"
+  ],
+  "bilder": [
+    "uhr",
+    "bett",
+    "wasser"
+  ],
+  "uebung": {
+    "animation": "kniebeuge",
+    "titel": "10 Kniebeugen nach dem Zähneputzen",
+    "checks": [
+      "fester Auslöser",
+      "jeden Tag",
+      "klein anfangen"
+    ],
+    "wdh": 10
+  },
+  "statistik": {
+    "art": "balken",
+    "titel": "Tage bis zur Gewohnheit",
+    "werte": [
+      {
+        "label": "schnellste",
+        "wert": 18,
+        "einheit": "Tage"
+      },
+      {
+        "label": "Median",
+        "wert": 66,
+        "einheit": "Tage"
+      },
+      {
+        "label": "langsamste",
+        "wert": 254,
+        "einheit": "Tage"
+      }
+    ],
+    "quelle": "Lally et al. 2010",
+    "nach_punkt": 0
+  },
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: der Trick, der es leicht macht",
+    "chip_bis": "punkt:3",
+    "offen": "Gleich kommt der Trick, der es leicht macht.",
+    "rehook": "Und der Trick:",
+    "zu": "An eine feste Gewohnheit koppeln",
+    "ende": "nahtlos zum Anfang: Und wenn du in drei Wochen wieder zweifelst, denk an diese Zahl:"
+  },
+  "ende": "Such dir heute deinen Auslöser aus",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Sechsundsechzig Tage. So lange dauert es im Schnitt, bis eine neue Gewohnheit automatisch läuft. Darum hören so viele im Februar auf. Gleich kommt der Trick, der es leicht macht.",
+    "statistik": "In einer Studie aus London brauchten die Leute zwischen achtzehn und zweihundertvierundfünfzig Tagen, im Mittel sechsundsechzig.",
+    "punkte": [
+      "Im Schnitt sechsundsechzig Tage, bis es von allein läuft.",
+      "Die gute Nachricht: Ein Tag Pause hat in der Studie nichts kaputt gemacht.",
+      "Und der Trick: Häng die neue Gewohnheit an eine feste alte. Zum Beispiel zehn Kniebeugen direkt nach dem Zähneputzen."
+    ],
+    "uebung": "Komm, wir machen es einmal zusammen. Zehn Kniebeugen. Eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn.",
+    "ende": "Such dir heute deinen Auslöser aus. Was ist dein Vorsatz für dieses Jahr? Und wenn du in drei Wochen wieder zweifelst, denk an diese Zahl:"
+  },
+  "erster_kommentar": "Was ist dein Vorsatz für 2027? Schreib ihn rein, wir checken im Februar! 🎯👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-29T12:00",
+  "youtube": {
+    "titel": "66 Tage: So lange braucht eine neue Gewohnheit 🎯 #vorsätze #fitness",
+    "beschreibung": "66 Tage bis zur Gewohnheit: der Trick für deinen Vorsatz\n\n66 Tage bis zur Gewohnheit: der Trick für deinen Vorsatz. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Lally P. et al., How are habits formed: Modelling habit formation in the real world, European Journal of Social Psychology 40(6):998–1009 (2010): Median 66 Tage bis zur Automatisierung (Spanne 18–254), einzelne verpasste Tage ohne messbaren Einfluss https://doi.org/10.1002/ejsp.674 ; DAK/Forsa: 57 % nahmen sich für 2026 mehr Sport vor https://www.nordkurier.de/panorama/vorsaetze-der-deutschen-mehr-zeit-mit-familie-und-freunden-4226648\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "neujahrsvorsätze",
+      "gewohnheit",
+      "66 tage",
+      "motivation",
+      "fitwise"
+    ]
+  }
+}

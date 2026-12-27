@@ -1,0 +1,108 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Silvester",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Nudelsalat für die Party für 65 Cent",
+    "Nudelsalat für die Silvesterparty, für acht Leute",
+    "Rate mal, was Nudelsalat für die Party kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was die Portion kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "65 Cent pro Portion",
+    "ende": "Morgen: Partybrötchen"
+  },
+  "teaser": "Morgen: Partybrötchen",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "pasta salad bowl party",
+      "titel": "Nudelsalat für die Party",
+      "sticker": "? € pro Portion",
+      "sprechen": "Nudelsalat für die Silvesterparty, für acht Leute. Rate mal, was die Portion kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "fusilli pasta boiling",
+      "titel": "Für 8 Portionen",
+      "liste": [
+        {
+          "name": "500 g Fusilli",
+          "preis": 0.59
+        },
+        {
+          "name": "300 g TK-Erbsen",
+          "preis": 0.99
+        },
+        {
+          "name": "200 g Kochschinken",
+          "preis": 1.99
+        },
+        {
+          "name": "250 g Joghurt + 2 EL Mayo",
+          "preis": 0.79
+        },
+        {
+          "name": "250 g Mini-Gurken",
+          "preis": 0.8
+        }
+      ],
+      "sprechen": "Fusilli, Erbsen aus dem Tiefkühler, Kochschinken, Joghurt mit etwas Mayo und Mini-Gurken."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "fusilli pasta boiling",
+      "titel": "Nudeln kochen",
+      "sprechen": "Nudeln kochen, die Erbsen die letzte Minute mitkochen, kalt abschrecken."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "pasta salad mixing bowl",
+      "titel": "Mischen",
+      "sprechen": "Joghurt mit Mayo, Salz und Pfeffer verrühren, alles mischen und über Nacht ziehen lassen."
+    },
+    {
+      "typ": "summe",
+      "bild": "pasta salad bowl party",
+      "gesamt": 5.16,
+      "pro_portion": 0.65,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet fünf Euro sechzehn. Das sind fünfundsechzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "pasta salad bowl party",
+      "text": "Mit Mayo, mit Joghurt oder mit Essig und Öl",
+      "sprechen": "Morgen: Partybrötchen."
+    }
+  ],
+  "slot": "2026-12-30T17:00",
+  "erster_kommentar": "Mit Mayo, mit Joghurt oder mit Essig und Öl: Wie geht dein Nudelsalat? 🥗👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Nudelsalat für die Party für 65 Cent pro Portion 🍽️ #kochen #günstig",
+    "beschreibung": "Nudelsalat für die Party: 5,16 € für 8 Portionen, 65 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "nudelsalat",
+      "silvester",
+      "party essen",
+      "kochen für lau"
+    ]
+  },
+  "kurz": true
+}

@@ -1,0 +1,107 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "ranking",
+  "reihe": "Top 5",
+  "titel_muster": "top5_platz1",
+  "hook_art": "aussage",
+  "hook_varianten": [
+    "Welcher Abschluss bringt am meisten?",
+    "Meister schlägt Bachelor",
+    "Platz 1 hättest du nie erraten"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Destatis, Durchschnitt Vollzeit April 2025",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "platz1",
+    "chip": "Gleich: Platz 1",
+    "chip_bis": 3,
+    "offen": "Der Meister schlägt den Bachelor. Und Platz eins hättest du nie erraten.",
+    "rehook": "Jetzt wird es knapp.",
+    "zu": "Platz 1: Promotion, 9.476 €",
+    "ende": "Morgen: Homeoffice-Pauschale"
+  },
+  "teaser": "Morgen: Homeoffice-Pauschale",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Welcher Abschluss bringt am meisten?",
+      "groesse": 92,
+      "sprechen": "Welcher Abschluss bringt am meisten Geld? Der Meister schlägt den Bachelor. Und Platz eins hättest du nie erraten."
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Platz 5 und 4",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Berufsausbildung",
+          "wert": 4125,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Bachelor",
+          "wert": 5289,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "Ø brutto pro Monat, Vollzeit",
+      "sprechen": "Platz fünf: Berufsausbildung, viertausendhundertfünfundzwanzig Euro im Schnitt. Platz vier: Bachelor, fünftausendzweihundertneunundachtzig."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 3: MEISTER / TECHNIKER",
+      "frage": "Durchschnitt:",
+      "wert": 5405,
+      "unter": "brutto im Monat",
+      "sprechen": "Jetzt wird es knapp. Platz drei: Meister oder Techniker, fünftausendvierhundertfünf Euro. Mehr als der Bachelor."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 2: MASTER",
+      "frage": "Durchschnitt:",
+      "wert": 7019,
+      "unter": "brutto im Monat",
+      "sprechen": "Platz zwei: Master, siebentausendneunzehn Euro."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 1: PROMOTION",
+      "frage": "Durchschnitt:",
+      "wert": 9476,
+      "unter": "brutto im Monat",
+      "sprechen": "Platz eins: die Promotion, neuntausendvierhundertsechsundsiebzig Euro im Schnitt.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Welchen Abschluss hast du oder planst du?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Welchen Abschluss hast du oder planst du? Schreib es in die Kommentare. Morgen: Homeoffice-Pauschale."
+    }
+  ],
+  "slot": "2027-01-02T11:30",
+  "erster_kommentar": "Meister oder Studium: Was ist dein Plan? 🎓👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Meister schlägt Bachelor: Welcher Abschluss bringt mehr? 🎓 #gehalt",
+    "beschreibung": "Welcher Abschluss bringt am meisten?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html. Durchschnittswerte über alle Berufe und Altersgruppen, keine Garantie für den Einzelfall.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "meister oder bachelor",
+      "abschluss gehalt",
+      "studium",
+      "lohn logik"
+    ]
+  }
+}

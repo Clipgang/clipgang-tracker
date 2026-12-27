@@ -1,0 +1,319 @@
+{
+  "format": "lang",
+  "seitenverhaeltnis": "16:9",
+  "aufloesung": [
+    1920,
+    1080
+  ],
+  "stimme": true,
+  "slot": "2027-01-02T17:00",
+  "kanal": "gehaltscheck",
+  "reihe": "10 Berufe im Gehalts-Check",
+  "titel_muster": "ranking_platz1",
+  "hook_art": "aussage",
+  "stellschraube": {
+    "laenge_min": 8,
+    "aenderung": "Länge: mehr Text je Kapitel (Ziel 7–8 Min. statt 5,3) plus Teil Ausbildungsvergütung vorneweg",
+    "format": "ranking",
+    "kapitel": 15,
+    "einstieg": "Platz 1 als Open Loop, Ausbildungsgeld nach 30 s",
+    "thumbnail": "Knetfigur + Münzturm + €-Zahl"
+  },
+  "ziel_minuten": 8,
+  "woerter": 953,
+  "thumbnail_text": "Azubi: Was danach?",
+  "thumbnail_stil": "Knet-Azubi mit Werkzeug, kleiner und großer Münzturm, großer Turm grün mit Fragezeichen",
+  "umgebung": "industrie",
+  "loops": {
+    "art": "platz1",
+    "offen": "Am Ende kommt Platz eins, und der liegt fast zweitausendachthundert Euro über dem letzten Platz.",
+    "rehook": "Halbzeit. Ab jetzt wird es richtig spannend, wir sind in den Top fünf.",
+    "zu": "Platz eins: Bankkaufleute, 5.980 €",
+    "ende": "Nächste Folge: zehn Berufe mit Studium im Check"
+  },
+  "kapitel": [
+    {
+      "titel": "Einstieg",
+      "sprechen": [
+        "Zehn Ausbildungsberufe im Gehalts-Check. Und zwar zweimal: Was du in der Ausbildung bekommst, und was du danach als Fachkraft verdienst. Am Ende kommt Platz eins, und der liegt fast zweitausendachthundert Euro über dem letzten Platz.",
+        "Alle Zahlen sind brutto im Monat, Vollzeit, aus dem Entgeltatlas der Bundesagentur für Arbeit, Bezugsjahr zweitausendfünfundzwanzig. Das ist der Median: Die Hälfte verdient mehr, die andere Hälfte weniger. Zur Einordnung: Über alle Vollzeitjobs liegt der Median bei viertausendzweihundertsiebzehn Euro. Erst aber die Frage, die viele vor der Ausbildung haben: Was gibt es eigentlich schon während der Lehre?"
+      ],
+      "szenen": [
+        {
+          "typ": "hook",
+          "text": "10 Ausbildungsberufe im Check"
+        }
+      ]
+    },
+    {
+      "titel": "Was Azubis bekommen",
+      "sprechen": [
+        "Im Schnitt bekommen Azubis mit Tarifvertrag tausendzweihundertneun Euro im Monat. Das sind sechsundsiebzig Euro mehr als im Jahr davor, ein Plus von sechs Komma sieben Prozent. Laut Bundesinstitut für Berufsbildung schon der zweite Rekordanstieg in Folge.",
+        "Am meisten gibt es im öffentlichen Dienst mit tausenddreihundertneunundzwanzig Euro, am wenigsten im Handwerk mit tausenddreiundneunzig. Der Spitzenreiter unter den Berufen: Milchtechnologe mit tausendvierhundertdreiundsechzig Euro. Ganz hinten: Friseur mit siebenhundertsiebenundzwanzig Euro. Das ist fast die Hälfte.",
+        "Aber die Ausbildung dauert nur drei Jahre. Viel wichtiger ist, was danach kommt. Und da beginnen wir bei Platz zehn."
+      ],
+      "szenen": [
+        {
+          "typ": "balken",
+          "werte": [
+            [
+              "Friseur/-in",
+              727
+            ],
+            [
+              "Durchschnitt",
+              1209
+            ],
+            [
+              "Milchtechnologe/-in",
+              1463
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Platz 10: Berufskraftfahrer",
+      "sprechen": [
+        "Platz zehn: Berufskraftfahrer. Der Median liegt bei dreitausendeinhundertsechsundneunzig Euro. Das ist über tausend Euro unter der Mitte aller Vollzeitjobs.",
+        "Dafür ist der Einstieg leicht: Viele Firmen zahlen den Lastwagen-Führerschein, und Fahrer werden überall gesucht. Im Fernverkehr kommen oft Spesen dazu, die nicht versteuert werden. Der Haken: lange Touren und viele Nächte weg von zu Hause.",
+        "Platz neun repariert das, was Platz zehn fährt."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "BERUFSKRAFTFAHRER/-IN",
+          "wert": 3196
+        }
+      ]
+    },
+    {
+      "titel": "Platz 9: Kfz-Mechatroniker",
+      "sprechen": [
+        "Platz neun: Kraftfahrzeug-Mechatroniker. Dreitausendsiebenhundertfünfundfünfzig Euro im Median.",
+        "Einer der beliebtesten Ausbildungsberufe überhaupt. Die Arbeit verändert sich gerade stark: Elektroautos brauchen Hochvolt-Wissen, und wer das kann, ist gefragt. Mit Meister kannst du später eine eigene Werkstatt führen.",
+        "Platz acht arbeitet ebenfalls mit Strom, aber nicht am Auto."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "KFZ-MECHATRONIKER/-IN",
+          "wert": 3755
+        }
+      ]
+    },
+    {
+      "titel": "Platz 8: Elektroinstallateur",
+      "sprechen": [
+        "Platz acht: Elektroinstallateur, also Elektroniker für Energie- und Gebäudetechnik. Dreitausendneunhundertfünfunddreißig Euro.",
+        "Damit liegt der Beruf knapp unter der Mitte. Aber Elektriker werden gerade überall gebraucht: Wärmepumpen, Solaranlagen, Ladesäulen. Und mit Meister oder Techniker liegt der Schnitt laut Statistischem Bundesamt bei fünftausendvierhundertfünf Euro.",
+        "Ab Platz sieben sind wir über viertausend Euro."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "ELEKTROINSTALLATEUR/-IN",
+          "wert": 3935
+        }
+      ]
+    },
+    {
+      "titel": "Platz 7: Mechatroniker",
+      "sprechen": [
+        "Platz sieben: Mechatroniker. Viertausendeinhundertfünf Euro.",
+        "Mechatroniker halten Maschinen und Anlagen am Laufen, meist in der Industrie. Dort gibt es oft Tarifverträge und Schichtzuschläge, die in dieser Zahl teilweise noch gar nicht drin sind. Der Haken: Schichtarbeit gehört oft dazu.",
+        "Platz sechs überrascht viele, weil die Ausbildung in der Schule stattfindet."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "MECHATRONIKER/-IN",
+          "wert": 4105
+        }
+      ]
+    },
+    {
+      "titel": "Platz 6: Erzieher",
+      "sprechen": [
+        "Platz sechs: Erzieher. Viertausenddreihundertvierzehn Euro, und damit schon über der Mitte aller Vollzeitjobs.",
+        "Das liegt vor allem an den Tarifverträgen im öffentlichen Dienst. Der Haken: Die Ausbildung ist meistens schulisch und dauert mit Vorbereitung oft vier bis fünf Jahre. Und viele Erzieher arbeiten in Teilzeit, dann ist das Gehalt natürlich kleiner.",
+        "Halbzeit. Ab jetzt wird es richtig spannend, wir sind in den Top fünf."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "ERZIEHER/-IN",
+          "wert": 4314
+        }
+      ]
+    },
+    {
+      "titel": "Platz 5: Altenpflege",
+      "sprechen": [
+        "Platz fünf: Fachkraft in der Altenpflege. Viertausendvierhundertachtunddreißig Euro.",
+        "Die Pflege hat in den letzten Jahren stark aufgeholt, auch wegen des Pflege-Mindestlohns. Für Fachkräfte steigt er im Juli auf einundzwanzig Euro achtundfünfzig pro Stunde. Der Haken: Schichtdienst, Wochenenden und Feiertage.",
+        "Platz vier ist dir vielleicht schon im Krankenhaus begegnet."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "ALTENPFLEGE (FACHKRAFT)",
+          "wert": 4438
+        }
+      ]
+    },
+    {
+      "titel": "Platz 4: Elektroniker für IT",
+      "sprechen": [
+        "Platz vier: Elektroniker für Informations- und Systemtechnik. Viertausendfünfhundertachtundsechzig Euro.",
+        "Ein Beruf zwischen Technik und Computer: Netzwerke, Steuerungen, Sicherheitstechnik. Kaum jemand kennt ihn, und genau deshalb sind Fachkräfte rar.",
+        "Platz drei und Platz zwei trennen nur fünfundzwanzig Euro."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "ELEKTRONIKER/-IN IT",
+          "wert": 4568
+        }
+      ]
+    },
+    {
+      "titel": "Platz 3: Krankenpflege",
+      "sprechen": [
+        "Platz drei: Pflegefachkraft im Krankenhaus. Viertausendfünfhundertsiebenundachtzig Euro.",
+        "Seit der Reform heißt die Ausbildung Pflegefachfrau oder Pflegefachmann, und sie wird von Anfang an bezahlt. Dazu kommen oft Zuschläge für Nacht, Wochenende und Feiertag, die zum Teil steuerfrei sind.",
+        "Platz zwei sitzt am Computer."
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "KRANKENPFLEGE (FACHKRAFT)",
+          "wert": 4587
+        }
+      ]
+    },
+    {
+      "titel": "Platz 2: Fachinformatiker",
+      "sprechen": [
+        "Platz zwei: Fachinformatiker, also Softwareentwicklung mit Ausbildung statt Studium. Viertausendsechshundertzwölf Euro.",
+        "Und das ist erst der Anfang: Mit Studium liegt der Median in der Softwareentwicklung bei sechstausenddreihunderteins Euro. Wer sich nach der Ausbildung weiterbildet, kann also deutlich mehr rausholen.",
+        "Und jetzt Platz eins. Mit dem hätten die wenigsten gerechnet."
+      ],
+      "szenen": [
+        {
+          "typ": "balken",
+          "werte": [
+            [
+              "Ausbildung",
+              4612
+            ],
+            [
+              "Studium",
+              6301
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Platz 1: Bankkaufmann",
+      "sprechen": [
+        "Platz eins: Bankkaufmann oder Bankkauffrau. Fünftausendneunhundertachtzig Euro im Median. Das sind fast zweitausendachthundert Euro mehr als Platz zehn.",
+        "Warum so viel? Viele Bankkaufleute arbeiten nach der Ausbildung lange in der Branche, bilden sich weiter und steigen in die Beratung auf. Und der Tarifvertrag der Banken ist stark. Der Haken: Viele Filialen schließen, der Job verändert sich gerade sehr.",
+        "Was heißt das jetzt für dich?"
+      ],
+      "szenen": [
+        {
+          "typ": "zahl",
+          "label": "BANKKAUFLEUTE",
+          "wert": 5980
+        }
+      ]
+    },
+    {
+      "titel": "Wo es mehr gibt",
+      "sprechen": [
+        "Wo du lernst und arbeitest, macht einen großen Unterschied. Beim Ausbildungsgeld liegt Baden-Württemberg vorn mit tausendzweihundertsiebenundfünfzig Euro im Schnitt, dann Hamburg mit tausendzweihundertvierundzwanzig. Am wenigsten gibt es in Rheinland-Pfalz und Nordrhein-Westfalen mit rund tausendhundertfünfundachtzig Euro.",
+        "Nach der Ausbildung ist der Abstand noch größer. Der Median in Hamburg liegt bei viertausendsiebenhundertachtundsechzig Euro, in Mecklenburg-Vorpommern bei dreitausendvierhundertsiebenundneunzig. Das sind über tausendzweihundert Euro im Monat. Dafür sind Mieten im Norden und Süden oft deutlich höher.",
+        "Und dann ist da noch die Frage nach dem Abschluss."
+      ],
+      "szenen": [
+        {
+          "typ": "balken",
+          "werte": [
+            [
+              "Meck-Pomm",
+              3497
+            ],
+            [
+              "Hamburg",
+              4768
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Ausbildung, Meister oder Studium?",
+      "sprechen": [
+        "Das Statistische Bundesamt hat den Durchschnitt nach Abschluss ausgerechnet, alle Berufe zusammen. Ohne Berufsabschluss sind es dreitausendvierhundertzweiunddreißig Euro. Mit Ausbildung viertausendhundertfünfundzwanzig. Mit Bachelor fünftausendzweihundertneunundachtzig.",
+        "Und jetzt die Überraschung: Mit Meister oder Techniker sind es fünftausendvierhundertfünf Euro, also mehr als mit Bachelor. Mit Master liegt der Schnitt bei siebentausendneunzehn Euro. Eine Ausbildung ist also keine Sackgasse, sondern oft der Start.",
+        "Und was heißt das jetzt für dich?"
+      ],
+      "szenen": [
+        {
+          "typ": "balken",
+          "werte": [
+            [
+              "Ohne Abschluss",
+              3432
+            ],
+            [
+              "Ausbildung",
+              4125
+            ],
+            [
+              "Bachelor",
+              5289
+            ],
+            [
+              "Meister",
+              5405
+            ],
+            [
+              "Master",
+              7019
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Was heißt das für dich?",
+      "sprechen": [
+        "Erstens: Die Ausbildungsvergütung sagt wenig über das Gehalt danach. Friseure bekommen in der Ausbildung am wenigsten, Erzieher oft gar nichts, und trotzdem liegt der Erzieher danach über der Mitte.",
+        "Zweitens: Weiterbildung lohnt sich. Mit Meister oder Techniker liegt der Schnitt bei über fünftausendvierhundert Euro, mehr als mit einem Bachelor. Und drittens: Das sind Mediane für ganz Deutschland. In Hamburg oder Baden-Württemberg liegst du meist darüber, im Osten oft darunter.",
+        "Welcher Beruf hat dich überrascht? Und welche Ausbildung machst du gerade? Schreib es in die Kommentare. Die besten Wünsche kommen in die nächste große Folge: zehn Berufe mit Studium im Check. Abonnier Lohn LOGIK, damit du sie nicht verpasst."
+      ],
+      "szenen": [
+        {
+          "typ": "ende",
+          "text": "Welche Ausbildung machst du?"
+        }
+      ]
+    }
+  ],
+  "erster_kommentar": "Welcher Platz hat dich überrascht? Und welche Ausbildung machst du? 🧰👇",
+  "youtube": {
+    "titel": "10 Ausbildungsberufe im Gehalts-Check: in der Ausbildung und danach",
+    "beschreibung": "Was bekommst du in der Ausbildung, und was verdienst du danach? Zehn Ausbildungsberufe im Ranking, Platz 1 zum Schluss.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026). Werte: Berufskraftfahrer/-in 3.196 €, Kfz-Mechatroniker/-in 3.755 €, Elektroinstallateur/-in 3.935 €, Mechatroniker/-in 4.105 €, Erzieher/-in 4.314 €, Altenpflege (Fachkraft) 4.438 €, Elektroniker/-in IT 4.568 €, Gesundheits- und Krankenpflege (Fachkraft) 4.587 €, Softwareentwicklung Fachkraft 4.612 € / Experte 6.301 €, Bankkaufleute 5.980 €. · BIBB, Tarifliche Ausbildungsvergütungen 2025 (05.02.2026): Durchschnitt 1.209 € (+76 €, +6,7 %), öffentlicher Dienst 1.329 €, Hauswirtschaft 1.295 €, Industrie und Handel 1.266 €, Landwirtschaft 1.188 €, freie Berufe 1.098 €, Handwerk 1.093 €; Milchtechnologe/-in 1.463 €, Kaufmann/-frau für Versicherungen und Finanzanlagen 1.404 €, Friseur/-in 727 € https://www.bibb.de/dokumente/pdf/finalpmtariflicheausbildungsvergütungen.pdf · Durchschnitt nach Abschluss: ohne 3.432 €, Ausbildung 4.125 €, Bachelor 5.289 €, Meister/Techniker 5.405 €, Master 7.019 € (Destatis, 25.03.2026) https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html · Regionen: Ausbildungsvergütung BW 1.257 €, Hamburg 1.224 €, Rheinland-Pfalz 1.186 €, NRW 1.185 € (BIBB); Median Hamburg 4.768 €, Mecklenburg-Vorpommern 3.497 € (BA 20.07.2026) · Pflege-Mindestlohn Fachkräfte 21,58 €/h ab 01.07.2027 (7. PflegeArbbV § 2) https://www.gesetze-im-internet.de/pflegearbbv_7/__2.html\nAuswahl von 10 Berufen, keine Rangliste aller Berufe.\n\n#gehalt #ausbildung #lohnlogik",
+    "tags": [
+      "ausbildung gehalt",
+      "ausbildungsvergütung",
+      "beste ausbildungsberufe",
+      "gehalt",
+      "lohn logik"
+    ]
+  },
+  "geschaetzte_dauer": "6.9 Min. Sprechzeit + Pausen"
+}

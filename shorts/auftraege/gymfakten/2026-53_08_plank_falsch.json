@@ -1,0 +1,86 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Gym-Basics richtig",
+  "titel_muster": "so_nicht",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Plank: So nicht!",
+    "Du hältst die Plank lange, aber falsch",
+    "Dieser Fehler macht die Übung wertlos"
+  ],
+  "hook_wahl": "Variante 1: Nutzwert + konkrete Zahl/Situation (Regel 5)",
+  "bausteine": [
+    "uebung",
+    "bilder",
+    "loops"
+  ],
+  "kulisse": "studio",
+  "frage": "Plank: So nicht!",
+  "punkte": [
+    "Hüfte hängt durch: Nein",
+    "Körper eine Linie, Bauch fest",
+    "Lieber kürzer und sauber"
+  ],
+  "bilder": [
+    "uhr",
+    "blitz",
+    "herz"
+  ],
+  "uebung": {
+    "animation": "plank",
+    "titel": "Plank richtig",
+    "checks": [
+      "Körper gerade",
+      "Bauch fest",
+      "Blick zum Boden"
+    ],
+    "sekunden": 20,
+    "falsch": "liegestuetz_falsch",
+    "fehler": "Hüfte hängt durch"
+  },
+  "studie": {
+    "quelle": "ACSM 2026",
+    "aussage": "Technik vor Dauer."
+  },
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "fehler_nr1",
+    "chip": "Gleich: der Fehler Nummer eins",
+    "chip_bis": "uebung",
+    "offen": "Erst siehst du den häufigsten Fehler, dann die richtige Version.",
+    "rehook": "So ist es richtig:",
+    "zu": "Körper bleibt eine Linie",
+    "ende": "nahtlos zum Anfang: Und wenn du sie morgen wieder hältst, denk an die Hüfte:"
+  },
+  "ende": "Mach heute zwanzig saubere Sekunden, vor dem Spiegel",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Du hältst die Plank eine ganze Minute, aber vielleicht falsch. Erst siehst du den häufigsten Fehler, dann die richtige Version.",
+    "punkte": [
+      "So nicht: Die Hüfte hängt durch, das spürst du im unteren Rücken.",
+      "So ist es richtig: Dein Körper ist eine Linie, der Bauch ist fest.",
+      "Und lieber zwanzig saubere Sekunden als eine schiefe Minute."
+    ],
+    "uebung": "Jetzt mit mir, zwanzig Sekunden. Los geht's. Noch zehn. Fünf, vier, drei, zwei, eins.",
+    "studie": "Halt nur so lange, wie die Linie sauber bleibt.",
+    "ende": "Mach heute zwanzig saubere Sekunden, vor dem Spiegel. Wie lange schaffst du die Plank? Und wenn du sie morgen wieder hältst, denk an die Hüfte:"
+  },
+  "erster_kommentar": "Wie lange schaffst du eine saubere Plank? ⏱️👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-31T12:00",
+  "youtube": {
+    "titel": "Plank: Dieser Fehler macht die Übung wertlos ⏱️ #gym #technik",
+    "beschreibung": "Plank: So nicht!\n\nPlank: So nicht!. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Technik-Hinweise nach Trainingslehre: Körper in einer Linie, keine durchhängende Hüfte (Hohlkreuz), Bauch und Gesäß angespannt. ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "plank",
+      "technik",
+      "bauchtraining",
+      "core",
+      "fitwise"
+    ]
+  }
+}

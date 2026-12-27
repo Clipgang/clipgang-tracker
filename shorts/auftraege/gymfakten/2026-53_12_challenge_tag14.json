@@ -1,0 +1,90 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 14 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 14 von 30: Der Test: 1 Minute Kniebeugen",
+    "Jeden Tag 1 Minute fitter – Tag 14",
+    "Tag 14: Fehler 3 macht fast jeder"
+  ],
+  "hook_wahl": "Variante 1: Serien-Titel mit Folgennummer (Wiedererkennung, Abo-Grund)",
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "gym",
+  "frage": "Tag 14 von 30: Der Test: 1 Minute Kniebeugen",
+  "punkte": [
+    "Heute machst du eine Minute so viele saubere Kniebeugen wie möglich",
+    "Zähl laut mit",
+    "Fehler drei: halbe Wiederholungen. Nur ganze zählen"
+  ],
+  "bilder": [
+    "uhr",
+    "blitz",
+    "herz"
+  ],
+  "uebung": {
+    "animation": "kniebeuge",
+    "titel": "Der Test: 1 Minute Kniebeugen",
+    "checks": [
+      "so viele wie möglich",
+      "sauber zählen",
+      "Zahl merken"
+    ],
+    "sekunden": 60
+  },
+  "tag": 14,
+  "tage": 30,
+  "studie": {
+    "quelle": "WHO 2020",
+    "aussage": "Muskeltraining an mindestens zwei Tagen pro Woche."
+  },
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:3",
+    "offen": "Zwei Wochen geschafft, und heute siehst du, wie viel stärker du bist.",
+    "rehook": "Fehler drei:",
+    "zu": "Fehler drei vermieden, Übung geschafft",
+    "ende": "Morgen: Tag 15 – Woche drei startet"
+  },
+  "teaser": "Morgen: Tag 15 – Woche drei startet",
+  "ende": "Schreib mir: Tag 14, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag vierzehn von dreißig. Zwei Wochen geschafft, und heute siehst du, wie viel stärker du bist.",
+    "punkte": [
+      "Heute machst du eine Minute so viele saubere Kniebeugen wie möglich.",
+      "Zähl laut mit.",
+      "Fehler drei: halbe Wiederholungen. Nur ganze zählen."
+    ],
+    "uebung": "Eine Minute, so viele wie du schaffst. Los geht's. Noch dreißig Sekunden. Noch zehn. Fünf, vier, drei, zwei, eins. Stopp! Merk dir deine Zahl.",
+    "ende": "Mach das heute. Schreib mir: Tag vierzehn, geschafft! Und abonnier, damit du keinen Tag verpasst. Morgen kommt Tag fünfzehn: Woche drei startet.",
+    "studie": "Die Weltgesundheitsorganisation empfiehlt: an mindestens zwei Tagen pro Woche etwas für die Muskeln tun. Mit dieser Challenge schaffst du das locker."
+  },
+  "erster_kommentar": "Tag 14 geschafft? Schreib „✅ Tag 14“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2027-01-03T07:30",
+  "youtube": {
+    "titel": "Tag 14 von 30: Der Test: 1 Minute Kniebeugen 💪 #fitness #challenge",
+    "beschreibung": "Tag 14 von 30: Der Test: 1 Minute Kniebeugen. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "kniebeuge",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  }
+}

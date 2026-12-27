@@ -1,0 +1,94 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "reihe": "Job-Hack",
+  "titel_muster": "job_hack_geld",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Midijob: Weniger Abgaben bis 2.000 €",
+    "Knapp über dem Minijob? Das spart dir Geld",
+    "Der Bereich zwischen Minijob und Vollzeit"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: § 20 Abs. 2 SGB IV, Minijob-Grenze 2027",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "ausnahme",
+    "chip": "Gleich: der Bereich mit weniger Abgaben",
+    "chip_bis": 3,
+    "offen": "Verdienst du ein bisschen mehr als im Minijob? Dann zahlst du weniger Abgaben, als du denkst.",
+    "rehook": "Und jetzt der Trick dabei.",
+    "zu": "Übergangsbereich 633,01 bis 2.000 €",
+    "ende": "Morgen: Was verdient ein Werkzeugmechaniker?"
+  },
+  "teaser": "Morgen: Was verdient ein Werkzeugmechaniker?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Midijob: Weniger Abgaben bis 2.000 €",
+      "groesse": 92,
+      "sprechen": "Verdienst du ein bisschen mehr als im Minijob? Dann zahlst du weniger Abgaben, als du denkst."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "MINIJOB-GRENZE AB 2027",
+      "frage": "bis:",
+      "wert": 633,
+      "unter": "Euro im Monat",
+      "sprechen": "Bis sechshundertdreiunddreißig Euro im Monat ist es ab Januar ein Minijob."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "ÜBERGANGSBEREICH (MIDIJOB)",
+      "frage": "bis:",
+      "wert": 2000,
+      "unter": "Euro im Monat",
+      "sprechen": "Darüber, bis zweitausend Euro, beginnt der Übergangsbereich. Und jetzt der Trick dabei.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Weniger Abgaben",
+      "groesse": 110,
+      "unter": "voller Schutz",
+      "sprechen": "Du zahlst dort weniger Sozialabgaben, bist aber voll versichert, auch für die Rente."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 110,
+      "unter": "Steuer extra",
+      "sprechen": "Der Haken: Lohnsteuer kann trotzdem anfallen, je nach Steuerklasse."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Hast du einen Minijob oder Midijob?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Hast du einen Minijob oder Midijob? Schreib es in die Kommentare. Morgen: Was verdient ein Werkzeugmechaniker."
+    }
+  ],
+  "slot": "2027-01-01T17:30",
+  "erster_kommentar": "Minijob, Midijob oder Vollzeit: Was hast du? 💡👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Midijob: Weniger Abgaben bis 2.000 € im Monat 💡 #minijob #gehalt",
+    "beschreibung": "Midijob: Weniger Abgaben bis 2.000 €\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Minijob-Grenze 633 € ab 01.01.2027, Midijob ab 633,01 €: Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Übergangsbereich bis 2.000 € mit reduzierten Arbeitnehmerbeiträgen und vollen Rentenansprüchen (§ 20 Abs. 2 SGB IV https://www.gesetze-im-internet.de/sgb_4/__20.html ; Minijob-Zentrale https://www.minijob-zentrale.de/ ).\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "midijob",
+      "übergangsbereich",
+      "minijob 2027",
+      "lohn logik"
+    ]
+  }
+}

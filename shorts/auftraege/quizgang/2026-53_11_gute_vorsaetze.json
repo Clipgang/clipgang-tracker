@@ -1,0 +1,160 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "schaetzen",
+  "themenwelt": "Alltag",
+  "reihe": "Aktuell",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Gute Vorsätze: Stufe 5 glaubt dir keiner",
+    "Halten Vorsätze wirklich nicht?",
+    "Was nehmen sich die Deutschen vor?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Gute Vorsätze: Stufe 5 glaubt dir keiner",
+  "frage": "Gute Vorsaetze",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 glaubt dir keiner",
+    "offen": "Gute Vorsätze: Stufe 5 glaubt dir keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: zwei Drittel",
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "sprechen": {
+    "hook": "Heute: Gute Vorsätze!",
+    "ansagen": [
+      "Stufe eins. Welcher Vorsatz war zuletzt auf Platz eins?",
+      "Wie viel Prozent wollten Stress vermeiden?",
+      "Und wie viele wollten mehr Sport?",
+      "Jetzt wird es schwer. Wie viele hatten gar keinen Vorsatz?",
+      "Stufe fünf! Wie viele hielten ihre Vorsätze länger als drei Monate?"
+    ],
+    "antworten": [
+      "Mehr Zeit mit Familie und Freunden!",
+      "Einundsechzig Prozent!",
+      "Siebenundfünfzig Prozent!",
+      "Einundvierzig Prozent!",
+      "Zwei Drittel!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "fragen": [
+    {
+      "frage": "Welcher Vorsatz war zuletzt auf Platz 1?",
+      "visual": {
+        "typ": "bild",
+        "suche": "family dinner table",
+        "ersatz": "Platz 1?"
+      },
+      "antwort": "Mehr Zeit mit Familie",
+      "zusatz": "62 Prozent",
+      "fakt": "Knapp dahinter lag weniger Stress."
+    },
+    {
+      "frage": "Wie viel Prozent wollten Stress vermeiden?",
+      "visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Stress vermeiden",
+            61
+          ]
+        ]
+      },
+      "antwort": "61 %",
+      "zusatz": "Platz 2",
+      "fakt": "Stress war im Jahr davor noch Platz eins."
+    },
+    {
+      "frage": "Wie viele wollten mehr Sport machen?",
+      "visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "Mehr Sport",
+            57
+          ]
+        ]
+      },
+      "antwort": "57 %",
+      "zusatz": "Platz 3",
+      "fakt": "Ein Jahr davor waren es noch mehr."
+    },
+    {
+      "frage": "Wie viele hatten gar keinen Vorsatz?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 0,
+        "bis": 100,
+        "einheit": "%",
+        "text": "Ohne Vorsatz?"
+      },
+      "antwort": "41",
+      "zusatz": "41 Prozent",
+      "fakt": "Junge Leute nehmen sich häufiger etwas vor."
+    },
+    {
+      "frage": "Wie viele hielten länger als drei Monate durch?",
+      "visual": {
+        "typ": "kreis",
+        "werte": []
+      },
+      "antwort": "zwei Drittel",
+      "zusatz": "Rekord",
+      "fakt": "So viele wie seit fünfzehn Jahren nicht.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Familie",
+            62
+          ],
+          [
+            "Stress",
+            61
+          ],
+          [
+            "Sport",
+            57
+          ],
+          [
+            "Gesünder essen",
+            52
+          ]
+        ],
+        "einheit": "%"
+      }
+    }
+  ],
+  "slot": "2027-01-02T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und hältst du deinen Vorsatz bis Februar? 🎯👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Gute Vorsätze: Stufe 5 glaubt dir keiner 🎯 #vorsätze #quiz",
+    "beschreibung": "Gute Vorsätze: Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: DAK-Gesundheit / Forsa, Umfrage Gute Vorsätze für 2026 (1.002 Befragte, 19.–21.11.2025; dpa/Nordkurier 29.12.2025): mehr Zeit mit Familie und Freunden 62 %, Stress vermeiden 61 %, mehr Sport 57 %, gesünder essen 52 %, 41 % ohne Vorsatz; zwei Drittel hielten die Vorsätze des Vorjahres länger als drei Monate (höchster Wert seit 15 Jahren) https://www.nordkurier.de/panorama/vorsaetze-der-deutschen-mehr-zeit-mit-familie-und-freunden-4226648 ; DAK https://www.dak.de/presse/bundesthemen/umfragen-studien/gute-vorsaetze-bei-jungen-menschen-im-trend_154232\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "gute vorsätze",
+      "neujahr",
+      "umfrage",
+      "quiz",
+      "professor clever"
+    ]
+  },
+  "kurz": true
+}

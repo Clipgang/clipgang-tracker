@@ -1,0 +1,122 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "ranking",
+  "reihe": "Top 5",
+  "titel_muster": "top5_platz1",
+  "hook_art": "aussage",
+  "hook_varianten": [
+    "Gehalt nach Bundesland: Wer liegt vorn?",
+    "Über 1.000 € Unterschied – je nach Bundesland",
+    "Dein Bundesland im Gehalts-Check"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Bundesagentur für Arbeit, Median Vollzeit 2025",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "platz1",
+    "chip": "Gleich: Platz 1",
+    "chip_bis": 3,
+    "offen": "Zwischen dem ersten und dem letzten Platz liegen über tausend Euro.",
+    "rehook": "Und jetzt die Spitze.",
+    "zu": "Platz 1: Hamburg, 4.768 €",
+    "ende": "Morgen: Was verdient eine Altenpflegerin?"
+  },
+  "teaser": "Morgen: Was verdient eine Altenpflegerin?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Gehalt nach Bundesland: Wer liegt vorn?",
+      "groesse": 92,
+      "sprechen": "Gehalt nach Bundesland. Zwischen dem ersten und dem letzten Platz liegen über tausend Euro im Monat."
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.0,
+      "titel": "Die letzten 3",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Meck-Pomm",
+          "wert": 3497,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Thüringen",
+          "wert": 3508,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Sachsen-Anhalt",
+          "wert": 3563,
+          "farbe": "#64748b"
+        }
+      ],
+      "fuss": "Median brutto pro Monat",
+      "sprechen": "Ganz hinten: Mecklenburg-Vorpommern mit dreitausendvierhundertsiebenundneunzig Euro, Thüringen mit dreitausendfünfhundertacht, Sachsen-Anhalt mit dreitausendfünfhundertdreiundsechzig."
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Platz 3 und 2",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Hessen",
+          "wert": 4530,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Baden-Württemberg",
+          "wert": 4546,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "Median brutto pro Monat",
+      "sprechen": "Und jetzt die Spitze. Platz drei: Hessen, viertausendfünfhundertdreißig. Platz zwei: Baden-Württemberg, viertausendfünfhundertsechsundvierzig."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 1: HAMBURG",
+      "frage": "Median:",
+      "wert": 4768,
+      "unter": "brutto im Monat",
+      "sprechen": "Platz eins: Hamburg mit viertausendsiebenhundertachtundsechzig Euro. Das sind über tausendzweihundert Euro mehr als in Mecklenburg-Vorpommern.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 110,
+      "unter": "Miete frisst viel davon",
+      "sprechen": "Der Haken: In Hamburg ist auch die Miete deutlich höher."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "In welchem Bundesland arbeitest du?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "In welchem Bundesland arbeitest du? Schreib es in die Kommentare. Morgen: Was verdient eine Altenpflegerin."
+    }
+  ],
+  "slot": "2026-12-30T17:30",
+  "erster_kommentar": "In welchem Bundesland arbeitest du? 🗺️👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Gehalt nach Bundesland: Platz 1 verdient 1.271 € mehr 🗺️ #gehalt",
+    "beschreibung": "Gehalt nach Bundesland: Wer liegt vorn?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Bundesagentur für Arbeit, Entgelte 2025 (Presseinfo 27 vom 20.07.2026): Median Vollzeit 4.217 €, Männer 4.328 €, Frauen 4.019 €, unter 25 3.202 €, ab 55 4.362 €, ohne Berufsabschluss 3.133 €, mit Berufsabschluss 4.069 €, Akademiker 6.146 €; Hamburg 4.768 €, Baden-Württemberg 4.546 €, Hessen 4.530 €, Sachsen-Anhalt 3.563 €, Thüringen 3.508 €, Mecklenburg-Vorpommern 3.497 € https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen. Differenz Hamburg − Mecklenburg-Vorpommern = 1.271 €.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "gehalt bundesland",
+      "gehalt hamburg",
+      "ost west gehalt",
+      "lohn logik"
+    ]
+  }
+}

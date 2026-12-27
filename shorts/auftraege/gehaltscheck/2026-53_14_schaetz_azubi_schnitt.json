@@ -1,0 +1,98 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "reihe": "Schätz mal!",
+  "titel_muster": "schaetz_mal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Schätz mal: Was verdienen Azubis?",
+    "Über oder unter 1.000 € für Azubis?",
+    "Dieser Azubi-Job zahlt am meisten"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: BIBB, tarifliche Ausbildungsvergütung 2025",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: Was verdienen Azubis im Schnitt? Über oder unter tausend Euro?",
+    "rehook": "Und jetzt die Extreme.",
+    "zu": "1.209 € Durchschnitt",
+    "ende": "Gleich: Midijob: weniger Abgaben"
+  },
+  "teaser": "Gleich: Midijob: weniger Abgaben",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Schätz mal: Was verdienen Azubis?",
+      "groesse": 92,
+      "sprechen": "Schätz mal: Was verdienen Azubis im Schnitt? Über oder unter tausend Euro im Monat?"
+    },
+    {
+      "typ": "text",
+      "dauer": 2.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Dein Tipp? Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "AUSBILDUNGSVERGÜTUNG 2025",
+      "frage": "Durchschnitt:",
+      "wert": 1209,
+      "unter": "pro Monat, tariflich",
+      "sprechen": "Die Antwort: tausendzweihundertneun Euro im Schnitt. Also über tausend. Und jetzt die Extreme.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Höchste und niedrigste",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Friseur/-in",
+          "wert": 727,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Milchtechnologe/-in",
+          "wert": 1463,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "Ø Ausbildungsvergütung pro Monat",
+      "sprechen": "Am meisten bekommen Milchtechnologen mit tausendvierhundertdreiundsechzig Euro. Am wenigsten Friseure mit siebenhundertsiebenundzwanzig. Das ist fast die Hälfte."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Was verdienst du in deiner Ausbildung?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Was verdienst du in deiner Ausbildung? Schreib es in die Kommentare. Gleich: Midijob, weniger Abgaben."
+    }
+  ],
+  "slot": "2027-01-01T11:30",
+  "erster_kommentar": "Was verdienst du in der Ausbildung? Und in welchem Beruf? 🧰👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Schätz mal: Was verdienen Azubis im Schnitt? 🧰 #ausbildung #gehalt",
+    "beschreibung": "Schätz mal: Was verdienen Azubis?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: BIBB, Tarifliche Ausbildungsvergütungen 2025 (05.02.2026): Durchschnitt 1.209 € (+76 €, +6,7 %), öffentlicher Dienst 1.329 €, Hauswirtschaft 1.295 €, Industrie und Handel 1.266 €, Landwirtschaft 1.188 €, freie Berufe 1.098 €, Handwerk 1.093 €; Milchtechnologe/-in 1.463 €, Kaufmann/-frau für Versicherungen und Finanzanlagen 1.404 €, Friseur/-in 727 € https://www.bibb.de/dokumente/pdf/finalpmtariflicheausbildungsvergütungen.pdf\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "azubi gehalt",
+      "ausbildungsvergütung 2025",
+      "ausbildung",
+      "lohn logik"
+    ]
+  },
+  "kurz": true
+}

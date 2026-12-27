@@ -1,0 +1,139 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Film",
+  "reihe": "Fan-Quiz",
+  "titel_muster": "nur_echte_fans",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Harry Potter Teil 3: Stufe 5 schafft fast keiner",
+    "Nur echte Potterheads kennen Voldemorts Namen",
+    "Bist du ein echter Harry-Potter-Fan?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Harry Potter Teil 3: Stufe 5 schafft fast keiner",
+  "frage": "Harry Potter Teil3",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 schafft fast keiner",
+    "offen": "Harry Potter Teil 3: Stufe 5 schafft fast keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Tom Vorlost Riddle",
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "sprechen": {
+    "hook": "Harry Potter, Teil drei!",
+    "ansagen": [
+      "Stufe eins. Wie heißt Hagrids dreiköpfiger Hund?",
+      "Wie heißt Hermines Kater?",
+      "An welchem Tag hat Harry Geburtstag?",
+      "Jetzt wird es schwer. Wer war Rons Ratte Krätze in Wahrheit?",
+      "Stufe fünf! Wie lautet Voldemorts echter Name?"
+    ],
+    "antworten": [
+      "Fluffy!",
+      "Krummbein!",
+      "Einunddreißigster Juli!",
+      "Peter Pettigrew!",
+      "Tom Vorlost Riddle!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt Hagrids dreiköpfiger Hund?",
+      "visual": {
+        "typ": "bild",
+        "suche": "three headed dog statue",
+        "ersatz": "Hund?"
+      },
+      "antwort": "Fluffy",
+      "zusatz": "bewacht den Stein",
+      "fakt": "Fluffy schläft ein, sobald Musik spielt."
+    },
+    {
+      "frage": "Wie heißt Hermines Kater?",
+      "visual": {
+        "typ": "text",
+        "text": "Hermines Kater?"
+      },
+      "antwort": "Krummbein",
+      "zusatz": "halb Kniesel",
+      "fakt": "Krummbein ist zur Hälfte ein Kniesel."
+    },
+    {
+      "frage": "An welchem Tag hat Harry Geburtstag?",
+      "visual": {
+        "typ": "kreis",
+        "werte": []
+      },
+      "antwort": "31. Juli",
+      "zusatz": "wie J. K. Rowling",
+      "fakt": "Autorin Rowling hat am selben Tag Geburtstag."
+    },
+    {
+      "frage": "Wer war Rons Ratte Krätze wirklich?",
+      "visual": {
+        "typ": "text",
+        "text": "Krätze = ?"
+      },
+      "antwort": "Peter Pettigrew",
+      "zusatz": "ein Animagus",
+      "fakt": "Pettigrew versteckte sich zwölf Jahre als Ratte."
+    },
+    {
+      "frage": "Wie lautet Voldemorts echter Name?",
+      "visual": {
+        "typ": "text",
+        "text": "Tom ... Riddle"
+      },
+      "antwort": "Tom Vorlost Riddle",
+      "zusatz": "ein Anagramm",
+      "fakt": "Neu sortiert ergibt der Name: Ist Lord Voldemort.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Bücher",
+            7
+          ],
+          [
+            "Filme",
+            8
+          ]
+        ],
+        "einheit": "Teile"
+      }
+    }
+  ],
+  "slot": "2026-12-28T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und welches Tier wärst du in Hogwarts? ⚡👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Harry Potter Teil 3: Stufe 5 schafft fast keiner ⚡ #harrypotter #quiz",
+    "beschreibung": "Harry Potter Teil 3: Stufe 5 schafft fast keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: J. K. Rowling, Harry-Potter-Romane (deutsche Ausgabe Carlsen): Fluffy und Harrys Geburtstag 31. Juli (Band 1), Krummbein und Peter Pettigrew (Band 3), Tom Vorlost Riddle / Anagramm „Ist Lord Voldemort“ (Band 2, Übersetzung Klaus Fritz). Rowlings Geburtstag 31.07.: https://www.britannica.com/biography/J-K-Rowling ; 7 Bücher, 8 Filme der Hauptreihe.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "harry potter",
+      "harry potter quiz",
+      "potterhead",
+      "quiz",
+      "professor clever"
+    ]
+  },
+  "kurz": true
+}

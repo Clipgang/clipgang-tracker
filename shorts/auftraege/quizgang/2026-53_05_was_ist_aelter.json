@@ -1,0 +1,147 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "entweder_oder",
+  "themenwelt": "Geschichte",
+  "reihe": "Was ist älter?",
+  "titel_muster": "was_ist_aelter",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Was ist älter? Stufe 5 glaubt dir keiner",
+    "Haie oder Bäume: Was war zuerst da?",
+    "Was ist älter: Nintendo oder der Eiffelturm?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Was ist älter? Stufe 5 glaubt dir keiner",
+  "frage": "Was Ist Aelter",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "stufe5_falle",
+    "chip": "Stufe 5 glaubt dir keiner",
+    "offen": "Was ist älter? Stufe 5 glaubt dir keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Haie",
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "sprechen": {
+    "hook": "Was ist älter?",
+    "ansagen": [
+      "Stufe eins. Was ist älter: das Laufrad oder das erste Foto?",
+      "Was ist älter: die Uni Oxford oder das Reich der Azteken?",
+      "Was gab es zuerst: Nintendo oder den Eiffelturm?",
+      "Jetzt wird es schwer. Was war zuerst: die Cheops-Pyramide oder das Ende der Mammuts?",
+      "Stufe fünf ist eine Falle! Was gibt es länger: Haie oder Bäume?"
+    ],
+    "antworten": [
+      "Das Laufrad!",
+      "Oxford!",
+      "Der Eiffelturm, ganz knapp!",
+      "Die Pyramide!",
+      "Haie! Sie sind rund sechzig Millionen Jahre älter als Bäume."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "fragen": [
+    {
+      "frage": "Was ist älter: Laufrad oder erstes Foto?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Laufrad",
+        "rechts": "Foto",
+        "text": "Laufrad oder Foto?"
+      },
+      "antwort": "Laufrad",
+      "zusatz": "1817",
+      "fakt": "Das erste erhaltene Foto entstand um achtzehnhundertsechsundzwanzig."
+    },
+    {
+      "frage": "Was ist älter: Oxford oder die Azteken?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Oxford",
+        "rechts": "Azteken",
+        "text": "Oxford oder Azteken?"
+      },
+      "antwort": "Oxford",
+      "zusatz": "Lehre ab 1096",
+      "fakt": "In Oxford wurde schon um zehnhundertsechsundneunzig gelehrt."
+    },
+    {
+      "frage": "Was gab es zuerst: Nintendo oder Eiffelturm?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Nintendo",
+        "rechts": "Eiffelturm",
+        "text": "Nintendo oder Eiffelturm?"
+      },
+      "antwort": "Eiffelturm",
+      "zusatz": "beide 1889",
+      "fakt": "Nintendo verkaufte zuerst Spielkarten."
+    },
+    {
+      "frage": "Was war zuerst: Cheops-Pyramide oder Ende der Mammuts?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Pyramide",
+        "rechts": "Mammuts",
+        "text": "Pyramide oder Mammuts?"
+      },
+      "antwort": "Pyramide",
+      "zusatz": "letzte Mammuts bis ca. 2000 v. Chr.",
+      "fakt": "Die letzten Mammuts lebten auf einer Insel vor Sibirien."
+    },
+    {
+      "frage": "Was gibt es länger: Haie oder Bäume?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Haie",
+        "rechts": "Bäume",
+        "text": "Haie oder Bäume?"
+      },
+      "antwort": "Haie",
+      "zusatz": "ca. 450 Mio. Jahre",
+      "fakt": "Haie schwammen schon vor den ersten Bäumen.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Haie",
+            450
+          ],
+          [
+            "Bäume",
+            390
+          ]
+        ],
+        "einheit": "Mio. Jahre"
+      }
+    }
+  ],
+  "slot": "2026-12-30T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und welches Paar hat dich am meisten überrascht? 🦈👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Was ist älter? Stufe 5 glaubt dir keiner 🦈 #geschichte #quiz",
+    "beschreibung": "Was ist älter? Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Laufmaschine von Karl Drais 1817; älteste erhaltene Fotografie Niépce um 1826/27 (Britannica https://www.britannica.com/biography/Nicephore-Niepce ); Lehre in Oxford ab 1096, Gründung Tenochtitlan 1325 (University of Oxford https://www.ox.ac.uk/about/organisation/history ); Eiffelturm eröffnet 31.03.1889, Nintendo gegründet 23.09.1889 als Spielkartenhersteller (Nintendo https://www.nintendo.co.jp/corporate/en/history/ ); Cheops-Pyramide um 2560 v. Chr., letzte Mammuts auf der Wrangelinsel bis vor ca. 4.000 Jahren (Natural History Museum https://www.nhm.ac.uk/discover/news/2023/june/mammoths-wrangel-island.html ); älteste Haie ca. 450 Mio. Jahre, erste Bäume ca. 385–390 Mio. Jahre (Smithsonian Ocean https://ocean.si.edu/ocean-life/sharks-rays/evolution-sharks ).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "was ist älter",
+      "geschichte quiz",
+      "allgemeinwissen",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

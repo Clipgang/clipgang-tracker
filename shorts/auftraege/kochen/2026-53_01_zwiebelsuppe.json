@@ -1,0 +1,114 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Unter 1 Euro",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Zwiebelsuppe für 47 Cent",
+    "Eine Zwiebelsuppe wie in Paris, für unter fünfzig Cent pro Portion",
+    "Rate mal, was Zwiebelsuppe kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was sie genau kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "47 Cent pro Portion",
+    "ende": "Heute Abend: Champignon-Rahm-Nudeln"
+  },
+  "teaser": "Heute Abend: Champignon-Rahm-Nudeln",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "french onion soup",
+      "titel": "Zwiebelsuppe",
+      "sticker": "? € pro Portion",
+      "sprechen": "Eine Zwiebelsuppe wie in Paris, für unter fünfzig Cent pro Portion. Rate mal, was sie genau kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "onions caramelizing pan",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg rote Zwiebeln",
+          "preis": 0.99
+        },
+        {
+          "name": "30 g Butter",
+          "preis": 0.12
+        },
+        {
+          "name": "1 l Gemüsebrühe",
+          "preis": 0.15
+        },
+        {
+          "name": "2 Brötchen",
+          "preis": 0.29
+        },
+        {
+          "name": "50 g Gouda, gerieben",
+          "preis": 0.33
+        }
+      ],
+      "sprechen": "Du brauchst ein Kilo Zwiebeln, die gibt es gerade für neunundneunzig Cent, etwas Butter, Gemüsebrühe, zwei Brötchen und geriebenen Käse."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "onions caramelizing pan",
+      "titel": "Zwiebeln schmoren",
+      "sprechen": "Zwiebeln in Ringe schneiden und in Butter zwanzig Minuten langsam braun schmoren."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "onion soup pot",
+      "titel": "Brühe dazu",
+      "sprechen": "Mit der Brühe aufgießen und zehn Minuten köcheln."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "cheese toast oven",
+      "titel": "Käse-Brot",
+      "sprechen": "Brötchen in Scheiben, Käse drauf und kurz in den Ofen. Auf die Suppe legen."
+    },
+    {
+      "typ": "summe",
+      "bild": "french onion soup",
+      "gesamt": 1.88,
+      "pro_portion": 0.47,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet ein Euro achtundachtzig. Das sind siebenundvierzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "french onion soup",
+      "text": "Zwiebelsuppe",
+      "sprechen": "Zwiebelsuppe: Liebst du sie oder geht gar nicht? Schreib es in die Kommentare. Heute Abend: Champignon-Rahm-Nudeln."
+    }
+  ],
+  "slot": "2026-12-28T11:00",
+  "erster_kommentar": "Zwiebelsuppe: Liebst du sie oder geht gar nicht? 🧅👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Zwiebelsuppe für 47 Cent pro Portion 🍽️ #kochen #günstig",
+    "beschreibung": "Zwiebelsuppe: 1,88 € für 4 Portionen, 47 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "zwiebelsuppe",
+      "günstig kochen",
+      "suppe",
+      "kochen für lau"
+    ]
+  }
+}

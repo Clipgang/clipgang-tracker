@@ -1,0 +1,88 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "reihe": "Schätz mal!",
+  "titel_muster": "schaetz_mal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Schätz mal: So lange arbeitest du fürs D-Ticket",
+    "66,80 €: Wie viele Stunden Arbeit?",
+    "Über oder unter 5 Stunden?"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: D-Ticket 66,80 €, Mindestlohn 14,60 € ab 01.01.2027",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: Wie lange musst du mit Mindestlohn für das neue Deutschlandticket arbeiten?",
+    "rehook": "Und jetzt der Vergleich mit dem alten Preis.",
+    "zu": "4 Stunden 35 Minuten",
+    "ende": "Gleich: Gehalt nach Bundesland"
+  },
+  "teaser": "Gleich: Gehalt nach Bundesland",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Schätz mal: So lange arbeitest du fürs D-Ticket",
+      "groesse": 92,
+      "sprechen": "Das Deutschlandticket kostet ab Januar sechsundsechzig Euro achtzig. Schätz mal: Wie lange musst du mit Mindestlohn dafür arbeiten? Über oder unter fünf Stunden?"
+    },
+    {
+      "typ": "text",
+      "dauer": 2.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Dein Tipp? Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "D-TICKET ÷ MINDESTLOHN",
+      "frage": "Arbeitszeit:",
+      "wert": 4.58,
+      "unter": "also 4 h 35 min",
+      "sprechen": "Die Antwort: rund vier Stunden und fünfunddreißig Minuten. Also knapp unter fünf.",
+      "einheit": "Std.",
+      "nachkomma": 2,
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Vorher: 4 h 32 min",
+      "groesse": 110,
+      "unter": "63 € ÷ 13,90 €",
+      "sprechen": "Und jetzt der Vergleich mit dem alten Preis: Für dreiundsechzig Euro waren es vier Stunden zweiunddreißig. Nur drei Minuten mehr, weil der Mindestlohn mitsteigt."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Hast du das Deutschlandticket?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Hast du das Deutschlandticket? Schreib es in die Kommentare. Gleich: Gehalt nach Bundesland."
+    }
+  ],
+  "slot": "2026-12-30T11:30",
+  "erster_kommentar": "Über oder unter 5 Stunden – was war dein Tipp? 🚆👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Deutschlandticket 66,80 €: So lange arbeitest du dafür 🚆 #gehalt",
+    "beschreibung": "Schätz mal: So lange arbeitest du fürs D-Ticket\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Deutschlandticket 66,80 € ab 01.01.2027 (vorher 63 €): Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Mindestlohn 14,60 € ab 01.01.2027 (13,90 € in 2026), Fünfte Mindestlohnanpassungsverordnung https://www.gesetze-im-internet.de/milov5/ ; Bundesregierung, Neuregelungen Januar 2027 https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604. Rechnung: 66,80 ÷ 14,60 = 4,58 h ≈ 4 h 35 min; 63,00 ÷ 13,90 = 4,53 h ≈ 4 h 32 min.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "deutschlandticket",
+      "66,80",
+      "mindestlohn",
+      "lohn logik"
+    ]
+  },
+  "kurz": true
+}

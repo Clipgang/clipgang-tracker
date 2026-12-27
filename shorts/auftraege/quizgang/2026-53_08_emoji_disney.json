@@ -1,0 +1,146 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "emoji",
+  "themenwelt": "Film",
+  "reihe": "Emoji-Rätsel",
+  "titel_muster": "emoji_erkennen",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Erkennst du alle 5 Disney-Filme an den Emojis?",
+    "Stufe 5 ist fast hundert Jahre alt",
+    "Nur echte Disney-Fans schaffen alle"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Erkennst du alle 5 Disney-Filme an den Emojis?",
+  "frage": "Emoji Disney",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 ist fast hundert Jahre alt",
+    "offen": "Erkennst du alle 5 Disney-Filme an den Emojis?!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Steamboat Willie",
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "sprechen": {
+    "hook": "Heute: Film-Emojis!",
+    "ansagen": [
+      "Stufe eins. Welcher Film ist das?",
+      "Welcher Film steckt hier drin?",
+      "Und dieser?",
+      "Jetzt wird es schwer. Welcher Film ist das?",
+      "Stufe fünf! Mit welchem Film wurde Micky Maus berühmt?"
+    ],
+    "antworten": [
+      "Der König der Löwen!",
+      "Die Eiskönigin!",
+      "Findet Nemo!",
+      "Oben!",
+      "Steamboat Willie! Von neunzehnhundertachtundzwanzig."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "fragen": [
+    {
+      "frage": "Welcher Film ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🦁👑🌅",
+        "text": "Löwe, Krone, Sonne"
+      },
+      "antwort": "Der König der Löwen",
+      "zusatz": "1994",
+      "fakt": "Simbas Vater heißt Mufasa."
+    },
+    {
+      "frage": "Welcher Film ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "❄️👸⛄",
+        "text": "Eis, Prinzessin, Schneemann"
+      },
+      "antwort": "Die Eiskönigin",
+      "zusatz": "Frozen",
+      "fakt": "Der Schneemann heißt Olaf."
+    },
+    {
+      "frage": "Welcher Film ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🐠🔍🌊",
+        "text": "Fisch, Suche, Meer"
+      },
+      "antwort": "Findet Nemo",
+      "zusatz": "Pixar",
+      "fakt": "Nemo ist ein Clownfisch."
+    },
+    {
+      "frage": "Welcher Film ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🏠🎈👴",
+        "text": "Haus, Ballon, Opa"
+      },
+      "antwort": "Oben",
+      "zusatz": "Up",
+      "fakt": "Das Haus fliegt mit tausenden Luftballons."
+    },
+    {
+      "frage": "Mit welchem Film wurde Micky Maus berühmt?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🐭🚢🎵",
+        "text": "Maus, Dampfer, Musik"
+      },
+      "antwort": "Steamboat Willie",
+      "zusatz": "1928",
+      "fakt": "In den USA ist der Film inzwischen gemeinfrei.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Steamboat Willie",
+            1928
+          ],
+          [
+            "König der Löwen",
+            1994
+          ],
+          [
+            "Eiskönigin",
+            2013
+          ]
+        ],
+        "einheit": "Jahr"
+      }
+    }
+  ],
+  "slot": "2026-12-31T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Welcher Disney-Film ist dein Liebling? 🐭👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Erkennst du alle 5 Disney-Filme an den Emojis? 🐭 #disney #quiz",
+    "beschreibung": "Erkennst du alle 5 Disney-Filme an den Emojis?. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Der König der Löwen 1994, Die Eiskönigin 2013, Findet Nemo 2003, Oben 2009, Steamboat Willie 18.11.1928 (Disney https://d23.com/ ); Steamboat Willie seit 01.01.2024 in den USA gemeinfrei (Duke Center for the Study of the Public Domain https://web.law.duke.edu/cspd/publicdomainday/2024/ ).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "emoji quiz",
+      "disney",
+      "filme",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "kanal": "jura",
+  "format": "neu_ab_2027",
+  "szene_typ": "kalender_2027",
+  "reihe": "Neu ab 2027",
+  "titel_muster": "neu_ab_datum",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Neu ab 2027 Teil 3: Führerschein, Akku, Strom",
+    "Diese Frist läuft in zwei Wochen ab",
+    "Regel 3 betrifft jedes neue Handy"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Neu ab 2027, Teil 3: Führerschein-Frist, Strom, Handy-Akku",
+  "regeln": [
+    {
+      "datum": "19.01.2027",
+      "titel": "Führerschein tauschen",
+      "text": "ausgestellt 2002–2004"
+    },
+    {
+      "datum": "01.01.2027",
+      "titel": "Stromsteuer sinkt",
+      "text": "auf EU-Minimum"
+    },
+    {
+      "datum": "18.02.2027",
+      "titel": "Akku wechselbar",
+      "text": "neue Handys"
+    }
+  ],
+  "szene_text": "",
+  "urteil": "Neu ab 2027",
+  "norm": "FeV, StromStG, EU-Batterieverordnung",
+  "punkte": [
+    "Führerschein 2002–2004: tauschen bis 19.01.",
+    "Stromsteuer sinkt",
+    "Ab 18.02.: Akku selbst wechseln"
+  ],
+  "ende": "Aus welchem Jahr ist dein Führerschein?",
+  "sprechen": {
+    "hook": "Teil drei: Eine Frist läuft schon in zwei Wochen ab. Und Nummer drei betrifft jedes neue Handy.",
+    "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "punkte": [
+      "Erstens: Führerschein aus zweitausendzwei bis zweitausendvier? Umtauschen bis zum neunzehnten Januar.",
+      "Zweitens: Die Stromsteuer soll auf das EU-Minimum sinken.",
+      "Und jetzt Nummer drei: Ab dem achtzehnten Februar müssen Handy-Akkus austauschbar sein."
+    ],
+    "ende": "Aus welchem Jahr ist dein Führerschein? Und bevor du dein nächstes Handy kaufst, frag dich:"
+  },
+  "stimme": true,
+  "slot": "2027-01-03T18:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "punkt3_ueberrascht",
+    "offen": "Und Nummer drei betrifft jedes neue Handy.",
+    "rehook": "Und jetzt Nummer drei.",
+    "zu": "Handy-Akkus müssen austauschbar sein",
+    "ende": "nahtlos zum Anfang: Und bevor du dein nächstes Handy kaufst, frag dich:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Aus welchem Jahr ist dein Führerschein? 🚗👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Neu ab 2027 Teil 3: Diese Frist läuft im Januar ab 🪪 #recht #2027",
+    "beschreibung": "Neu ab 2027, Teil 3: Führerschein-Frist, Strom, Handy-Akku\n\nPflichtumtausch Kartenführerscheine ausgestellt 2002–2004 bis 19.01.2027 (Anlage 8e FeV; Bundesregierung, Neuregelungen Januar 2027 https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ); Stromsteuer sinkt auf EU-Mindestsatz, Ersparnis Familie ca. 90–100 €/Jahr laut Haufe, vorbehaltlich Verkündung (Haufe 14.12.2026 https://www.haufe.de/recht/die-wichtigsten-rechtlichen-neuerungen-2027_226_705490.html ); EU-Batterieverordnung (EU) 2023/1542 Art. 11: austauschbare Gerätebatterien ab 18.02.2027 https://eur-lex.europa.eu/eli/reg/2023/1542/oj\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "neu ab 2027",
+      "führerschein umtauschen",
+      "stromsteuer",
+      "handy akku",
+      "recht"
+    ]
+  },
+  "kurz": true
+}

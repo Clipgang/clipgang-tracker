@@ -1,0 +1,85 @@
+{
+  "kanal": "jura",
+  "format": "neu_ab_2027",
+  "szene_typ": "kalender_2027",
+  "reihe": "Neu ab 2027",
+  "titel_muster": "neu_ab_datum",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Neu ab 2027 Teil 2: Das ändert sich beim Tanken",
+    "Ab 6. Januar gibt es einen Höchstpreis",
+    "Regel 3 betrifft jede Autobahn-Tankstelle"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Neu ab 2027, Teil 2: Spritpreisdeckel und Tankrabatt",
+  "regeln": [
+    {
+      "datum": "31.12.2026",
+      "titel": "Tankrabatt endet",
+      "text": "ca. 17 ct/l weniger Entlastung"
+    },
+    {
+      "datum": "06.01.2027",
+      "titel": "Spritpreisdeckel",
+      "text": "Höchstpreis werktags"
+    },
+    {
+      "datum": "06.01.2027",
+      "titel": "Autobahn +35 ct",
+      "text": "Aufschlag erlaubt"
+    }
+  ],
+  "szene_text": "",
+  "urteil": "Neu ab 2027",
+  "norm": "Kraftstoffhöchstpreis-Verordnung",
+  "punkte": [
+    "Tankrabatt endet 31.12.",
+    "Höchstpreis ab 6. Januar",
+    "Autobahn: bis 35 ct mehr"
+  ],
+  "ende": "Tankst du an der Autobahn?",
+  "sprechen": {
+    "hook": "Teil zwei: Ab Januar gibt es einen Höchstpreis für Benzin und Diesel. Und Nummer drei betrifft jede Autobahn-Tankstelle.",
+    "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "punkte": [
+      "Erstens: Heute endet der Tankrabatt. Ab morgen kann Sprit also erst mal teurer werden.",
+      "Zweitens: Ab dem sechsten Januar legt das Bundeskartellamt an jedem Werktag einen Höchstpreis fest. Billiger dürfen Tankstellen immer.",
+      "Und jetzt Nummer drei: An der Autobahn darf es bis zu fünfunddreißig Cent mehr kosten als der Höchstpreis."
+    ],
+    "ende": "Tankst du an der Autobahn? Schreib es in die Kommentare. Teil drei: Führerschein, Handy-Akku, Strom."
+  },
+  "stimme": true,
+  "slot": "2026-12-31T18:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "punkt3_ueberrascht",
+    "offen": "Und Nummer drei betrifft jede Autobahn-Tankstelle.",
+    "rehook": "Und jetzt Nummer drei.",
+    "zu": "Autobahn bis fünfunddreißig Cent über dem Höchstpreis",
+    "ende": "Teil drei: Führerschein, Handy-Akku, Strom."
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Was zahlst du gerade für den Liter? ⛽👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Spritpreisdeckel ab Januar: Das ändert sich beim Tanken ⛽ #recht #2027",
+    "beschreibung": "Neu ab 2027, Teil 2: Spritpreisdeckel und Tankrabatt\n\nSpritpreisdeckel ab 06.01.2027, erster Höchstpreis am 05.01. veröffentlicht, werktägliche Berechnung durch die Markttransparenzstelle beim Bundeskartellamt, Autobahn-Aufschlag 35 ct, Tankrabatt (ca. 17 ct/l) endet Ende Dezember: Berliner Zeitung (16.12.2026) https://www.berliner-zeitung.de/article/spritpreisdeckel-startet-am-6-januar-2027-10708792 ; Stuttgarter Zeitung (02.12.2026) https://www.stuttgarter-zeitung.de/wirtschaft/spritpreisdeckel-2027-wo-autofahrer-den-erlaubten-hoechstpreis-nachschauen-koennen-79810329.html ; Höchstpreise auf https://www.bundeskartellamt.de/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "spritpreisdeckel",
+      "tanken",
+      "benzinpreis",
+      "neu ab 2027",
+      "recht"
+    ]
+  }
+}

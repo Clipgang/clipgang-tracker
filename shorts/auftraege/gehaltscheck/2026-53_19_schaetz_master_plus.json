@@ -1,0 +1,98 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "schaetz_mal",
+  "reihe": "Schätz mal!",
+  "titel_muster": "schaetz_mal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Schätz mal: Was bringt der Master mehr?",
+    "Über oder unter 1.000 € mehr mit Master?",
+    "Lohnt sich der Master?"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Destatis, Durchschnitt Vollzeit April 2025",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: Wie viel mehr bringt ein Master als ein Bachelor? Über oder unter tausend Euro im Monat?",
+    "rehook": "Jetzt die Rechnung.",
+    "zu": "1.730 € mehr im Schnitt",
+    "ende": "Gleich: Was verdient ein Mechatroniker?"
+  },
+  "teaser": "Gleich: Was verdient ein Mechatroniker?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Schätz mal: Was bringt der Master mehr?",
+      "groesse": 92,
+      "sprechen": "Schätz mal: Wie viel mehr bringt ein Master als ein Bachelor? Über oder unter tausend Euro im Monat?"
+    },
+    {
+      "typ": "text",
+      "dauer": 2.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Dein Tipp? Drei, zwei, eins."
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Jetzt die Rechnung",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Bachelor",
+          "wert": 5289,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Master",
+          "wert": 7019,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "Ø brutto pro Monat, Vollzeit",
+      "sprechen": "Jetzt die Rechnung: Bachelor fünftausendzweihundertneunundachtzig Euro, Master siebentausendneunzehn Euro."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "UNTERSCHIED",
+      "frage": "im Schnitt mehr:",
+      "wert": 1730,
+      "unter": "brutto im Monat",
+      "sprechen": "Das sind tausendsiebenhundertdreißig Euro mehr im Monat. Also deutlich über tausend.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Bachelor reicht oder Master machen?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Bachelor reicht oder Master machen? Schreib es in die Kommentare. Gleich: Was verdient ein Mechatroniker."
+    }
+  ],
+  "slot": "2027-01-03T11:30",
+  "erster_kommentar": "Über oder unter 1.000 € – was war dein Tipp? 🎓👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Schätz mal: Was bringt der Master mehr als der Bachelor? 🎓 #studium",
+    "beschreibung": "Schätz mal: Was bringt der Master mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html. Rechnung: 7.019 € − 5.289 € = 1.730 €.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "master gehalt",
+      "bachelor gehalt",
+      "studium lohnt sich",
+      "lohn logik"
+    ]
+  },
+  "kurz": true
+}

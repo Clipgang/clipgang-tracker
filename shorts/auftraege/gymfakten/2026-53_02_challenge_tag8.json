@@ -1,0 +1,84 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 8 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 8 von 30: Hampelmann Level 2",
+    "Jeden Tag 1 Minute fitter – Tag 8",
+    "Tag 8: Fehler 3 macht fast jeder"
+  ],
+  "hook_wahl": "Variante 1: Serien-Titel mit Folgennummer (Wiedererkennung, Abo-Grund)",
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "park",
+  "frage": "Tag 8 von 30: Hampelmann Level 2",
+  "punkte": [
+    "Heute fünfundvierzig statt dreißig Sekunden",
+    "Fehler drei: Luft anhalten. Atme locker weiter"
+  ],
+  "bilder": [
+    "herz",
+    "schuh",
+    "uhr"
+  ],
+  "uebung": {
+    "animation": "hampelmann",
+    "titel": "Hampelmann Level 2",
+    "checks": [
+      "Arme ganz hoch",
+      "auf den Ballen",
+      "locker atmen"
+    ],
+    "sekunden": 45
+  },
+  "tag": 8,
+  "tage": 30,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:2",
+    "offen": "Woche zwei startet, und heute wird es ein bisschen härter.",
+    "rehook": "Fehler drei:",
+    "zu": "Fehler drei vermieden, Übung geschafft",
+    "ende": "Morgen: Tag 9 – Ausfallschritt Level 2"
+  },
+  "teaser": "Morgen: Tag 9 – Ausfallschritt Level 2",
+  "ende": "Schreib mir: Tag 8, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag acht von dreißig. Woche zwei startet, und heute wird es ein bisschen härter.",
+    "punkte": [
+      "Heute fünfundvierzig statt dreißig Sekunden.",
+      "Fehler drei: Luft anhalten. Atme locker weiter."
+    ],
+    "uebung": "Fünfundvierzig Sekunden. Los geht's. Noch dreißig. Noch fünfzehn. Fünf, vier, drei, zwei, eins. Geschafft!",
+    "ende": "Schreib mir: Tag acht, geschafft! Morgen kommt Tag neun: Ausfallschritt Level zwei."
+  },
+  "erster_kommentar": "Tag 8 geschafft? Schreib „✅ Tag 8“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-28T12:00",
+  "youtube": {
+    "titel": "Tag 8 von 30: Hampelmann Level 2 💪 #fitness #challenge",
+    "beschreibung": "Tag 8 von 30: Hampelmann Level 2. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "hampelmann",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  },
+  "kurz": true
+}

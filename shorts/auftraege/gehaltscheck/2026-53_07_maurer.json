@@ -1,0 +1,107 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "beruf_raten",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "was_verdient",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Was verdient eigentlich ein Maurer?",
+    "Maurer: über oder unter 4000 €?",
+    "So viel verdient ein Maurer wirklich"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: Destatis, Durchschnitt Vollzeit April 2025",
+  "folge": "Folge 8",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: über oder unter viertausend Euro brutto im Monat?",
+    "rehook": "Und jetzt der Vergleich:",
+    "zu": "3910 € Durchschnitt",
+    "ende": "Gleich: So lange arbeitest du fürs D-Ticket"
+  },
+  "teaser": "Gleich: So lange arbeitest du fürs D-Ticket",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Was verdient eigentlich ein Maurer?",
+      "groesse": 92,
+      "sprechen": "Was verdient eigentlich ein Maurer? Schätz mal: über oder unter viertausend Euro brutto im Monat?"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Drei Sekunden. Schreib deinen Tipp in die Kommentare. Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "MAURER, VOLLZEIT",
+      "frage": "Durchschnitt brutto:",
+      "wert": 3910,
+      "unter": "pro Monat",
+      "sprechen": "Die Antwort: dreitausendneunhundertzehn Euro brutto im Monat. Das ist der Durchschnitt. Also unter viertausend.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Im Vergleich",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Maurer",
+          "wert": 3910,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Alle mit Ausbildung",
+          "wert": 4125,
+          "farbe": "#64748b"
+        }
+      ],
+      "fuss": "Durchschnitt brutto im Monat",
+      "sprechen": "Und jetzt der Vergleich: Der Schnitt aller Leute mit Ausbildung liegt bei viertausendeinhundertfünfundzwanzig Euro. Ein Maurer liegt also zweihundertfünfzehn Euro darunter."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 110,
+      "unter": "harte Arbeit draußen",
+      "sprechen": "Der Haken: Arbeit draußen, bei jedem Wetter, und körperlich hart. Mit Meister ist deutlich mehr drin."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Was hattest du getippt?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Was hattest du getippt? Schreib es in die Kommentare. Gleich: So lange arbeitest du fürs Deutschlandticket."
+    }
+  ],
+  "slot": "2026-12-30T08:30",
+  "erster_kommentar": "Was hättest du getippt? Und welchen Beruf soll ich als Nächstes checken? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Maurer: So viel verdient man wirklich 💶 #gehalt #beruf",
+    "beschreibung": "Was verdient eigentlich ein Maurer?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "maurer gehalt",
+      "handwerk",
+      "gehalt",
+      "was verdient",
+      "lohn logik"
+    ]
+  }
+}

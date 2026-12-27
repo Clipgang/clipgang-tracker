@@ -1,0 +1,131 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Essen",
+  "reihe": "Aktuell",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Berliner oder Krapfen? Stufe 5 ist eine Falle",
+    "In Berlin heißt der Berliner anders",
+    "Welcher Name ist richtig?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Berliner oder Krapfen? Stufe 5 ist eine Falle",
+  "frage": "Berliner Krapfen",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "stufe5_falle",
+    "chip": "Stufe 5 ist eine Falle",
+    "offen": "Berliner oder Krapfen? Stufe 5 ist eine Falle!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Nein",
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "sprechen": {
+    "hook": "Heute: Silvester-Gebäck!",
+    "ansagen": [
+      "Stufe eins. Wie heißt der Berliner in Berlin?",
+      "Und wie in Bayern?",
+      "Wie sagt man in Hessen?",
+      "Jetzt wird es schwer. In welchem Jahr sagte Kennedy: Ich bin ein Berliner?",
+      "Stufe fünf ist eine Falle! Hieß das eigentlich: Ich bin ein Pfannkuchen?"
+    ],
+    "antworten": [
+      "Pfannkuchen!",
+      "Krapfen!",
+      "Kreppel!",
+      "Neunzehnhundertdreiundsechzig!",
+      "Nein, das ist ein Mythos!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißt der Berliner in Berlin?",
+      "visual": {
+        "typ": "bild",
+        "suche": "jelly donut sugar",
+        "ersatz": "Berliner?"
+      },
+      "antwort": "Pfannkuchen",
+      "zusatz": "in Berlin",
+      "fakt": "An Silvester ist manchmal einer mit Senf gefüllt."
+    },
+    {
+      "frage": "Und wie heißt er in Bayern?",
+      "visual": {
+        "typ": "text",
+        "text": "Bayern?"
+      },
+      "antwort": "Krapfen",
+      "zusatz": "auch Österreich",
+      "fakt": "Auch in Österreich sagt man Krapfen."
+    },
+    {
+      "frage": "Wie sagt man in Hessen?",
+      "visual": {
+        "typ": "text",
+        "text": "Hessen?"
+      },
+      "antwort": "Kreppel",
+      "zusatz": "Kreppel",
+      "fakt": "In der Fastnacht gehört er überall dazu."
+    },
+    {
+      "frage": "Wann sagte Kennedy: Ich bin ein Berliner?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 1950,
+        "bis": 1990,
+        "einheit": "",
+        "text": "Welches Jahr?"
+      },
+      "antwort": "1963",
+      "zusatz": "26. Juni 1963",
+      "fakt": "Er sagte den Satz vor dem Schöneberger Rathaus."
+    },
+    {
+      "frage": "Hieß das eigentlich: Ich bin ein Pfannkuchen?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Ja",
+        "rechts": "Nein",
+        "text": "Ja oder Nein?"
+      },
+      "antwort": "Nein",
+      "zusatz": "Mythos",
+      "fakt": "Die Gebäck-Geschichte ist ein Mythos."
+    }
+  ],
+  "slot": "2026-12-31T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und wie heißt er bei dir: Berliner, Krapfen, Kreppel oder Pfannkuchen? 🍩👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Berliner oder Krapfen? Stufe 5 ist eine Falle 🍩 #silvester #quiz",
+    "beschreibung": "Berliner oder Krapfen? Stufe 5 ist eine Falle. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Regionale Namen Berliner/Pfannkuchen/Krapfen/Kreppel: Atlas zur deutschen Alltagssprache, Uni Augsburg https://www.atlas-alltagssprache.de/runde-1/f12a-b/ ; Silvester-Brauch Senf-Berliner: Deutschlandfunk Kultur. Kennedy-Rede 26.06.1963 vor dem Rathaus Schöneberg und Mythos „jelly doughnut“: Bundeszentrale für politische Bildung https://www.bpb.de/kurz-knapp/hintergrund-aktuell/162085/ich-bin-ein-berliner/ ; Berliner bei Netto 0,79 € (Prospekt ab 28.12.2026, kaufDA).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "berliner",
+      "krapfen",
+      "pfannkuchen",
+      "silvester",
+      "quiz",
+      "professor clever"
+    ]
+  },
+  "kurz": true
+}

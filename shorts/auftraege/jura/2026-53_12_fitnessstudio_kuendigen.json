@@ -1,0 +1,75 @@
+{
+  "kanal": "jura",
+  "format": "was_wuerdest_du_tun",
+  "szene_typ": "fitnessstudio",
+  "szene_ersatz": "gutschein",
+  "reihe": "Kaufen",
+  "titel_muster": "frage_muss_ich",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Fitnessstudio nach 1 Jahr kündigen: Kommst du raus?",
+    "Vorsatz geplatzt, Vertrag läuft weiter?",
+    "Dieser Satz im Vertrag gilt nicht mehr"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Fitnessstudio nach einem Jahr kündigen: Hängst du wieder ein Jahr drin? Die Antwort überrascht fast alle.",
+  "optionen": [
+    "A: Ja, noch ein Jahr",
+    "B: Nein, ein Monat Frist"
+  ],
+  "szene_text": "\"Verlängert sich automatisch!\"",
+  "urteil": "B: Nein, ein Monat Frist",
+  "norm": "§ 309 Nr. 9 BGB, § 312k BGB",
+  "punkte": [
+    "Erstlaufzeit max. 2 Jahre",
+    "Online: Kündigungsbutton",
+    "Danach: 1 Monat Frist"
+  ],
+  "ende": "Gehst du im Januar ins Studio?",
+  "sprechen": {
+    "hook": "Der Neujahrsvorsatz ist nach drei Tagen vorbei, aber der Fitnessvertrag läuft. Musst du wieder ein ganzes Jahr zahlen? Die Antwort überrascht fast alle.",
+    "szene": "Im Studio heißt es: Der Vertrag verlängert sich automatisch.",
+    "abstimmung": "Was glaubst du: A, noch ein Jahr, oder B, ein Monat Frist? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort ist B! Aber nur unter einer Bedingung.",
+    "punkte": [
+      "Die erste Laufzeit darf höchstens zwei Jahre sein. Die musst du durchziehen.",
+      "Hast du online abgeschlossen, muss es auf der Webseite einen Kündigungsbutton geben.",
+      "Die Bedingung: Dein Vertrag ist ab März zweitausendzweiundzwanzig geschlossen. Dann verlängert er sich nach der Erstlaufzeit nur noch unbefristet, und du kommst mit einem Monat Frist raus."
+    ],
+    "ende": "Gehst du im Januar ins Studio? Schreib es in die Kommentare. Und bevor du nächste Woche wieder unterschreibst, frag dich:"
+  },
+  "stimme": true,
+  "slot": "2027-01-03T12:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "antwort_ueberrascht",
+    "offen": "Musst du wieder ein ganzes Jahr zahlen? Die Antwort überrascht fast alle.",
+    "rehook": "Aber nur unter einer Bedingung.",
+    "zu": "Nach der Erstlaufzeit ein Monat Kündigungsfrist",
+    "ende": "nahtlos zum Anfang: Und bevor du nächste Woche wieder unterschreibst, frag dich:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Wie lange hält dein Sport-Vorsatz: eine Woche, ein Monat, ein Jahr? 💪👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Fitnessstudio kündigen: Hängst du wieder ein Jahr drin? 💪 #recht",
+    "beschreibung": "Fitnessstudio nach einem Jahr kündigen: Hängst du wieder ein Jahr drin? Die Antwort überrascht fast alle.\n\nGesetz für faire Verbraucherverträge: für Verträge ab 01.03.2022 stillschweigende Verlängerung nur auf unbestimmte Zeit mit Kündigungsfrist von höchstens einem Monat (§ 309 Nr. 9 BGB https://www.gesetze-im-internet.de/bgb/__309.html ), Erstlaufzeit höchstens zwei Jahre; Kündigungsbutton bei Online-Verträgen seit 01.07.2022 (§ 312k BGB https://www.gesetze-im-internet.de/bgb/__312k.html ); Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudio-diese-rechte-haben-sie-als-mitglied-5779\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "fitnessstudio kündigen",
+      "vertrag",
+      "neujahrsvorsatz",
+      "verbraucherrecht",
+      "recht"
+    ]
+  }
+}

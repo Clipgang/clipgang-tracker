@@ -1,0 +1,90 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "30-Tage-Challenge",
+  "folge": "Tag 12 von 30",
+  "titel_muster": "tag_x_von_30",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Tag 12 von 30: Plank Level 3",
+    "Jeden Tag 1 Minute fitter – Tag 12",
+    "Tag 12: Fehler 3 macht fast jeder"
+  ],
+  "hook_wahl": "Variante 1: Serien-Titel mit Folgennummer (Wiedererkennung, Abo-Grund)",
+  "bausteine": [
+    "uebung",
+    "tag",
+    "bilder",
+    "loops",
+    "teaser"
+  ],
+  "kulisse": "studio",
+  "frage": "Tag 12 von 30: Plank Level 3",
+  "punkte": [
+    "Heute vierzig Sekunden halten",
+    "Der Blick geht zum Boden, der Nacken bleibt lang",
+    "Fehler drei: Po zu hoch. Körper bleibt eine Linie"
+  ],
+  "bilder": [
+    "uhr",
+    "herz",
+    "mond"
+  ],
+  "uebung": {
+    "animation": "plank",
+    "titel": "Plank Level 3",
+    "checks": [
+      "Körper eine Linie",
+      "Bauch fest",
+      "ruhig atmen"
+    ],
+    "sekunden": 40
+  },
+  "tag": 12,
+  "tage": 30,
+  "studie": {
+    "quelle": "WHO 2020",
+    "aussage": "Muskeltraining an mindestens zwei Tagen pro Woche."
+  },
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "fehler_nr3",
+    "chip": "Gleich: Fehler Nummer drei",
+    "chip_bis": "punkt:3",
+    "offen": "Neues Jahr, und du machst einfach weiter.",
+    "rehook": "Fehler drei:",
+    "zu": "Fehler drei vermieden, Übung geschafft",
+    "ende": "Morgen: Tag 13 – die erste Kombi"
+  },
+  "teaser": "Morgen: Tag 13 – die erste Kombi",
+  "ende": "Schreib mir: Tag 12, geschafft!",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Tag zwölf von dreißig. Neues Jahr, und du machst einfach weiter.",
+    "punkte": [
+      "Heute vierzig Sekunden halten.",
+      "Der Blick geht zum Boden, der Nacken bleibt lang.",
+      "Fehler drei: Po zu hoch. Körper bleibt eine Linie."
+    ],
+    "uebung": "Vierzig Sekunden halten. Los geht's. Noch dreißig. Noch zwanzig. Noch zehn. Fünf, vier, drei, zwei, eins. Frohes neues Jahr, du hast es geschafft!",
+    "ende": "Mach das heute. Schreib mir: Tag zwölf, geschafft! Und abonnier, damit du keinen Tag verpasst. Morgen kommt Tag dreizehn: die erste Kombi.",
+    "studie": "Die Weltgesundheitsorganisation empfiehlt: an mindestens zwei Tagen pro Woche etwas für die Muskeln tun. Mit dieser Challenge schaffst du das locker."
+  },
+  "erster_kommentar": "Tag 12 geschafft? Schreib „✅ Tag 12“ in die Kommentare – wir zählen zusammen! 💪",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2027-01-01T07:30",
+  "youtube": {
+    "titel": "Tag 12 von 30: Plank Level 3 💪 #fitness #challenge",
+    "beschreibung": "Tag 12 von 30: Plank Level 3. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): Erwachsene sollen an mindestens zwei Tagen pro Woche muskelkräftigende Übungen machen, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · ACSM Position Stand 2026 (Currier et al., Med Sci Sports Exerc 58(4):851–872, doi 10.1249/MSS.0000000000003897): größter Gewinn ist der Schritt von keinem zu regelmäßigem Krafttraining, auch Training mit dem eigenen Körpergewicht wirkt https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "30 tage challenge",
+      "workout zuhause",
+      "plank",
+      "fitness anfänger",
+      "fitwise"
+    ]
+  }
+}

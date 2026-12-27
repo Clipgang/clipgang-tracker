@@ -1,0 +1,70 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "katze_wohnung",
+  "szene_ersatz": "zweitschluessel",
+  "reihe": "Miete",
+  "titel_muster": "situation_legal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Vermieter verbietet Katzen im Mietvertrag: Legal?",
+    "Katze zu Weihnachten bekommen? Das sagt der Vermieter",
+    "Ein Satz im Mietvertrag ist oft unwirksam"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Vermieter verbietet Katzen im Mietvertrag: Legal? Ein Satz ist oft unwirksam.",
+  "szene_text": "\"Hier keine Haustiere!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "BGH, VIII ZR 168/12",
+  "punkte": [
+    "Pauschales Verbot unwirksam",
+    "Einzelfall: vorher fragen"
+  ],
+  "ende": "Hast du ein Haustier in der Mietwohnung?",
+  "sprechen": {
+    "hook": "Unterm Weihnachtsbaum saß eine Katze, aber im Mietvertrag steht: Keine Haustiere. Legal? Ein Satz ist oft unwirksam.",
+    "szene": "Der Vermieter sagt: Hier keine Haustiere.",
+    "abstimmung": "Legal oder illegal? Tipp jetzt.",
+    "urteil": "Die Antwort: Kommt drauf an! Und zwar darauf, wie es im Vertrag steht.",
+    "punkte": [
+      "Ein pauschales Verbot von Hunden und Katzen im Formular-Mietvertrag ist unwirksam. Das hat der Bundesgerichtshof entschieden.",
+      "Bei Katze und Hund wird im Einzelfall abgewogen. Frag also vorher, sonst kann der Vermieter verlangen, dass das Tier wieder geht."
+    ],
+    "ende": "Hast du ein Haustier in der Mietwohnung? Und wenn die Katze heute auf dem Mietvertrag schläft, fragst du dich:"
+  },
+  "stimme": true,
+  "slot": "2027-01-02T12:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "eine_sache_verboten",
+    "offen": "Legal? Ein Satz ist oft unwirksam.",
+    "rehook": "Und zwar darauf, wie es im Vertrag steht.",
+    "zu": "Pauschales Katzenverbot unwirksam, aber vorher fragen",
+    "ende": "nahtlos zum Anfang: Und wenn die Katze heute auf dem Mietvertrag schläft, fragst du dich:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Katze, Hund oder gar kein Haustier: Was wohnt bei dir? 🐈👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Vermieter verbietet Katzen: Ist das legal? 🐈 #mietrecht #recht",
+    "beschreibung": "Vermieter verbietet Katzen im Mietvertrag: Legal? Ein Satz ist oft unwirksam.\n\nBGH, Urteil vom 20.03.2013, VIII ZR 168/12: generelles Verbot von Hunde- und Katzenhaltung in AGB unwirksam, Abwägung im Einzelfall; Kleintiere erlaubt https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&Datum=2013-3-20&nr=63580&pos=0&anz=1 ; Mieterbund https://www.mieterbund.de/\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "mietrecht",
+      "haustiere",
+      "katze",
+      "vermieter",
+      "recht"
+    ]
+  },
+  "kurz": true
+}

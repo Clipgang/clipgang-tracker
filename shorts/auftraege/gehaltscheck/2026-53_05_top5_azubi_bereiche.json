@@ -1,0 +1,111 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "ranking",
+  "reihe": "Top 5",
+  "titel_muster": "top5_platz1",
+  "hook_art": "aussage",
+  "hook_varianten": [
+    "Wo Azubis am meisten verdienen: Top 5",
+    "Platz 2 hättest du nie erraten",
+    "Handwerk ist Letzter – wer ist Erster?"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: BIBB, tarifliche Ausbildungsvergütung 2025",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "platz1",
+    "chip": "Gleich: Platz 1",
+    "chip_bis": 3,
+    "offen": "Platz zwei hättest du nie erraten.",
+    "rehook": "Jetzt wird es knapp.",
+    "zu": "Platz 1: öffentlicher Dienst",
+    "ende": "Gleich: Silvester arbeiten: Was ist steuerfrei?"
+  },
+  "teaser": "Gleich: Silvester arbeiten: Was ist steuerfrei?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Wo Azubis am meisten verdienen: Top 5",
+      "groesse": 92,
+      "sprechen": "Wo verdienen Azubis am meisten? Die Top fünf. Und Platz zwei hättest du nie erraten."
+    },
+    {
+      "typ": "balken",
+      "dauer": 8.8,
+      "titel": "Platz 5 bis 3",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Freie Berufe",
+          "wert": 1098,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Landwirtschaft",
+          "wert": 1188,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Industrie und Handel",
+          "wert": 1266,
+          "farbe": "#3b82f6"
+        }
+      ],
+      "fuss": "Ø Ausbildungsvergütung pro Monat",
+      "sprechen": "Platz fünf: freie Berufe, also zum Beispiel Arztpraxen und Kanzleien, tausendachtundneunzig Euro. Platz vier: Landwirtschaft, tausendhundertachtundachtzig. Platz drei: Industrie und Handel, tausendzweihundertsechsundsechzig."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 2: HAUSWIRTSCHAFT",
+      "frage": "Durchschnitt:",
+      "wert": 1295,
+      "unter": "pro Monat",
+      "sprechen": "Jetzt wird es knapp. Platz zwei: Hauswirtschaft, tausendzweihundertfünfundneunzig Euro."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLATZ 1: ÖFFENTLICHER DIENST",
+      "frage": "Durchschnitt:",
+      "wert": 1329,
+      "unter": "pro Monat",
+      "sprechen": "Platz eins: der öffentliche Dienst mit tausenddreihundertneunundzwanzig Euro im Monat.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Letzter Platz: Handwerk",
+      "groesse": 110,
+      "unter": "1.093 € im Schnitt",
+      "sprechen": "Und ganz hinten: das Handwerk mit tausenddreiundneunzig Euro."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "In welchem Bereich machst du deine Ausbildung?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "In welchem Bereich machst du deine Ausbildung? Schreib es in die Kommentare. Gleich: Silvester arbeiten, was ist steuerfrei."
+    }
+  ],
+  "slot": "2026-12-29T11:30",
+  "erster_kommentar": "In welchem Bereich machst du deine Ausbildung? 🧰👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Azubi-Gehalt: Hier verdienst du am meisten 🧰 #ausbildung #gehalt",
+    "beschreibung": "Wo Azubis am meisten verdienen: Top 5\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: BIBB, Tarifliche Ausbildungsvergütungen 2025 (05.02.2026): Durchschnitt 1.209 € (+76 €, +6,7 %), öffentlicher Dienst 1.329 €, Hauswirtschaft 1.295 €, Industrie und Handel 1.266 €, Landwirtschaft 1.188 €, freie Berufe 1.098 €, Handwerk 1.093 €; Milchtechnologe/-in 1.463 €, Kaufmann/-frau für Versicherungen und Finanzanlagen 1.404 €, Friseur/-in 727 € https://www.bibb.de/dokumente/pdf/finalpmtariflicheausbildungsvergütungen.pdf\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "ausbildungsvergütung",
+      "azubi gehalt",
+      "ausbildung",
+      "lohn logik"
+    ]
+  }
+}

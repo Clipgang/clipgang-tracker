@@ -1,0 +1,282 @@
+{
+  "format": "lang",
+  "seitenverhaeltnis": "16:9",
+  "aufloesung": [
+    1920,
+    1080
+  ],
+  "stimme": true,
+  "slot": "2027-01-02T17:00",
+  "kanal": "gymfakten",
+  "reihe": "Mach mit: Die ganze Einheit",
+  "titel_muster": "x_minuten_mitmachen",
+  "hook_art": "situation",
+  "stellschraube": {
+    "laenge_min": 10,
+    "aenderung": "Format: Einsteiger-Plan (Erklärung + Mitmachen + 4-Wochen-Plan) statt reiner Ganzkörper-Session",
+    "kapitel": 11,
+    "einstieg": "Situation nach den Feiertagen + Plan als Open Loop, Bewegung ab ca. 1:30",
+    "thumbnail": "Coach + Stuhl + 'Neustart'"
+  },
+  "ziel_minuten": 10,
+  "woerter": 941,
+  "thumbnail_text": "Neustart in 10 Minuten",
+  "thumbnail_stil": "Low-Poly-Coach neben Stuhl in Kniebeuge, großer Text, Neon-Grün auf Dunkel, Kalender 2027",
+  "kulisse": "studio",
+  "loops": {
+    "art": "plan_am_ende",
+    "offen": "Und ganz am Ende zeige ich dir einen Plan, mit dem du in vier Wochen von zehn auf zwanzig Minuten kommst.",
+    "rehook": "Halbzeit. Bleib dran, jetzt kommt die Übung für deinen Bauch",
+    "zu": "Vier-Wochen-Plan: zehn, zwölf, fünfzehn, zwanzig Minuten",
+    "ende": "Nächste große Folge: zehn Minuten für den Rücken"
+  },
+  "kapitel": [
+    {
+      "titel": "Einstieg",
+      "sprechen": [
+        "Zwei Wochen Feiertage, viel gegessen, viel gesessen, und jetzt willst du wieder anfangen. Oder zum ersten Mal überhaupt. Dann bist du hier richtig. Wir machen heute zehn Minuten zusammen, ohne Geräte, ohne Springen, das schafft wirklich jeder.",
+        "Und ganz am Ende zeige ich dir einen Plan, mit dem du in vier Wochen von zehn auf zwanzig Minuten kommst, ohne dass es weh tut. Den Teil solltest du nicht verpassen. Stell dir etwas Wasser hin, mach ein bisschen Platz, und los geht es."
+      ],
+      "szenen": [
+        {
+          "coach": "winken",
+          "titel": "Neustart: 10 Minuten"
+        }
+      ]
+    },
+    {
+      "titel": "Warum langsam anfangen",
+      "sprechen": [
+        "Kurz vorweg, warum wir langsam anfangen. Die Weltgesundheitsorganisation empfiehlt Erwachsenen hundertfünfzig bis dreihundert Minuten Bewegung pro Woche, und an zwei Tagen etwas für die Muskeln. Das klingt viel. Aber jede Minute zählt, auch zehn Minuten am Stück.",
+        "Der häufigste Fehler beim Neustart ist, gleich am ersten Tag alles zu geben. Dann tut drei Tage lang alles weh, und der Vorsatz ist vorbei. Wir machen es andersrum: lieber locker anfangen und dranbleiben. Eine Studie aus London zeigt, dass es im Schnitt sechsundsechzig Tage dauert, bis eine neue Gewohnheit von allein läuft. Und ein verpasster Tag macht dabei nichts kaputt.",
+        "Also: kein Druck. Wir starten mit dem Aufwärmen."
+      ],
+      "szenen": [
+        {
+          "statistik": {
+            "art": "balken",
+            "titel": "Bewegung pro Woche (WHO)",
+            "werte": [
+              [
+                "mindestens",
+                150,
+                "Min."
+              ],
+              [
+                "besser",
+                300,
+                "Min."
+              ]
+            ],
+            "quelle": "WHO 2020"
+          }
+        }
+      ]
+    },
+    {
+      "titel": "Runde 1: Aufwärmen im Gehen",
+      "sprechen": [
+        "Runde eins: Wir gehen eine Minute auf der Stelle. Knie locker anheben, Arme mitschwingen. Jetzt Gehen auf der Stelle.",
+        "Atme ruhig durch die Nase ein und durch den Mund aus. Du solltest dabei noch reden können. Noch dreißig Sekunden. Gut so, schön locker bleiben. Noch zehn. Fünf, vier, drei, zwei, eins.",
+        "Super. Der Körper ist warm. Als Nächstes die wichtigste Übung für deine Beine, und zwar mit einem Trick, der sie für Einsteiger leicht macht."
+      ],
+      "szenen": [
+        {
+          "coach": "gehen",
+          "titel": "Gehen auf der Stelle",
+          "sekunden": 60,
+          "checks": [
+            "Knie anheben",
+            "Arme schwingen",
+            "ruhig atmen"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 2: Kniebeuge zum Stuhl",
+      "sprechen": [
+        "Runde zwei: Kniebeuge zum Stuhl. Stell einen Stuhl hinter dich. Du setzt dich ganz kurz hin und stehst wieder auf. Das ist der Trick: Der Stuhl zeigt dir, wie tief du gehen sollst, und fängt dich auf. Jetzt Kniebeuge.",
+        "Fersen bleiben am Boden, die Knie zeigen in Richtung Zehen, der Oberkörper bleibt aufrecht. Tippe den Stuhl nur an, nicht plumpsen lassen. Noch dreißig Sekunden. Langsam und sauber. Noch zehn. Fünf, vier, drei, zwei, eins.",
+        "Kurz ausschütteln. Jetzt kommt eine Übung für Brust und Arme, die du sogar im Büro machen kannst."
+      ],
+      "szenen": [
+        {
+          "coach": "kniebeuge",
+          "titel": "Kniebeuge zum Stuhl",
+          "sekunden": 45,
+          "checks": [
+            "Fersen am Boden",
+            "Knie Richtung Zehen",
+            "Stuhl antippen"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 3: Liegestütz an der Wand",
+      "sprechen": [
+        "Runde drei: Liegestütz an der Wand. Stell dich eine Armlänge vor eine Wand, Hände auf Schulterhöhe. Je weiter deine Füße weg sind, desto schwerer wird es. Jetzt Liegestütz an der Wand.",
+        "Der Körper bleibt eine Linie, der Bauch ist fest. Langsam zur Wand, kurz halten, und wieder wegdrücken. Noch dreißig Sekunden. Wenn das zu leicht ist, geh einen kleinen Schritt zurück. Noch zehn. Fünf, vier, drei, zwei, eins.",
+        "Stark. Halbzeit ist fast erreicht. Und die nächste Runde ist die, bei der die meisten Fehler passieren."
+      ],
+      "szenen": [
+        {
+          "coach": "liegestuetz",
+          "titel": "Liegestütz an der Wand",
+          "sekunden": 45,
+          "checks": [
+            "Körper gerade",
+            "Bauch fest",
+            "langsam"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 4: Ausfallschritt mit Halt",
+      "sprechen": [
+        "Runde vier: Ausfallschritt, und zwar mit Halt. Halt dich mit einer Hand an der Stuhllehne fest. So kannst du dich ganz auf die Technik konzentrieren. Dreißig Sekunden pro Seite. Jetzt Ausfallschritt.",
+        "Großer Schritt nach vorn, das hintere Knie geht Richtung Boden. Und der häufigste Fehler: Das vordere Knie knickt nach innen. Es soll in Richtung Zehen zeigen. Noch dreißig Sekunden, jetzt die andere Seite. Gleiche Technik, Oberkörper aufrecht. Noch zehn. Fünf, vier, drei, zwei, eins.",
+        "Halbzeit. Bleib dran, jetzt kommt die Übung für deinen Bauch, und die ist kürzer, als du denkst."
+      ],
+      "szenen": [
+        {
+          "coach": "ausfallschritt",
+          "titel": "Ausfallschritt mit Halt",
+          "sekunden": 60,
+          "checks": [
+            "Knie Richtung Zehen",
+            "Oberkörper aufrecht",
+            "hinten Richtung Boden"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 5: Plank auf den Knien",
+      "sprechen": [
+        "Runde fünf: Plank auf den Knien. Unterarme auf den Boden, Ellbogen unter den Schultern, Knie bleiben unten. Nur dreißig Sekunden. Jetzt Plank.",
+        "Von den Knien bis zum Kopf eine gerade Linie. Bauch fest, Blick zum Boden, und atmen nicht vergessen. Noch zwanzig. Wenn es zittert, ist das gut, dann arbeitet der Bauch. Noch zehn. Fünf, vier, drei, zwei, eins.",
+        "Ablegen und kurz durchatmen. Eine Runde Bewegung noch, dann dehnen wir."
+      ],
+      "szenen": [
+        {
+          "coach": "plank",
+          "titel": "Plank auf den Knien",
+          "sekunden": 30,
+          "checks": [
+            "eine Linie",
+            "Bauch fest",
+            "ruhig atmen"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 6: Hampelmann ohne Springen",
+      "sprechen": [
+        "Runde sechs: Hampelmann, aber ohne Springen. Du tippst abwechselnd einen Fuß zur Seite und nimmst die Arme dabei nach oben. Das schont die Gelenke und bringt trotzdem den Puls hoch. Jetzt Hampelmann.",
+        "Arme ganz hoch, ruhig im eigenen Tempo. Wer mehr will, darf springen. Noch dreißig Sekunden. Gleich hast du es geschafft. Noch zehn. Fünf, vier, drei, zwei, eins.",
+        "Geschafft, das war die letzte Belastung. Jetzt kommt der Teil, den die meisten weglassen, und der dir morgen den Muskelkater erspart."
+      ],
+      "szenen": [
+        {
+          "coach": "hampelmann",
+          "titel": "Hampelmann ohne Springen",
+          "sekunden": 45,
+          "checks": [
+            "seitlich tippen",
+            "Arme hoch",
+            "eigenes Tempo"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Runde 7: Dehnen und Durchatmen",
+      "sprechen": [
+        "Runde sieben: Dehnen. Eine Minute ganz ruhig. Wir lockern die Beine und die Hüfte. Jetzt Dehnen.",
+        "Großer Schritt nach vorn, Becken leicht nach vorn schieben, das dehnt die Hüfte. Halten und atmen. Noch dreißig Sekunden, jetzt die andere Seite. Und zum Schluss tief einatmen, Arme hoch, und langsam ausatmen. Noch zehn. Fünf, vier, drei, zwei, eins.",
+        "Das waren deine zehn Minuten. Und jetzt kommt der Plan, mit dem du daraus eine Gewohnheit machst."
+      ],
+      "szenen": [
+        {
+          "coach": "dehnen",
+          "titel": "Dehnen",
+          "sekunden": 60,
+          "checks": [
+            "ruhig atmen",
+            "nicht federn",
+            "kein Schmerz"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Dein Plan für vier Wochen",
+      "sprechen": [
+        "Hier ist mein Vorschlag für die nächsten vier Wochen. Woche eins: diese zehn Minuten, dreimal pro Woche. Woche zwei: zwölf Minuten, einfach jede Runde ein bisschen länger. Woche drei: fünfzehn Minuten, die Kniebeuge ohne Stuhl. Woche vier: zwanzig Minuten, also das Programm zweimal hintereinander.",
+        "Dazu zwei Tipps. Erstens: Häng das Training an etwas, das du sowieso jeden Tag machst, zum Beispiel direkt nach dem Kaffee am Morgen. Zweitens: Schreib dir jedes Training auf einen Zettel am Kühlschrank. Ein Kreuz pro Training. Die Kette willst du dann nicht mehr reißen lassen.",
+        "Und wenn du doch mal einen Tag verpasst: egal. Einfach am nächsten Tag weitermachen. Wie die Studie gezeigt hat, macht ein einzelner Tag nichts kaputt."
+      ],
+      "szenen": [
+        {
+          "statistik": {
+            "art": "balken",
+            "titel": "Dein 4-Wochen-Plan (Minuten pro Training)",
+            "werte": [
+              [
+                "Woche 1",
+                10,
+                "Min."
+              ],
+              [
+                "Woche 2",
+                12,
+                "Min."
+              ],
+              [
+                "Woche 3",
+                15,
+                "Min."
+              ],
+              [
+                "Woche 4",
+                20,
+                "Min."
+              ]
+            ],
+            "quelle": "FITWISE-Vorschlag"
+          }
+        }
+      ]
+    },
+    {
+      "titel": "Geschafft!",
+      "sprechen": [
+        "Du hast heute zehn Minuten geschafft, und das ist mehr, als die meisten an diesem Wochenende machen. Schreib mir in die Kommentare: Neustart, geschafft! Und welche Runde war für dich am schwersten?",
+        "Jeden Morgen um halb acht kommt eine neue Folge unserer dreißig-Tage-Challenge, eine Minute pro Tag. Abonnier FITWISE, damit du keinen Tag verpasst. Und nächste Woche gibt es die nächste große Folge: zehn Minuten für den Rücken. Bis dahin: bleib dran."
+      ],
+      "szenen": [
+        {
+          "coach": "jubeln",
+          "titel": "Neustart geschafft!"
+        }
+      ]
+    }
+  ],
+  "erster_kommentar": "Neustart geschafft? Welche Runde war am schwersten? 💪👇",
+  "youtube": {
+    "titel": "Neustart nach den Feiertagen: 10 Minuten für Einsteiger zum Mitmachen",
+    "beschreibung": "Wieder anfangen oder zum ersten Mal: zehn Minuten ohne Geräte und ohne Springen, mit Stuhl und Wand. Am Ende: dein Plan für vier Wochen.\n\nKapitel:\n0:00 Einstieg\n(Zeitmarken setzt der Upload aus den echten Kapitelstarts.)\n\nQuellen: WHO Guidelines on physical activity and sedentary behaviour (2020): 150–300 Minuten moderate Bewegung pro Woche, an zwei Tagen Muskelkräftigung, jede Bewegung zählt https://www.who.int/publications/i/item/9789240015128 · Lally P. et al., European Journal of Social Psychology 40(6):998–1009 (2010): Median 66 Tage bis zur Gewohnheit, einzelne verpasste Tage ohne messbaren Einfluss https://doi.org/10.1002/ejsp.674 · Der 4-Wochen-Plan ist ein Vorschlag von FITWISE, keine Studie.\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #workout #fitwise",
+    "tags": [
+      "workout anfänger",
+      "10 minuten workout",
+      "neustart",
+      "ohne geräte",
+      "fitwise"
+    ]
+  },
+  "geschaetzte_dauer": "6.8 Min. Sprechzeit + Timer"
+}

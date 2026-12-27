@@ -1,0 +1,95 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "rechnung",
+  "reihe": "Job-Hack",
+  "titel_muster": "job_hack_geld",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Homeoffice: 1.260 € ohne Beleg absetzen",
+    "6 € pro Tag zu Hause zurückholen",
+    "Diesen Haken übersehen viele"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: § 4 Abs. 5 Nr. 6c EStG, § 9a EStG",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "wert_eines_tages",
+    "chip": "Gleich: der Haken, den viele übersehen",
+    "chip_bis": 3,
+    "offen": "Bis zu tausendzweihundertsechzig Euro von der Steuer absetzen, ohne einen einzigen Beleg.",
+    "rehook": "Aber jetzt kommt der Haken.",
+    "zu": "1.260 € nur über dem Pauschbetrag",
+    "ende": "Gleich: Was bringt der Master mehr?"
+  },
+  "teaser": "Gleich: Was bringt der Master mehr?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Homeoffice: 1.260 € ohne Beleg absetzen",
+      "groesse": 92,
+      "sprechen": "Bis zu tausendzweihundertsechzig Euro von der Steuer absetzen, ohne einen einzigen Beleg. Wenn du zu Hause arbeitest."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "HOMEOFFICE-PAUSCHALE",
+      "frage": "pro Tag:",
+      "wert": 6,
+      "unter": "Euro",
+      "sprechen": "Pro Tag im Homeoffice darfst du sechs Euro ansetzen."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "HÖCHSTENS 210 TAGE",
+      "frage": "maximal im Jahr:",
+      "wert": 1260,
+      "unter": "Euro",
+      "sprechen": "Höchstens für zweihundertzehn Tage. Das macht tausendzweihundertsechzig Euro im Jahr.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "ARBEITNEHMER-PAUSCHBETRAG",
+      "frage": "bekommt jeder:",
+      "wert": 1230,
+      "unter": "Euro für 2026",
+      "sprechen": "Aber jetzt kommt der Haken: Tausendzweihundertdreißig Euro Werbungskosten bekommt jeder sowieso, ohne Nachweis."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Lohnt sich ab …",
+      "groesse": 110,
+      "unter": "mehr Kosten als 1.230 €",
+      "sprechen": "Die Pauschale bringt dir also nur etwas, wenn du mit Fahrten und anderen Kosten zusammen über diesen Betrag kommst."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Wie viele Tage warst du im Homeoffice?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Wie viele Tage warst du im Homeoffice? Schreib es in die Kommentare. Gleich: Was bringt der Master mehr."
+    }
+  ],
+  "slot": "2027-01-03T08:30",
+  "erster_kommentar": "Wie viele Tage warst du 2026 im Homeoffice? 🏠👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Homeoffice-Pauschale: Bis zu 1.260 € absetzen 🏠 #steuern #gehalt",
+    "beschreibung": "Homeoffice: 1.260 € ohne Beleg absetzen\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Homeoffice-Pauschale 6 € pro Tag, höchstens 1.260 € im Jahr (§ 4 Abs. 5 Satz 1 Nr. 6c EStG https://www.gesetze-im-internet.de/estg/__4.html ); Arbeitnehmer-Pauschbetrag 1.230 € (§ 9a Satz 1 Nr. 1 Buchst. a EStG https://www.gesetze-im-internet.de/estg/__9a.html ) für die Steuererklärung 2026.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "homeoffice pauschale",
+      "steuererklärung",
+      "werbungskosten",
+      "lohn logik"
+    ]
+  }
+}

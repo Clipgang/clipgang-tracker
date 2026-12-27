@@ -1,0 +1,107 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "beruf_raten",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "was_verdient",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Was verdient eigentlich ein Elektroinstallateur?",
+    "Elektroinstallateur: über oder unter 4000 €?",
+    "So viel verdient ein Elektroinstallateur wirklich"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "industrie",
+  "quelle": "Quelle: Entgeltatlas BA, Median 2025",
+  "folge": "Folge 10",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: über oder unter viertausend Euro brutto im Monat?",
+    "rehook": "Und jetzt der Vergleich:",
+    "zu": "3935 € Median",
+    "ende": "Gleich: Was verdienen Azubis im Schnitt?"
+  },
+  "teaser": "Gleich: Was verdienen Azubis im Schnitt?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Was verdient eigentlich ein Elektroinstallateur?",
+      "groesse": 92,
+      "sprechen": "Was verdient eigentlich ein Elektroinstallateur? Schätz mal: über oder unter viertausend Euro brutto im Monat?"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Drei Sekunden. Schreib deinen Tipp in die Kommentare. Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "ELEKTROINSTALLATEUR, VOLLZEIT",
+      "frage": "Median brutto:",
+      "wert": 3935,
+      "unter": "pro Monat",
+      "sprechen": "Die Antwort: dreitausendneunhundertfünfunddreißig Euro brutto im Monat. Das ist der Median. Also unter viertausend.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Im Vergleich",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Elektroinstallateur",
+          "wert": 3935,
+          "farbe": "#64748b"
+        },
+        {
+          "name": "Alle Vollzeit",
+          "wert": 4217,
+          "farbe": "#64748b"
+        }
+      ],
+      "fuss": "Median brutto im Monat",
+      "sprechen": "Und jetzt der Vergleich: Die Mitte aller Vollzeitjobs liegt bei viertausendzweihundertsiebzehn Euro. Ein Elektroinstallateur liegt also zweihundertzweiundachtzig Euro darunter."
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 110,
+      "unter": "Meister bringt mehr",
+      "sprechen": "Der Haken: Als Geselle liegst du knapp unter der Mitte. Mit Meister oder Techniker ist deutlich mehr drin."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Was hattest du getippt?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Was hattest du getippt? Schreib es in die Kommentare. Gleich: Was verdienen Azubis im Schnitt."
+    }
+  ],
+  "slot": "2027-01-01T08:30",
+  "erster_kommentar": "Was hättest du getippt? Und welchen Beruf soll ich als Nächstes checken? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Elektroinstallateur: So viel verdient man wirklich 💶 #gehalt #beruf",
+    "beschreibung": "Was verdient eigentlich ein Elektroinstallateur?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026) · Meister/Techniker Durchschnitt 5.405 €: Destatis, Pressemitteilung 103 vom 25.03.2026 (Verdiensterhebung April 2025, Vollzeit, Durchschnitt ohne Sonderzahlungen): Friseur/-in 2.470 €, Maurer/-in 3.910 €, Werkzeugmechaniker/-in 4.179 €, alle mit Berufsabschluss 4.125 €, ohne Abschluss 3.432 €, Meister/Techniker 5.405 €, Bachelor 5.289 €, Master 7.019 €, Promotion 9.476 € https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_103_62.html\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "elektriker gehalt",
+      "elektroinstallateur",
+      "gehalt",
+      "was verdient",
+      "lohn logik"
+    ]
+  }
+}

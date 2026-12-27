@@ -1,0 +1,70 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "grenze_feuerwerk",
+  "szene_ersatz": "paket_unbestellt",
+  "reihe": "Silvester",
+  "titel_muster": "situation_legal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Feuerwerk aus Polen mitbringen: Legal?",
+    "Billige Böller aus Polen: Was droht dir?",
+    "Ein Zeichen auf der Packung entscheidet"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Feuerwerk aus Polen mitbringen: Ist das legal? Die Strafe ist höher, als du denkst.",
+  "szene_text": "\"Hier ist es so billig!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "SprengG, 1. SprengV",
+  "punkte": [
+    "CE-Zeichen + Registriernummer?",
+    "Ohne Zeichen: Straftat."
+  ],
+  "ende": "Hast du schon mal Böller im Ausland gekauft?",
+  "sprechen": {
+    "hook": "Silvester steht vor der Tür und du kaufst Böller in Polen. Ist das legal? Die Strafe ist höher, als du denkst.",
+    "szene": "Du denkst dir: Hier ist das alles so billig.",
+    "abstimmung": "Legal oder illegal? Tipp jetzt.",
+    "urteil": "Die Antwort: Kommt drauf an! Und zwar auf ein Zeichen auf der Packung.",
+    "punkte": [
+      "Erlaubt ist nur Feuerwerk mit CE-Zeichen, vierstelliger Prüfnummer und deutscher Gebrauchsanweisung.",
+      "Fehlt das Zeichen, sind Einfuhr, Besitz und Zünden eine Straftat. Es drohen bis zu drei Jahre Haft."
+    ],
+    "ende": "Hast du schon mal Böller im Ausland gekauft? Und bevor du an der Grenze anhältst, denk an diese Frage:"
+  },
+  "stimme": true,
+  "slot": "2026-12-28T18:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "strafe_hoeher",
+    "offen": "Ist das legal? Die Strafe ist höher, als du denkst.",
+    "rehook": "Und zwar auf ein Zeichen auf der Packung.",
+    "zu": "Ohne CE-Zeichen bis zu drei Jahre Haft",
+    "ende": "nahtlos zum Anfang: Und bevor du an der Grenze anhältst, denk an diese Frage:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Ehrlich: Schon mal Böller über die Grenze geholt? 🧨👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Feuerwerk aus Polen mitbringen: Ist das legal? 🧨 #recht #silvester",
+    "beschreibung": "Feuerwerk aus Polen mitbringen: Ist das legal? Die Strafe ist höher, als du denkst.\n\nCE-Kennzeichnung mit Nummer der Prüfstelle (z. B. 0589 = BAM) und Registriernummer, deutsche Gebrauchsanleitung; Einfuhr, Besitz und Abbrennen nicht zugelassener Pyrotechnik strafbar (Sprengstoffgesetz, bis drei Jahre); privat im Pkw höchstens 3 kg Netto-Explosivstoffmasse: echo24 (22.12.2026) https://www.echo24.de/leben/verbraucher/feuerwerksverkauf-silvester-2026-verkaufsstart-regeln-verbote-zr-94649978.html ; Verbraucherzentrale (16.12.2026) https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/silvesterfeuerwerk-was-ist-erlaubt-und-sicher-114630\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "feuerwerk polen",
+      "böller",
+      "silvester",
+      "sprengstoffgesetz",
+      "recht"
+    ]
+  },
+  "kurz": true
+}

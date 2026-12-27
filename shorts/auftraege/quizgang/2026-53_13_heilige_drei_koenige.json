@@ -1,0 +1,140 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Feiertage",
+  "reihe": "Feiertage",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Heilige Drei Könige: Stufe 5 kennt kaum einer",
+    "Was heißt C+M+B an der Tür?",
+    "Wo ist der 6. Januar frei?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Heilige Drei Könige: Stufe 5 kennt kaum einer",
+  "frage": "Heilige Drei Koenige",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 kennt kaum einer",
+    "offen": "Heilige Drei Könige: Stufe 5 kennt kaum einer!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: 3",
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "sprechen": {
+    "hook": "Heute: Drei Könige!",
+    "ansagen": [
+      "Stufe eins. Wie heißen die Heiligen Drei Könige?",
+      "Welche drei Gaben bringen sie?",
+      "Was schreiben Sternsinger an die Tür?",
+      "Jetzt wird es schwer. Wofür stehen die Buchstaben C, M und B?",
+      "Stufe fünf! In wie vielen Bundesländern ist der sechste Januar frei?"
+    ],
+    "antworten": [
+      "Caspar, Melchior und Balthasar!",
+      "Gold, Weihrauch und Myrrhe!",
+      "C, M, B und die Jahreszahl!",
+      "Christus segne dieses Haus!",
+      "In drei! Baden-Württemberg, Bayern und Sachsen-Anhalt."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "fragen": [
+    {
+      "frage": "Wie heißen die Heiligen Drei Könige?",
+      "visual": {
+        "typ": "bild",
+        "suche": "three kings figurines",
+        "ersatz": "Namen?"
+      },
+      "antwort": "Caspar, Melchior, Balthasar",
+      "zusatz": "6. Januar",
+      "fakt": "Die Bibel nennt weder Namen noch Zahl."
+    },
+    {
+      "frage": "Welche drei Gaben bringen sie?",
+      "visual": {
+        "typ": "text",
+        "text": "Gold und …?"
+      },
+      "antwort": "Gold, Weihrauch, Myrrhe",
+      "zusatz": "für das Kind",
+      "fakt": "Myrrhe ist ein duftendes Baumharz."
+    },
+    {
+      "frage": "Was schreiben Sternsinger an die Tür?",
+      "visual": {
+        "typ": "text",
+        "text": "20 * ? + ? + ? + 27"
+      },
+      "antwort": "20*C+M+B+27",
+      "zusatz": "mit Kreide",
+      "fakt": "Dabei sammeln sie Spenden für Kinder."
+    },
+    {
+      "frage": "Wofür stehen C, M und B?",
+      "visual": {
+        "typ": "text",
+        "text": "C + M + B = ?"
+      },
+      "antwort": "Christus segne dieses Haus",
+      "zusatz": "Latein",
+      "fakt": "Auf Latein: Christus mansionem benedicat."
+    },
+    {
+      "frage": "In wie vielen Bundesländern ist der 6.1. frei?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 0,
+        "bis": 16,
+        "einheit": "",
+        "text": "Wie viele?"
+      },
+      "antwort": "3",
+      "zusatz": "BW, BY, ST",
+      "fakt": "In Österreich ist der Tag überall frei.",
+      "fakt_visual": {
+        "typ": "kreis",
+        "werte": [
+          [
+            "frei",
+            19
+          ],
+          [
+            "nicht frei",
+            81
+          ]
+        ]
+      }
+    }
+  ],
+  "slot": "2027-01-03T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Kommen bei dir die Sternsinger vorbei? 👑👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Heilige Drei Könige: Stufe 5 kennt kaum einer 👑 #feiertag #quiz",
+    "beschreibung": "Heilige Drei Könige: Stufe 5 kennt kaum einer. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Sternsinger / Kindermissionswerk: Segen 20*C+M+B+27 = Christus mansionem benedicat, Spenden für Kinder https://www.sternsinger.de/sternsingen/ ; Matthäus 2: Gold, Weihrauch, Myrrhe, keine Namen und keine Zahl der Weisen; Feiertag 06.01. in Baden-Württemberg, Bayern, Sachsen-Anhalt (3 von 16 Ländern ≈ 19 %) und ganz Österreich (Bundesministerium des Innern, Feiertage https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html ).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "heilige drei könige",
+      "sternsinger",
+      "feiertag",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

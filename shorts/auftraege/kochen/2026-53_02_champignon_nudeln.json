@@ -1,0 +1,108 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "In 15 Minuten",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Champignon-Rahm-Nudeln für 77 Cent",
+    "Cremige Champignon-Nudeln in fünfzehn Minuten",
+    "Rate mal, was Champignon-Rahm-Nudeln kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Und der Preis pro Portion ist kleiner, als du denkst.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "77 Cent pro Portion",
+    "ende": "Morgen: Möhren-Ingwer-Suppe"
+  },
+  "teaser": "Morgen: Möhren-Ingwer-Suppe",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "mushroom cream pasta",
+      "titel": "Champignon-Rahm-Nudeln",
+      "sticker": "? € pro Portion",
+      "sprechen": "Cremige Champignon-Nudeln in fünfzehn Minuten. Und der Preis pro Portion ist kleiner, als du denkst."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "spaghetti boiling pot",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "500 g Spaghetti",
+          "preis": 0.59
+        },
+        {
+          "name": "400 g Champignons",
+          "preis": 1.69
+        },
+        {
+          "name": "200 ml Kochsahne",
+          "preis": 0.59
+        },
+        {
+          "name": "1 Zwiebel",
+          "preis": 0.1
+        },
+        {
+          "name": "Petersilie, Salz, Pfeffer",
+          "preis": 0.1
+        }
+      ],
+      "sprechen": "Spaghetti, vierhundert Gramm Champignons, gerade im Angebot, Kochsahne, eine Zwiebel und etwas Petersilie."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "spaghetti boiling pot",
+      "titel": "Nudeln kochen",
+      "sprechen": "Nudeln in Salzwasser kochen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "creamy mushroom sauce",
+      "titel": "Sahne rein",
+      "sprechen": "Sahne dazu, kurz einkochen, mit den Nudeln mischen."
+    },
+    {
+      "typ": "summe",
+      "bild": "mushroom cream pasta",
+      "gesamt": 3.07,
+      "pro_portion": 0.77,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet drei Euro sieben. Das sind siebenundsiebzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "mushroom cream pasta",
+      "text": "Champignons",
+      "sprechen": "Morgen: Möhren-Ingwer-Suppe."
+    }
+  ],
+  "slot": "2026-12-28T17:00",
+  "erster_kommentar": "Champignons: Pfanne, Pizza oder lieber gar nicht? 🍄👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Champignon-Rahm-Nudeln für 77 Cent pro Portion 🍽️ #kochen #günstig",
+    "beschreibung": "Champignon-Rahm-Nudeln: 3,07 € für 4 Portionen, 77 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "champignon nudeln",
+      "schnelles essen",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  },
+  "kurz": true
+}

@@ -1,0 +1,70 @@
+{
+  "kanal": "jura",
+  "format": "mythos_wahrheit",
+  "szene_typ": "krank_urlaub",
+  "szene_ersatz": "krank_urlaub",
+  "reihe": "Arbeit",
+  "titel_muster": "mythos_aussage",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Attest erst ab Tag 3? Stimmt nicht!",
+    "Am 2. Januar krank: Braucht der Chef ein Attest?",
+    "Dein Chef darf das schon ab Tag 1"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Krank nach Silvester: Ein Attest brauchst du erst ab Tag drei. Mythos oder Wahrheit?",
+  "szene_text": "\"Bin heute krank.\"",
+  "urteil": "Mythos",
+  "norm": "§ 5 EFZG",
+  "punkte": [
+    "Sofort melden",
+    "Chef darf ab Tag 1 verlangen"
+  ],
+  "ende": "Will dein Chef das Attest ab Tag eins?",
+  "sprechen": {
+    "hook": "Am zweiten Januar krank im Bett. Ein Attest brauchst du ja erst ab Tag drei, oder? Die Antwort überrascht fast alle.",
+    "szene": "Du schreibst dem Chef: Bin heute krank.",
+    "abstimmung": "Mythos oder Wahrheit? Tipp jetzt.",
+    "urteil": "Die Antwort: Das ist ein Mythos! Und dein Chef darf sogar mehr.",
+    "punkte": [
+      "Krank melden musst du dich sofort, also am ersten Tag vor Arbeitsbeginn.",
+      "Aber: Dein Chef darf sie schon ab dem ersten Tag verlangen. Auch direkt nach Silvester."
+    ],
+    "ende": "Will dein Chef das Attest ab Tag eins? Und wenn du morgen wieder mit Kopfweh aufwachst, fragst du dich:"
+  },
+  "stimme": true,
+  "slot": "2027-01-01T18:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "antwort_ueberrascht",
+    "offen": "Ein Attest brauchst du ja erst ab Tag drei, oder? Die Antwort überrascht fast alle.",
+    "rehook": "Und dein Chef darf sogar mehr.",
+    "zu": "Chef darf das Attest ab Tag eins verlangen",
+    "ende": "nahtlos zum Anfang: Und wenn du morgen wieder mit Kopfweh aufwachst, fragst du dich:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Ab welchem Tag will dein Chef die Krankmeldung? 🤒👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Attest erst ab Tag 3? Stimmt nicht! 🤒 #arbeitsrecht #recht",
+    "beschreibung": "Krank nach Silvester: Ein Attest brauchst du erst ab Tag drei. Mythos oder Wahrheit?\n\n§ 5 Abs. 1 Entgeltfortzahlungsgesetz: Arbeitsunfähigkeit unverzüglich melden; ärztliche Feststellung bei mehr als drei Kalendertagen spätestens am darauffolgenden Arbeitstag; Arbeitgeber darf sie früher verlangen https://www.gesetze-im-internet.de/entgfg/__5.html ; seit 2023 elektronische AU (eAU), der Arbeitgeber ruft sie bei der Krankenkasse ab.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "krankmeldung",
+      "attest",
+      "arbeitsrecht",
+      "krank",
+      "recht"
+    ]
+  },
+  "kurz": true
+}

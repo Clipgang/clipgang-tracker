@@ -1,0 +1,70 @@
+{
+  "kanal": "jura",
+  "format": "mythos_wahrheit",
+  "szene_typ": "gutschein",
+  "szene_ersatz": "gutschein",
+  "reihe": "Kaufen",
+  "titel_muster": "mythos_frage",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Weihnachtsgutschein: Bekommst du das Geld bar?",
+    "Gutschein bekommen, aber du willst lieber Geld?",
+    "Diesen Gutschein-Fehler machen alle"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Gutschein bekommen, aber lieber Geld: Muss der Laden auszahlen?",
+  "szene_text": "\"Kann ich das bar haben?\"",
+  "urteil": "Mythos",
+  "norm": "§§ 195, 199 BGB, Vertrag",
+  "punkte": [
+    "Kein Anspruch auf Bargeld.",
+    "Meist 3 Jahre gültig.",
+    "Ausnahme: Laden kann nicht liefern."
+  ],
+  "ende": "Hast du dieses Jahr einen Gutschein bekommen?",
+  "sprechen": {
+    "hook": "Du hast einen Gutschein bekommen, willst aber lieber das Geld. Muss der Laden dir das auszahlen? Die Antwort überrascht fast alle.",
+    "szene": "Du stehst an der Kasse und fragst: Kann ich das bar haben?",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Das ist ein Mythos! Aber es gibt eine Ausnahme.",
+    "punkte": [
+      "Einen Anspruch auf Bargeld hast du grundsätzlich nicht. Der Gutschein ist ein Versprechen auf Ware, nicht auf Geld.",
+      "Meistens gilt er drei Jahre, gerechnet ab Ende des Jahres, in dem er gekauft wurde.",
+      "Die Ausnahme: Kann der Laden die Leistung gar nicht mehr erbringen, etwa weil er schließt, kannst du Geld zurückverlangen."
+    ],
+    "ende": "Hast du dieses Jahr einen Gutschein bekommen? Schreib es in die Kommentare. Und bevor du ihn verschenkst, frag dich nochmal:"
+  },
+  "stimme": true,
+  "slot": "2026-12-28T12:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "antwort_ueberrascht",
+    "offen": "Muss der Laden dir das auszahlen? Die Antwort überrascht fast alle.",
+    "rehook": "Aber es gibt eine Ausnahme.",
+    "zu": "Kein Bargeld, außer der Laden kann nicht liefern",
+    "ende": "nahtlos zum Anfang: Und bevor du ihn verschenkst, frag dich nochmal:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Gutschein oder Bargeld: Was schenkst du lieber? 🎁👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Gutschein bekommen: Muss der Laden auszahlen? 🎁 #recht #gutschein",
+    "beschreibung": "Gutschein bekommen, aber lieber Geld: Muss der Laden auszahlen?\n\nKein gesetzlicher Anspruch auf Barauszahlung eines Gutscheins; regelmäßige Verjährung drei Jahre ab Jahresende (§§ 195, 199 BGB); Rückzahlung u. a. bei Unmöglichkeit der Leistung (z. B. Geschäftsaufgabe). Verbraucherzentrale: https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-was-sie-beim-einloesen-beachten-sollten-13419\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "gutschein",
+      "gutschein auszahlen",
+      "verbraucherrecht",
+      "recht"
+    ]
+  }
+}

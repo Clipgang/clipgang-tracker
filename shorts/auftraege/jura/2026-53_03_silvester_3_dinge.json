@@ -1,0 +1,72 @@
+{
+  "kanal": "jura",
+  "format": "drei_dinge",
+  "szene_typ": "boeller",
+  "szene_ersatz": "boeller",
+  "reihe": "Silvester",
+  "titel_muster": "drei_dinge_nicht_darf",
+  "hook_art": "aussage",
+  "hook_varianten": [
+    "3 Dinge, die an Silvester verboten sind",
+    "Ab heute gibt es Böller. Aber Vorsicht.",
+    "Nummer drei kann dich ins Gefängnis bringen"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "3 Dinge, die an Silvester verboten sind. Nummer drei kennt fast keiner.",
+  "szene_text": "*Kassenschlange voller Raketen*",
+  "urteil": "3 Dinge",
+  "norm": "§§ 22, 23 1. SprengV, SprengG",
+  "punkte": [
+    "Zünden vor dem 31.12.",
+    "Nah an Kirche, Klinik, Altenheim",
+    "Böller ohne CE-Zeichen"
+  ],
+  "ende": "Was davon wusstest du schon?",
+  "sprechen": {
+    "hook": "Ab heute gibt es wieder Böller. Drei Dinge, die an Silvester verboten sind. Und Nummer drei kennt fast keiner.",
+    "szene": "Die Schlange an der Kasse ist lang, der Wagen voller Raketen.",
+    "abstimmung": "Rate die drei!",
+    "urteil": "Dinge, die an Silvester verboten sind. Und das Wichtigste kommt zum Schluss.",
+    "punkte": [
+      "Erstens: Zünden nur am einunddreißigsten Dezember und am ersten Januar.",
+      "Zweitens: nie nah an Kirchen, Krankenhäusern, Altenheimen und Fachwerk.",
+      "Und drittens: Feuerwerk ohne CE-Zeichen ist eine Straftat."
+    ],
+    "ende": "Was davon wusstest du schon? Merk dir das bis Donnerstag. Denn es gibt"
+  },
+  "stimme": true,
+  "slot": "2026-12-29T12:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "punkt3_ueberrascht",
+    "offen": "Drei Dinge, die an Silvester verboten sind. Und Nummer drei kennt fast keiner.",
+    "rehook": "Und das Wichtigste kommt zum Schluss.",
+    "zu": "Feuerwerk ohne CE-Zeichen ist eine Straftat",
+    "ende": "nahtlos zum Anfang: Merk dir das bis Donnerstag. Denn es gibt"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Böllerst du dieses Jahr oder schaust du nur zu? 🎆👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "3 Dinge, die an Silvester verboten sind 🧨 #recht #silvester",
+    "beschreibung": "3 Dinge, die an Silvester verboten sind. Nummer drei kennt fast keiner.\n\nVerkauf 29.–31.12.2026, Abbrennen von Kategorie F2 nur 31.12./01.01. (§ 22 1. SprengV); Abbrennverbot in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altenheimen sowie besonders brandempfindlichen Gebäuden wie Reet- und Fachwerkhäusern (§ 23 Abs. 1 1. SprengV https://www.gesetze-im-internet.de/sprengv_1/__23.html ); nicht konforme Pyrotechnik strafbar (Sprengstoffgesetz, bis drei Jahre): echo24 (22.12.2026) https://www.echo24.de/leben/verbraucher/feuerwerksverkauf-silvester-2026-verkaufsstart-regeln-verbote-zr-94649978.html\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "silvester",
+      "böller",
+      "feuerwerk regeln",
+      "verboten",
+      "recht"
+    ]
+  },
+  "kurz": true
+}

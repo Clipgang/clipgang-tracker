@@ -1,0 +1,100 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "beruf_raten",
+  "reihe": "Was verdient eigentlich …?",
+  "titel_muster": "was_verdient",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Was verdient eigentlich eine Altenpflegefachkraft?",
+    "Altenpflegefachkraft: über oder unter 4000 €?",
+    "So viel verdient eine Altenpflegefachkraft wirklich"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: Entgeltatlas BA, Median 2025; 7. PflegeArbbV",
+  "folge": "Folge 9",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: die echte Zahl",
+    "chip_bis": 2,
+    "offen": "Schätz mal: über oder unter viertausend Euro brutto im Monat?",
+    "rehook": "Und jetzt der Vergleich:",
+    "zu": "4438 € Median",
+    "ende": "Gleich: Die neue Grenze der Krankenkasse"
+  },
+  "teaser": "Gleich: Die neue Grenze der Krankenkasse",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Was verdient eigentlich eine Altenpflegefachkraft?",
+      "groesse": 92,
+      "sprechen": "Was verdient eigentlich eine Altenpflegefachkraft? Schätz mal: über oder unter viertausend Euro brutto im Monat?"
+    },
+    {
+      "typ": "text",
+      "dauer": 2.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Dein Tipp? Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "ALTENPFLEGEFACHKRAFT, VOLLZEIT",
+      "frage": "Median brutto:",
+      "wert": 4438,
+      "unter": "pro Monat",
+      "sprechen": "Die Antwort: viertausendvierhundertachtunddreißig Euro brutto im Monat. Das ist der Median. Also über viertausend.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "balken",
+      "dauer": 6.0,
+      "titel": "Im Vergleich",
+      "abstand": 2.0,
+      "werte": [
+        {
+          "name": "Altenpflegefachkraft",
+          "wert": 4438,
+          "farbe": "#3b82f6"
+        },
+        {
+          "name": "Alle Vollzeit",
+          "wert": 4217,
+          "farbe": "#64748b"
+        }
+      ],
+      "fuss": "Median brutto im Monat",
+      "sprechen": "Und jetzt der Vergleich: Die Mitte aller Vollzeitjobs liegt bei viertausendzweihundertsiebzehn Euro. Eine Altenpflegefachkraft liegt also zweihunderteinundzwanzig Euro darüber."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Was hattest du getippt?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Was hattest du getippt? Schreib es in die Kommentare. Gleich: Die neue Grenze der Krankenkasse."
+    }
+  ],
+  "slot": "2026-12-31T08:30",
+  "erster_kommentar": "Was hättest du getippt? Und welchen Beruf soll ich als Nächstes checken? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Altenpflegefachkraft: So viel verdient man wirklich 💶 #gehalt #beruf",
+    "beschreibung": "Was verdient eigentlich eine Altenpflegefachkraft?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Entgeltatlas der Bundesagentur für Arbeit, Median brutto pro Monat, Vollzeit, Bezugsjahr 2025 (zitiert nach elevel.io und entgeltatlas-online.de, Abgleich 23.09.2026; Original https://web.arbeitsagentur.de/entgeltatlas/ ); Gesamt-Median 4.217 € (BA, 20.07.2026) · Pflege-Mindestlohn Fachkräfte 21,58 €/h ab 01.07.2027: 7. Pflegearbeitsbedingungenverordnung § 2 https://www.gesetze-im-internet.de/pflegearbbv_7/__2.html\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "altenpflege gehalt",
+      "pflege",
+      "gehalt",
+      "was verdient",
+      "lohn logik"
+    ]
+  },
+  "kurz": true
+}

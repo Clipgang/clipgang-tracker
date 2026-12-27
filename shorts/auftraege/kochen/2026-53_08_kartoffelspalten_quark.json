@@ -1,0 +1,110 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Silvester",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Kartoffelspalten mit Kräuterquark für 1,03 €",
+    "Knusprige Kartoffelspalten mit Dip, besser als jede Chipstüte",
+    "Rate mal, was Kartoffelspalten mit Kräuterquark kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was die Portion kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "1,03 € pro Portion",
+    "ende": "Morgen: Bauernfrühstück aus Resten"
+  },
+  "teaser": "Morgen: Bauernfrühstück aus Resten",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "potato wedges dip",
+      "titel": "Kartoffelspalten mit Kräuterquark",
+      "sticker": "? € pro Portion",
+      "sprechen": "Knusprige Kartoffelspalten mit Dip, besser als jede Chipstüte. Rate mal, was die Portion kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "potato wedges cutting",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "1 kg Baby-Kartoffeln",
+          "preis": 1.99
+        },
+        {
+          "name": "2 EL Öl",
+          "preis": 0.1
+        },
+        {
+          "name": "Paprika, Salz",
+          "preis": 0.05
+        },
+        {
+          "name": "379 g Kräuterquark",
+          "preis": 1.99
+        }
+      ],
+      "sprechen": "Ein Kilo Baby-Kartoffeln, etwas Öl, Paprika und Kräuterquark als Dip."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "potato wedges cutting",
+      "titel": "Schneiden",
+      "sprechen": "Kartoffeln mit Schale vierteln."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "seasoned potatoes tray",
+      "titel": "Würzen",
+      "sprechen": "Mit Öl, Paprika und Salz mischen und aufs Blech."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "baked potato wedges",
+      "titel": "Backen",
+      "sprechen": "Fünfunddreißig Minuten bei zweihundert Grad backen, einmal wenden."
+    },
+    {
+      "typ": "summe",
+      "bild": "potato wedges dip",
+      "gesamt": 4.13,
+      "pro_portion": 1.03,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet vier Euro dreizehn. Das sind ein Euro drei pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "potato wedges dip",
+      "text": "Kartoffelspalten oder Chips",
+      "sprechen": "Kartoffelspalten oder Chips: Was gibt es bei dir an Silvester? Schreib es in die Kommentare. Morgen: Bauernfrühstück aus Resten."
+    }
+  ],
+  "slot": "2026-12-31T17:00",
+  "erster_kommentar": "Kartoffelspalten oder Chips: Was gibt es bei dir an Silvester? 🥔👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Kartoffelspalten mit Kräuterquark: 1,03 € pro Portion 🍽️ #kochen",
+    "beschreibung": "Kartoffelspalten mit Kräuterquark: 4,13 € für 4 Portionen, 1,03 € pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "kartoffelspalten",
+      "wedges",
+      "silvester snack",
+      "kochen für lau"
+    ]
+  }
+}

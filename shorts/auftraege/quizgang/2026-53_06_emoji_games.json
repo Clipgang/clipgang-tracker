@@ -1,0 +1,144 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "emoji",
+  "themenwelt": "Games",
+  "reihe": "Emoji-Rätsel",
+  "titel_muster": "emoji_erkennen",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Erkennst du alle 5 Games an den Emojis?",
+    "Nur echte Gamer schaffen Stufe 5",
+    "Dieses Spiel kennt gerade jeder"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Erkennst du alle 5 Games an den Emojis?",
+  "frage": "Emoji Games",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Stufe 5 ist das Spiel des Jahres",
+    "offen": "Erkennst du alle 5 Games an den Emojis?!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: GTA 6",
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "sprechen": {
+    "hook": "Heute: Games-Emojis!",
+    "ansagen": [
+      "Stufe eins. Welches Spiel steckt hinter diesen Emojis?",
+      "Und welches Spiel ist das?",
+      "Welches Spiel ist das hier?",
+      "Jetzt wird es schwer. Welche Spielreihe ist das?",
+      "Stufe fünf! Welches Spiel ist das?"
+    ],
+    "antworten": [
+      "Super Mario!",
+      "Minecraft!",
+      "Fortnite!",
+      "EA Sports FC!",
+      "GTA sechs!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "fragen": [
+    {
+      "frage": "Welches Spiel ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🍄👨‍🔧👸",
+        "text": "Pilz, Klempner, Prinzessin"
+      },
+      "antwort": "Super Mario",
+      "zusatz": "seit 1985",
+      "fakt": "Mario hieß am Anfang Jumpman."
+    },
+    {
+      "frage": "Welches Spiel ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "⛏️🟩🧱",
+        "text": "Spitzhacke, Würfel, Steine"
+      },
+      "antwort": "Minecraft",
+      "zusatz": "meistverkauft",
+      "fakt": "Minecraft ist das meistverkaufte Videospiel überhaupt.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Minecraft",
+            300
+          ],
+          [
+            "GTA 5",
+            200
+          ]
+        ],
+        "einheit": "Mio. verkauft (über)"
+      }
+    },
+    {
+      "frage": "Welches Spiel ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🪂🏝️🔫",
+        "text": "Fallschirm, Insel, Kampf"
+      },
+      "antwort": "Fortnite",
+      "zusatz": "Battle Royale",
+      "fakt": "Der Battle-Royale-Modus startete zweitausendsiebzehn."
+    },
+    {
+      "frage": "Welche Spielreihe ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "⚽🎮🏆",
+        "text": "Fußball, Konsole, Pokal"
+      },
+      "antwort": "EA Sports FC",
+      "zusatz": "früher FIFA",
+      "fakt": "Bis zweitausenddreiundzwanzig hieß die Reihe FIFA."
+    },
+    {
+      "frage": "Welches Spiel ist das?",
+      "visual": {
+        "typ": "emoji",
+        "emoji": "🌴🚔💰",
+        "text": "Palmen, Polizei, Geld"
+      },
+      "antwort": "GTA 6",
+      "zusatz": "Vice City",
+      "fakt": "GTA sechs spielt im Bundesstaat Leonida."
+    }
+  ],
+  "slot": "2026-12-30T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Welches Spiel soll als Nächstes ins Emoji-Quiz? 🎮👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Erkennst du alle 5 Games an den Emojis? 🎮 #gaming #quiz",
+    "beschreibung": "Erkennst du alle 5 Games an den Emojis?. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Mario als „Jumpman“ in Donkey Kong 1981 (Nintendo https://www.nintendo.com/jp/corporate/history/ ); Minecraft über 300 Mio. verkauft (Mojang, Okt. 2023 https://www.minecraft.net/en-us/article/minecraft-surpasses-300-million-copies-sold ); GTA V über 200 Mio. (Take-Two, Geschäftsbericht 2024 https://ir.take2games.com/ ); Fortnite Battle Royale seit 26.09.2017 (Epic Games); EA Sports FC seit 2023, vorher FIFA (EA https://www.ea.com/de-de/games/ea-sports-fc ); GTA 6 spielt in Vice City im Bundesstaat Leonida (Rockstar Games, Trailer 1 https://www.rockstargames.com/VI ).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "emoji quiz",
+      "gaming",
+      "gta 6",
+      "minecraft",
+      "quiz",
+      "professor clever"
+    ]
+  },
+  "kurz": true
+}

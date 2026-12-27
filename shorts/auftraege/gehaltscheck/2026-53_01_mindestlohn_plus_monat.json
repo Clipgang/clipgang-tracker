@@ -1,0 +1,95 @@
+{
+  "kanal": "gehaltscheck",
+  "format": "news",
+  "reihe": "Lohn-News",
+  "titel_muster": "ab_datum_zahl",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Mindestlohn ab Freitag: So viel mehr im Monat",
+    "70 Cent mehr pro Stunde – und im Monat?",
+    "Über oder unter 100 € mehr?"
+  ],
+  "hook_wahl": "Variante 1: Zahl zum Raten bzw. Schwelle (Regel 2)",
+  "stimme": true,
+  "umgebung": "stadt",
+  "quelle": "Quelle: MiLoV5, Mindestlohn 14,60 € ab 01.01.2027",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zahl_raten",
+    "chip": "Gleich: das Plus pro Monat",
+    "chip_bis": 3,
+    "offen": "Ab Freitag steigt der Mindestlohn. Wie viel mehr ist das im Monat?",
+    "rehook": "Jetzt rechnen wir das auf den Monat.",
+    "zu": "Rund 121 € brutto mehr im Monat",
+    "ende": "Gleich: Was verdient die Mitte?"
+  },
+  "teaser": "Gleich: Was verdient die Mitte?",
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.4,
+      "text": "Mindestlohn ab Freitag: Wie viel mehr?",
+      "groesse": 92,
+      "sprechen": "Ab Freitag steigt der Mindestlohn. Wie viel mehr ist das im Monat? Schätz mal: über oder unter hundert Euro?"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "3 … 2 … 1",
+      "groesse": 130,
+      "unter": "Dein Tipp?",
+      "sprechen": "Drei Sekunden. Schreib deinen Tipp in die Kommentare. Drei, zwei, eins."
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "MINDESTLOHN PRO STUNDE",
+      "frage": "Ab 1. Januar:",
+      "wert": 14.6,
+      "unter": "vorher 13,90 €",
+      "sprechen": "Pro Stunde sind es ab Januar vierzehn Euro sechzig statt dreizehn Euro neunzig. Siebzig Cent mehr. Jetzt rechnen wir das auf den Monat.",
+      "nachkomma": 2
+    },
+    {
+      "typ": "zahl",
+      "dauer": 3.6,
+      "label": "PLUS IM MONAT, VOLLZEIT",
+      "frage": "Brutto mehr:",
+      "wert": 121,
+      "unter": "40 h pro Woche",
+      "sprechen": "Bei vierzig Stunden die Woche sind das rund hunderteinundzwanzig Euro brutto mehr im Monat. Also über hundert.",
+      "farbe": "#22c55e"
+    },
+    {
+      "typ": "text",
+      "dauer": 3.4,
+      "text": "Der Haken",
+      "groesse": 110,
+      "unter": "netto bleibt weniger",
+      "sprechen": "Der Haken: Das ist brutto. Nach Steuern und Abgaben bleibt etwas weniger übrig."
+    },
+    {
+      "typ": "ende",
+      "dauer": 3.0,
+      "text": "Bekommst du Mindestlohn?",
+      "unter": "Schreib's in die Kommentare",
+      "sprechen": "Bekommst du Mindestlohn? Schreib es in die Kommentare. Gleich: Was verdient die Mitte."
+    }
+  ],
+  "slot": "2026-12-28T08:30",
+  "erster_kommentar": "Über oder unter 100 € – was war dein Tipp? 💶👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Mindestlohn 2027: So viel mehr im Monat 💶 #mindestlohn #gehalt",
+    "beschreibung": "Mindestlohn ab Freitag: Wie viel mehr?\n\nWelchen Beruf oder welche Zahl soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Lohn LOGIK.\n\nQuellen: Mindestlohn 14,60 € ab 01.01.2027 (13,90 € in 2026), Fünfte Mindestlohnanpassungsverordnung https://www.gesetze-im-internet.de/milov5/ ; Bundesregierung, Neuregelungen Januar 2027 https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604. Rechnung: (14,60 € − 13,90 €) × 40 h × 52 Wochen ÷ 12 = 121,33 € brutto pro Monat.\n\n#gehalt #beruf #lohnlogik",
+    "tags": [
+      "mindestlohn 2027",
+      "14,60",
+      "gehalt",
+      "lohn logik"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Games",
+  "reihe": "Fan-Quiz",
+  "titel_muster": "nur_echte_fans",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "GTA 6: Nur echte Fans schaffen 5 von 5",
+    "Wie gut kennst du Vice City?",
+    "Stufe 5 wissen nur alte GTA-Fans"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "GTA 6: Nur echte Fans schaffen 5 von 5",
+  "frage": "Gta6 Fans",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "frage5_schwer",
+    "chip": "Nur echte Fans schaffen 5 von 5",
+    "offen": "GTA 6: Nur echte Fans schaffen 5 von 5!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: 2002",
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "sprechen": {
+    "hook": "Heute: GTA sechs!",
+    "ansagen": [
+      "Stufe eins. In welcher Stadt spielt GTA sechs?",
+      "Wie heißt der Bundesstaat?",
+      "Wie heißen die beiden Hauptfiguren?",
+      "Jetzt wird es schwer. Auf welcher echten Stadt basiert Vice City?",
+      "Stufe fünf! Wann kam das erste GTA Vice City raus?"
+    ],
+    "antworten": [
+      "Vice City!",
+      "Leonida!",
+      "Lucia und Jason!",
+      "Miami!",
+      "Zweitausendzwei!"
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl!"
+  },
+  "fragen": [
+    {
+      "frage": "In welcher Stadt spielt GTA 6?",
+      "visual": {
+        "typ": "bild",
+        "suche": "miami beach palm trees neon",
+        "ersatz": "Stadt?"
+      },
+      "antwort": "Vice City",
+      "zusatz": "Rückkehr",
+      "fakt": "Die Stadt war schon in alten Teilen dabei."
+    },
+    {
+      "frage": "Wie heißt der Bundesstaat in GTA 6?",
+      "visual": {
+        "typ": "text",
+        "text": "Bundesstaat?"
+      },
+      "antwort": "Leonida",
+      "zusatz": "fiktiv",
+      "fakt": "Leonida ist an Florida angelehnt."
+    },
+    {
+      "frage": "Wie heißen die beiden Hauptfiguren?",
+      "visual": {
+        "typ": "text",
+        "text": "? und ?"
+      },
+      "antwort": "Lucia und Jason",
+      "zusatz": "ein Duo",
+      "fakt": "Die beiden sind ein Paar."
+    },
+    {
+      "frage": "Auf welcher echten Stadt basiert Vice City?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Miami",
+        "rechts": "Orlando",
+        "text": "Miami oder Orlando?"
+      },
+      "antwort": "Miami",
+      "zusatz": "Florida",
+      "fakt": "Florida ist bekannt für Strände und Sümpfe."
+    },
+    {
+      "frage": "Wann kam GTA: Vice City raus?",
+      "visual": {
+        "typ": "zahlenstrahl",
+        "von": 1995,
+        "bis": 2010,
+        "einheit": "",
+        "text": "Welches Jahr?"
+      },
+      "antwort": "2002",
+      "zusatz": "PlayStation 2",
+      "fakt": "Das ist fast ein Vierteljahrhundert her.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "GTA 3",
+            2001
+          ],
+          [
+            "Vice City",
+            2002
+          ],
+          [
+            "San Andreas",
+            2004
+          ]
+        ],
+        "einheit": "Jahr"
+      }
+    }
+  ],
+  "slot": "2027-01-03T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und spielst du schon GTA 6? 🌴👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "GTA 6: Nur echte Fans schaffen 5 von 5 🌴 #gta6 #quiz",
+    "beschreibung": "GTA 6: Nur echte Fans schaffen 5 von 5. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Rockstar Games, Grand Theft Auto VI: Vice City im Bundesstaat Leonida, Hauptfiguren Lucia und Jason https://www.rockstargames.com/VI ; GTA III 2001, GTA: Vice City 2002, GTA: San Andreas 2004 (Rockstar Games https://www.rockstargames.com/games ). Vice City ist an Miami angelehnt, Leonida an Florida (Rockstar Newswire).\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "gta 6",
+      "gta vi",
+      "vice city",
+      "gaming quiz",
+      "quiz",
+      "professor clever"
+    ]
+  },
+  "kurz": true
+}

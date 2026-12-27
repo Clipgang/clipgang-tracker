@@ -1,0 +1,71 @@
+{
+  "kanal": "jura",
+  "format": "ist_das_legal",
+  "szene_typ": "balkon_rakete",
+  "szene_ersatz": "boeller",
+  "reihe": "Silvester",
+  "titel_muster": "situation_legal",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Raketen vom Balkon zünden: Legal?",
+    "Dein Nachbar zündet Raketen vom Balkon",
+    "Ein Ort macht es sofort illegal"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Raketen vom Balkon zünden: Legal? Ein Ort macht es sofort verboten.",
+  "szene_text": "\"Vom Balkon sieht man mehr!\"",
+  "urteil": "Kommt drauf an",
+  "norm": "§ 23 1. SprengV, Allgemeinverfügung der Stadt",
+  "punkte": [
+    "Kein generelles Balkon-Verbot",
+    "Verbotszone der Stadt?",
+    "Nah an Fachwerk oder Klinik: verboten"
+  ],
+  "ende": "Wird bei euch vom Balkon geböllert?",
+  "sprechen": {
+    "hook": "Silvester, Mehrfamilienhaus, und dein Nachbar zündet Raketen vom Balkon. Ist das legal? Ein Ort macht es sofort verboten.",
+    "szene": "Er sagt: Vom Balkon sieht man viel mehr.",
+    "abstimmung": "Was meinst du: legal oder illegal? Schreib es in die Kommentare.",
+    "urteil": "Die Antwort: Kommt drauf an! Und zwar darauf, was neben dir steht.",
+    "punkte": [
+      "Ein generelles Verbot für den Balkon gibt es im Gesetz nicht. Am einunddreißigsten und am ersten darfst du grundsätzlich zünden.",
+      "Aber viele Städte haben Verbotszonen, meist in der Innenstadt. Dann gilt das auch vom Balkon aus.",
+      "Und steht neben dir ein Fachwerkhaus, eine Kirche oder ein Krankenhaus, ist es immer verboten. Bußgeld bis zu fünfzigtausend Euro."
+    ],
+    "ende": "Wird bei euch vom Balkon geböllert? Schreib es in die Kommentare. Und wenn dein Nachbar morgen wieder auf dem Balkon steht, fragst du dich:"
+  },
+  "stimme": true,
+  "slot": "2026-12-30T12:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "eine_sache_verboten",
+    "offen": "Ist das legal? Ein Ort macht es sofort verboten.",
+    "rehook": "Und zwar darauf, was neben dir steht.",
+    "zu": "Neben Fachwerk, Kirche oder Klinik verboten",
+    "ende": "nahtlos zum Anfang: Und wenn dein Nachbar morgen wieder auf dem Balkon steht, fragst du dich:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Balkon-Böller bei euch im Haus: normal oder nervig? 🎆👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Raketen vom Balkon zünden: Ist das legal? 🎆 #recht #silvester",
+    "beschreibung": "Raketen vom Balkon zünden: Legal? Ein Ort macht es sofort verboten.\n\nAbbrennen von F2 am 31.12./01.01. (§ 22 1. SprengV); Verbot in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altenheimen, Reet- und Fachwerkhäusern (§ 23 1. SprengV https://www.gesetze-im-internet.de/sprengv_1/__23.html ); kommunale Verbotszonen und Bußgeld bis 50.000 €: Joyn newstime (22.12.2026) https://newstime.joyn.de/themen/panorama/silvester2026-wann-beim-feuerwerk-ein-bussgeld-droht-233817 . Hausordnung/Mietvertrag können zusätzliche Regeln enthalten.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "silvester",
+      "balkon",
+      "raketen",
+      "mietrecht",
+      "recht"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Unter 1 Euro",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Haferflocken-Pfannkuchen für 69 Cent",
+    "Pfannkuchen ohne Mehl, nur mit Haferflocken",
+    "Rate mal, was Haferflocken-Pfannkuchen kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal, was die Portion kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "69 Cent pro Portion",
+    "ende": "Heute Abend: Nudelsalat für die Party"
+  },
+  "teaser": "Heute Abend: Nudelsalat für die Party",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "oatmeal pancakes apple",
+      "titel": "Haferflocken-Pfannkuchen",
+      "sticker": "? € pro Portion",
+      "sprechen": "Pfannkuchen ohne Mehl, nur mit Haferflocken. Satt bis zum Mittag. Rate mal, was die Portion kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "oats milk bowl",
+      "titel": "Für 2 Portionen",
+      "liste": [
+        {
+          "name": "150 g Haferflocken",
+          "preis": 0.18
+        },
+        {
+          "name": "300 ml Milch",
+          "preis": 0.35
+        },
+        {
+          "name": "2 Eier",
+          "preis": 0.5
+        },
+        {
+          "name": "1 Apfel",
+          "preis": 0.3
+        },
+        {
+          "name": "etwas Öl",
+          "preis": 0.05
+        }
+      ],
+      "sprechen": "Hundertfünfzig Gramm Haferflocken, gerade ein Kilo für einen Euro neunzehn, dazu Milch, zwei Eier und ein Apfel."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "oats milk bowl",
+      "titel": "Einweichen",
+      "sprechen": "Haferflocken mit Milch und Eiern verrühren und zehn Minuten quellen lassen."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "grated apple bowl",
+      "titel": "Apfel rein",
+      "sprechen": "Apfel reiben und unterrühren."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "pancakes frying pan",
+      "titel": "Ausbacken",
+      "sprechen": "Kleine Pfannkuchen in wenig Öl von beiden Seiten goldbraun backen."
+    },
+    {
+      "typ": "summe",
+      "bild": "oatmeal pancakes apple",
+      "gesamt": 1.38,
+      "pro_portion": 0.69,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet ein Euro achtunddreißig. Das sind neunundsechzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "oatmeal pancakes apple",
+      "text": "Pfannkuchen: süß oder herzhaft?",
+      "sprechen": "Pfannkuchen: süß oder herzhaft? Schreib es in die Kommentare. Heute Abend: Nudelsalat für die Party."
+    }
+  ],
+  "slot": "2026-12-30T11:00",
+  "erster_kommentar": "Pfannkuchen: süß oder herzhaft? 🥞👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Haferflocken-Pfannkuchen für 69 Cent pro Portion 🍽️ #kochen #günstig",
+    "beschreibung": "Haferflocken-Pfannkuchen: 1,38 € für 2 Portionen, 69 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "haferflocken pfannkuchen",
+      "frühstück",
+      "gesund",
+      "kochen für lau"
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "klassisch",
+  "themenwelt": "Erdkunde",
+  "reihe": "Erdkunde",
+  "titel_muster": "aussage_stufe5",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Hauptstädte: Stufe 5 ist eine Falle",
+    "Sydney ist nicht die Hauptstadt. Was dann?",
+    "Nur 1 von 10 kennt alle 5 Hauptstädte"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3)",
+  "stimme": true,
+  "hook": "Hauptstädte: Stufe 5 ist eine Falle",
+  "frage": "Hauptstaedte",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "stufe5_falle",
+    "chip": "Stufe 5 ist eine Falle",
+    "offen": "Hauptstädte: Stufe 5 ist eine Falle!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Bern (Bundesstadt)",
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "sprechen": {
+    "hook": "Heute: Hauptstädte!",
+    "ansagen": [
+      "Stufe eins. Was ist die Hauptstadt von Australien?",
+      "Und von Kanada?",
+      "Was ist die Hauptstadt der Türkei?",
+      "Jetzt wird es schwer. Wie heißt die Hauptstadt von Brasilien?",
+      "Stufe fünf ist eine Falle! Was ist die Hauptstadt der Schweiz?"
+    ],
+    "antworten": [
+      "Canberra!",
+      "Ottawa!",
+      "Ankara!",
+      "Brasília!",
+      "Eigentlich keine! Bern heißt offiziell Bundesstadt."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "fragen": [
+    {
+      "frage": "Was ist die Hauptstadt von Australien?",
+      "visual": {
+        "typ": "bild",
+        "suche": "sydney opera house",
+        "ersatz": "Sydney?"
+      },
+      "antwort": "Canberra",
+      "zusatz": "nicht Sydney",
+      "fakt": "Canberra wurde als Kompromiss zwischen Sydney und Melbourne gebaut.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Sydney",
+            5.5
+          ],
+          [
+            "Melbourne",
+            5.2
+          ],
+          [
+            "Canberra",
+            0.5
+          ]
+        ],
+        "einheit": "Mio. Einwohner"
+      }
+    },
+    {
+      "frage": "Was ist die Hauptstadt von Kanada?",
+      "visual": {
+        "typ": "text",
+        "text": "Toronto? Vancouver?"
+      },
+      "antwort": "Ottawa",
+      "zusatz": "nicht Toronto",
+      "fakt": "Ottawa liegt an der Grenze von Ontario und Québec."
+    },
+    {
+      "frage": "Was ist die Hauptstadt der Türkei?",
+      "visual": {
+        "typ": "text",
+        "text": "Istanbul?"
+      },
+      "antwort": "Ankara",
+      "zusatz": "seit 1923",
+      "fakt": "Ankara ist seit neunzehnhundertdreiundzwanzig Hauptstadt."
+    },
+    {
+      "frage": "Wie heißt die Hauptstadt von Brasilien?",
+      "visual": {
+        "typ": "text",
+        "text": "Rio? São Paulo?"
+      },
+      "antwort": "Brasília",
+      "zusatz": "in 4 Jahren gebaut",
+      "fakt": "Brasília wurde in rund vier Jahren gebaut."
+    },
+    {
+      "frage": "Was ist die Hauptstadt der Schweiz?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Zürich",
+        "rechts": "Bern",
+        "text": "Zürich oder Bern?"
+      },
+      "antwort": "Bern (Bundesstadt)",
+      "zusatz": "offiziell keine Hauptstadt",
+      "fakt": "Die Verfassung nennt keine Hauptstadt, Bern ist Bundesstadt."
+    }
+  ],
+  "slot": "2026-12-28T12:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und welche Hauptstadt verwechseln alle? 🌍👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Hauptstädte: Stufe 5 ist eine fiese Falle 🌍 #erdkunde #quiz",
+    "beschreibung": "Hauptstädte: Stufe 5 ist eine Falle. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Australian Bureau of Statistics, Regional Population 2023-24 (Greater Sydney rund 5,5 Mio., Melbourne 5,2 Mio., Canberra 0,47 Mio.) https://www.abs.gov.au/statistics/people/population/regional-population/latest-release ; Ankara Hauptstadt seit 13.10.1923, Brasília eingeweiht 21.04.1960 nach Baubeginn 1956 (Britannica https://www.britannica.com/place/Brasilia ); Schweiz: Bundesverfassung nennt keine Hauptstadt, Bern ist Bundesstadt (admin.ch https://www.admin.ch/gov/de/start/bundesrecht/bundesverfassung.html )\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "hauptstädte quiz",
+      "erdkunde",
+      "allgemeinwissen",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

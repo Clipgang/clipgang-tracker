@@ -1,0 +1,104 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Silvester",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Partybrötchen für 41 Cent",
+    "Vierzehn Partybrötchen für Silvester",
+    "Rate mal, was Partybrötchen kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "B"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Hälfte",
+    "offen": "Rate mal, was ein Brötchen kostet.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "41 Cent pro Hälfte",
+    "ende": "Heute Abend: Kartoffelspalten mit Kräuterquark"
+  },
+  "teaser": "Heute Abend: Kartoffelspalten mit Kräuterquark",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "party sandwiches platter",
+      "titel": "Partybrötchen",
+      "sticker": "? € pro Hälfte",
+      "sprechen": "Vierzehn Partybrötchen für Silvester. Rate mal, was ein Brötchen kostet."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "sliced bread rolls",
+      "titel": "Für 14 Hälften",
+      "liste": [
+        {
+          "name": "7 Schnittbrötchen",
+          "preis": 1.0
+        },
+        {
+          "name": "379 g Kräuterquark",
+          "preis": 1.99
+        },
+        {
+          "name": "200 g Kochschinken",
+          "preis": 1.99
+        },
+        {
+          "name": "250 g Mini-Gurken",
+          "preis": 0.8
+        }
+      ],
+      "sprechen": "Sieben Schnittbrötchen für einen Euro, Kräuterquark, Kochschinken und Mini-Gurken."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "sliced bread rolls",
+      "titel": "Aufschneiden",
+      "sprechen": "Brötchen halbieren, das gibt vierzehn Hälften."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "ham cucumber sandwiches",
+      "titel": "Belegen",
+      "sprechen": "Mit Schinken und Gurkenscheiben belegen. Fertig in zehn Minuten."
+    },
+    {
+      "typ": "summe",
+      "bild": "party sandwiches platter",
+      "gesamt": 5.78,
+      "pro_portion": 0.41,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet fünf Euro achtundsiebzig. Das sind einundvierzig Cent pro Hälfte."
+    },
+    {
+      "typ": "ende",
+      "bild": "party sandwiches platter",
+      "text": "Was darf auf deiner Silvester-Platte nicht fehlen?",
+      "sprechen": "Heute Abend: Kartoffelspalten mit Kräuterquark."
+    }
+  ],
+  "slot": "2026-12-31T11:00",
+  "erster_kommentar": "Was darf auf deiner Silvester-Platte nicht fehlen? 🥖👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Partybrötchen für 41 Cent pro Hälfte 🍽️ #kochen #günstig",
+    "beschreibung": "Partybrötchen: 5,78 € für 14 Hälften, 41 Cent pro Hälfte. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "partybrötchen",
+      "silvester",
+      "fingerfood",
+      "kochen für lau"
+    ]
+  },
+  "kurz": true
+}

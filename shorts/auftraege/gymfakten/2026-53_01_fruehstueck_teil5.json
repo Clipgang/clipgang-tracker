@@ -1,0 +1,88 @@
+{
+  "kanal": "gymfakten",
+  "format": "erklaert",
+  "reihe": "Alltags-Hack",
+  "folge": "Teil 5",
+  "titel_muster": "in_x_minuten",
+  "hook_art": "situation",
+  "hook_varianten": [
+    "Frühstück Teil 5: Porridge in 2 Minuten",
+    "Der Klassiker, den ihr am meisten geklickt habt",
+    "Fünf Gramm Ballaststoffe vor acht Uhr"
+  ],
+  "hook_wahl": "Variante 1: Nutzwert + konkrete Zahl/Situation (Regel 5)",
+  "bausteine": [
+    "statistik",
+    "bilder",
+    "loops"
+  ],
+  "kulisse": "kueche",
+  "frage": "Frühstück Teil 5: Porridge mit Apfel in 2 Minuten",
+  "punkte": [
+    "Fünfzig Gramm Haferflocken mit Milch oder Wasser",
+    "Zwei Minuten in die Mikrowelle",
+    "Apfel rein: die Zutat, die satt hält"
+  ],
+  "bilder": [
+    "foto:oatmeal bowl apple",
+    "haferflocken",
+    "apfel"
+  ],
+  "statistik": {
+    "art": "balken",
+    "titel": "Ballaststoffe pro Tag",
+    "werte": [
+      {
+        "label": "Empfehlung DGE",
+        "wert": 30,
+        "einheit": "g"
+      },
+      {
+        "label": "50 g Haferflocken",
+        "wert": 5,
+        "einheit": "g"
+      }
+    ],
+    "quelle": "DGE",
+    "nach_punkt": 1
+  },
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "zutat_reveal",
+    "chip": "Gleich: die Zutat, die satt hält",
+    "chip_bis": "punkt:3",
+    "offen": "Und gleich kommt die Zutat, die lange satt hält.",
+    "rehook": "Und hier die Zutat:",
+    "zu": "Apfel bringt Ballaststoffe, die satt halten",
+    "ende": "nahtlos zum Anfang: Und wenn du morgen wieder ohne Frühstück losrennst:"
+  },
+  "ende": "Mach dir das morgen früh, es dauert zwei Minuten",
+  "stimme": true,
+  "sprechen": {
+    "hook": "Teil fünf der Frühstücks-Reihe, und gleichzeitig das Finale. Für Teil fünf kam kein Wunsch in den Kommentaren, also nehme ich euren Favoriten: Porridge. Und gleich kommt die Zutat, die lange satt hält.",
+    "punkte": [
+      "Fünfzig Gramm Haferflocken mit Milch oder Wasser in eine Schüssel.",
+      "Zwei Minuten in die Mikrowelle, einmal umrühren.",
+      "Und hier die Zutat: ein Apfel in kleinen Stücken. Er bringt noch mehr Ballaststoffe, und die halten satt."
+    ],
+    "statistik": "Die Deutsche Gesellschaft für Ernährung empfiehlt mindestens dreißig Gramm Ballaststoffe am Tag. Fünfzig Gramm Haferflocken bringen schon rund fünf Gramm.",
+    "ende": "Mach dir das morgen früh, es dauert zwei Minuten. Welche Reihe soll als Nächstes kommen? Und wenn du morgen wieder ohne Frühstück losrennst:"
+  },
+  "erster_kommentar": "Süß oder herzhaft: Was ist dein Frühstück? Und welche Reihe wünschst du dir als Nächstes? 🥣👇",
+  "thumbnail_sekunde": 1.2,
+  "slot": "2026-12-28T07:30",
+  "youtube": {
+    "titel": "Frühstück Teil 5: Porridge mit Apfel in 2 Minuten 🥣 #frühstück #gesund",
+    "beschreibung": "Frühstück Teil 5: Porridge mit Apfel in 2 Minuten\n\nFrühstück Teil 5: Porridge mit Apfel in 2 Minuten. Mach mit und schreib's in die Kommentare. Abonnier FITWISE: Jeden Tag 1 Minute fitter.\n\nQuellen: Deutsche Gesellschaft für Ernährung: Richtwert mindestens 30 g Ballaststoffe pro Tag für Erwachsene https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/ ; Haferflocken ca. 10 g Ballaststoffe pro 100 g (Bundeslebensmittelschlüssel, Nährwertangabe der Packung). Haferflocken XXL 1 kg 1,19 € bei Lidl ab 28.12.2026 (kaufDA) https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/\n\nHinweis: Keine medizinische Beratung. Bei Schmerzen oder Beschwerden aufhören und ärztlich abklären lassen.\n\n#fitness #gesundheit #fitwise",
+    "tags": [
+      "porridge",
+      "frühstück",
+      "haferflocken",
+      "gesund frühstücken",
+      "fitwise"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "kanal": "jura",
+  "format": "neu_ab_2027",
+  "szene_typ": "kalender_2027",
+  "reihe": "Neu ab 2027",
+  "titel_muster": "neu_ab_datum",
+  "hook_art": "frage",
+  "hook_varianten": [
+    "Neu ab Januar Teil 1: Das betrifft dein Geld",
+    "Ab Freitag gelten diese 3 Regeln",
+    "Regel 3 kostet dich jeden Monat mehr"
+  ],
+  "hook_wahl": "Variante 1: Frage-Titel/Frage-Hook (Regel 1) mit Loop-Art aus den vorderen Gruppen (Hypothese 27.12.)",
+  "frage": "Neu ab 2027, Teil 1: Mindestlohn, Minijob, Deutschlandticket",
+  "regeln": [
+    {
+      "datum": "01.01.2027",
+      "titel": "Mindestlohn 14,60 €",
+      "text": "statt 13,90 €"
+    },
+    {
+      "datum": "01.01.2027",
+      "titel": "Minijob 633 €",
+      "text": "statt 603 €"
+    },
+    {
+      "datum": "01.01.2027",
+      "titel": "D-Ticket 66,80 €",
+      "text": "statt 63 €"
+    }
+  ],
+  "szene_text": "",
+  "urteil": "Neu ab 2027",
+  "norm": "MiLoV5, SGB IV, Verkehrsministerkonferenz",
+  "punkte": [
+    "Mindestlohn 14,60 €",
+    "Minijob bis 633 €",
+    "Deutschlandticket 66,80 €"
+  ],
+  "ende": "Welche Änderung betrifft dich?",
+  "sprechen": {
+    "hook": "Ab Freitag gelten neue Regeln für dein Geld. Teil eins. Und Nummer drei kostet viele jeden Monat mehr.",
+    "szene": "Der Kalender springt auf zweitausendsiebenundzwanzig.",
+    "punkte": [
+      "Erstens: Der Mindestlohn steigt auf vierzehn Euro sechzig pro Stunde.",
+      "Zweitens: Im Minijob darfst du jetzt sechshundertdreiunddreißig Euro im Monat verdienen.",
+      "Und jetzt Nummer drei: Das Deutschlandticket kostet sechsundsechzig Euro achtzig, drei Euro achtzig mehr als bisher."
+    ],
+    "ende": "Welche Änderung betrifft dich? Schreib es in die Kommentare. Teil zwei: Was sich beim Tanken ändert."
+  },
+  "stimme": true,
+  "slot": "2026-12-29T18:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "punkt3_ueberrascht",
+    "offen": "Und Nummer drei kostet viele jeden Monat mehr.",
+    "rehook": "Und jetzt Nummer drei.",
+    "zu": "Deutschlandticket 66,80 Euro",
+    "ende": "Teil zwei: Was sich beim Tanken ändert."
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Welche Änderung merkst du im Januar am meisten? 📅👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "Neu ab Januar Teil 1: 3 Regeln für dein Geld 📅 #recht #2027",
+    "beschreibung": "Neu ab 2027, Teil 1: Mindestlohn, Minijob, Deutschlandticket\n\nBundesregierung, Was ist neu im Januar 2027? (22.12.2026) https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604 ; Haufe (14.12.2026) https://www.haufe.de/recht/die-wichtigsten-rechtlichen-neuerungen-2027_226_705490.html ; Mindestlohn 14,60 € ab 01.01.2027 (Fünfte Mindestlohnanpassungsverordnung https://www.gesetze-im-internet.de/milov5/ ); Minijob-Grenze 633 €; Deutschlandticket 66,80 € statt 63 €.\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "neu ab 2027",
+      "mindestlohn 2027",
+      "minijob 2027",
+      "deutschlandticket",
+      "recht"
+    ]
+  }
+}

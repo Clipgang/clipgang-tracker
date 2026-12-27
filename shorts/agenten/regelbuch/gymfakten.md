@@ -9,7 +9,7 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
 5. 20.12.2026, bestätigt 27.12.2026: Nutzwert mit konkreter Zahl oder aufgeräumtem Mythos schlägt alles: Top 3 = Dehnen schützt kaum 892, 7.000 Schritte 884, Frühstück in 2 Min. 604; Flop = Krafttraining +50 % 14, Weihnachtspause 10.
 6. 27.12.2026 (A/B-Test KW 52 loop_teaser_vs_nahtlos, n = 4/4): nahtloses Ende 341 gegen Teaser-Karte 158 (Likes 8,2 vs. 3,0). Standard: kein Teaser, außer bei der 30-Tage-Challenge (Teaser auf den nächsten Tag = Abo-Grund).
 7. 27.12.2026: 30-Tage-Challenge verliert abends Folge für Folge (Tag 1 588, Tag 2 209, Tag 3 183, Tag 4 132, Tag 5 110, Tag 6 71). Ab Tag 8 morgens 07:30.
-8. 27.12.2026: Reihe Alltags-Hack stärkste Reihe (302, n = 6) vor Challenge 196 (n = 4), Gym-Basics 159 (n = 1), Mach mit 152 (n = 5). Pro Woche mindestens 4 Alltags-Hacks.
+8. 27.12.2026: Reihe Alltags-Hack stärkste Reihe (302, n = 6) vor Challenge 196 (n = 4), Gym-Basics 159 (n = 1), Mach mit 152 (n = 5). Freie Plätze (nach Challenge und Bres Mindestens-zweimal-Regel je Reihe) gehen an Alltags-Hacks.
 
 ## Hypothesen (testen)
 - 27.12.2026: KW 53 A/B-Test "laenge_kurz_vs_normal": A wie bisher (ca. 35–45 s), B ca. 25 s (2 Punkte, Übung 20 s). Hinweis aus der Auswertung: 40–55 s 346 (n = 4) vor unter 40 s 159 (n = 19) – also eher gegen kurz.

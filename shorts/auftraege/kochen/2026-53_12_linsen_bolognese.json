@@ -1,0 +1,114 @@
+{
+  "kanal": "kochen",
+  "format": "unter2",
+  "reihe": "Unter 1 Euro",
+  "titel_muster": "gericht_preis",
+  "hook_art": "schock_zahl",
+  "hook_varianten": [
+    "Linsen-Bolognese für 61 Cent",
+    "Bolognese ohne Hackfleisch, mit roten Linsen",
+    "Rate mal, was Linsen-Bolognese kostet"
+  ],
+  "hook_wahl": "Variante 3 als Sprechtext (Preis raten = Open Loop), Variante 1 als Titel",
+  "stimme": true,
+  "preise_quelle": "Aktionspreise KW 53 (kaufDA) und Richtpreise, Stand 27.12.2026",
+  "preise_geprueft": false,
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "preis_raten",
+    "chip": "Gleich: der Preis pro Portion",
+    "offen": "Rate mal wie billig.",
+    "rehook": "Und jetzt der Preis:",
+    "zu": "61 Cent pro Portion",
+    "ende": "Heute Abend: Kaiserschmarrn"
+  },
+  "teaser": "Heute Abend: Kaiserschmarrn",
+  "szenen": [
+    {
+      "typ": "hook",
+      "bild": "lentil bolognese spaghetti",
+      "titel": "Linsen-Bolognese",
+      "sticker": "? € pro Portion",
+      "sprechen": "Bolognese ohne Hackfleisch, mit roten Linsen. Satt wie das Original, aber viel billiger. Rate mal wie billig."
+    },
+    {
+      "typ": "zutaten",
+      "bild": "chopped onion carrot",
+      "titel": "Für 4 Portionen",
+      "liste": [
+        {
+          "name": "500 g Spaghetti",
+          "preis": 0.59
+        },
+        {
+          "name": "250 g rote Linsen",
+          "preis": 0.99
+        },
+        {
+          "name": "500 g passierte Tomaten",
+          "preis": 0.55
+        },
+        {
+          "name": "1 Möhre + 1 Zwiebel",
+          "preis": 0.21
+        },
+        {
+          "name": "Oregano, Salz",
+          "preis": 0.1
+        }
+      ],
+      "sprechen": "Spaghetti, rote Linsen, passierte Tomaten, eine Möhre, eine Zwiebel und Oregano."
+    },
+    {
+      "typ": "schritt",
+      "nr": 1,
+      "bild": "chopped onion carrot",
+      "titel": "Anbraten",
+      "sprechen": "Zwiebel und Möhre fein würfeln und anbraten."
+    },
+    {
+      "typ": "schritt",
+      "nr": 2,
+      "bild": "red lentils tomato sauce",
+      "titel": "Linsen rein",
+      "sprechen": "Linsen und Tomaten dazu, mit etwas Wasser fünfzehn Minuten köcheln."
+    },
+    {
+      "typ": "schritt",
+      "nr": 3,
+      "bild": "spaghetti bolognese plate",
+      "titel": "Servieren",
+      "sprechen": "Mit den Spaghetti servieren."
+    },
+    {
+      "typ": "summe",
+      "bild": "lentil bolognese spaghetti",
+      "gesamt": 2.44,
+      "pro_portion": 0.61,
+      "hinweis": "Aktions- und Richtpreise, Stand 27.12.2026",
+      "sprechen": "Und jetzt der Preis: Alles zusammen kostet zwei Euro vierundvierzig. Das sind einundsechzig Cent pro Portion."
+    },
+    {
+      "typ": "ende",
+      "bild": "lentil bolognese spaghetti",
+      "text": "Linsen statt Hack",
+      "sprechen": "Linsen statt Hack: Würdest du es probieren? Schreib es in die Kommentare. Heute Abend: Kaiserschmarrn."
+    }
+  ],
+  "slot": "2027-01-03T11:00",
+  "erster_kommentar": "Linsen statt Hack: Würdest du es probieren? 🍝👇",
+  "thumbnail_sekunde": 1.2,
+  "youtube": {
+    "titel": "Linsen-Bolognese für 61 Cent pro Portion 🍽️ #kochen #günstig",
+    "beschreibung": "Linsen-Bolognese: 2,44 € für 4 Portionen, 61 Cent pro Portion. Was soll ich als Nächstes günstig kochen? Schreib's in die Kommentare und abonnier Kochen für LAU.\n\nPreise: Aktionspreise KW 53 laut kaufDA (Prospekte ab 28.12.2026): rote Zwiebeln 1 kg 0,99 €, Möhren 1 kg 1,11 €, Zucchini 1 kg 1,59 €, Raclette-Kartoffeln 1,5 kg 1,39 € (Aldi Nord https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/ ); Champignons 400 g 1,69 €, Baby-Kartoffeln 1 kg 1,99 €, Prosciutto cotto 200 g 1,99 €, Schnittbrötchen 7 Stück 1,00 € (Netto https://www.kaufda.de/insights/netto-prospekt-28-12-2026-mit-deals-fuer-silvester/ ); Haferflocken 1 kg 1,19 €, Milch 1 l 1,15 €, Kräuterquark 379 g 1,99 €, Bacon 200 g 1,99 € (Lidl https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/ ). Spaghetti 500 g 0,59 €, Kartoffeln 1 kg 1,16 €, Butter 250 g 0,99 € (Stand 20.12.2026). Übrige Zutaten: Richtpreise Discounter-Eigenmarke, Stand Dezember 2026 (schwanken je nach Markt und Woche).\n\n#kochen #günstigkochen #kochenfürlau",
+    "tags": [
+      "linsen bolognese",
+      "vegan",
+      "günstig kochen",
+      "kochen für lau"
+    ]
+  }
+}
