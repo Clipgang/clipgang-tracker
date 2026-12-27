@@ -444,7 +444,8 @@ class Gym(Buehne):
                 inhalt, anteil = str(max(1, math.ceil(sek - rel))), 1 - rel / sek
             else:
                 inhalt, anteil = "PAUSE" if j == len(kp["secs"]) - 1 else "WEITER", 0.0
-            cx, cy, r = 400, 520, 200
+            r = 170
+            cx, cy = 400, max(520, y + 20 + r)       # Ring unter dem Titel (auch bei zwei Zeilen)
             d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(0, 0, 0, 120))
             d.arc((cx - r, cy - r, cx + r, cy + r), -90, 270, fill=(255, 255, 255, 60), width=22)
             if anteil > 0:
@@ -452,10 +453,10 @@ class Gym(Buehne):
                 d.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * anteil, fill=farbe, width=22)
             gross = inhalt.isdigit()
             puls = 1.0 + (0.06 * max(0, 1 - (rel % 1.0) * 4) if rel > 0 and gross else 0)
-            _text(d, (cx, cy), inhalt, font("black", int((230 if gross else 80) * puls)), (255, 255, 255),
+            _text(d, (cx, cy), inhalt, font("black", int((200 if gross else 70) * puls)), (255, 255, 255),
                   stroke=4, anker="mm")
             if gross:
-                _text(d, (cx, cy + 120), "SEKUNDEN", font("bold", 30), (200, 230, 255), anker="mm")
+                _text(d, (cx, cy + 105), "SEKUNDEN", font("bold", 30), (200, 230, 255), anker="mm")
         # Checks
         ys = 770 if zeit_k else 360
         for k, c in enumerate(sc.get("checks", [])):
@@ -475,7 +476,8 @@ class Gym(Buehne):
     def _statistik(self, img, d, s, lt):
         d.rounded_rectangle((80, 180, 1000, 700), radius=30, fill=(10, 14, 36, 215), outline=self.farbe, width=4)
         _text(d, (120, 215), s.get("titel", ""), font("black", 54), self.farbe)
-        werte = s.get("werte", [])
+        werte = [{"label": w[0], "wert": w[1], "einheit": w[2] if len(w) > 2 else ""} if isinstance(w, (list, tuple)) else w
+                 for w in s.get("werte", [])]
         for k, w in enumerate(werte[:4]):
             y = 330 + k * 150
             _text(d, (120, y), w.get("label", ""), font("bold", 44), (255, 255, 255))
