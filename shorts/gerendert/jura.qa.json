@@ -155,7 +155,7 @@
   "probleme": []
  },
  "auftraege/jura/2026-53_06_silvesterparty_nachbar.json": {
-  "dauer_s": 35.6,
+  "dauer_s": 39.5,
   "lufs": -14.1,
   "probleme": []
  },
@@ -165,12 +165,12 @@
   "probleme": []
  },
  "auftraege/jura/2026-53_08_neu_2027_teil2_sprit.json": {
-  "dauer_s": 39.5,
+  "dauer_s": 39.1,
   "lufs": -14.2,
   "probleme": []
  },
  "auftraege/jura/2026-53_09_raketenreste_aufraeumen.json": {
-  "dauer_s": 46.0,
+  "dauer_s": 48.2,
   "lufs": -14.1,
   "probleme": []
  },
@@ -190,12 +190,12 @@
   "probleme": []
  },
  "auftraege/jura/2026-53_13_neu_2027_teil3.json": {
-  "dauer_s": 31.9,
+  "dauer_s": 41.6,
   "lufs": -14.1,
   "probleme": []
  },
  "auftraege/jura/2026-53_L1_8_faelle_miete.json": {
-  "dauer_s": 397.7,
+  "dauer_s": 403.3,
   "lufs": -14.1,
   "probleme": []
  }
