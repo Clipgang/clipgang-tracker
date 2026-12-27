@@ -2,18 +2,20 @@
 Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, höchstens 15 Regeln.
 
 ## Regeln
-- 13.12.2026, bestätigt 20.12.2026: Format ist_das_legal ist der Anker (Median 1.013, n = 9). Pro Woche 4× einsetzen (Format-Höchstgrenze), Rest rotiert.
-- 13.12.2026, bestätigt 20.12.2026: Frage im Titel ("<Situation>: Legal?", "Musst du zahlen?") Median 1.003 (n = 13) gegen Aussage 734 (n = 2).
-- 20.12.2026: Miete, Arbeit, Nachbarn, Pakete und Saison-Anlass (Silvester, Winter) tragen den Kanal: Top 3 = Vermieter-Schlüssel 1.041, Paket Nachbar 1.039, unbestelltes Paket 1.037; Böller vor Silvester 1.106 in 41 h. Verkehrsthemen schwach (Gehweg 14, Burger am Steuer 29, Motor warmlaufen 527): höchstens 1 Verkehrsfall pro Woche.
-- 20.12.2026: Kurz halten: Videos unter 40 s Median 925 (n = 5). Sprechtext ca. 110–125 Wörter.
-- 14.12.2026 (Bre): HD-Pixel-Art ist Standard; 3D-Spielzeug-Test gestrichen (Bre 16.12.: "passt so").
-- 14.12.2026 (Recherche, Punkt 27): pro Woche mindestens 3 verschiedene Abläufe, nie mehr als 2 gleiche Urteile hintereinander (Monetarisierungsrisiko "templated content").
+1. 13.12.2026, bestätigt 27.12.2026: Frage im Titel ("<Situation>: Legal?", "Musst du zahlen?", "Darf er das?") Median 806 (n = 18) gegen Aussage 589 (n = 3).
+2. 27.12.2026 (ersetzt "ist_das_legal ist Anker"): Formate rotieren, keins dominiert: was_wuerdest_du_tun 702 (n = 5), neu_ab_2027 572 (n = 4), ist_das_legal 527 (n = 13), mythos_wahrheit 481 (n = 6); drei_dinge 911 (n = 1). Pro Woche jedes Format höchstens 4×.
+3. 20.12.2026, bestätigt 27.12.2026: Persönliche Konflikte (Vermieter, Nachbar, Chef, Paket) und Saison-Anlass (Silvester, Winter, Weihnachten) tragen: Top 3 = Böller vor Silvester 1.264, Paket Nachbar 1.048, Vermieter-Schlüssel 1.041. Verkehr und Technik schwach (Burger 29, Gehweg 15, Balkonkraftwerk 91): höchstens 1 Verkehrsfall pro Woche, keine Technik-Mietthemen.
+4. 20.12.2026, bestätigt 27.12.2026: Kurz halten: unter 40 s Median 598 (n = 10) gegen 40–55 s 414 (n = 10). Sprechtext ca. 100–120 Wörter.
+5. 27.12.2026: Mittag schlägt Abend: 12 Uhr 1.013 (n = 3), 13 Uhr 702 (n = 11), 18 Uhr 690 (n = 4), 19 Uhr 495 (n = 11). Slots ab KW 53: 12:30 und 18:30.
+6. 27.12.2026 (A/B-Test KW 52 loop_teaser_vs_nahtlos, n = 4/4): nahtloses Ende 592 gegen Teaser "Im nächsten Video …" 270. Standard: letzter Satz führt in den Hook; Teaser nur in nummerierten Reihen (Teil 1/2/3).
+7. 14.12.2026 (Bre): HD-Pixel-Art ist Standard.
+8. 14.12.2026 (Recherche, Punkt 27): pro Woche mindestens 3 verschiedene Abläufe, nie mehr als 2 gleiche Urteile hintereinander (Monetarisierungsrisiko "templated content").
 
 ## Hypothesen (testen)
-- 14.12.2026 (Bre): Open/Closed Loops Pflicht. Loop-Art bisher je n = 1 (antwort_ueberrascht 1.039, zweite_regel 542). KW 52 A/B-Test "loop_teaser_vs_nahtlos": A = Teaser "Im nächsten Video …", B = letzter Satz führt nahtlos in den Hook.
-- 20.12.2026: Mittag schlägt Abend (12/13 Uhr Median 1.013/969, n = 3/4; 18/19 Uhr 690/518, n = 4). Slot-Test 12:30/16:00 gegen 13:00/19:00, sobald der Loop-Test ausgewertet ist (KW 1/2027).
-- 20.12.2026: Neue Formate laufen unter Anker, aber ordentlich (mythos_wahrheit 748, neu_ab_2027 734, was_wuerdest_du_tun 520 mit den meisten Kommentaren 1,9/1k). Weiter rotieren; Entscheidung bei n ≥ 4.
-- 20.12.2026: Neues Format drei_dinge ("3 Dinge, die dein Chef im Urlaub nicht darf") in KW 52 als Test (n = 1).
+- 27.12.2026: KW 53 A/B-Test "laenge_kurz_vs_normal": A wie bisher (ca. 35–40 s, 110 Wörter), B ca. 25 s (70–80 Wörter, 2 statt 3 Punkte, gleiche Loops).
+- 27.12.2026: Loop-Arten mit konkreter Folge für den Zuschauer (strafe_hoeher 1.264, eine_sache_verboten 1.030, punkt3_ueberrascht 911, antwort_ueberrascht 875) schlagen Detail-Loops (ausnahme 95, urteil_ganz_neu 91). Alle n ≤ 2; KW 53 nur diese vier Arten plus ein_detail, damit n wächst.
+- 23.12.2026: drei_dinge (911, n = 1) – KW 53 zweite Folge (Silvester), dann bewerten.
+- 27.12.2026: Variante A (Teaser) hatte mehr Kommentare (0,9 vs. 0/1k). Kommentar-Frage vor dem nahtlosen Satz beibehalten.
 - 14.12.2026 (Recherche): Suchbegriff vorn ("Vermieter darf …?") gegen "<Situation>: Legal?" – offen.
-- 16.12.2026: Schnee-Sturz hatte nach 107 h nur 1 Aufruf: in YouTube Studio auf Einschränkung prüfen (Bre/Agent 4).
-- 23.12.2026 (Mittwochs-Check): drei_dinge 829 in 36 h (n = 1), auf Kurs über Kanal-Median (606). Nächste Woche zweite drei_dinge-Folge (z. B. Vermieter), dann bewerten. Balkonkraftwerk 87 in 42 h: technisches Miet-Thema schwach, persönliche Konflikte (Vermieter, Chef, Nachbar) stärker.
+- 16.12.2026: Schnee-Sturz hatte nach 276 h nur 1 Aufruf: in YouTube Studio auf Einschränkung prüfen (Bre/Agent 4).
+- KW 1/2027: Slot-Test 12:30 gegen 16:00.

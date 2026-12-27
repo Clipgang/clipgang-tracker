@@ -2,17 +2,18 @@
 Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, höchstens 15 Regeln.
 
 ## Regeln
-- 13.12.2026 (Bre): Nur Videos mit Nutzwert, die man selbst anwenden kann. Trend-/News-Fakten verboten. Medizinische Themen (Medikamente, Abnehmspritze) tabu.
-- 13.12.2026 (Bre): Konzept "Jeden Tag 1 Minute fitter" mit 4 Reihen (Mach mit, Alltags-Hack, Gym-Basics richtig, 30-Tage-Challenge), Low-Poly-Coach.
-- 16.12.2026 (Bau): 3D-Renderer ist Standard, mindestens zwei Bausteine pro Video (uebung, statistik, bilder, loops, teaser, tag).
-- 20.12.2026: Morgenslot 07:30 schlägt Abend 19:30 deutlich (7 Uhr Median 243, n = 5; 19 Uhr 16, n = 4). Nutzwert für "jetzt gleich" (Frühstück, Mitmachen) morgens.
-- 20.12.2026: Nutzwert schlägt Trend: Top = 7.000 Schritte 878, Frühstück in 2 Min. 604; Flop = Krafttraining +50 % 14, Weihnachtspause 9 (beides altes Trend-Konzept).
+1. 13.12.2026 (Bre): Nur Videos mit Nutzwert, die man selbst anwenden kann. Trend-/News-Fakten verboten. Medizinische Themen (Medikamente, Abnehmspritze) tabu.
+2. 13.12.2026 (Bre): Konzept "Jeden Tag 1 Minute fitter" mit 4 Reihen (Mach mit, Alltags-Hack, Gym-Basics richtig, 30-Tage-Challenge), Low-Poly-Coach.
+3. 16.12.2026 (Bau): 3D-Renderer ist Standard, mindestens zwei Bausteine pro Video (uebung, statistik, bilder, loops, teaser, tag).
+4. 20.12.2026, bestätigt 27.12.2026: Morgenslot schlägt Abend deutlich (07 Uhr Median 346, n = 12; 19 Uhr 152, n = 11). Ab KW 53 beide Slots tagsüber (07:30 und 12:00; 12:00 ist ungetestet, Vergleich nächste Woche), kein 19:30 mehr.
+5. 20.12.2026, bestätigt 27.12.2026: Nutzwert mit konkreter Zahl oder aufgeräumtem Mythos schlägt alles: Top 3 = Dehnen schützt kaum 892, 7.000 Schritte 884, Frühstück in 2 Min. 604; Flop = Krafttraining +50 % 14, Weihnachtspause 10.
+6. 27.12.2026 (A/B-Test KW 52 loop_teaser_vs_nahtlos, n = 4/4): nahtloses Ende 341 gegen Teaser-Karte 158 (Likes 8,2 vs. 3,0). Standard: kein Teaser, außer bei der 30-Tage-Challenge (Teaser auf den nächsten Tag = Abo-Grund).
+7. 27.12.2026: 30-Tage-Challenge verliert abends Folge für Folge (Tag 1 588, Tag 2 209, Tag 3 183, Tag 4 132, Tag 5 110, Tag 6 71). Ab Tag 8 morgens 07:30.
+8. 27.12.2026: Reihe Alltags-Hack stärkste Reihe (302, n = 6) vor Challenge 196 (n = 4), Gym-Basics 159 (n = 1), Mach mit 152 (n = 5). Pro Woche mindestens 4 Alltags-Hacks.
 
 ## Hypothesen (testen)
-- 14.12.2026 (Bre): Open/Closed Loops Pflicht. KW 52 A/B-Test "loop_teaser_vs_nahtlos" (A Teaser-Karte, B ohne Karte, letzter Satz führt in den Hook).
-- 20.12.2026: 30-Tage-Challenge startet in KW 52 (Tag 1–7 abends 19:30). Prüfen, ob die Serie den schwachen Abendslot hebt; sonst ab KW 1 morgens.
-- 20.12.2026: Alltags-Hack mit bekannter Zahl im Titel läuft (7.000 Schritte 878), Alltags-Hack ohne Zahl schwach (Zettel-Trick 20). Hypothese: konkrete Zahl in den Titel.
-- 20.12.2026: Frühstück-Reihe: Teil 1 604 (morgens), Teil 2 11 (abends), Teil 3 399 (morgens, 23 h). Slot erklärt mehr als die Reihe. Teil 4 in KW 52 morgens.
+- 27.12.2026: KW 53 A/B-Test "laenge_kurz_vs_normal": A wie bisher (ca. 35–45 s), B ca. 25 s (2 Punkte, Übung 20 s). Hinweis aus der Auswertung: 40–55 s 346 (n = 4) vor unter 40 s 159 (n = 19) – also eher gegen kurz.
+- 20.12.2026: Alltags-Hack mit Zahl im Titel läuft (7.000 Schritte 884, 11 Minuten 522), ohne Zahl schwach (Zettel-Trick 22).
+- 23.12.2026: Frühstücks-Reihe ermüdet (Teil 4 158): mit Teil 5 (versprochen) beenden.
 - Welche Bausteine halten am längsten? Feld `bausteine` auswerten, sobald Haltedauer in der Statistik steht.
-- 14.12.2026 (Recherche): Kommentar-Antworten als eigene Folge – bisher kaum Kommentare (Erster Kommentar ohne Berechtigung).
-- 23.12.2026 (Mittwochs-Check): Reihe Alltags-Hack stärkste Reihe (Median 445, n = 5; Kanal 225), Mach mit 152 (n = 3), Format zahl 102 (n = 3, nichts mehr davon geplant). Challenge Tag 1 557 in 36 h trotz Abendslot, Tag 2 106 in 12 h: abwarten, ob die Serie hält. Frühstück Teil 4 151 in 48 h: Frühstücks-Reihe ermüdet, nach Teil 5 beenden.
+- 14.12.2026 (Recherche): Kommentar-Antworten als eigene Folge – bisher kaum Kommentare (erster Kommentar ohne Berechtigung).
