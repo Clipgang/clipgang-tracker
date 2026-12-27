@@ -148,5 +148,75 @@
   "dauer_s": 49.3,
   "lufs": -14.1,
   "probleme": []
+ },
+ "auftraege/quizgang/2026-53_01_hauptstaedte.json": {
+  "dauer_s": 41.6,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_02_harry_potter_teil3.json": {
+  "dauer_s": 40.2,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_03_feuerwerk_farben.json": {
+  "dauer_s": 40.1,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_04_vierschanzentournee.json": {
+  "dauer_s": 43.3,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_05_was_ist_aelter.json": {
+  "dauer_s": 49.2,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_06_emoji_games.json": {
+  "dauer_s": 38.5,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_07_berliner_krapfen.json": {
+  "dauer_s": 40.2,
+  "lufs": -14.1,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_08_emoji_disney.json": {
+  "dauer_s": 41.9,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_09_2027_in_zahlen.json": {
+  "dauer_s": 45.5,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_10_logos_marken.json": {
+  "dauer_s": 40.0,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_11_gute_vorsaetze.json": {
+  "dauer_s": 42.7,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_12_darts_wm_teil5.json": {
+  "dauer_s": 44.9,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_13_heilige_drei_koenige.json": {
+  "dauer_s": 47.0,
+  "lufs": -14.0,
+  "probleme": []
+ },
+ "auftraege/quizgang/2026-53_14_gta6_fans.json": {
+  "dauer_s": 40.1,
+  "lufs": -14.1,
+  "probleme": []
  }
 }
