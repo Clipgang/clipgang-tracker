@@ -240,6 +240,10 @@ Vor der Planung `shorts/agenten/lernen_lang.md` lesen und den Test der Woche aus
 - quizgang: `visual: {"typ": "zahlenstrahl", "von", "bis", "einheit"}`; Pfeil springt zur Auflösung auf den Zahlenwert aus `antwort`.
 - kochen: `summe.vergleich: {"text": "Fertig-Set", "preis": 5.18}` zeigt roten durchgestrichenen Sticker und grünen Sparbetrag.
 
+### Weitere neue Bausteine KW 53
+- jura: `szene_typ` balkon_rakete, grenze_feuerwerk, silvesterparty, auto_rakete, boellerreste, fitnessstudio, katze_wohnung (alle mit Ersatz nutzbar).
+- gymfakten: Animation `ausfallschritt_falsch` (rotes Shirt, Frontalansicht, vorderes Knie knickt nach innen); im Auftrag `uebung.falsch: "ausfallschritt_falsch"`.
+
 ## Titel, Beschreibung, Vorschaubild (jedes Video)
 - Titel: max. 60 Zeichen, Neugier + Nutzen, 1 Emoji, 1–2 Hashtags; Muster abwechseln (nicht immer "X-Quiz: …").
 - Beschreibung: 1. Zeile = Frage oder Hook, dann 1–2 Sätze Inhalt, Aufforderung zum Kommentieren und Abonnieren,
