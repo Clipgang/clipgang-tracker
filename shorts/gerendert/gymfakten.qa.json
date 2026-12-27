@@ -233,5 +233,10 @@
   "dauer_s": 34.8,
   "lufs": -14.3,
   "probleme": []
+ },
+ "auftraege/gymfakten/2026-53_L1_neustart_10_min.json": {
+  "dauer_s": 596.6,
+  "lufs": -15.0,
+  "probleme": []
  }
 }
