@@ -160,8 +160,8 @@
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-53_06_silvester_zuschlag.json": {
-  "dauer_s": 30.8,
-  "lufs": -14.4,
+  "dauer_s": 34.8,
+  "lufs": -14.3,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-53_07_maurer.json": {
@@ -185,8 +185,8 @@
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-53_11_bbg_krankenkasse_2027.json": {
-  "dauer_s": 38.3,
-  "lufs": -14.3,
+  "dauer_s": 38.0,
+  "lufs": -14.4,
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-53_12_schaetz_unter_25.json": {
@@ -235,7 +235,7 @@
   "probleme": []
  },
  "auftraege/gehaltscheck/2026-53_L1_10_ausbildungsberufe.json": {
-  "dauer_s": 441.1,
+  "dauer_s": 445.7,
   "lufs": -14.3,
   "probleme": []
  }

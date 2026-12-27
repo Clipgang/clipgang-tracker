@@ -1,3 +1,0 @@
-auftraege/gehaltscheck/2026-53_06_silvester_zuschlag.json
-auftraege/gehaltscheck/2026-53_11_bbg_krankenkasse_2027.json
-auftraege/gehaltscheck/2026-53_L1_10_ausbildungsberufe.json
