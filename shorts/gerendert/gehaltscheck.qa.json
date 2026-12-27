@@ -133,5 +133,110 @@
   "dauer_s": 41.9,
   "lufs": -14.5,
   "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_01_mindestlohn_plus_monat.json": {
+  "dauer_s": 41.2,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_02_schaetz_median_deutschland.json": {
+  "dauer_s": 33.6,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_03_friseur.json": {
+  "dauer_s": 45.4,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_04_berufskraftfahrer.json": {
+  "dauer_s": 35.9,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_05_top5_azubi_bereiche.json": {
+  "dauer_s": 44.7,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_06_silvester_zuschlag.json": {
+  "dauer_s": 30.8,
+  "lufs": -14.4,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_07_maurer.json": {
+  "dauer_s": 44.4,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_08_deutschlandticket_arbeitszeit.json": {
+  "dauer_s": 34.5,
+  "lufs": -14.4,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_09_bundeslaender_gehalt.json": {
+  "dauer_s": 47.7,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_10_altenpflege.json": {
+  "dauer_s": 34.4,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_11_bbg_krankenkasse_2027.json": {
+  "dauer_s": 38.3,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_12_schaetz_unter_25.json": {
+  "dauer_s": 33.5,
+  "lufs": -14.5,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_13_elektroinstallateur.json": {
+  "dauer_s": 44.4,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_14_schaetz_azubi_schnitt.json": {
+  "dauer_s": 32.0,
+  "lufs": -14.5,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_15_midijob_uebergangsbereich.json": {
+  "dauer_s": 32.7,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_16_werkzeugmechaniker.json": {
+  "dauer_s": 34.1,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_17_meister_vs_bachelor.json": {
+  "dauer_s": 39.9,
+  "lufs": -14.4,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_18_homeoffice_pauschale.json": {
+  "dauer_s": 37.0,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_19_schaetz_master_plus.json": {
+  "dauer_s": 29.0,
+  "lufs": -14.2,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_20_mechatroniker.json": {
+  "dauer_s": 42.2,
+  "lufs": -14.3,
+  "probleme": []
+ },
+ "auftraege/gehaltscheck/2026-53_L1_10_ausbildungsberufe.json": {
+  "dauer_s": 441.1,
+  "lufs": -14.3,
+  "probleme": []
  }
 }
