@@ -1,7 +1,0 @@
-auftraege/gymfakten/2026-53_03_challenge_tag9.json
-auftraege/gymfakten/2026-53_04_66_tage_gewohnheit.json
-auftraege/gymfakten/2026-53_06_ausfallschritt_falsch.json
-auftraege/gymfakten/2026-53_08_plank_falsch.json
-auftraege/gymfakten/2026-53_10_neujahr_wach_werden.json
-auftraege/gymfakten/2026-53_12_challenge_tag14.json
-auftraege/gymfakten/2026-53_L1_neustart_10_min.json

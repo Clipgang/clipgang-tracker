@@ -180,13 +180,13 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_03_challenge_tag9.json": {
-  "dauer_s": 30.7,
-  "lufs": -14.7,
+  "dauer_s": 28.7,
+  "lufs": -14.6,
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_04_66_tage_gewohnheit.json": {
-  "dauer_s": 40.9,
-  "lufs": -14.2,
+  "dauer_s": 43.9,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_05_challenge_tag10.json": {
@@ -195,8 +195,8 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_06_ausfallschritt_falsch.json": {
-  "dauer_s": 32.8,
-  "lufs": -14.2,
+  "dauer_s": 32.7,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_07_challenge_tag11.json": {
@@ -205,8 +205,8 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_08_plank_falsch.json": {
-  "dauer_s": 40.4,
-  "lufs": -14.2,
+  "dauer_s": 37.4,
+  "lufs": -14.1,
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_09_challenge_tag12.json": {
@@ -215,7 +215,7 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_10_neujahr_wach_werden.json": {
-  "dauer_s": 31.3,
+  "dauer_s": 33.0,
   "lufs": -14.2,
   "probleme": []
  },
@@ -225,7 +225,7 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_12_challenge_tag14.json": {
-  "dauer_s": 46.9,
+  "dauer_s": 56.0,
   "lufs": -14.4,
   "probleme": []
  },
@@ -235,8 +235,8 @@
   "probleme": []
  },
  "auftraege/gymfakten/2026-53_L1_neustart_10_min.json": {
-  "dauer_s": 596.6,
-  "lufs": -15.0,
+  "dauer_s": 598.9,
+  "lufs": -15.2,
   "probleme": []
  }
 }
