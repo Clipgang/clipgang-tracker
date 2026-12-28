@@ -1,63 +1,63 @@
-# Clipgang Report – 28.12.2026 12:18 Uhr
+# Clipgang Report – 28.12.2026 23:22 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Dili | [WTF ist passiert](https://www.twitch.tv/dili/clip/PowerfulExquisiteFlyVoteNay-37JCMx22aYpDlm4L) | 123 | 20s |
-| 2 | Meloonie | [Echsen Weitwurf](https://www.twitch.tv/meloonie/clip/AmazonianCuriousClipsdadTheRinger-9Okz9nd1aNn2CXRK) | 82 | 17s |
-| 3 | FloydSchov | [voldemort laugh](https://www.twitch.tv/floydschov/clip/ModernRefinedAntTinyFace-nQ2jss-HBLV4XpXX) | 81 | 8s |
-| 4 | Comeganic | [verzweiflung!](https://www.twitch.tv/comeganic/clip/CarefulDifficultDinosaurDeIlluminati-JOrrx5gT_Y7Z_0Lh) | 63 | 32s |
-| 5 | knirpz | [A***hBombe mal anderst](https://www.twitch.tv/knirpz/clip/SolidEndearingHerring4Head-3eEq6Dc93M-mkE7Y) | 61 | 47s |
-| 6 | LiveMamoru | [what?](https://www.twitch.tv/livemamoru/clip/ShortBloodyAyeayeMingLee-DyfghvTuqQluFOOY) | 60 | 30s |
-| 7 | Ranzratte | [weg mit dir](https://www.twitch.tv/ranzratte/clip/CrunchyShinyGrouseFloof-Q-Li6R5IIaWJlUXh) | 51 | 19s |
-| 8 | Inzaynia | [Treibstoff alle](https://www.twitch.tv/inzaynia/clip/DepressedBlatantDillRiPepperonis-HS0v6Op8mB-kzuaS) | 46 | 60s |
-| 9 | knirpz | [Kann man damit jemanden abschießen?](https://www.twitch.tv/knirpz/clip/OnerousHeadstrongPancakeCharlietheUnicorn-oWBfX6Le0De9ipdS) | 40 | 36s |
-| 10 | SelfmadeTV | [Tobi rennt über Katze :(](https://www.twitch.tv/selfmadetv/clip/SneakyCharmingNarwhalDendiFace-kpWqIFaYXCWLsCVG) | 35 | 18s |
-| 11 | sarahley | [Ungewollt geparkt](https://www.twitch.tv/sarahley/clip/RudeBigDonutDerp-Hny8kDZm3bXjFoEm) | 34 | 31s |
-| 12 | Juliversal | [Es gibt hier nichts zu sehen](https://www.twitch.tv/juliversal/clip/SparklingIncredulousQueleaRedCoat-OXBuTrlch3nsN65S) | 32 | 60s |
-| 13 | knirpz | [how to Barrel Roll..](https://www.twitch.tv/knirpz/clip/BillowingCooperativeCobraTinyFace-Y7iWa9WfiPPm89--) | 29 | 60s |
-| 14 | TAURIN_TAURIN | [EINMAL so ein Auto!](https://www.twitch.tv/taurin_taurin/clip/EncouragingDeafShallotCmonBruh-ZX-rFbc_Vz-BJZ93) | 25 | 52s |
-| 15 | LadyOnlyFails | [AFK Verhaftet](https://www.twitch.tv/ladyonlyfails/clip/AttractivePluckyBobaDBstyle-kV7nz77aOHVV9a7I) | 24 | 29s |
+| 1 | Ranzratte | [weg mit dir](https://www.twitch.tv/ranzratte/clip/CrunchyShinyGrouseFloof-Q-Li6R5IIaWJlUXh) | 156 | 19s |
+| 2 | LiveMamoru | [what?](https://www.twitch.tv/livemamoru/clip/ShortBloodyAyeayeMingLee-DyfghvTuqQluFOOY) | 125 | 30s |
+| 3 | SelfmadeTV | [Tobi rennt über Katze :(](https://www.twitch.tv/selfmadetv/clip/SneakyCharmingNarwhalDendiFace-kpWqIFaYXCWLsCVG) | 88 | 18s |
+| 4 | Meloonie | [Out of Nowhere](https://www.twitch.tv/meloonie/clip/ProtectivePunchySrirachaRuleFive-I9iM6CG7E7R8KSIV) | 44 | 30s |
+| 5 | SelfmadeTV | [Karma für die Katzen](https://www.twitch.tv/selfmadetv/clip/LittleDistinctPanPhilosoraptor-BKXXHqMNsBwJdJG9) | 39 | 24s |
+| 6 | majahochhalterr | [Praktikum bei Polizei](https://www.twitch.tv/majahochhalterr/clip/PopularImpossibleStorkDAESuppy-Cay7hbNzqJLnVCd0) | 39 | 30s |
+| 7 | Gurupathie | [Lebensqualität](https://www.twitch.tv/gurupathie/clip/TrustworthyBovineClintmullinsTTours-IfL-RpaAlqyrdvPX) | 37 | 60s |
+| 8 | budibros | [Da geht die Fantasie wieder bisschen durch .... SOoooOOoo](https://www.twitch.tv/budibros/clip/PluckySincereOysterFrankerZ-As1kFp99xENfshpR) | 34 | 5s |
+| 9 | Gurupathie | [wie oft](https://www.twitch.tv/gurupathie/clip/ThoughtfulPrettyGazelleCurseLit-ermMDzK9xNc98DLB) | 34 | 49s |
+| 10 | Herr_Currywurst | [Sniet ist gekommen](https://www.twitch.tv/herr_currywurst/clip/EnergeticRacyHorseradishTakeNRG-P7nt6oSbIL_Pn9Wh) | 33 | 30s |
+| 11 | Gert_Og | [Körper explodiert 🤣](https://www.twitch.tv/gert_og/clip/RamshackleBadSamosaPhilosoraptor-73yktMZTErBsjVKk) | 25 | 20s |
+| 12 | booy070401 | [Geile Lecks](https://www.twitch.tv/booy070401/clip/DeliciousConcernedSangDoggo-UXVw1Ko5_NAxOc2O) | 23 | 5s |
+| 13 | FloydSchov | [🔥 UNBEMERKT IN DEN KNAST EINBRECHEN 🔥 / !VPN !holy !prep !aim #werbung](https://www.twitch.tv/floydschov/clip/HedonisticAntsyPeppermintTwitchRPG-iDJouTvIeywbQFMJ) | 23 | 30s |
+| 14 | FloydSchov | [was versucht er da?](https://www.twitch.tv/floydschov/clip/CleanAttractiveAdminBCouch-TU3O2TQKczN8P2gH) | 22 | 8s |
+| 15 | PaterJudas | [Harald Tamagotchi](https://www.twitch.tv/paterjudas/clip/BombasticTrappedFriseeFUNgineer-bn1tMslQApkDZjT_) | 20 | 10s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| FloydSchov | 426 | 🔥INSASSEN AUS DEM KNAST BEFREIEN 🔥 / !VPN !holy !prep !aim #werbung |
-| Meloonie | 337 | T-360 bis Weihnachten / !bluebrixx !instick |
-| majahochhalterr | 212 | 48 STUNDEN STREAMMM !sub !IRL !Insta !DC !justChatting |
-| Kowinjo | 116 | 📸 Community Clip-Contest Vorauswahl & GTA VI Story-Fortsetzung (93 %)  |
-| CmdKrieger | 112 | Jahresendspurt - !Motocaddy - !holy !gewicht !subcount |
-| Pickelbub | 108 | TESTSCHTREAM GTA 6   326/26  !hope  👈 🇩🇪 FSK 18 + /  !gameattack / #WE |
-| Karagorni | 104 | GTA 6 ist Liebe !rog !socials !pc !rocketgames |
-| katebionic | 92 | Mein erster böser Run: HELP! Lost Robohand goes EVIL in GTA VI (65%) |
-| AeriStrife | 81 | [BLIND] VICE CITY - 037 - Wir spielen Entspannt - KAPITEL 4 (92%)  /   |
-| Commander__Keule | 51 | 🔴GTA 6 Grind & Nebenmissionen🔥Die Elite Streamt🎶[18+]❗merch ❗Brixies ❗ |
-| RedErr0r | 32 | [66/100] AffiPlus🌴GTA VI - Wer den Pfennig nicht ehrt, ist des Bankübe |
-| jPTV_97 | 30 | 🌴 GTA 6 / Heute Vollgas durch die Story & diverse Vorgärten! 💀 / 🔥um 2 |
-| NadiiXvx | 28 | 🦩 GTA VI 🦩 Was in Vice City passiert, bleibt in Vice City Part 2 [DROP |
-| DerProffel | 27 | GTA 6 🦩 Let's Play auf 100% + Trophäen Guides + Herausforderungen + Sa |
-| xSquiizyy | 25 | 🔴UNENTDECKT FLUGZEUG HOLEN + Fortnite / !prime / !cc / !yt / !insta |
+| Timgioh | 977 | Gute Laune ist Pflicht, Skill ist Optional ! |
+| SelfmadeTV | 462 | GTA Bruch Challenge wird mich nicht brechen! @anonym !kalender |
+| Herr_Currywurst | 249 | 🔥 JAHRES GTA6 FINALATHON 🔥 LETZTE MONTAGS ARSCHTRITT SAUSE 🥳 WO soll d |
+| malinskaa | 209 | 🔥🌴GTA 6 VICE CITY - (73%) 🌴🔥 /❗️dc ❗️insta ❗️tiktok |
+| Karagorni | 149 | GTA 6 ist Liebe !rog !socials !pc !rocketgames |
+| jejelopes | 135 | Irgendwo im nirgendwo, Hauptsache Nachtschicht 💕 GTA |
+| Wolverous | 123 | 🔴 84,7% GTA 6 / Road To 100% / TAG 29 / Mühsam ernährt sich der Jason. |
+| rixordo | 104 | 🌴 STORY WIRD HEUTE ZUENDE GESPIELT! 🌴 !chatter / DROPS, 60FPS & DLSS5  |
+| Der_Mattze | 93 | 🎄🎄 EINFACH LIEBE DAS GAME 💰🔥 / !liebe / !Merch / !Watchtime / !Energy  |
+| Zaiyana | 74 | Ich habe Urlaub, also wird gezooooooockt! / Buch 4, Kap. 196 /  !Mitsp |
+| lilith_147 | 69 | ⛧It Take(s) 2 ⛧ !emp !ubisoftpartner #ubisoftpartner #werbung |
+| Cengo | 65 | [DROPS ✅] UNAUFGEDECKT GANG GEBIETE! / !prime / !sub / !verlosung / !s |
+| tinNendo | 54 | weihnachten: the aftermath (Kapitel 2) !radio |
+| amsterdam81 | 53 | GTA VI Kapitel 4 beenden so Gott will |
+| Emith_ | 49 | 🫡🍺 Immerhin schon Montag / Gaming-Rentner Ultimate Simping Livestream  |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Dili | 141 | 2 | – | – |
-| knirpz | 130 | 3 | – | – |
-| FloydSchov | 104 | 5 | 426 | 0,24 |
-| Meloonie | 85 | 4 | 337 | 0,25 |
-| Ranzratte | 70 | 2 | – | – |
-| Comeganic | 66 | 4 | – | – |
-| SelfmadeTV | 64 | 5 | – | – |
-| Herr_Currywurst | 61 | 3 | – | – |
-| LiveMamoru | 60 | 1 | 5 | 12,0 |
-| Inzaynia | 46 | 1 | – | – |
-| budibros | 39 | 6 | – | – |
-| jPTV_97 | 38 | 14 | 30 | 1,27 |
-| sarahley | 34 | 1 | – | – |
-| Juliversal | 32 | 1 | – | – |
-| Einweggrill90 | 31 | 17 | – | – |
+| Ranzratte | 156 | 1 | – | – |
+| SelfmadeTV | 144 | 3 | 462 | 0,31 |
+| LiveMamoru | 125 | 1 | – | – |
+| Gurupathie | 71 | 2 | – | – |
+| Herr_Currywurst | 70 | 5 | 249 | 0,28 |
+| FloydSchov | 56 | 5 | – | – |
+| Meloonie | 47 | 4 | – | – |
+| duffalgan | 43 | 20 | 11 | 3,91 |
+| malinskaa | 40 | 7 | 209 | 0,19 |
+| majahochhalterr | 39 | 1 | – | – |
+| jPTV_97 | 38 | 14 | – | – |
+| budibros | 37 | 2 | – | – |
+| Zaiyana | 34 | 6 | 74 | 0,46 |
+| Timgioh | 26 | 17 | 977 | 0,03 |
+| Gert_Og | 25 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
