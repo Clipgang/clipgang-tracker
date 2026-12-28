@@ -88,3 +88,4 @@
 | 27.12. 08:06 | 27.12. 19:30 | Ganz entspannt Motorrad fahren in GTA 6… 😳 #gta6 #shorts | https://youtube.com/shorts/ewoAB-UcFfY | private, uploaded |
 | 28.12. 07:54 | 28.12. 12:30 | Neue Disziplin in GTA 6: Echsen-Weitwurf 🦎 #gta6 #shorts | https://youtube.com/shorts/OaNAvBa2rek | private, uploaded |
 | 28.12. 07:56 | 28.12. 16:30 | Ungewollt auf dem Brückenpfeiler geparkt 😭 #gta6 #shorts | https://youtube.com/shorts/APKAlYCcnkY | private, uploaded |
+| 28.12. 07:58 | 28.12. 19:30 | WTF ist da gerade passiert?! 😳 #gta6 #shorts | https://youtube.com/shorts/hiNtLV0y_VU | private, uploaded |
