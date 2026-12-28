@@ -4820,7 +4820,7 @@
  {
   "datum": "2026-12-28",
   "abos": 3,
-  "aufrufe": 9199,
+  "aufrufe": 10841,
   "videos": [
    {
     "video": "NtUYDWdnjbE",
@@ -4837,7 +4837,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T11:30:00+01:00",
     "status": "public",
-    "alter_h": 332.4,
+    "alter_h": 348.1,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -4857,7 +4857,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T17:30:00+01:00",
     "status": "public",
-    "alter_h": 326.4,
+    "alter_h": 342.1,
     "aufrufe": 2,
     "likes": 0,
     "kommentare": 0
@@ -4877,7 +4877,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T11:30:00+01:00",
     "status": "public",
-    "alter_h": 308.4,
+    "alter_h": 324.1,
     "aufrufe": 158,
     "likes": 1,
     "kommentare": 0
@@ -4897,7 +4897,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T17:30:00+01:00",
     "status": "public",
-    "alter_h": 302.4,
+    "alter_h": 318.1,
     "aufrufe": 121,
     "likes": 0,
     "kommentare": 0
@@ -4917,7 +4917,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T11:30:00+01:00",
     "status": "public",
-    "alter_h": 284.4,
+    "alter_h": 300.1,
     "aufrufe": 119,
     "likes": 0,
     "kommentare": 0
@@ -4937,7 +4937,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T17:30:00+01:00",
     "status": "public",
-    "alter_h": 278.4,
+    "alter_h": 294.1,
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0
@@ -4957,7 +4957,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T11:30:00+01:00",
     "status": "public",
-    "alter_h": 260.4,
+    "alter_h": 276.1,
     "aufrufe": 139,
     "likes": 1,
     "kommentare": 0
@@ -4977,7 +4977,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T17:30:00+01:00",
     "status": "public",
-    "alter_h": 254.4,
+    "alter_h": 270.1,
     "aufrufe": 9,
     "likes": 0,
     "kommentare": 0
@@ -4997,7 +4997,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T11:30:00+01:00",
     "status": "public",
-    "alter_h": 236.4,
+    "alter_h": 252.1,
     "aufrufe": 469,
     "likes": 1,
     "kommentare": 0
@@ -5017,7 +5017,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T17:30:00+01:00",
     "status": "public",
-    "alter_h": 230.4,
+    "alter_h": 246.1,
     "aufrufe": 164,
     "likes": 1,
     "kommentare": 0
@@ -5037,7 +5037,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T11:30:00+01:00",
     "status": "public",
-    "alter_h": 212.4,
+    "alter_h": 228.1,
     "aufrufe": 7,
     "likes": 0,
     "kommentare": 0
@@ -5057,7 +5057,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T17:30:00+01:00",
     "status": "public",
-    "alter_h": 206.4,
+    "alter_h": 222.1,
     "aufrufe": 869,
     "likes": 2,
     "kommentare": 1
@@ -5077,7 +5077,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T11:30:00+01:00",
     "status": "public",
-    "alter_h": 188.4,
+    "alter_h": 204.1,
     "aufrufe": 704,
     "likes": 2,
     "kommentare": 0
@@ -5097,7 +5097,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T17:30:00+01:00",
     "status": "public",
-    "alter_h": 182.4,
+    "alter_h": 198.1,
     "aufrufe": 633,
     "likes": 0,
     "kommentare": 0
@@ -5117,7 +5117,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T11:30:00+01:00",
     "status": "public",
-    "alter_h": 164.4,
+    "alter_h": 180.1,
     "aufrufe": 408,
     "likes": 3,
     "kommentare": 0
@@ -5137,7 +5137,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T17:30:00+01:00",
     "status": "public",
-    "alter_h": 158.4,
+    "alter_h": 174.1,
     "aufrufe": 624,
     "likes": 1,
     "kommentare": 0
@@ -5157,8 +5157,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T11:30:00+01:00",
     "status": "public",
-    "alter_h": 140.4,
-    "aufrufe": 395,
+    "alter_h": 156.1,
+    "aufrufe": 397,
     "likes": 1,
     "kommentare": 1
    },
@@ -5177,7 +5177,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T17:30:00+01:00",
     "status": "public",
-    "alter_h": 134.4,
+    "alter_h": 150.1,
     "aufrufe": 973,
     "likes": 2,
     "kommentare": 0
@@ -5197,8 +5197,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T11:30:00+01:00",
     "status": "public",
-    "alter_h": 116.4,
-    "aufrufe": 830,
+    "alter_h": 132.1,
+    "aufrufe": 831,
     "likes": 3,
     "kommentare": 0
    },
@@ -5217,7 +5217,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T17:30:00+01:00",
     "status": "public",
-    "alter_h": 110.4,
+    "alter_h": 126.1,
     "aufrufe": 77,
     "likes": 0,
     "kommentare": 0
@@ -5237,7 +5237,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T11:30:00+01:00",
     "status": "public",
-    "alter_h": 92.4,
+    "alter_h": 108.1,
     "aufrufe": 558,
     "likes": 4,
     "kommentare": 0
@@ -5257,8 +5257,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T17:30:00+01:00",
     "status": "public",
-    "alter_h": 86.4,
-    "aufrufe": 280,
+    "alter_h": 102.1,
+    "aufrufe": 281,
     "likes": 0,
     "kommentare": 0
    },
@@ -5277,7 +5277,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-25T11:30:00+01:00",
     "status": "public",
-    "alter_h": 68.4,
+    "alter_h": 84.1,
     "aufrufe": 491,
     "likes": 0,
     "kommentare": 0
@@ -5297,8 +5297,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-25T17:30:00+01:00",
     "status": "public",
-    "alter_h": 62.4,
-    "aufrufe": 543,
+    "alter_h": 78.1,
+    "aufrufe": 544,
     "likes": 1,
     "kommentare": 0
    },
@@ -5317,8 +5317,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-26T11:30:00+01:00",
     "status": "public",
-    "alter_h": 44.4,
-    "aufrufe": 397,
+    "alter_h": 60.1,
+    "aufrufe": 421,
     "likes": 0,
     "kommentare": 0
    },
@@ -5337,7 +5337,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-26T17:00:00+01:00",
     "status": "public",
-    "alter_h": 38.9,
+    "alter_h": 54.6,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -5357,8 +5357,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-27T11:30:00+01:00",
     "status": "public",
-    "alter_h": 20.4,
-    "aufrufe": 544,
+    "alter_h": 36.1,
+    "aufrufe": 570,
     "likes": 0,
     "kommentare": 0
    },
@@ -5377,9 +5377,9 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-27T17:30:00+01:00",
     "status": "public",
-    "alter_h": 14.4,
-    "aufrufe": 789,
-    "likes": 0,
+    "alter_h": 30.1,
+    "aufrufe": 923,
+    "likes": 1,
     "kommentare": 0
    },
    {
@@ -5396,9 +5396,9 @@
     "dauer_s": 41.2,
     "kommentar_gesetzt": false,
     "slot": "2026-12-28T08:30:00+01:00",
-    "status": "private",
-    "alter_h": -0.6,
-    "aufrufe": 0,
+    "status": "public",
+    "alter_h": 15.1,
+    "aufrufe": 133,
     "likes": 0,
     "kommentare": 0
    },
@@ -5416,11 +5416,11 @@
     "dauer_s": 33.6,
     "kommentar_gesetzt": false,
     "slot": "2026-12-28T11:30:00+01:00",
-    "status": "private",
-    "alter_h": -3.6,
-    "aufrufe": 0,
+    "status": "public",
+    "alter_h": 12.1,
+    "aufrufe": 496,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 1
    },
    {
     "video": "KAx5jAoDf3s",
@@ -5436,8 +5436,48 @@
     "dauer_s": 45.4,
     "kommentar_gesetzt": false,
     "slot": "2026-12-28T17:30:00+01:00",
+    "status": "public",
+    "alter_h": 6.1,
+    "aufrufe": 61,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "HuuEItO5riI",
+    "auftrag": "auftraege/gehaltscheck/2026-53_04_berufskraftfahrer.json",
+    "format": "beruf_raten",
+    "titel": "Berufskraftfahrer: So viel verdient man wirklich 💶 #gehalt #beruf",
+    "reihe": "Was verdient eigentlich …?",
+    "titel_muster": "was_verdient",
+    "hook_art": "frage",
+    "loop_art": "zahl_raten",
+    "test": "laenge_kurz_vs_normal:B",
+    "stunde": 8,
+    "dauer_s": 35.9,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-29T08:30:00+01:00",
     "status": "private",
-    "alter_h": -9.6,
+    "alter_h": -8.9,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "87LLwVfJ9tY",
+    "auftrag": "auftraege/gehaltscheck/2026-53_05_top5_azubi_bereiche.json",
+    "format": "ranking",
+    "titel": "Azubi-Gehalt: Hier verdienst du am meisten 🧰 #ausbildung #gehalt",
+    "reihe": "Top 5",
+    "titel_muster": "top5_platz1",
+    "hook_art": "aussage",
+    "loop_art": "platz1",
+    "test": "laenge_kurz_vs_normal:A",
+    "stunde": 11,
+    "dauer_s": 44.7,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-29T11:30:00+01:00",
+    "status": "private",
+    "alter_h": -11.9,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
