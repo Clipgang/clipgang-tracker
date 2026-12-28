@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 27.12.2026 22:25 UTC)
+# Auswertung für die Agenten (Stand 28.12.2026 06:52 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -70,7 +70,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | ende_teaser_vs_kommentar:A | 5 | 220 | 13.6 | 0.6 |
 | ende_teaser_vs_kommentar:B | 5 | 94 | 8.2 | 1.0 |
 
-**Top 3:** 1074 – Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz | 1056 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 930 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz
+**Top 3:** 1075 – Darts-WM Teil 3: Diese Favoriten sind schon raus 🎯 #darts #quiz | 1056 – Harry Potter: Nur echte Fans wissen Frage 5 ⚡ #harrypotter #quiz | 930 – Was ist älter: Adventskranz oder Coca-Cola? 🕯️ #geschichte #quiz
 **Flop 3:** 20 – Weltall-Quiz: Wie weit reicht dein Wissen? 🪐 #quiz | 11 – Sport-Quiz: Bist du ein echter Fan? ⚽ #quiz | 8 – Essens-Quiz: Weißt du, was du isst? 🍕 #quiz
 
 ## DuhastRECHT (jura), 31 Shorts
@@ -80,7 +80,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | Arbeit | 2 | 806 | 5.0 | 0.0 |
-| Neu ab 2027 | 1 | 481 | 2.1 | 0.0 |
+| Neu ab 2027 | 1 | 482 | 2.1 | 0.0 |
 | Miete | 3 | 474 | 2.7 | 0.9 |
 | Kaufen | 3 | 354 | 6.6 | 0.0 |
 | Familie | 1 | 95 | 0.0 | 0.0 |
@@ -90,7 +90,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | drei_dinge | 1 | 911 | 5.5 | 0.0 |
-| was_wuerdest_du_tun | 6 | 617 | 7.9 | 0.6 |
+| was_wuerdest_du_tun | 6 | 618 | 7.9 | 0.6 |
 | neu_ab_2027 | 4 | 572 | 1.2 | 0.0 |
 | ist_das_legal | 13 | 527 | 7.9 | 0.4 |
 | mythos_wahrheit | 7 | 495 | 4.9 | 0.0 |
@@ -102,9 +102,9 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | drei_dinge_nicht_darf | 1 | 911 | 5.5 | 0.0 |
 | Frage im Titel | 18 | 806 | 7.9 | 0.3 |
 | frage_muss_ich | 1 | 702 | 4.3 | 0.0 |
-| Aussage | 3 | 589 | 1.0 | 0.0 |
-| frage_wer_zahlt | 1 | 532 | 3.8 | 0.0 |
-| neu_ab_datum | 1 | 481 | 2.1 | 0.0 |
+| Aussage | 3 | 591 | 1.0 | 0.0 |
+| frage_wer_zahlt | 1 | 533 | 3.8 | 0.0 |
+| neu_ab_datum | 1 | 482 | 2.1 | 0.0 |
 | mythos_aussage | 3 | 354 | 6.6 | 0.0 |
 | situation_legal | 2 | 282 | 1.8 | 1.8 |
 | frage_zurueck | 1 | 95 | 0.0 | 0.0 |
@@ -115,23 +115,23 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | aussage | 1 | 911 | 5.5 | 0.0 |
 | frage | 13 | 554 | 6.6 | 0.4 |
-| schock_zahl | 1 | 532 | 3.8 | 0.0 |
+| schock_zahl | 1 | 533 | 3.8 | 0.0 |
 | situation | 3 | 184 | 4.7 | 0.0 |
 
 **Loop-Art**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| strafe_hoeher | 1 | 1266 | 11.1 | 0.0 |
+| strafe_hoeher | 1 | 1267 | 11.0 | 0.0 |
 | eine_sache_verboten | 1 | 1030 | 8.7 | 0.0 |
 | punkt3_ueberrascht | 1 | 911 | 5.5 | 0.0 |
 | antwort_ueberrascht | 2 | 875 | 9.1 | 1.1 |
-| gehoerst_du_dazu | 1 | 589 | 0.0 | 0.0 |
+| gehoerst_du_dazu | 1 | 591 | 0.0 | 0.0 |
 | zweite_regel | 1 | 554 | 0.0 | 0.0 |
 | ein_detail | 2 | 542 | 4.6 | 0.0 |
 | frist_raten | 1 | 529 | 7.6 | 0.0 |
 | legaler_weg | 1 | 500 | 6.0 | 0.0 |
-| dritte_regel | 1 | 481 | 2.1 | 0.0 |
+| dritte_regel | 1 | 482 | 2.1 | 0.0 |
 | ein_schritt | 1 | 467 | 6.4 | 0.0 |
 | wer_zahlt | 2 | 358 | 5.6 | 0.0 |
 | beweis_reicht | 1 | 354 | 2.8 | 0.0 |
@@ -142,7 +142,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 12:00 | 3 | 1013 | 10.5 | 0.0 |
+| 12:00 | 3 | 1014 | 10.5 | 0.0 |
 | 18:00 | 4 | 690 | 3.7 | 0.8 |
 | 13:00 | 12 | 616 | 7.9 | 0.4 |
 | 19:00 | 12 | 514 | 3.6 | 0.0 |
@@ -151,17 +151,17 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| unter 40 s | 10 | 599 | 5.9 | 0.3 |
+| unter 40 s | 10 | 600 | 5.9 | 0.3 |
 | 40–55 s | 12 | 478 | 5.2 | 0.2 |
 
 **A/B-Tests (name:variante)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| loop_teaser_vs_nahtlos:B | 5 | 532 | 4.0 | 0.0 |
+| loop_teaser_vs_nahtlos:B | 5 | 533 | 4.0 | 0.0 |
 | loop_teaser_vs_nahtlos:A | 5 | 354 | 4.9 | 0.6 |
 
-**Top 3:** 1266 – Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester | 1048 – Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket | 1041 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete
+**Top 3:** 1267 – Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester | 1048 – Paket vom Nachbarn kaputt: Musst du zahlen? 📦 #recht #paket | 1041 – Vermieter behält heimlich einen Schlüssel: Legal? 🔑 #recht #miete
 **Flop 3:** 29 – Burger beim Autofahren: Erlaubt oder Bußgeld? 🍔 #recht #auto | 15 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 1 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
 
 ## Lohn LOGIK (gehaltscheck), 24 Shorts
@@ -172,16 +172,16 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | Job-Hack | 1 | 830 | 3.6 | 0.0 |
 | Schätz mal! | 2 | 626 | 1.6 | 0.0 |
-| Top 5 | 2 | 583 | 1.7 | 0.0 |
-| Lohn-News | 1 | 555 | 7.2 | 0.0 |
+| Top 5 | 2 | 584 | 1.7 | 0.0 |
+| Lohn-News | 1 | 558 | 7.2 | 0.0 |
 | Was verdient eigentlich …? | 4 | 402 | 2.9 | 0.7 |
 
 **Format**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| ranking | 4 | 583 | 1.0 | 0.0 |
-| news | 1 | 555 | 7.2 | 0.0 |
+| ranking | 4 | 584 | 1.0 | 0.0 |
+| news | 1 | 558 | 7.2 | 0.0 |
 | schaetz_mal | 6 | 374 | 2.0 | 0.0 |
 | rechnung | 5 | 329 | 3.0 | 0.4 |
 | vergleich | 6 | 267 | 3.3 | 0.7 |
@@ -193,8 +193,8 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | job_hack_geld | 1 | 830 | 3.6 | 0.0 |
 | schaetz_mal | 2 | 626 | 1.6 | 0.0 |
-| top5_platz1 | 2 | 583 | 1.7 | 0.0 |
-| neu_ab_2027 | 1 | 555 | 7.2 | 0.0 |
+| top5_platz1 | 2 | 584 | 1.7 | 0.0 |
+| neu_ab_2027 | 1 | 558 | 7.2 | 0.0 |
 | beruf_vs_beruf | 3 | 408 | 3.1 | 0.0 |
 | was_verdient | 1 | 395 | 2.5 | 2.5 |
 | Aussage | 11 | 158 | 1.9 | 0.3 |
@@ -205,7 +205,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | schock_zahl | 2 | 727 | 2.8 | 0.0 |
-| aussage | 2 | 548 | 4.6 | 0.0 |
+| aussage | 2 | 550 | 4.5 | 0.0 |
 | frage | 6 | 402 | 2.3 | 0.4 |
 
 **Loop-Art**
@@ -214,12 +214,12 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | wert_eines_tages | 1 | 830 | 3.6 | 0.0 |
 | zahl_raten | 2 | 626 | 1.6 | 0.0 |
-| platz1 | 2 | 583 | 1.7 | 0.0 |
-| ausnahme | 1 | 555 | 7.2 | 0.0 |
+| platz1 | 2 | 584 | 1.7 | 0.0 |
+| ausnahme | 1 | 558 | 7.2 | 0.0 |
 | unterschied_pro_monat | 1 | 491 | 0.0 | 0.0 |
 | unterschied_pro_jahr | 1 | 408 | 7.4 | 0.0 |
 | vergleich_pflege | 1 | 395 | 2.5 | 2.5 |
-| gewinner_raten | 1 | 76 | 0.0 | 0.0 |
+| gewinner_raten | 1 | 77 | 0.0 | 0.0 |
 
 **Uhrzeit (UTC+1)**
 
@@ -232,14 +232,14 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 40–55 s | 5 | 542 | 2.2 | 0.4 |
+| 40–55 s | 5 | 543 | 2.2 | 0.4 |
 | unter 40 s | 17 | 395 | 2.7 | 0.2 |
 
 **A/B-Tests (name:variante)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| loop_teaser_vs_nahtlos:B | 5 | 542 | 3.2 | 0.5 |
+| loop_teaser_vs_nahtlos:B | 5 | 543 | 3.2 | 0.5 |
 | loop_teaser_vs_nahtlos:A | 5 | 491 | 2.7 | 0.0 |
 
 **Top 3:** 973 – Schätz mal: Was bringt Mindestlohn im Jahr? 💶 #mindestlohn #gehalt | 869 – Ab diesem Gehalt steigt dein Rentenbeitrag nicht mehr 🤔 #rente #gehalt | 830 – Resturlaub weg am 31.12.? So viel Geld steckt drin 🏖️ #urlaub #gehalt
