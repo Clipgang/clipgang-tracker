@@ -1,63 +1,63 @@
-# Clipgang Report – 29.12.2026 18:12 Uhr
+# Clipgang Report – 30.12.2026 00:31 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | JenNyan | [yeee](https://www.twitch.tv/jennyan/clip/DifferentReliableCarrotDeIlluminati-Iy9JB-kgDtqK-waD) | 124 | 30s |
-| 2 | Timgioh | [timhast du julia gecrackt](https://www.twitch.tv/timgioh/clip/RacyDependableDiscOMGScoots-Xh7LGJc-_u8oOYsq) | 106 | 29s |
-| 3 | jejelopes | [Teezy wird hübsch gemacht zur Prinzessin](https://www.twitch.tv/jejelopes/clip/EnthusiasticViscousPoultryPeteZarollTie-5mgyTSlX7kwyJE9M) | 59 | 60s |
-| 4 | Timgioh | [nmn](https://www.twitch.tv/timgioh/clip/BlazingCrackyShrimpImGlitch-objZ4_DaXfgVFN3-) | 54 | 60s |
-| 5 | Timgioh | [TIM KAUT WASSER](https://www.twitch.tv/timgioh/clip/SillySpineyRabbitBloodTrail-CQg20K1MqLoWJKI2) | 52 | 30s |
-| 6 | willmannlive | [10k vor silvester?](https://www.twitch.tv/willmannlive/clip/GoldenBraveSoybeanUncleNox-9Ft8nVjcf6tlOp7F) | 44 | 17s |
-| 7 | Timgioh | [mmm](https://www.twitch.tv/timgioh/clip/YummyDeadEmuRaccAttack-V9J20KpgJKtfHuKx) | 42 | 60s |
-| 8 | malinskaa | [Schlaganfall](https://www.twitch.tv/malinskaa/clip/ClumsyLivelyNewtPrimeMe-GhO_ZCnYh6eaxsqz) | 39 | 8s |
-| 9 | Herr_Currywurst | [Uwe disst Curry heut richtig](https://www.twitch.tv/herr_currywurst/clip/BlightedOnerousWhaleFutureMan-lEq-D0T3FXodEJiB) | 37 | 15s |
-| 10 | malinskaa | [DAS üben wir nochmal 🤣](https://www.twitch.tv/malinskaa/clip/GlamorousHardShieldNinjaGrumpy-uySXSQu7HTf52l7U) | 37 | 30s |
-| 11 | fabiovamoz | [da waren 4](https://www.twitch.tv/fabiovamoz/clip/CulturedLitigiousDonutKeepo-guwck27k3OCxR9X1) | 36 | 36s |
-| 12 | Timgioh | [nnn](https://www.twitch.tv/timgioh/clip/AbstemiousPleasantRaccoonOpieOP-ZRCFo_bhxKGWp0yo) | 31 | 60s |
-| 13 | Timgioh | [beef](https://www.twitch.tv/timgioh/clip/SuperSullenSlothANELE-3h73xznVwMLEYd9k) | 30 | 30s |
-| 14 | Timgioh | [bos](https://www.twitch.tv/timgioh/clip/AltruisticTawdryWasabiHassaanChop-lHBvC1OI03inI2mx) | 29 | 30s |
-| 15 | EmJay | [Polizei dein Helfer](https://www.twitch.tv/emjay/clip/SmallGracefulHamKappaClaus-eIK4GTdI2cTpUWIJ) | 28 | 60s |
+| 1 | JenNyan | [yeee](https://www.twitch.tv/jennyan/clip/DifferentReliableCarrotDeIlluminati-Iy9JB-kgDtqK-waD) | 190 | 30s |
+| 2 | Fibii | [Augen aufmachen](https://www.twitch.tv/fibii/clip/SpeedyGlutenFreeAniseTBTacoLeft-g7O14o6Dv4ngJ017) | 172 | 11s |
+| 3 | jejelopes | [Teezy wird hübsch gemacht zur Prinzessin](https://www.twitch.tv/jejelopes/clip/EnthusiasticViscousPoultryPeteZarollTie-5mgyTSlX7kwyJE9M) | 98 | 60s |
+| 4 | rewinside | [Rewi entdeckt einen brennenden Satelliten in GTA VI](https://www.twitch.tv/rewinside/clip/NiceEagerWombatChefFrank-LmaogHE-DhOG4Ti5) | 79 | 49s |
+| 5 | willmannlive | [10k vor silvester?](https://www.twitch.tv/willmannlive/clip/GoldenBraveSoybeanUncleNox-9Ft8nVjcf6tlOp7F) | 60 | 17s |
+| 6 | FloydSchov | [da sieht man: der bewegt sich](https://www.twitch.tv/floydschov/clip/GoodEnchantingCobraPupper-ncxqRbJQT2o3HV9t) | 47 | 5s |
+| 7 | Fibii | [Kein Bock mehr auf GTA 6](https://www.twitch.tv/fibii/clip/BlushingDeliciousLarkVoHiYo-1URbjjLAQuT8_E3X) | 37 | 30s |
+| 8 | DerHardi | [Damit hat niemand gerechnet](https://www.twitch.tv/derhardi/clip/RelentlessProtectiveCoyoteFunRun-8evN7TokiaiHNjVQ) | 36 | 30s |
+| 9 | EmJay | [Polizei dein Helfer](https://www.twitch.tv/emjay/clip/SmallGracefulHamKappaClaus-eIK4GTdI2cTpUWIJ) | 32 | 60s |
+| 10 | STENGERT | [Menschlicher Türöffner regelt :D](https://www.twitch.tv/stengert/clip/TenderAmazingSandstormBatChest-U2LR4Hb8yFa1g4f8) | 32 | 12s |
+| 11 | Fibii | [GTA 6 tut körperlich weh](https://www.twitch.tv/fibii/clip/AmorphousVenomousWasabiBuddhaBar-N6eWApzpv7HsFvYU) | 32 | 30s |
+| 12 | Fibii | [Jason frauenschläger](https://www.twitch.tv/fibii/clip/TsundereTameBaconKappa-4oWXgPXUtVSeBswT) | 29 | 30s |
+| 13 | FloydSchov | [neue Frise](https://www.twitch.tv/floydschov/clip/RacyFrailBoarCurseLit-dA91K9VH_xy-fnj8) | 24 | 14s |
+| 14 | LusorKoeffizient | [DEKO Cool](https://www.twitch.tv/lusorkoeffizient/clip/FaithfulPluckyFriseeCclamChamp-jW6PpryK-xt3H7Rq) | 22 | 30s |
+| 15 | pappko_live | [Anette is auch in GTA6](https://www.twitch.tv/pappko_live/clip/TubularAbstemiousRamenFailFish-YRzfUfUl5aao09pE) | 20 | 38s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| malinskaa | 270 | 🔥🌴GTA 6 VICE CITY - (73%) 🌴🔥 /❗️dc ❗️insta ❗️tiktok |
-| cust730 | 167 | 18+ ab in Chapter 4 |
-| Hasi | 150 | 🎀 |
-| Oldgriefer | 83 | 13 JAHRE GEWARTET! 🔥 GTA 6 / Wir sind bei ca. 60 % der Story! PC-Spiel |
-| Paddyeve | 79 | 💥DAS GROßE FINALE (98%) 150Std.💥 / 4 NEUE Holy Geschmackssorten / 10%  |
-| DilexitYT | 63 | Halli Halloo!🌴🦩Chapter 4🦩🌴 / !scuf |
-| Emith_ | 51 | 🫡🍺 Schönen Feierabend / Gaming-Rentner Ultimate Simping Livestream 🏃🏼‍ |
-| AbbsNow | 47 | Betreutes Straftatenbegehen in GTA VI (50%) / zocken & sabbeln 💚 / GER |
-| cococan17 | 47 | GTA6 Scoop Container suche!! |
-| Ninoeri | 41 | ✩ Diese Katze Streamt (Kein Clickbait) ✩ ≽(⌖⩊ •マ≼ Neuer !shop online! |
-| Lunewaa | 40 | GTA6 ✨85% |
-| DaWhamBam | 40 | / Kaffee & Chill / |
-| karespielt | 33 | [Tag 4] GTA VI Psycho-Run 🟣 Später Mario Kart mit der Communiy 🟣 !tang |
-| heyysirii | 30 | 🟣[93/100%] STORY -PROFESSIONELL – Schaffen wir den PLATIN RUN? 🏆🟣/ !so |
-| iTz_Ruffy | 30 | Vice Got a Price! 💯🏆 Platin & 100% Gameplay 💯🏆 Trophäen: 13/55 -20% 💯🏆 |
+| waydonexx | 1.747 | 🚨 MAX-WIN-SPRENGUNG LIVE! 💥 Heute fliegt gottlos Para durch den Stream |
+| fustler | 1.050 | 24 Stunden Videospiel-Sammlung + GTA 6 auf 100% bekommen !holy !yfood |
+| Jezza_W | 166 | GRA VI / !yt |
+| MrsSparkk | 130 | GTA VI Interaktiv, IHR könnt mir !MISSIONEN geben!🦩🌴🔥!merch !idealo !h |
+| budibros | 126 | Ist First Person back? Kann man ausm Heli snipern? |
+| crizko | 95 | 🟣Die Spätschicht ist da! |
+| heyysirii | 83 | 🟣[99/100%] STORY -PROFESSIONELL – Schaffen wir den PLATIN RUN? 🏆🟣/ !so |
+| lilith_147 | 71 | ⛧It Take(s) 2 ⛧ !emp !ubisoftpartner #ubisoftpartner #werbung |
+| kingmorteezy | 71 | GTA 6 Nachtschicht / Heute pumpen wir Missionen |
+| Zantalos | 67 | Challanges !clip |
+| olyabay | 53 | GTA6 (57%) Viel Nebenquests - nebenbei quatschen🖤- Zweiter Monat am St |
+| Januya | 52 | 🖤[62% Story] Kränkelnd in GTA rein! /!insta !spende !tiktok |
+| ElChr1sti4n | 49 | #28 / 96% / Wir nähern uns dem FINALE / !dc !socials !ära |
+| schurik_59 | 43 | Yuri Boyka GTA6 Russen Edition  !dc !clip !myschaschlik !mc |
+| JayJo_CAPONE | 42 | HalliHallöchen ihr SÜßIS 🎄 FallGuys VorSPIEL ft. @benny_gallagher_ 💃 G |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Timgioh | 437 | 18 | – | – |
-| malinskaa | 127 | 8 | 270 | 0,47 |
-| JenNyan | 124 | 1 | – | – |
-| jejelopes | 59 | 1 | – | – |
-| duffalgan | 53 | 20 | – | – |
-| willmannlive | 44 | 1 | – | – |
-| FloydSchov | 42 | 2 | – | – |
-| Herr_Currywurst | 40 | 2 | – | – |
-| fabiovamoz | 36 | 1 | – | – |
-| CEDRIlC | 36 | 5 | 26 | 1,38 |
-| EmJay | 28 | 1 | – | – |
-| Zaiyana | 26 | 2 | – | – |
-| STENGERT | 25 | 1 | – | – |
-| serk_28 | 24 | 1 | – | – |
-| DerHardi | 23 | 1 | – | – |
+| Fibii | 289 | 5 | – | – |
+| JenNyan | 190 | 1 | – | – |
+| jejelopes | 98 | 1 | – | – |
+| rewinside | 79 | 1 | – | – |
+| FloydSchov | 71 | 2 | – | – |
+| willmannlive | 60 | 1 | – | – |
+| DerHardi | 36 | 1 | – | – |
+| EmJay | 32 | 1 | – | – |
+| STENGERT | 32 | 1 | – | – |
+| V4NGELI | 31 | 6 | 5 | 6,2 |
+| LusorKoeffizient | 22 | 1 | – | – |
+| Zantalos | 22 | 3 | 67 | 0,33 |
+| pappko_live | 20 | 1 | – | – |
+| Gert_Og | 20 | 1 | – | – |
+| danos415 | 19 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
