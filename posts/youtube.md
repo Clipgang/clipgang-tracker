@@ -91,3 +91,4 @@
 | 28.12. 07:58 | 28.12. 19:30 | WTF ist da gerade passiert?! 😳 #gta6 #shorts | https://youtube.com/shorts/hiNtLV0y_VU | private, uploaded |
 | 29.12. 08:02 | 29.12. 12:30 | Die Oma hat hier nix zu suchen 😭 #gta6 #shorts | https://youtube.com/shorts/Pepf13w2yb0 | private, uploaded |
 | 29.12. 08:04 | 29.12. 16:30 | Ganz normale Fahrt durch die Baustelle… dann das 😳 #gta6 #shorts | https://youtube.com/shorts/KV8pQEQPnw0 | private, uploaded |
+| 29.12. 08:07 | 29.12. 19:30 | Aus dem Nichts an der Klippe 😳 #gta6 #shorts | https://youtube.com/shorts/ycUtYZ-KISU | private, uploaded |
