@@ -1,63 +1,63 @@
-# Clipgang Report – 29.12.2026 07:59 Uhr
+# Clipgang Report – 29.12.2026 18:12 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | majahochhalterr | [Praktikum bei Polizei](https://www.twitch.tv/majahochhalterr/clip/PopularImpossibleStorkDAESuppy-Cay7hbNzqJLnVCd0) | 84 | 30s |
-| 2 | Meloonie | [Out of Nowhere](https://www.twitch.tv/meloonie/clip/ProtectivePunchySrirachaRuleFive-I9iM6CG7E7R8KSIV) | 53 | 30s |
-| 3 | Timgioh | [timhast du julia gecrackt](https://www.twitch.tv/timgioh/clip/RacyDependableDiscOMGScoots-Xh7LGJc-_u8oOYsq) | 43 | 29s |
-| 4 | patrox2301 | [kurzer Prozess mit Süßen Tieren](https://www.twitch.tv/patrox2301/clip/ShinySteamyFennelYouWHY-k7CCz3CyMrZ1rQde) | 41 | 14s |
-| 5 | FloydSchov | [🔥 UNBEMERKT IN DEN KNAST EINBRECHEN 🔥 / !VPN !holy !prep !aim #werbung](https://www.twitch.tv/floydschov/clip/HedonisticAntsyPeppermintTwitchRPG-iDJouTvIeywbQFMJ) | 37 | 30s |
-| 6 | jejelopes | [Teezy wird hübsch gemacht zur Prinzessin](https://www.twitch.tv/jejelopes/clip/EnthusiasticViscousPoultryPeteZarollTie-5mgyTSlX7kwyJE9M) | 32 | 60s |
-| 7 | JenNyan | [yeee](https://www.twitch.tv/jennyan/clip/DifferentReliableCarrotDeIlluminati-Iy9JB-kgDtqK-waD) | 30 | 30s |
-| 8 | Timgioh | [nmn](https://www.twitch.tv/timgioh/clip/BlazingCrackyShrimpImGlitch-objZ4_DaXfgVFN3-) | 29 | 60s |
-| 9 | malinskaa | [Schlaganfall](https://www.twitch.tv/malinskaa/clip/ClumsyLivelyNewtPrimeMe-GhO_ZCnYh6eaxsqz) | 26 | 8s |
-| 10 | fabiovamoz | [da waren 4](https://www.twitch.tv/fabiovamoz/clip/CulturedLitigiousDonutKeepo-guwck27k3OCxR9X1) | 24 | 36s |
-| 11 | PaterJudas | [Harald Tamagotchi](https://www.twitch.tv/paterjudas/clip/BombasticTrappedFriseeFUNgineer-bn1tMslQApkDZjT_) | 23 | 10s |
-| 12 | FloydSchov | [was versucht er da?](https://www.twitch.tv/floydschov/clip/CleanAttractiveAdminBCouch-TU3O2TQKczN8P2gH) | 22 | 8s |
-| 13 | Herr_Currywurst | [Uwe disst Curry heut richtig](https://www.twitch.tv/herr_currywurst/clip/BlightedOnerousWhaleFutureMan-lEq-D0T3FXodEJiB) | 21 | 15s |
-| 14 | F3nixStream | [GTA6 82% - Stunt-Challenge - 35% auf SubBomben + Free !marvel / !Holy !❄️](https://www.twitch.tv/f3nixstream/clip/NastyWealthyFishSpicyBoy-_uuEonp198CzGOlu) | 21 | 30s |
-| 15 | Ranzratte | [Bremse! Null XD](https://www.twitch.tv/ranzratte/clip/AcceptableFilthyHerringKreygasm-L4Z_8oG53XC37tai) | 20 | 33s |
+| 1 | JenNyan | [yeee](https://www.twitch.tv/jennyan/clip/DifferentReliableCarrotDeIlluminati-Iy9JB-kgDtqK-waD) | 124 | 30s |
+| 2 | Timgioh | [timhast du julia gecrackt](https://www.twitch.tv/timgioh/clip/RacyDependableDiscOMGScoots-Xh7LGJc-_u8oOYsq) | 106 | 29s |
+| 3 | jejelopes | [Teezy wird hübsch gemacht zur Prinzessin](https://www.twitch.tv/jejelopes/clip/EnthusiasticViscousPoultryPeteZarollTie-5mgyTSlX7kwyJE9M) | 59 | 60s |
+| 4 | Timgioh | [nmn](https://www.twitch.tv/timgioh/clip/BlazingCrackyShrimpImGlitch-objZ4_DaXfgVFN3-) | 54 | 60s |
+| 5 | Timgioh | [TIM KAUT WASSER](https://www.twitch.tv/timgioh/clip/SillySpineyRabbitBloodTrail-CQg20K1MqLoWJKI2) | 52 | 30s |
+| 6 | willmannlive | [10k vor silvester?](https://www.twitch.tv/willmannlive/clip/GoldenBraveSoybeanUncleNox-9Ft8nVjcf6tlOp7F) | 44 | 17s |
+| 7 | Timgioh | [mmm](https://www.twitch.tv/timgioh/clip/YummyDeadEmuRaccAttack-V9J20KpgJKtfHuKx) | 42 | 60s |
+| 8 | malinskaa | [Schlaganfall](https://www.twitch.tv/malinskaa/clip/ClumsyLivelyNewtPrimeMe-GhO_ZCnYh6eaxsqz) | 39 | 8s |
+| 9 | Herr_Currywurst | [Uwe disst Curry heut richtig](https://www.twitch.tv/herr_currywurst/clip/BlightedOnerousWhaleFutureMan-lEq-D0T3FXodEJiB) | 37 | 15s |
+| 10 | malinskaa | [DAS üben wir nochmal 🤣](https://www.twitch.tv/malinskaa/clip/GlamorousHardShieldNinjaGrumpy-uySXSQu7HTf52l7U) | 37 | 30s |
+| 11 | fabiovamoz | [da waren 4](https://www.twitch.tv/fabiovamoz/clip/CulturedLitigiousDonutKeepo-guwck27k3OCxR9X1) | 36 | 36s |
+| 12 | Timgioh | [nnn](https://www.twitch.tv/timgioh/clip/AbstemiousPleasantRaccoonOpieOP-ZRCFo_bhxKGWp0yo) | 31 | 60s |
+| 13 | Timgioh | [beef](https://www.twitch.tv/timgioh/clip/SuperSullenSlothANELE-3h73xznVwMLEYd9k) | 30 | 30s |
+| 14 | Timgioh | [bos](https://www.twitch.tv/timgioh/clip/AltruisticTawdryWasabiHassaanChop-lHBvC1OI03inI2mx) | 29 | 30s |
+| 15 | EmJay | [Polizei dein Helfer](https://www.twitch.tv/emjay/clip/SmallGracefulHamKappaClaus-eIK4GTdI2cTpUWIJ) | 28 | 60s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| guirlyyy | 204 | 🌴ROAD TO PLATIN / 50/55 Trophys / NO TWITCHWERBUNG🌴🚗 |
-| STENGERT | 132 | ZURÜCK in VICE CITY auf der PS5pro! 100% RUN (58%) #033 🚗🌴🌇 ▶️ᵂᴱᴿᴮᵁᴺᴳ  |
-| F3nixStream | 127 | GTA6 82% - Stunt-Challenge - 35% auf SubBomben + Free !marvel / !Holy  |
-| ChinPanZeee | 91 | Ante up! / #12 / GTA VI // #Werbung !emp |
-| PROJEKT_PRINZ | 37 | //🏆41 von 55🏆// ROAD TO GLORY / PLATIN / // 1 SUB = 3 SQUATS |
-| Slasherhacke2706 | 23 | [SPEZIAL] Der Stream endet erst mit Platin Trophy 200! / 198/200 Plati |
-| EzahHB | 21 | Heute GTA 6 weiter in der Sucht / 1 Follow = 3 Liegestütze 1 SUB = 10  |
-| oni_theyokai | 20 | 🔥✨ Weihnachten ist vorbei und wir nähern uns dem Ende des Jahres! Wir  |
-| Navetune98 | 19 | 🎮Wir wollen CHAPTER 5🦩/ 500 SUBS= GTA 6-VERLOSUNG! / !preis 🦩 |
-| w3rnox | 12 | GTA 6 PC Version / DEUTSCH / |
-| SnowPro_Gaming | 10 | 🔴 [LIVE] ➔ Wie wird man in Kapitel 4 REICH? 💰 GTA 6 - Hat GTA 6 uns am |
-| Pole_203 | 6 | [DROPS] (99%) HEUTE GEHEN WIR UNTER DIE BRÜCKE!!🥳🌴😶‍🌫️SUB = NAME AN GA |
-| olaymolayyy | 5 | ÜBERFALLE 30 Läden ohne HOPS zu gehen NUR 1 TRY // LATENIGHT GTA VI // |
-| AlpacaQueenRoxy | 5 | Willkommen bei: Grand Theft Alpaka 🦙😎 (GTA6) |
-| Kliefi | 5 | GTA VI Open World – 🚨 Wir sind live in Vice City! Heute geht's auf geh |
+| malinskaa | 270 | 🔥🌴GTA 6 VICE CITY - (73%) 🌴🔥 /❗️dc ❗️insta ❗️tiktok |
+| cust730 | 167 | 18+ ab in Chapter 4 |
+| Hasi | 150 | 🎀 |
+| Oldgriefer | 83 | 13 JAHRE GEWARTET! 🔥 GTA 6 / Wir sind bei ca. 60 % der Story! PC-Spiel |
+| Paddyeve | 79 | 💥DAS GROßE FINALE (98%) 150Std.💥 / 4 NEUE Holy Geschmackssorten / 10%  |
+| DilexitYT | 63 | Halli Halloo!🌴🦩Chapter 4🦩🌴 / !scuf |
+| Emith_ | 51 | 🫡🍺 Schönen Feierabend / Gaming-Rentner Ultimate Simping Livestream 🏃🏼‍ |
+| AbbsNow | 47 | Betreutes Straftatenbegehen in GTA VI (50%) / zocken & sabbeln 💚 / GER |
+| cococan17 | 47 | GTA6 Scoop Container suche!! |
+| Ninoeri | 41 | ✩ Diese Katze Streamt (Kein Clickbait) ✩ ≽(⌖⩊ •マ≼ Neuer !shop online! |
+| Lunewaa | 40 | GTA6 ✨85% |
+| DaWhamBam | 40 | / Kaffee & Chill / |
+| karespielt | 33 | [Tag 4] GTA VI Psycho-Run 🟣 Später Mario Kart mit der Communiy 🟣 !tang |
+| heyysirii | 30 | 🟣[93/100%] STORY -PROFESSIONELL – Schaffen wir den PLATIN RUN? 🏆🟣/ !so |
+| iTz_Ruffy | 30 | Vice Got a Price! 💯🏆 Platin & 100% Gameplay 💯🏆 Trophäen: 13/55 -20% 💯🏆 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Timgioh | 105 | 17 | – | – |
-| majahochhalterr | 84 | 1 | – | – |
-| malinskaa | 74 | 7 | – | – |
-| Meloonie | 72 | 5 | – | – |
-| FloydSchov | 70 | 5 | – | – |
-| duffalgan | 43 | 20 | – | – |
-| patrox2301 | 41 | 1 | – | – |
-| jPTV_97 | 38 | 14 | – | – |
-| jejelopes | 32 | 1 | – | – |
-| JenNyan | 30 | 1 | – | – |
-| fabiovamoz | 24 | 1 | – | – |
-| Herr_Currywurst | 24 | 2 | – | – |
-| F3nixStream | 24 | 4 | 127 | 0,19 |
-| PaterJudas | 23 | 1 | – | – |
-| Ranzratte | 20 | 1 | – | – |
+| Timgioh | 437 | 18 | – | – |
+| malinskaa | 127 | 8 | 270 | 0,47 |
+| JenNyan | 124 | 1 | – | – |
+| jejelopes | 59 | 1 | – | – |
+| duffalgan | 53 | 20 | – | – |
+| willmannlive | 44 | 1 | – | – |
+| FloydSchov | 42 | 2 | – | – |
+| Herr_Currywurst | 40 | 2 | – | – |
+| fabiovamoz | 36 | 1 | – | – |
+| CEDRIlC | 36 | 5 | 26 | 1,38 |
+| EmJay | 28 | 1 | – | – |
+| Zaiyana | 26 | 2 | – | – |
+| STENGERT | 25 | 1 | – | – |
+| serk_28 | 24 | 1 | – | – |
+| DerHardi | 23 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
