@@ -198,5 +198,10 @@
   "dauer_s": 403.3,
   "lufs": -14.1,
   "probleme": []
+ },
+ "auftraege/jura/2026-53_12b_fitnessstudio_3_dinge.json": {
+  "dauer_s": 47.3,
+  "lufs": -14.2,
+  "probleme": []
  }
 }
