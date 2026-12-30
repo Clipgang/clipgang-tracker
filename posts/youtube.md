@@ -93,3 +93,4 @@
 | 29.12. 08:04 | 29.12. 16:30 | Ganz normale Fahrt durch die Baustelle… dann das 😳 #gta6 #shorts | https://youtube.com/shorts/KV8pQEQPnw0 | private, uploaded |
 | 29.12. 08:07 | 29.12. 19:30 | Aus dem Nichts an der Klippe 😳 #gta6 #shorts | https://youtube.com/shorts/ycUtYZ-KISU | private, uploaded |
 | 30.12. 07:56 | 30.12. 12:30 | Augen auf im Straßenverkehr 😭 #gta6 #shorts | https://youtube.com/shorts/isSh7KiG1MA | private, uploaded |
+| 30.12. 08:02 | 30.12. 16:30 | Der menschliche Türöffner regelt 🚪😂 #gta6 #shorts | https://youtube.com/shorts/0MTP6dyAf3g | private, uploaded |
