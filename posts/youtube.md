@@ -94,3 +94,4 @@
 | 29.12. 08:07 | 29.12. 19:30 | Aus dem Nichts an der Klippe 😳 #gta6 #shorts | https://youtube.com/shorts/ycUtYZ-KISU | private, uploaded |
 | 30.12. 07:56 | 30.12. 12:30 | Augen auf im Straßenverkehr 😭 #gta6 #shorts | https://youtube.com/shorts/isSh7KiG1MA | private, uploaded |
 | 30.12. 08:02 | 30.12. 16:30 | Der menschliche Türöffner regelt 🚪😂 #gta6 #shorts | https://youtube.com/shorts/0MTP6dyAf3g | private, uploaded |
+| 30.12. 08:03 | 30.12. 19:30 | Willmann will noch 10k vor Silvester 🎆 #gta6 #shorts | https://youtube.com/shorts/aHB7UgiY26Y | private, uploaded |
