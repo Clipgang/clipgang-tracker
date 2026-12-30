@@ -1,0 +1,148 @@
+{
+  "kanal": "quizgang",
+  "format": "5stufen",
+  "spielart": "entweder_oder",
+  "themenwelt": "Geschichte",
+  "reihe": "Was ist älter?",
+  "titel_muster": "was_ist_aelter",
+  "hook_art": "challenge",
+  "hook_varianten": [
+    "Was ist älter? Teil 2: Stufe 5 glaubt dir keiner",
+    "Telefon oder Fax: Was war zuerst?",
+    "Oreo oder Titanic: Was ist älter?"
+  ],
+  "hook_wahl": "Variante 1: challenge-Hook (Regel 7) mit Aussage (Regel 3); Folge der Spielart 'Was ist älter?' (930 Aufrufe, Top 3). Ersetzt Darts Teil 5, weil Teil 4 nur 169 Aufrufe nach 85 h hatte (Schwelle 300).",
+  "stimme": true,
+  "hook": "Was ist älter? Teil 2: Stufe 5 glaubt dir keiner",
+  "frage": "Was Ist Aelter Teil2",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "stufe5_falle",
+    "chip": "Stufe 5 glaubt dir keiner",
+    "offen": "Was ist älter? Teil zwei. Stufe 5 glaubt dir keiner!",
+    "rehook": "Jetzt wird es schwer.",
+    "zu": "Stufe 5: Das Fax ist älter als das Telefon",
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "sprechen": {
+    "hook": "Was ist älter? Teil zwei!",
+    "ansagen": [
+      "Stufe eins. Was ist älter: der Lego-Stein oder die Mondlandung?",
+      "Was gab es zuerst: den Buchdruck oder die Brille?",
+      "Was ist älter: der Oreo-Keks oder der Untergang der Titanic?",
+      "Jetzt wird es schwer. Was gab es zuerst: das Ende der Samurai oder den Revolver?",
+      "Stufe fünf ist eine Falle! Was ist älter: das Telefon oder das Fax?"
+    ],
+    "antworten": [
+      "Der Lego-Stein!",
+      "Die Brille!",
+      "Der Oreo, ganz knapp!",
+      "Der Revolver!",
+      "Das Fax! Über dreißig Jahre vor dem Telefon."
+    ],
+    "ende": "Wie viele hattest du? Schreib deine Zahl in die Kommentare!"
+  },
+  "fragen": [
+    {
+      "frage": "Was ist älter: Lego-Stein oder Mondlandung?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Lego",
+        "rechts": "Mondlandung",
+        "text": "Lego oder Mondlandung?"
+      },
+      "antwort": "Lego-Stein",
+      "zusatz": "1958 / 1969",
+      "fakt": "Der Lego-Stein wurde neunzehnhundertachtundfünfzig patentiert."
+    },
+    {
+      "frage": "Was gab es zuerst: Buchdruck oder Brille?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Buchdruck",
+        "rechts": "Brille",
+        "text": "Buchdruck oder Brille?"
+      },
+      "antwort": "Brille",
+      "zusatz": "um 1290 / um 1450",
+      "fakt": "Die ersten Brillen kamen aus Italien."
+    },
+    {
+      "frage": "Was ist älter: Oreo oder Titanic-Untergang?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Oreo",
+        "rechts": "Titanic",
+        "text": "Oreo oder Titanic?"
+      },
+      "antwort": "Oreo",
+      "zusatz": "März 1912 / April 1912",
+      "fakt": "Der erste Oreo wurde sechs Wochen vorher verkauft."
+    },
+    {
+      "frage": "Was gab es zuerst: Ende der Samurai oder Revolver?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Samurai-Ende",
+        "rechts": "Revolver",
+        "text": "Samurai-Ende oder Revolver?"
+      },
+      "antwort": "Revolver",
+      "zusatz": "1836 / 1876",
+      "fakt": "Samurai trugen ihre Schwerter bis achtzehnhundertsechsundsiebzig."
+    },
+    {
+      "frage": "Was ist älter: Telefon oder Fax?",
+      "visual": {
+        "typ": "entweder_oder",
+        "links": "Telefon",
+        "rechts": "Fax",
+        "text": "Telefon oder Fax?"
+      },
+      "antwort": "Fax",
+      "zusatz": "1843 / 1876",
+      "fakt": "Alexander Bain ließ das Fax schon achtzehnhundertdreiundvierzig patentieren.",
+      "fakt_visual": {
+        "typ": "balken",
+        "werte": [
+          [
+            "Fax",
+            184
+          ],
+          [
+            "Telefon",
+            151
+          ]
+        ],
+        "einheit": "Jahre"
+      }
+    }
+  ],
+  "slot": "2027-01-02T18:30",
+  "ende": "Wie viele hattest du?",
+  "erster_kommentar": "Wie viele hattest du? Und welches Paar hat dich am meisten überrascht? 📠👇",
+  "thumbnail_sekunde": 1.6,
+  "dopamin": {
+    "fortschritt": "Stufe x/5",
+    "belohnungen": [
+      "Countdown + Auflösung",
+      "Wissenssatz Stufe 5",
+      "Diagramm an der Tafel"
+    ]
+  },
+  "youtube": {
+    "titel": "Was ist älter? Teil 2: Stufe 5 glaubt dir keiner 📠 #wissen #quiz",
+    "beschreibung": "Was ist älter? Teil 2: Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: LEGO-Stein patentiert am 28.01.1958 (LEGO https://www.lego.com/de-at/history/articles/d-the-stud-and-tube-principle ), Mondlandung 20.07.1969; erste Brillen um 1290 in Italien, vermutlich Pisa (Universität Oxford https://www.cabinet.ox.ac.uk/node/10901 ), Buchdruck mit beweglichen Lettern durch Gutenberg um 1450; erster Oreo am 06.03.1912 verkauft (https://en.wikipedia.org/wiki/Oreo ), Titanic gesunken am 15.04.1912; US-Patent für Samuel Colts Revolver 1836 (MIT Lemelson https://lemelson.mit.edu/resources/samuel-colt ), Schwertverbot für Samurai (Haitōrei) 1876 (https://www.thecollector.com/why-japan-abolished-the-samurai/ ); Alexander Bains Patent für elektrisches Kopieren und Telegrafieren vom 27.05.1843 (https://en.wikipedia.org/wiki/Alexander_Bain_(inventor) ), Telefon-Patent Bell 1876. Jahre her: Stand 2027.\n\n#quiz #allgemeinwissen #professorclever",
+    "tags": [
+      "was ist älter",
+      "erfindungen",
+      "geschichte",
+      "allgemeinwissen",
+      "quiz",
+      "professor clever"
+    ]
+  }
+}

@@ -13,6 +13,8 @@ höchstens 15 Regeln. Agent 2 hält sich daran. Unbewiesenes gehört nach "Hypot
 8. 23.12.2026, bestätigt 27.12.2026: Darts-WM-Reihe trägt (Teil 1 685, Teil 2 369, Teil 3 1.073). Fortsetzungen bis zum Finale 03.01.; Emoji-Spielart (810, 708) und Harry Potter (1.056, 925) ebenfalls als Reihen.
 
 ## Hypothesen (testen)
+- 30.12.2026 (Mittwochs-Check): Darts-Reihe trägt nicht automatisch: Teil 4 nur 169 nach 85 h (Teil 3 1.078). Fortsetzungen hängen am Turnierstand/Thema, nicht an der Teilnummer → Regel 8 am Sonntag prüfen. Ersatz Sa 02.01.: "Was ist älter? Teil 2" (Spielart 930) – zeigt, ob die Spielart wiederholbar ist.
+- 30.12.2026: Harry Potter Teil 3 nur 5 Aufrufe nach 37 h (Teil 1 1.056, Teil 2 928): wahrscheinlich nicht ausgespielt/eingeschränkt, in YouTube Studio prüfen; noch kein Beleg gegen die Reihe.
 - 27.12.2026: KW 53 A/B-Test "laenge_kurz_vs_normal": A wie bisher (ca. 40–44 s), B ohne Wissenssätze und mit kürzesten Ansagen (Ziel ca. 32–35 s).
 - 27.12.2026: Loop-Art bisher nur frage5_schwer (220, n = 9). KW 53 mischt stufe5_falle ein, damit ein Vergleich entsteht.
 - 23.12.2026: Fan-Quiz hängt am Thema, nicht am Format: Harry Potter 1.056/925 gegen Avengers: Doomsday 94 (gleiches Titelmuster).

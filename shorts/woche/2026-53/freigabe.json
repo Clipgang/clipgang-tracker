@@ -1,7 +1,7 @@
 {
   "woche": "2026-53",
   "erstellt": "2026-12-27 Agent 4 (Qualität)",
-  "hinweis": "Nur Videos in 'videos' werden hochgeladen. Entfernen per 'raus <kanal> <nr>'. kochen: Kanal noch nicht verbunden. quizgang 12 (Darts Teil 5) nur, wenn Teil 4 beim Mittwochs-Check >= 300 Aufrufe hat, sonst ersetzen.",
+  "hinweis": "Nur Videos in 'videos' werden hochgeladen. Entfernen per 'raus <kanal> <nr>'. kochen: Kanal noch nicht verbunden. quizgang 12 (Darts Teil 5) am Mittwochs-Check 30.12. ersetzt (Teil 4: 169 Aufrufe).",
   "videos": [
     {
       "kanal": "gymfakten",
@@ -1212,16 +1212,16 @@
     },
     {
       "kanal": "quizgang",
-      "nr": "12",
-      "auftrag": "auftraege/quizgang/2026-53_12_darts_wm_teil5.json",
+      "nr": "12b",
+      "auftrag": "auftraege/quizgang/2026-53_12b_was_ist_aelter_teil2.json",
       "slot": "2027-01-02T18:30",
-      "titel": "Darts-WM Teil 5: Stufe 5 kennt kaum einer 🎯 #darts #quiz",
-      "beschreibung": "Darts-WM Teil 5: Stufe 5 kennt kaum einer. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: Darts-WM 11.12.2026–03.01.2027 im Alexandra Palace London, Finale So 03.01. (Sportschau Spielplan, 24.12.2026 https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html ); Sid-Waddell-Trophäe (PDC https://www.pdc.tv/ ); Titelverteidiger Luke Littler, Weltmeister 2025 und 2026 (Sky Sports, 03.01.2026 https://www.skysports.com/darts/news/12288/13489993/world-darts-championship-2026-luke-littler-thrashes-gian-van-veen-in-final-to-retain-title-at-alexandra-palace ); Punkte: Triple 20 = 60, Bull = 50 (Regeln des Steeldarts); Bull-Mitte 1,73 m über dem Boden, Wurflinie 2,37 m (Dartscheiben-Maße, Western Australia DLGSC https://dlgsc.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts ); erste Darts-WM 1978 in Nottingham, Sieger Leighton Rees aus Wales (https://en.wikipedia.org/wiki/1978_BDO_World_Darts_Championship ).\n\n#quiz #allgemeinwissen #professorclever",
+      "titel": "Was ist älter? Teil 2: Stufe 5 glaubt dir keiner 📠 #wissen #quiz",
+      "beschreibung": "Was ist älter? Teil 2: Stufe 5 glaubt dir keiner. Professor Clever stellt dir fünf Fragen, von leicht bis richtig schwer. Schreib deine Punktzahl in die Kommentare und abonnier Professor Clever, jeden Tag zwei neue Quizze!\n\nQuellen: LEGO-Stein patentiert am 28.01.1958 (LEGO https://www.lego.com/de-at/history/articles/d-the-stud-and-tube-principle ), Mondlandung 20.07.1969; erste Brillen um 1290 in Italien, vermutlich Pisa (Universität Oxford https://www.cabinet.ox.ac.uk/node/10901 ), Buchdruck mit beweglichen Lettern durch Gutenberg um 1450; erster Oreo am 06.03.1912 verkauft (https://en.wikipedia.org/wiki/Oreo ), Titanic gesunken am 15.04.1912; US-Patent für Samuel Colts Revolver 1836 (MIT Lemelson https://lemelson.mit.edu/resources/samuel-colt ), Schwertverbot für Samurai (Haitōrei) 1876 (https://www.thecollector.com/why-japan-abolished-the-samurai/ ); Alexander Bains Patent für elektrisches Kopieren und Telegrafieren vom 27.05.1843 (https://en.wikipedia.org/wiki/Alexander_Bain_(inventor) ), Telefon-Patent Bell 1876. Jahre her: Stand 2027.\n\n#quiz #allgemeinwissen #professorclever",
       "tags": [
-        "darts",
-        "darts wm",
-        "darts wm 2027",
-        "luke littler",
+        "was ist älter",
+        "erfindungen",
+        "geschichte",
+        "allgemeinwissen",
         "quiz",
         "professor clever"
       ],
@@ -1324,11 +1324,11 @@
     },
     {
       "kanal": "jura",
-      "nr": "12",
-      "auftrag": "auftraege/jura/2026-53_12_fitnessstudio_kuendigen.json",
+      "nr": "12b",
+      "auftrag": "auftraege/jura/2026-53_12b_fitnessstudio_3_dinge.json",
       "slot": "2027-01-03T12:30",
-      "titel": "Fitnessstudio kündigen: Hängst du wieder ein Jahr drin? 💪 #recht",
-      "beschreibung": "Fitnessstudio nach einem Jahr kündigen: Hängst du wieder ein Jahr drin? Die Antwort überrascht fast alle.\n\nGesetz für faire Verbraucherverträge: für Verträge ab 01.03.2022 stillschweigende Verlängerung nur auf unbestimmte Zeit mit Kündigungsfrist von höchstens einem Monat (§ 309 Nr. 9 BGB https://www.gesetze-im-internet.de/bgb/__309.html ), Erstlaufzeit höchstens zwei Jahre; Kündigungsbutton bei Online-Verträgen seit 01.07.2022 (§ 312k BGB https://www.gesetze-im-internet.de/bgb/__312k.html ); Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudio-diese-rechte-haben-sie-als-mitglied-5779\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+      "titel": "3 Dinge, die dein Fitnessstudio nicht darf 💪 #recht #fitnessstudio",
+      "beschreibung": "3 Dinge, die dein Fitnessstudio nicht darf. Nummer drei kennt fast keiner.\n\n1. Keine strengere Form als Textform für die Kündigung in AGB, E-Mail reicht (§ 309 Nr. 13 BGB, gilt für Verträge ab 01.10.2016; Haufe https://www.haufe.de/id/beitrag/zap-62017-gesetzgebungsreport-4-keine-vereinbarung-eines-schriftformerfordernisses-in-agb-HI10601857.html ). 2. Kündigungsbutton bei Online-Verträgen seit 01.07.2022 (§ 312k BGB https://www.gesetze-im-internet.de/bgb/__312k.html ). 3. Für Verträge ab 01.03.2022 stillschweigende Verlängerung nur auf unbestimmte Zeit mit Kündigungsfrist von höchstens einem Monat, Erstlaufzeit höchstens zwei Jahre (§ 309 Nr. 9 BGB https://www.gesetze-im-internet.de/bgb/__309.html ). Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudio-diese-rechte-haben-sie-als-mitglied-5779\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
       "tags": [
         "fitnessstudio kündigen",
         "vertrag",
@@ -1435,6 +1435,16 @@
         "name": "laenge_kurz_vs_normal",
         "variante": "B"
       }
+    }
+  ],
+  "entfernt": [
+    {
+      "datum": "2026-12-30",
+      "grund": "Mittwochs-Check: Darts Teil 4 unter 300 Aufrufen (169 nach 85 h) → Was ist älter? Teil 2; Fitnessstudio ins Gewinner-Format drei_dinge umgebaut",
+      "videos": [
+        "2026-53_12_darts_wm_teil5",
+        "2026-53_12_fitnessstudio_kuendigen"
+      ]
     }
   ]
 }

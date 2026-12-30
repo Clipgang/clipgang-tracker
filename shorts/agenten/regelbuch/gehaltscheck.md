@@ -10,6 +10,8 @@ Verbunden seit 14.12.2026 (Projekt S2). Konzept: 2_regie.md "LOHN LOGIK: Konzept
 6. 27.12.2026: Reihen nach Median: Job-Hack 830 (n = 1), Schätz mal! 626 (n = 2), Top 5 624 (n = 1), Lohn-News 554 (n = 1), Was verdient eigentlich …? 395 (n = 3). Format vergleich ("X oder Y?") schwach 139 (n = 5): Berufsfolgen mit Zahl zum Raten statt Duell.
 
 ## Hypothesen (testen)
+- 30.12.2026 (Mittwochs-Check): Schätz mal mit Gesamtsumme (Mindestlohn im Jahr 973, im Arbeitsleben 1.012) schlägt dieselbe Zahl als News ("Mindestlohn 2027: so viel mehr im Monat" 166 nach 47 h). Hypothese: Rate-Mechanik + große Zahl zieht, nicht das Thema Mindestlohn allein.
+- 30.12.2026: Format beruf_raten ("Was verdient eigentlich …?" neu) noch offen: Friseur 129 nach 38 h, Berufskraftfahrer 333 nach 23 h. Sonntag mit n ≥ 3 bewerten.
 - 27.12.2026: Pensum ab KW 53 3 pro Tag (Median 246,5 über dem der anderen 183). Rückfall auf 2, wenn 2 Wochen unter dem Median der anderen.
 - 27.12.2026: KW 53 A/B-Test "laenge_kurz_vs_normal": A wie bisher (ca. 35–45 s), B ca. 25 s (eine Szene weniger, kürzere Sätze).
 - 27.12.2026: Variante B (nahtlos) hatte mehr Kommentare (0,6 vs. 0/1k). Kommentar-Frage vor dem Teaser behalten.

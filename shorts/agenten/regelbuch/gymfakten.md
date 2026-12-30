@@ -12,6 +12,8 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
 8. 27.12.2026: Reihe Alltags-Hack stärkste Reihe (302, n = 6) vor Challenge 196 (n = 4), Gym-Basics 159 (n = 1), Mach mit 152 (n = 5). Freie Plätze (nach Challenge und Bres Mindestens-zweimal-Regel je Reihe) gehen an Alltags-Hacks.
 
 ## Hypothesen (testen)
+- 30.12.2026 (Mittwochs-Check): Gym-Basics "so nicht" ist Gewinner (Liegestütz-Fehler 940 nach 72 h = 5× Median 189). KW 1: 3–4 Gym-Basics einplanen; dafür fehlen falsch-Animationen (nur kniebeuge/liegestuetz/ausfallschritt_falsch).
+- 30.12.2026: Challenge zieht wieder an (Tag 7 489, Tag 8 631 nach 44 h); Alltags-Hack "66 Tage" schwach (73 nach 20 h).
 - 27.12.2026: KW 53 A/B-Test "laenge_kurz_vs_normal": A wie bisher (ca. 35–45 s), B ca. 25 s (2 Punkte, Übung 20 s). Hinweis aus der Auswertung: 40–55 s 346 (n = 4) vor unter 40 s 159 (n = 19) – also eher gegen kurz.
 - 20.12.2026: Alltags-Hack mit Zahl im Titel läuft (7.000 Schritte 884, 11 Minuten 522), ohne Zahl schwach (Zettel-Trick 22).
 - 23.12.2026: Frühstücks-Reihe ermüdet (Teil 4 158): mit Teil 5 (versprochen) beenden.

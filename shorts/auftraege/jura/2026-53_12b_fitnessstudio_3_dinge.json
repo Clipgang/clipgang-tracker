@@ -1,0 +1,71 @@
+{
+  "kanal": "jura",
+  "format": "drei_dinge",
+  "szene_typ": "fitnessstudio",
+  "szene_ersatz": "gutschein",
+  "reihe": "Kaufen",
+  "titel_muster": "drei_dinge_nicht_darf",
+  "hook_art": "aussage",
+  "hook_varianten": [
+    "3 Dinge, die dein Fitnessstudio nicht darf",
+    "Vorsatz geplatzt, Vertrag läuft weiter?",
+    "Nummer drei spart dir ein ganzes Jahr Beitrag"
+  ],
+  "hook_wahl": "Variante 1: drei_dinge ist Gewinner-Format (Chef im Urlaub 911, Silvester 961 nach 19 h); gleiches Thema wie vorher (Fitnessstudio im Januar), nur im Gewinner-Format.",
+  "frage": "3 Dinge, die dein Fitnessstudio nicht darf. Nummer drei kennt fast keiner.",
+  "szene_text": "*Vertrag auf dem Tresen*",
+  "urteil": "3 Dinge",
+  "norm": "§ 309 Nr. 9 und 13 BGB, § 312k BGB",
+  "punkte": [
+    "Kündigung nur per Brief verlangen",
+    "Online-Vertrag ohne Kündigungsbutton",
+    "Nach der Erstlaufzeit noch ein Jahr festhalten"
+  ],
+  "ende": "Gehst du im Januar ins Studio?",
+  "sprechen": {
+    "hook": "Drei Dinge, die dein Fitnessstudio nicht darf. Und Nummer drei kennt fast keiner.",
+    "szene": "Der Vorsatz ist nach einer Woche vorbei. Der Vertrag läuft weiter.",
+    "abstimmung": "Rate die drei! Schreib deinen Tipp in die Kommentare.",
+    "urteil": "Dinge, die dein Studio nicht darf. Und das Wichtigste kommt zum Schluss.",
+    "punkte": [
+      "Erstens: Es darf nicht verlangen, dass du per Brief kündigst. Bei Verträgen ab Oktober zweitausendsechzehn reicht eine E-Mail.",
+      "Zweitens: Hast du online abgeschlossen, muss es auf der Webseite einen Kündigungsbutton geben.",
+      "Und drittens: Nach der ersten Laufzeit darf es dich nicht noch ein Jahr festhalten. Bei Verträgen ab März zweitausendzweiundzwanzig kommst du mit einem Monat Frist raus."
+    ],
+    "ende": "Gehst du im Januar ins Studio? Schreib es in die Kommentare. Und bevor du nächste Woche wieder unterschreibst, merk dir:"
+  },
+  "stimme": true,
+  "slot": "2027-01-03T12:30",
+  "test": {
+    "name": "laenge_kurz_vs_normal",
+    "variante": "A"
+  },
+  "loops": {
+    "art": "punkt3_ueberrascht",
+    "offen": "Drei Dinge, die dein Fitnessstudio nicht darf. Und Nummer drei kennt fast keiner.",
+    "rehook": "Und das Wichtigste kommt zum Schluss.",
+    "zu": "Nach der Erstlaufzeit nur ein Monat Kündigungsfrist",
+    "ende": "nahtlos zum Anfang: Und bevor du nächste Woche wieder unterschreibst, merk dir:"
+  },
+  "dopamin": {
+    "belohnungen": [
+      "Abstimmung",
+      "Urteil mit Effekt",
+      "Punkte nacheinander"
+    ],
+    "fortschritt": "Fortschrittsleiste"
+  },
+  "erster_kommentar": "Wie lange hält dein Sport-Vorsatz: eine Woche, ein Monat, ein Jahr? 💪👇",
+  "thumbnail_sekunde": 1.6,
+  "youtube": {
+    "titel": "3 Dinge, die dein Fitnessstudio nicht darf 💪 #recht #fitnessstudio",
+    "beschreibung": "3 Dinge, die dein Fitnessstudio nicht darf. Nummer drei kennt fast keiner.\n\n1. Keine strengere Form als Textform für die Kündigung in AGB, E-Mail reicht (§ 309 Nr. 13 BGB, gilt für Verträge ab 01.10.2016; Haufe https://www.haufe.de/id/beitrag/zap-62017-gesetzgebungsreport-4-keine-vereinbarung-eines-schriftformerfordernisses-in-agb-HI10601857.html ). 2. Kündigungsbutton bei Online-Verträgen seit 01.07.2022 (§ 312k BGB https://www.gesetze-im-internet.de/bgb/__312k.html ). 3. Für Verträge ab 01.03.2022 stillschweigende Verlängerung nur auf unbestimmte Zeit mit Kündigungsfrist von höchstens einem Monat, Erstlaufzeit höchstens zwei Jahre (§ 309 Nr. 9 BGB https://www.gesetze-im-internet.de/bgb/__309.html ). Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudio-diese-rechte-haben-sie-als-mitglied-5779\nAllgemeine Information, keine Rechtsberatung.\n\nWelchen Alltagsfall soll ich als Nächstes checken? Schreib's in die Kommentare und abonnier Du hast RECHT.\n\n#recht #alltag #duhastrecht",
+    "tags": [
+      "fitnessstudio kündigen",
+      "vertrag",
+      "neujahrsvorsatz",
+      "verbraucherrecht",
+      "recht"
+    ]
+  }
+}

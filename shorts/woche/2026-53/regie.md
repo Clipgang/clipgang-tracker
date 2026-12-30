@@ -44,7 +44,7 @@ Erstellt von Agent 2 am So 27.12.2026 direkt nach der Analyse (gleicher Lauf). G
 | 09 | 01-01 12:30 | Aktuell | 5stufen | frage5_schwer | A | Frohes 2027! Stufe 5 weiß fast keiner 🎉 #neujahr #quiz |
 | 10 | 01-01 18:30 | Logo-Quiz | 5stufen | stufe5_falle | B | Logo-Quiz: Stufe 5 hast du nie gesehen 👀 #logos #quiz |
 | 11 | 01-02 12:30 | Aktuell | 5stufen | frage5_schwer | B | Gute Vorsätze: Stufe 5 glaubt dir keiner 🎯 #vorsätze #quiz |
-| 12 | 01-02 18:30 | Darts-WM | 5stufen | stufe5_falle | A | Darts-WM Teil 5: Stufe 5 ist das perfekte Leg 🎯 #darts #quiz |
+| 12b | 01-02 18:30 | Was ist älter? | 5stufen | stufe5_falle | A | Was ist älter? Teil 2: Stufe 5 glaubt dir keiner 📠 #wissen #quiz (Mittwochs-Check: ersetzt Darts Teil 5) |
 | 13 | 01-03 12:30 | Feiertage | 5stufen | frage5_schwer | A | Heilige Drei Könige: Stufe 5 kennt kaum einer 👑 #feiertag #quiz |
 | 14 | 01-03 18:30 | Fan-Quiz | 5stufen | frage5_schwer | B | GTA 6: Nur echte Fans schaffen 5 von 5 🌴 #gta6 #quiz |
 
@@ -69,7 +69,7 @@ Loop-Arten gemischt: frage5_schwer 9×, stufe5_falle 5× (Vergleich, Hypothese).
 | 09 | 01-01 12:30 | Nachbarn | was_wuerdest_du_tun | antwort_ueberrascht | A | Raketenreste vor deiner Tür: Wer muss aufräumen? 🧹 #recht #neujahr |
 | 10 | 01-01 18:30 | Arbeit | mythos_wahrheit | antwort_ueberrascht | B | Attest erst ab Tag 3? Stimmt nicht! 🤒 #arbeitsrecht #recht |
 | 11 | 01-02 12:30 | Miete | ist_das_legal | eine_sache_verboten | B | Vermieter verbietet Katzen: Ist das legal? 🐈 #mietrecht #recht |
-| 12 | 01-03 12:30 | Kaufen | was_wuerdest_du_tun | antwort_ueberrascht | A | Fitnessstudio kündigen: Hängst du wieder ein Jahr drin? 💪 #recht |
+| 12b | 01-03 12:30 | Kaufen | drei_dinge | punkt3_ueberrascht | A | 3 Dinge, die dein Fitnessstudio nicht darf 💪 #recht #fitnessstudio (Mittwochs-Check) |
 | 13 | 01-03 18:30 | Neu ab 2027 | neu_ab_2027 | punkt3_ueberrascht | B | Neu ab 2027 Teil 3: Diese Frist läuft im Januar ab 🪪 #recht #2027 |
 | L1 | 01-02 17:00 | Ist das legal? Die große Folge | lang | fall8_ueberrascht | – | 8 Fälle rund um die Miete: Bei Fall 8 liegen fast alle falsch |
 

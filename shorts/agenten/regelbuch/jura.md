@@ -12,6 +12,8 @@ Bewiesene Regeln (mit Datum und Beleg). Agent 1 pflegt die Datei jede Woche, hö
 8. 14.12.2026 (Recherche, Punkt 27): pro Woche mindestens 3 verschiedene Abläufe, nie mehr als 2 gleiche Urteile hintereinander (Monetarisierungsrisiko "templated content").
 
 ## Hypothesen (testen)
+- 30.12.2026 (Mittwochs-Check): drei_dinge jetzt 2/2 stark (Chef im Urlaub 911, Silvester 961 nach 19 h). Fitnessstudio (So 03.01.) ins drei_dinge-Format umgebaut; hält es ≥ Kanal-Median (531), drei_dinge als Regel mit 1–2 Folgen pro Woche.
+- 30.12.2026: Saison-Anlass Silvester bestätigt: Feuerwerk aus Polen 1.025 nach 37 h (1,9× Median), Böller vorher 1.281. Kaufen-Fälle schwächer (Gutschein 183 nach 43 h).
 - 27.12.2026: KW 53 A/B-Test "laenge_kurz_vs_normal": A wie bisher (ca. 35–40 s, 110 Wörter), B ca. 25 s (70–80 Wörter, 2 statt 3 Punkte, gleiche Loops).
 - 27.12.2026: Loop-Arten mit konkreter Folge für den Zuschauer (strafe_hoeher 1.264, eine_sache_verboten 1.030, punkt3_ueberrascht 911, antwort_ueberrascht 875) schlagen Detail-Loops (ausnahme 95, urteil_ganz_neu 91). Alle n ≤ 2; KW 53 nur diese vier Arten plus ein_detail, damit n wächst.
 - 23.12.2026: drei_dinge (911, n = 1) – KW 53 zweite Folge (Silvester), dann bewerten.
