@@ -1,63 +1,63 @@
-# Clipgang Report – 30.12.2026 15:14 Uhr
+# Clipgang Report – 30.12.2026 22:18 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Fibii | [Augen aufmachen](https://www.twitch.tv/fibii/clip/SpeedyGlutenFreeAniseTBTacoLeft-g7O14o6Dv4ngJ017) | 530 | 11s |
-| 2 | tscheok_ | [Autos können DOCH fliegen!](https://www.twitch.tv/tscheok_/clip/EagerBombasticJackalLitty-pnJwoPOtDv39izku) | 186 | 20s |
-| 3 | rewinside | [Rewi entdeckt einen brennenden Satelliten in GTA VI](https://www.twitch.tv/rewinside/clip/NiceEagerWombatChefFrank-LmaogHE-DhOG4Ti5) | 184 | 49s |
-| 4 | pappko_live | [Anette is auch in GTA6](https://www.twitch.tv/pappko_live/clip/TubularAbstemiousRamenFailFish-YRzfUfUl5aao09pE) | 99 | 38s |
-| 5 | Timgioh | [Sieg was? POg](https://www.twitch.tv/timgioh/clip/EnthusiasticAmazonianStinkbugPeteZarollTie-JORmP5SZqdPcv9-Y) | 63 | 5s |
-| 6 | Flora2417 | [Bissle tiefer als gedacht](https://www.twitch.tv/flora2417/clip/AgileCheerfulEndiveSoBayed-zXKkC4bIhiYf4-1K) | 60 | 34s |
-| 7 | Fibii | [GTA 6 tut körperlich weh](https://www.twitch.tv/fibii/clip/AmorphousVenomousWasabiBuddhaBar-N6eWApzpv7HsFvYU) | 59 | 30s |
-| 8 | Fibii | [Kein Bock mehr auf GTA 6](https://www.twitch.tv/fibii/clip/BlushingDeliciousLarkVoHiYo-1URbjjLAQuT8_E3X) | 59 | 30s |
-| 9 | Fibii | [Jason frauenschläger](https://www.twitch.tv/fibii/clip/TsundereTameBaconKappa-4oWXgPXUtVSeBswT) | 58 | 30s |
-| 10 | LusorKoeffizient | [DEKO Cool](https://www.twitch.tv/lusorkoeffizient/clip/FaithfulPluckyFriseeCclamChamp-jW6PpryK-xt3H7Rq) | 42 | 30s |
-| 11 | Timgioh | [Tim  ist von demonen besessen](https://www.twitch.tv/timgioh/clip/SassyRacyHorsePeoplesChamp-g_AHpX3lV3a9ZnzO) | 38 | 30s |
-| 12 | Okisebi | [Peak NPC Moment](https://www.twitch.tv/okisebi/clip/ImpossibleWittyPartridgeMoreCowbell-c0lYvzEOBltHMz9q) | 34 | 60s |
-| 13 | Fibii | [GTA Gym](https://www.twitch.tv/fibii/clip/AmusedDaintyLapwingKlappa-Bl-GyIlyTf8-tMGo) | 32 | 60s |
-| 14 | fabiovamoz | [Käuflich😂](https://www.twitch.tv/fabiovamoz/clip/GentleFrigidGoshawkUnSane--jAz76pN7YoVZs_1) | 28 | 18s |
-| 15 | Timgioh | [Tim Chrashed](https://www.twitch.tv/timgioh/clip/AlertFantasticDogSoBayed-5T-gVxSj1R75tl7c) | 26 | 30s |
+| 1 | Flora2417 | [Bissle tiefer als gedacht](https://www.twitch.tv/flora2417/clip/AgileCheerfulEndiveSoBayed-zXKkC4bIhiYf4-1K) | 103 | 34s |
+| 2 | Aimbrot | [Warum fahren die alle so langsam](https://www.twitch.tv/aimbrot/clip/WiseHeartlessDogeDatSheffy-5uBXVEIZrWZ4Urnx) | 39 | 9s |
+| 3 | SotiDerEchte | [Katze stirbt im Hintergrund](https://www.twitch.tv/sotiderechte/clip/EsteemedStupidGoldfishBlargNaut-b1QlsU7xNPy3__oK) | 38 | 30s |
+| 4 | FloydSchov | [Breitbau G Klasse](https://www.twitch.tv/floydschov/clip/AnimatedFreezingJalapenoCeilingCat-Shvbas23CoqERiEi) | 34 | 6s |
+| 5 | Karagorni | [P9 Rambo x Krokodil 😂](https://www.twitch.tv/karagorni/clip/ApatheticSarcasticAntelopePermaSmug-VdMljLzOwBUT1a8i) | 33 | 30s |
+| 6 | fabiovamoz | [Käuflich😂](https://www.twitch.tv/fabiovamoz/clip/GentleFrigidGoshawkUnSane--jAz76pN7YoVZs_1) | 33 | 18s |
+| 7 | m00sician | [This girl is on FIRE!](https://www.twitch.tv/m00sician/clip/ColdBreakableStarFloof-HY--k44iHZ1PDTEH) | 28 | 30s |
+| 8 | F3nixStream | [Schießstand Gold 🏅](https://www.twitch.tv/f3nixstream/clip/TrustworthySmallTubersKlappa-9HyLRJPJcG5dteL0) | 25 | 14s |
+| 9 | Timgioh | [Wippelt](https://www.twitch.tv/timgioh/clip/WrongBeautifulJuicePeteZarollTie-65HLxM1itfEhaahD) | 24 | 30s |
+| 10 | Zantalos | [Challanges !clip](https://www.twitch.tv/zantalos/clip/FreezingDepressedPeanutWutFace-43aKF5Sva8MBHtd6) | 23 | 30s |
+| 11 | Karagorni | [P9 bester auto fahrer](https://www.twitch.tv/karagorni/clip/InterestingSquareHeronPhilosoraptor-OPSa1blQJKBk8wmb) | 23 | 11s |
+| 12 | lilith_147 | [Das beste kommt zum Schluss?!](https://www.twitch.tv/lilith_147/clip/ColorfulPiliableEggplantOSsloth-i8pG9WhQXEWgVAyd) | 22 | 43s |
+| 13 | tilmann96 | [Jasons Unfall :D](https://www.twitch.tv/tilmann96/clip/WittyStormyCheeseThunBeast-X_y0EiPJ2UCmv4Z9) | 20 | 30s |
+| 14 | fabiovamoz | [Jason der Lümmel](https://www.twitch.tv/fabiovamoz/clip/TriumphantSlipperyRutabagaTBCheesePull-rzdbSkSan8m8wHO-) | 17 | 30s |
+| 15 | Karagorni | [krokodil schleider und ausraster](https://www.twitch.tv/karagorni/clip/MotionlessVivaciousDinosaurKAPOW-kbQ9QftCJPLCH-K4) | 14 | 60s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Emmo | 623 | 🔴Der Nicht-36H-Stream!!🔴 !ahead !emp !meininger !redmagic🤍 !insta !ytp |
-| Aimbrot | 238 | [90%] LEGENDÄRE AUTOS UND RENNEN in GTA 6 🌴🦩🐊 Guten Morgen Vice City |
-| budibros | 163 | Ist First Person back? Kann man ausm Heli snipern? |
-| LadyOnlyFails | 156 | ✨Meine Karre ist Dauerschrott✨ / Chapter 4 80% ✨ / !dc |
-| Kowinjo | 126 | 🏆 A Long Road – Gemeinsam Richtung 100 % & Platin / Story 99 % / GTA V |
-| EiKaRRRamba | 122 | ✅ Chatting ✅ BONUSRUNDE = 35% Rabatt auf Subgifts - Euer liebster Lauc |
-| Bumblebee_38 | 100 | MOINSEN🐝 RP GTA ♥️Bumbleflix  ♥️ 🫶♥️ l !points !streamerpotion 🐝 |
-| EasyStretcher | 95 | GTA 6 Gang Verstecke ausrauben! Letzter Stream 2026 |
-| Commander__Keule | 62 | 🔴GTA 6 Grind & Nebenmissionen🔥Die Elite Streamt🎶[18+]❗merch ❗Brixies ❗ |
-| mamaxsamedi | 47 | Heute wird es sentimental. Machen wir den Bums Platin? Sicher!👑!anfass |
-| dasdanil | 35 | GTA6 Platin Stunts sind eine Psychose!!! |
-| cococan17 | 30 | GTA6 wir machen Challenges!! |
-| x3_Leyla | 30 | [137/365]🌴GTA sechs geht weiter [50%]🔥/ !Elusa !biteem !dc !Insta !tt  |
-| holyowli | 29 | 🌑🌒🌓🌔24h STREAM 🌕🌖🌗🌘  Mini Games, Horror, GTA VI & HUNT im Programm 📺📺  |
-| thefirstst0ne | 28 | [HS] #Gewinnspiel / Erst GTA 6 Storry und rumblödeln, dann RP [Homesta |
+| m00sician | 329 | 🎄SUBATHON ZEIT! Wir spielen Grand Theft Auto VI! 🎄/ Mehr Infos: !plan |
+| Herr_Currywurst | 236 | 🔥 EIN LETZTES MAL 2026 SAUSE MIT EUCH 🥹🥳 oder? 😂 🔥 🍴 StreamWurstBude ! |
+| zhulijeta | 212 | 🤍GTA6 IS THE BEST GAME!🤍 / KANN NICHT SO DEEP SEIN NICH ZU REDEN HAHA  |
+| Karagorni | 173 | GTA 6 ist Liebe !rog !socials !pc !rocketgames |
+| jordyflint | 152 | 🚨 MAX-WIN-SPRENGUNG LIVE! 💥 Heute fliegt gottlos Para durch den Stream |
+| fabiovamoz | 144 | 120 FPS + PC GRAFIK! / GEFÄNGNIS STÜRMEN und MILITÄR VERNICHTEN / GTA  |
+| Wolverous | 127 | 🔴 85,1% GTA 6 / Road To 100% / TAG 30 / Goodbye GTA 6 in 2026. |
+| guirlyyy | 126 | 🌴ROAD TO PLATIN / 620+ Spielstunden / 51/55 Trophys / NO TWITCHWERBUNG |
+| ayloschmeilo | 107 | 💜 GTAHHHHHHH - Tag 31 💜 / !elbenwald !dc |
+| sarahley | 98 | [82% Story] 🌴Doch nicht letzter Stream diese Jahr weil süchtig / !wish |
+| CouchCrewTV | 80 | 🌴🔥 Die Geschichte geht weiter… und langsam wird's richtig interessant! |
+| invertmaster | 76 | So habt ihr GTA VI noch nie erlebt XD Willkommen beim Chaosmaster! / ❗ |
+| MaddlDaddl | 76 | GTA 6 - Welches Chaos erwartet uns heute?  / *NEUE KARTE*🎅 / !plan !li |
+| vTakeru | 64 | 💤HEUTE BIN ICH IM FINALE!💤/ !wishlist |
+| OzaruStones | 60 | Letzter Stream im Jahr 2026 🎉 Gaming & Reactions 🎉 Wo und Wohin?! 🎉 !h |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Fibii | 738 | 5 | – | – |
-| tscheok_ | 186 | 1 | – | – |
-| rewinside | 184 | 1 | – | – |
-| Timgioh | 168 | 5 | – | – |
-| pappko_live | 125 | 2 | – | – |
-| eytex16 | 79 | 21 | 3 | 26,33 |
-| Flora2417 | 60 | 1 | – | – |
-| hannaohnehintenh | 49 | 5 | 5 | 9,8 |
-| LusorKoeffizient | 42 | 1 | – | – |
-| Karagorni | 41 | 2 | – | – |
-| Okisebi | 34 | 1 | – | – |
-| fabiovamoz | 28 | 1 | – | – |
-| DilexitYT | 26 | 2 | – | – |
-| sacrydragon | 23 | 2 | – | – |
-| x3_Leyla | 23 | 10 | 30 | 0,77 |
+| Flora2417 | 103 | 1 | – | – |
+| Karagorni | 95 | 7 | 173 | 0,55 |
+| m00sician | 84 | 10 | 329 | 0,26 |
+| Zantalos | 76 | 10 | 39 | 1,95 |
+| guirlyyy | 72 | 47 | 126 | 0,57 |
+| fabiovamoz | 50 | 2 | 144 | 0,35 |
+| eytex16 | 48 | 13 | – | – |
+| lilith_147 | 41 | 5 | 41 | 1,0 |
+| Aimbrot | 39 | 1 | – | – |
+| SotiDerEchte | 38 | 1 | – | – |
+| FloydSchov | 34 | 1 | – | – |
+| F3nixStream | 29 | 3 | – | – |
+| Quarkgefluester | 28 | 6 | 17 | 1,65 |
+| Timgioh | 24 | 1 | – | – |
+| x3_Leyla | 23 | 10 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
