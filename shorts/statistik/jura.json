@@ -8492,7 +8492,7 @@
  {
   "datum": "2026-12-30",
   "abos": 7,
-  "aufrufe": 22565,
+  "aufrufe": 22619,
   "videos": [
    {
     "video": "rJTG88YUkTQ",
@@ -8509,7 +8509,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-10T18:30:00+01:00",
     "status": "public",
-    "alter_h": 469.3,
+    "alter_h": 482.2,
     "aufrufe": 15,
     "likes": 0,
     "kommentare": 0
@@ -8529,7 +8529,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T12:30:00+01:00",
     "status": "public",
-    "alter_h": 451.3,
+    "alter_h": 464.2,
     "aufrufe": 528,
     "likes": 3,
     "kommentare": 0
@@ -8549,7 +8549,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-11T18:30:00+01:00",
     "status": "public",
-    "alter_h": 445.3,
+    "alter_h": 458.2,
     "aufrufe": 366,
     "likes": 1,
     "kommentare": 0
@@ -8569,7 +8569,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T12:30:00+01:00",
     "status": "public",
-    "alter_h": 427.3,
+    "alter_h": 440.2,
     "aufrufe": 1041,
     "likes": 13,
     "kommentare": 0
@@ -8589,7 +8589,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-12T18:30:00+01:00",
     "status": "public",
-    "alter_h": 421.3,
+    "alter_h": 434.2,
     "aufrufe": 1013,
     "likes": 3,
     "kommentare": 1
@@ -8609,7 +8609,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T12:30:00+01:00",
     "status": "public",
-    "alter_h": 403.3,
+    "alter_h": 416.2,
     "aufrufe": 1014,
     "likes": 11,
     "kommentare": 0
@@ -8629,7 +8629,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-13T18:30:00+01:00",
     "status": "public",
-    "alter_h": 397.3,
+    "alter_h": 410.2,
     "aufrufe": 1038,
     "likes": 5,
     "kommentare": 1
@@ -8649,8 +8649,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T13:00:00+01:00",
     "status": "public",
-    "alter_h": 378.8,
-    "aufrufe": 1014,
+    "alter_h": 391.7,
+    "aufrufe": 1018,
     "likes": 12,
     "kommentare": 0
    },
@@ -8669,7 +8669,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-14T19:00:00+01:00",
     "status": "public",
-    "alter_h": 372.8,
+    "alter_h": 385.7,
     "aufrufe": 495,
     "likes": 2,
     "kommentare": 0
@@ -8689,7 +8689,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T13:00:00+01:00",
     "status": "public",
-    "alter_h": 354.8,
+    "alter_h": 367.7,
     "aufrufe": 929,
     "likes": 2,
     "kommentare": 0
@@ -8709,7 +8709,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-15T19:00:00+01:00",
     "status": "public",
-    "alter_h": 348.8,
+    "alter_h": 361.7,
     "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
@@ -8729,7 +8729,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T13:00:00+01:00",
     "status": "public",
-    "alter_h": 330.8,
+    "alter_h": 343.7,
     "aufrufe": 29,
     "likes": 0,
     "kommentare": 0
@@ -8749,7 +8749,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-16T19:00:00+01:00",
     "status": "public",
-    "alter_h": 324.8,
+    "alter_h": 337.7,
     "aufrufe": 1004,
     "likes": 2,
     "kommentare": 0
@@ -8769,7 +8769,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T13:00:00+01:00",
     "status": "public",
-    "alter_h": 306.8,
+    "alter_h": 319.7,
     "aufrufe": 1049,
     "likes": 13,
     "kommentare": 2
@@ -8789,7 +8789,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-17T19:00:00+01:00",
     "status": "public",
-    "alter_h": 300.8,
+    "alter_h": 313.7,
     "aufrufe": 556,
     "likes": 0,
     "kommentare": 0
@@ -8809,8 +8809,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T13:00:00+01:00",
     "status": "public",
-    "alter_h": 282.8,
-    "aufrufe": 1281,
+    "alter_h": 295.7,
+    "aufrufe": 1284,
     "likes": 14,
     "kommentare": 0
    },
@@ -8829,7 +8829,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-18T19:00:00+01:00",
     "status": "public",
-    "alter_h": 276.8,
+    "alter_h": 289.7,
     "aufrufe": 467,
     "likes": 3,
     "kommentare": 0
@@ -8849,7 +8849,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T13:00:00+01:00",
     "status": "public",
-    "alter_h": 258.8,
+    "alter_h": 271.7,
     "aufrufe": 1030,
     "likes": 9,
     "kommentare": 0
@@ -8869,7 +8869,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-19T19:00:00+01:00",
     "status": "public",
-    "alter_h": 252.8,
+    "alter_h": 265.7,
     "aufrufe": 591,
     "likes": 0,
     "kommentare": 0
@@ -8889,7 +8889,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T13:00:00+01:00",
     "status": "public",
-    "alter_h": 234.8,
+    "alter_h": 247.7,
     "aufrufe": 502,
     "likes": 3,
     "kommentare": 0
@@ -8909,7 +8909,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-20T19:00:00+01:00",
     "status": "public",
-    "alter_h": 228.8,
+    "alter_h": 241.7,
     "aufrufe": 610,
     "likes": 4,
     "kommentare": 0
@@ -8929,7 +8929,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T13:00:00+01:00",
     "status": "public",
-    "alter_h": 210.8,
+    "alter_h": 223.7,
     "aufrufe": 91,
     "likes": 0,
     "kommentare": 1
@@ -8949,7 +8949,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-21T19:00:00+01:00",
     "status": "public",
-    "alter_h": 204.8,
+    "alter_h": 217.7,
     "aufrufe": 911,
     "likes": 5,
     "kommentare": 0
@@ -8969,7 +8969,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T13:00:00+01:00",
     "status": "public",
-    "alter_h": 186.8,
+    "alter_h": 199.7,
     "aufrufe": 703,
     "likes": 3,
     "kommentare": 0
@@ -8989,7 +8989,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-22T19:00:00+01:00",
     "status": "public",
-    "alter_h": 180.8,
+    "alter_h": 193.7,
     "aufrufe": 184,
     "likes": 2,
     "kommentare": 0
@@ -9009,7 +9009,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T13:00:00+01:00",
     "status": "public",
-    "alter_h": 162.8,
+    "alter_h": 175.7,
     "aufrufe": 474,
     "likes": 1,
     "kommentare": 0
@@ -9029,7 +9029,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-23T19:00:00+01:00",
     "status": "public",
-    "alter_h": 156.8,
+    "alter_h": 169.7,
     "aufrufe": 482,
     "likes": 1,
     "kommentare": 0
@@ -9049,7 +9049,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T13:00:00+01:00",
     "status": "public",
-    "alter_h": 138.8,
+    "alter_h": 151.7,
     "aufrufe": 95,
     "likes": 0,
     "kommentare": 0
@@ -9069,7 +9069,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-24T19:00:00+01:00",
     "status": "public",
-    "alter_h": 132.8,
+    "alter_h": 145.7,
     "aufrufe": 357,
     "likes": 1,
     "kommentare": 0
@@ -9089,7 +9089,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-25T13:00:00+01:00",
     "status": "public",
-    "alter_h": 114.8,
+    "alter_h": 127.7,
     "aufrufe": 531,
     "likes": 4,
     "kommentare": 0
@@ -9109,7 +9109,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-25T19:00:00+01:00",
     "status": "public",
-    "alter_h": 108.8,
+    "alter_h": 121.7,
     "aufrufe": 535,
     "likes": 2,
     "kommentare": 0
@@ -9129,7 +9129,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-26T13:00:00+01:00",
     "status": "public",
-    "alter_h": 90.8,
+    "alter_h": 103.7,
     "aufrufe": 610,
     "likes": 8,
     "kommentare": 2
@@ -9149,7 +9149,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-26T17:00:00+01:00",
     "status": "public",
-    "alter_h": 86.8,
+    "alter_h": 99.7,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
@@ -9169,7 +9169,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-27T13:00:00+01:00",
     "status": "public",
-    "alter_h": 66.8,
+    "alter_h": 79.7,
     "aufrufe": 272,
     "likes": 0,
     "kommentare": 1
@@ -9189,7 +9189,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-27T19:00:00+01:00",
     "status": "public",
-    "alter_h": 60.8,
+    "alter_h": 73.7,
     "aufrufe": 10,
     "likes": 0,
     "kommentare": 0
@@ -9209,7 +9209,7 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-28T12:30:00+01:00",
     "status": "public",
-    "alter_h": 43.3,
+    "alter_h": 56.2,
     "aufrufe": 183,
     "likes": 1,
     "kommentare": 0
@@ -9229,8 +9229,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-28T18:30:00+01:00",
     "status": "public",
-    "alter_h": 37.3,
-    "aufrufe": 1025,
+    "alter_h": 50.2,
+    "aufrufe": 1035,
     "likes": 6,
     "kommentare": 1
    },
@@ -9249,8 +9249,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-29T12:30:00+01:00",
     "status": "public",
-    "alter_h": 19.3,
-    "aufrufe": 961,
+    "alter_h": 32.2,
+    "aufrufe": 1002,
     "likes": 5,
     "kommentare": 0
    },
@@ -9269,8 +9269,8 @@
     "kommentar_gesetzt": false,
     "slot": "2026-12-29T18:30:00+01:00",
     "status": "public",
-    "alter_h": 13.3,
-    "aufrufe": 597,
+    "alter_h": 26.2,
+    "aufrufe": 598,
     "likes": 4,
     "kommentare": 0
    },
@@ -9288,11 +9288,11 @@
     "dauer_s": 51.2,
     "kommentar_gesetzt": false,
     "slot": "2026-12-30T12:30:00+01:00",
-    "status": "private",
-    "alter_h": -4.7,
-    "aufrufe": 0,
-    "likes": 0,
-    "kommentare": 0
+    "status": "public",
+    "alter_h": 8.2,
+    "aufrufe": 536,
+    "likes": 4,
+    "kommentare": 1
    },
    {
     "video": "r0AbC49SG1I",
@@ -9308,8 +9308,48 @@
     "dauer_s": 39.5,
     "kommentar_gesetzt": false,
     "slot": "2026-12-30T18:30:00+01:00",
+    "status": "public",
+    "alter_h": 2.2,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "_0g_T-_z2zs",
+    "auftrag": "auftraege/jura/2026-53_07_auto_rakete_versicherung.json",
+    "format": "mythos_wahrheit",
+    "titel": "Rakete trifft dein Auto: Bleibst du auf dem Schaden sitzen? 🚗 #recht",
+    "reihe": "Silvester",
+    "titel_muster": "mythos_frage",
+    "hook_art": "situation",
+    "loop_art": "antwort_ueberrascht",
+    "test": "laenge_kurz_vs_normal:B",
+    "stunde": 12,
+    "dauer_s": 39.4,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-31T12:30:00+01:00",
     "status": "private",
-    "alter_h": -10.7,
+    "alter_h": -15.8,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "video": "4khNC-Lek64",
+    "auftrag": "auftraege/jura/2026-53_08_neu_2027_teil2_sprit.json",
+    "format": "neu_ab_2027",
+    "titel": "Spritpreisdeckel ab Januar: Das ändert sich beim Tanken ⛽ #recht #2027",
+    "reihe": "Neu ab 2027",
+    "titel_muster": "neu_ab_datum",
+    "hook_art": "frage",
+    "loop_art": "punkt3_ueberrascht",
+    "test": "laenge_kurz_vs_normal:A",
+    "stunde": 18,
+    "dauer_s": 39.1,
+    "kommentar_gesetzt": false,
+    "slot": "2026-12-31T18:30:00+01:00",
+    "status": "private",
+    "alter_h": -21.8,
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0
