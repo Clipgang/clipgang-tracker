@@ -97,3 +97,4 @@
 | 30.12. 08:03 | 30.12. 19:30 | Willmann will noch 10k vor Silvester 🎆 #gta6 #shorts | https://youtube.com/shorts/aHB7UgiY26Y | private, uploaded |
 | 31.12. 07:56 | 31.12. 12:30 | Mit dem Laster durchs Krokodil-Gebiet 🐊 #gta6 #shorts | https://youtube.com/shorts/wydATDYjT-s | private, uploaded |
 | 31.12. 07:57 | 31.12. 16:30 | Straßenrennen in GTA 6 – warum fahren die alle so langsam? 🏎️ #gta6 #shorts | https://youtube.com/shorts/sABxAmn_ksA | private, uploaded |
+| 31.12. 08:01 | 31.12. 19:30 | Profi-Basejumper in GTA 6 🪂 #gta6 #shorts | https://youtube.com/shorts/Mtpmn-ba01Q | private, uploaded |
