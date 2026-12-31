@@ -1,63 +1,63 @@
-# Clipgang Report – 31.12.2026 15:26 Uhr
+# Clipgang Report – 31.12.2026 22:22 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | LadyOnlyFails | [Nagini hat sich verschlängelt](https://www.twitch.tv/ladyonlyfails/clip/FunnySquareMeatloafSoonerLater-FJL3ioirBWgumo5m) | 103 | 30s |
-| 2 | m00sician | [This girl is on FIRE!](https://www.twitch.tv/m00sician/clip/ColdBreakableStarFloof-HY--k44iHZ1PDTEH) | 42 | 30s |
-| 3 | Emmo | [Timing on Point](https://www.twitch.tv/emmo/clip/RepletePatientOwlTinyFace-IvfO6HwA3z9gogrM) | 40 | 20s |
-| 4 | duffalgan | [Duffau (Duff + Pfau)](https://www.twitch.tv/duffalgan/clip/ManlyAssiduousCroissantBatChest-PqHvawdrrDszwnhD) | 35 | 13s |
-| 5 | Bumblebee_38 | [verhaftet wegen Flamingo](https://www.twitch.tv/bumblebee_38/clip/AnimatedSpoopyHummingbirdWOOP-D6QD4o5Rcveyuk0a) | 35 | 60s |
-| 6 | Emmo | [es ist raus, ich bin ein e-Dater](https://www.twitch.tv/emmo/clip/JollyTrappedCrocodilePartyTime-J4nPEpmdS1pXS9iu) | 29 | 30s |
-| 7 | Emmo | ["Ich werde immer besser im Fliegen"](https://www.twitch.tv/emmo/clip/WrongUninterestedBibimbapOpieOP-f4xM0YhmnjhtNLae) | 28 | 22s |
-| 8 | EdenNymph | [Lösegeld forderung](https://www.twitch.tv/edennymph/clip/ObeseUglyBatteryStrawBeary-n5QHbESci__X87Oi) | 26 | 23s |
+| 1 | Zombey | [Zombey stiebt am strassen schuld](https://www.twitch.tv/zombey/clip/EndearingSillyLegTebowing-M1Y8tK28ntMXi6Fb) | 43 | 30s |
+| 2 | Joninho97 | [Timi](https://www.twitch.tv/joninho97/clip/ImpossibleConsiderateMacaroniKeepo-rlclW5OZO451v2fg) | 37 | 13s |
+| 3 | duffalgan | [Duffau (Duff + Pfau)](https://www.twitch.tv/duffalgan/clip/ManlyAssiduousCroissantBatChest-PqHvawdrrDszwnhD) | 36 | 13s |
+| 4 | EdenNymph | [Lösegeld forderung](https://www.twitch.tv/edennymph/clip/ObeseUglyBatteryStrawBeary-n5QHbESci__X87Oi) | 31 | 23s |
+| 5 | Aimbrot | [Max verschenkt getunte Autos](https://www.twitch.tv/aimbrot/clip/ElegantDignifiedMacaroniSwiftRage-KxFGLqHn17ADZP5e) | 31 | 60s |
+| 6 | Kowinjo | [Danke ihr Ehrenlümmel <3](https://www.twitch.tv/kowinjo/clip/CaringEnchantingJayFailFish-uDxQf4dhszlGLNhZ) | 30 | 60s |
+| 7 | adicross22 | [Spitzen Autopilot! Oder?](https://www.twitch.tv/adicross22/clip/BovineThankfulJamTinyFace-DdP6Dl8cEd3h1GE_) | 25 | 58s |
+| 8 | Tiefkuehlschrank | [Weisheiten mit Marie.](https://www.twitch.tv/tiefkuehlschrank/clip/ArtisticAbstemiousAlbatrossKeyboardCat-AriS-WdSqPbdELcS) | 25 | 19s |
 | 9 | jiiibiTV | [Brian einsteigen bitte!](https://www.twitch.tv/jiiibitv/clip/MistyConsiderateHabaneroCoolStoryBro-7cS9Ab4HBr2m-8ca) | 24 | 15s |
-| 10 | Tiefkuehlschrank | [Weisheiten mit Marie.](https://www.twitch.tv/tiefkuehlschrank/clip/ArtisticAbstemiousAlbatrossKeyboardCat-AriS-WdSqPbdELcS) | 23 | 19s |
-| 11 | invertmaster | [make him your B ...](https://www.twitch.tv/invertmaster/clip/SpoopyDepressedSnailDogFace-AcqDyp1b4Pm5BHx1) | 23 | 30s |
-| 12 | Joninho97 | [Timi](https://www.twitch.tv/joninho97/clip/ImpossibleConsiderateMacaroniKeepo-rlclW5OZO451v2fg) | 22 | 13s |
-| 13 | RegiBang | ["Für Audacity" und dann klatscht er auf den Boden](https://www.twitch.tv/regibang/clip/OilyAbstruseMushroomKeepo-2vdcuDL4CxSnehBp) | 21 | 50s |
-| 14 | adicross22 | [Spitzen Autopilot! Oder?](https://www.twitch.tv/adicross22/clip/BovineThankfulJamTinyFace-DdP6Dl8cEd3h1GE_) | 20 | 58s |
-| 15 | N0FEYZ | [stolper lucia](https://www.twitch.tv/n0feyz/clip/FurryHonorableNightingaleNononoCat-WBl2ZHjgtcJQ7OYn) | 19 | 7s |
+| 10 | maxiliecuy | [MrKrabs war Gym](https://www.twitch.tv/maxiliecuy/clip/ClearOpenKaleRedCoat-rVFs7wjfS5tfmWhc) | 22 | 30s |
+| 11 | Zombey | [Ohren zu und Augen aus!](https://www.twitch.tv/zombey/clip/RamshackleTentativeSandwichNomNom-SQvBbtEGVxsLZ1q0) | 20 | 18s |
+| 12 | BARTSCHERER | [Paul Walker Tribute Car](https://www.twitch.tv/bartscherer/clip/SpookyTsundereRuffSMOrc-NKrKW2cp4Gu8Cauw) | 19 | 23s |
+| 13 | BARTSCHERER | [Platzregä Longa](https://www.twitch.tv/bartscherer/clip/EndearingPolishedGrassPrimeMe-vdityjbIIV4ro5v9) | 18 | 17s |
+| 14 | Dannynymous | [ups](https://www.twitch.tv/dannynymous/clip/NastyBlitheCasetteRlyTho-nPBe3U7uMoLfSKtf) | 18 | 30s |
+| 15 | Bumblebee_38 | [uff](https://www.twitch.tv/bumblebee_38/clip/ImpossibleSoftRatSpicyBoy-NHeKp5fXOyOumWKN) | 18 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| maxiliecuy | 498 | 💥LETZTER STREAM 2026💥GTA6 Richtung Story Finale?✨  !msi !insta !tiktok |
-| Aimbrot | 249 | [35% auf Subs] 🐊 Wünsche euch einen guten Rutsch ins neue Jahr! 🐊🌴🦩 |
-| der_looper_ | 222 | The last Day in 26  🚨 !umzug |
-| budibros | 159 | Allerletztes Zeug machen. Eventuell Finale. |
-| nixonedison | 157 | 🚨 KOMPLETTE ESKALATION! 💥 Heute werden die fettesten Multis gejagt ➡️  |
-| jordyflint | 157 | 🚨 MAX-WIN-SPRENGUNG LIVE! 💥 Heute fliegt gottlos Para durch den Stream |
-| EiKaRRRamba | 147 | ✅ GTA 6 ✅ BONUSRUNDE = 35% Rabatt auf Subgifts - Letzter Stream 2026 u |
-| ayloschmeilo | 87 | ✨ Silvester-GTAHHHHHHH - Tag 32 ✨ / !elbenwald !dc |
-| cocomih | 73 | weiter mit der GTA6 STORY :) bin jetzt bei 53% |
-| MaddlDaddl | 71 | GTA6 & GEMEINSAM INS JAHR 2027🎆🥂🎇/ *NEUE KARTE*🎅 / !plan !links !kofi  |
-| Valencia3001 | 51 | Schaffen wir heute das Ende?  / !gportal !setup / !rabatt / |
-| Commander__Keule | 48 | Guten Rutsch-Tschüss 2026🔴GTA 6 Grind & Nebenmissionen🔥Die Elite Strea |
-| LostDuke | 48 | Jahr is rum, schnell gings |
-| mamaxsamedi | 45 | Bis zum nächsten Jahr... Machen wir den Bums Platin? Sicher!👑!anfassen |
-| karespielt | 39 | 🟣 [Tag 6] GTA VI Psycho Run 🟣 AB 18 UHR MARIO KART SILVESTER STREAM 🟣  |
+| malcomcarlet | 808 | 🎰 BONUS-FIEBER! 🔥 Bonus-Features eskalieren! ➡️ Schreib !bonus in den  |
+| Neskanell | 480 | GEMEINSAM INS JAHR 2027 🥂✨ Silvester in GTA6 hehe ✨90% Kapitel 4 ✨ !dc |
+| zhulijeta | 309 | 🤍GTA6 IS THE BEST GAME!🤍 / Don't cry Bro!. / NO COMMENTARY! |
+| der_looper_ | 269 | The last Day in 26  🚨 !umzug |
+| kennithhorac | 154 | 💥 MEGA-WIN-JAGD LIVE! 🔥 Alles auf Angriff – hol dir jetzt deine Para i |
+| jordyflint | 153 | 🚨 MAX-WIN-SPRENGUNG LIVE! 💥 Heute fliegen fette Gewinne durch den Stre |
+| fabiovamoz | 145 | 120 FPS + PC GRAFIK! / VON 0$ auf 1.000.000$ WELTREKORD / MILITÄR VERN |
+| guirlyyy | 126 | HAPPY NEW YEAR🌴ROAD TO PLATIN / 620+ Spielstunden / 52/55 Trophys / NO |
+| Dizzl | 46 | SILVESTER IN LEONIDA |
+| MissFeelGood | 32 | mein erstes Mall GTA VI - WAS DA LOOOOS? |
+| xDontEatYellowSnow | 31 | Dont_TV / GTA 6 / Quatsch und Sachgeschichten / Giveaway´s [!join] für |
+| willmannlive | 30 | Scheiße bauen in GTA6 |
+| NadiiXvx | 25 | 🦩 GTA VI 🦩 Was in Vice City passiert, bleibt in Vice City [DROPS AKTIV |
+| IcykatyTV | 23 | [Rerun] 24/7 mit @icykaty 💙 Grand Theft Auto VI / Weil dein Safeplace  |
+| THEARTOFTK | 20 | [Norddeutsch/ENG 🔴 LIVE] Entspannt ins neue Jahr ... kochen, quatschen |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Emmo | 115 | 4 | – | – |
-| m00sician | 105 | 10 | – | – |
-| LadyOnlyFails | 103 | 1 | – | – |
-| BARTSCHERER | 73 | 6 | 38 | 1,92 |
-| duffalgan | 45 | 9 | – | – |
-| MaddlDaddl | 38 | 12 | 71 | 0,54 |
-| Bumblebee_38 | 35 | 1 | – | – |
-| invertmaster | 27 | 5 | – | – |
-| EdenNymph | 26 | 1 | – | – |
+| BARTSCHERER | 93 | 7 | – | – |
+| Dizzl | 80 | 32 | 46 | 1,74 |
+| Zombey | 63 | 2 | – | – |
+| guirlyyy | 39 | 7 | 126 | 0,31 |
+| Joninho97 | 37 | 1 | – | – |
+| duffalgan | 36 | 1 | – | – |
+| EdenNymph | 31 | 1 | – | – |
+| Aimbrot | 31 | 1 | – | – |
+| Kowinjo | 30 | 1 | – | – |
+| adicross22 | 25 | 1 | – | – |
+| Tiefkuehlschrank | 25 | 1 | – | – |
 | jiiibiTV | 24 | 1 | – | – |
-| Tiefkuehlschrank | 23 | 1 | – | – |
-| Kuunah | 23 | 5 | 25 | 0,92 |
-| Joninho97 | 22 | 1 | – | – |
-| RegiBang | 21 | 1 | – | – |
-| adicross22 | 20 | 1 | – | – |
+| Kuunah | 23 | 5 | – | – |
+| maxiliecuy | 22 | 1 | – | – |
+| Dannynymous | 18 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
