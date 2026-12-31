@@ -1,63 +1,63 @@
-# Clipgang Report – 31.12.2026 07:11 Uhr
+# Clipgang Report – 31.12.2026 15:26 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | LadyOnlyFails | [Nagini hat sich verschlängelt](https://www.twitch.tv/ladyonlyfails/clip/FunnySquareMeatloafSoonerLater-FJL3ioirBWgumo5m) | 54 | 30s |
-| 2 | Aimbrot | [Warum fahren die alle so langsam](https://www.twitch.tv/aimbrot/clip/WiseHeartlessDogeDatSheffy-5uBXVEIZrWZ4Urnx) | 51 | 9s |
-| 3 | SotiDerEchte | [Katze stirbt im Hintergrund](https://www.twitch.tv/sotiderechte/clip/EsteemedStupidGoldfishBlargNaut-b1QlsU7xNPy3__oK) | 44 | 30s |
-| 4 | Karagorni | [P9 Rambo x Krokodil 😂](https://www.twitch.tv/karagorni/clip/ApatheticSarcasticAntelopePermaSmug-VdMljLzOwBUT1a8i) | 43 | 30s |
-| 5 | FloydSchov | [Breitbau G Klasse](https://www.twitch.tv/floydschov/clip/AnimatedFreezingJalapenoCeilingCat-Shvbas23CoqERiEi) | 42 | 6s |
-| 6 | m00sician | [This girl is on FIRE!](https://www.twitch.tv/m00sician/clip/ColdBreakableStarFloof-HY--k44iHZ1PDTEH) | 37 | 30s |
-| 7 | Kowinjo | [Noch Fragen?](https://www.twitch.tv/kowinjo/clip/ClumsySourTitanJKanStyle-AsAbNZQpH-t3iuQE) | 32 | 30s |
-| 8 | duffalgan | [Duffau (Duff + Pfau)](https://www.twitch.tv/duffalgan/clip/ManlyAssiduousCroissantBatChest-PqHvawdrrDszwnhD) | 31 | 13s |
-| 9 | Bumblebee_38 | [verhaftet wegen Flamingo](https://www.twitch.tv/bumblebee_38/clip/AnimatedSpoopyHummingbirdWOOP-D6QD4o5Rcveyuk0a) | 29 | 60s |
-| 10 | UeberGaming | [Es knallt in Leonida 🎄 Wie weit kommen wir dieses Jahr noch? / GTA 6 Story • Kap](https://www.twitch.tv/uebergaming/clip/GorgeousMildAlbatrossChocolateRain-LHzcU9mA7lZ1b0uS) | 27 | 30s |
-| 11 | F3nixStream | [Schießstand Gold 🏅](https://www.twitch.tv/f3nixstream/clip/TrustworthySmallTubersKlappa-9HyLRJPJcG5dteL0) | 25 | 14s |
-| 12 | Emmo | [es ist raus, ich bin ein e-Dater](https://www.twitch.tv/emmo/clip/JollyTrappedCrocodilePartyTime-J4nPEpmdS1pXS9iu) | 24 | 30s |
-| 13 | jiiibiTV | [Brian einsteigen bitte!](https://www.twitch.tv/jiiibitv/clip/MistyConsiderateHabaneroCoolStoryBro-7cS9Ab4HBr2m-8ca) | 22 | 15s |
-| 14 | Kowinjo | [Profi Basejumper](https://www.twitch.tv/kowinjo/clip/SplendidAffluentTigerUnSane-FRQvtIay8mR_YOj2) | 20 | 27s |
-| 15 | eytex16 | [..](https://www.twitch.tv/eytex16/clip/BeautifulClearSeahorseCharlieBitMe-uXYfkbWa8Yt_xWdc) | 19 | 33s |
+| 1 | LadyOnlyFails | [Nagini hat sich verschlängelt](https://www.twitch.tv/ladyonlyfails/clip/FunnySquareMeatloafSoonerLater-FJL3ioirBWgumo5m) | 103 | 30s |
+| 2 | m00sician | [This girl is on FIRE!](https://www.twitch.tv/m00sician/clip/ColdBreakableStarFloof-HY--k44iHZ1PDTEH) | 42 | 30s |
+| 3 | Emmo | [Timing on Point](https://www.twitch.tv/emmo/clip/RepletePatientOwlTinyFace-IvfO6HwA3z9gogrM) | 40 | 20s |
+| 4 | duffalgan | [Duffau (Duff + Pfau)](https://www.twitch.tv/duffalgan/clip/ManlyAssiduousCroissantBatChest-PqHvawdrrDszwnhD) | 35 | 13s |
+| 5 | Bumblebee_38 | [verhaftet wegen Flamingo](https://www.twitch.tv/bumblebee_38/clip/AnimatedSpoopyHummingbirdWOOP-D6QD4o5Rcveyuk0a) | 35 | 60s |
+| 6 | Emmo | [es ist raus, ich bin ein e-Dater](https://www.twitch.tv/emmo/clip/JollyTrappedCrocodilePartyTime-J4nPEpmdS1pXS9iu) | 29 | 30s |
+| 7 | Emmo | ["Ich werde immer besser im Fliegen"](https://www.twitch.tv/emmo/clip/WrongUninterestedBibimbapOpieOP-f4xM0YhmnjhtNLae) | 28 | 22s |
+| 8 | EdenNymph | [Lösegeld forderung](https://www.twitch.tv/edennymph/clip/ObeseUglyBatteryStrawBeary-n5QHbESci__X87Oi) | 26 | 23s |
+| 9 | jiiibiTV | [Brian einsteigen bitte!](https://www.twitch.tv/jiiibitv/clip/MistyConsiderateHabaneroCoolStoryBro-7cS9Ab4HBr2m-8ca) | 24 | 15s |
+| 10 | Tiefkuehlschrank | [Weisheiten mit Marie.](https://www.twitch.tv/tiefkuehlschrank/clip/ArtisticAbstemiousAlbatrossKeyboardCat-AriS-WdSqPbdELcS) | 23 | 19s |
+| 11 | invertmaster | [make him your B ...](https://www.twitch.tv/invertmaster/clip/SpoopyDepressedSnailDogFace-AcqDyp1b4Pm5BHx1) | 23 | 30s |
+| 12 | Joninho97 | [Timi](https://www.twitch.tv/joninho97/clip/ImpossibleConsiderateMacaroniKeepo-rlclW5OZO451v2fg) | 22 | 13s |
+| 13 | RegiBang | ["Für Audacity" und dann klatscht er auf den Boden](https://www.twitch.tv/regibang/clip/OilyAbstruseMushroomKeepo-2vdcuDL4CxSnehBp) | 21 | 50s |
+| 14 | adicross22 | [Spitzen Autopilot! Oder?](https://www.twitch.tv/adicross22/clip/BovineThankfulJamTinyFace-DdP6Dl8cEd3h1GE_) | 20 | 58s |
+| 15 | N0FEYZ | [stolper lucia](https://www.twitch.tv/n0feyz/clip/FurryHonorableNightingaleNononoCat-WBl2ZHjgtcJQ7OYn) | 19 | 7s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| zhulijeta | 314 | 🤍GTA6 IS THE BEST GAME!🤍 / KANN NICHT SO DEEP SEIN NICH ZU REDEN HAHA  |
-| ChinPanZeee | 128 | cruisin' down the street in my 64 / #13 / GTA VI // #Werbung !emp |
-| IcykatyTV | 38 | [Rerun] 24/7 mit @icykaty 💙 Grand Theft Auto VI / Weil dein Safeplace  |
-| oni_theyokai | 24 | 🔥🎮 76% von der Story! Wir machen weiter, GTA VI 🎮🔥 / !dc !befehle  !in |
-| DieHimmelstuermer | 21 | LETZTER STREAM 2026 + GIVEAWAY #GEILE COM🔥ENTSPANNT IN DEN ABEND❤️ |
-| EzahHB | 18 | Heute GTA 6 weiter in der Sucht / 1 Follow = 3 Liegestütze 1 SUB = 10  |
-| 13lackj8ck | 11 | [11000H+STREAM SUBATHON][484.TAG]7&8JAHRE TWITCH ANNIVERSARY->ULTIMATI |
-| SiX3ER | 10 | 🔴 Nachtschicht / The best place to play💚⭐1440p60 @SiX3ER 👀 🤩 💦 / Alle  |
-| meloonie24 | 8 | [24/7 VODs] Melcia in Vice City |
-| emmixirene | 6 | GRAND THEFT AUTO VI |
-| jennodamian09 | 6 | (PS5) 🌴 GTA 6 / ZWEITER DURCHGANG • CHAPTER 3🌴 (GER) |
-| R4FO_TV | 6 | [GER] [18+] [1440p]  GTA VI (bis ans Limit) 😊 GTA VI ❤️🌴 |
-| LadyVanoraTV | 5 | GTA VI VOD vom 19.11.26 [2/23] / Hauptkanal: @LadyVanora / !links !str |
-| CihansWelt | 5 | GTA VI |
-| CozyDackelTV | 3 | 0006_🌴 Komm her und friss mich 🐊  #GrandTheftAutoVI |
+| maxiliecuy | 498 | 💥LETZTER STREAM 2026💥GTA6 Richtung Story Finale?✨  !msi !insta !tiktok |
+| Aimbrot | 249 | [35% auf Subs] 🐊 Wünsche euch einen guten Rutsch ins neue Jahr! 🐊🌴🦩 |
+| der_looper_ | 222 | The last Day in 26  🚨 !umzug |
+| budibros | 159 | Allerletztes Zeug machen. Eventuell Finale. |
+| nixonedison | 157 | 🚨 KOMPLETTE ESKALATION! 💥 Heute werden die fettesten Multis gejagt ➡️  |
+| jordyflint | 157 | 🚨 MAX-WIN-SPRENGUNG LIVE! 💥 Heute fliegt gottlos Para durch den Stream |
+| EiKaRRRamba | 147 | ✅ GTA 6 ✅ BONUSRUNDE = 35% Rabatt auf Subgifts - Letzter Stream 2026 u |
+| ayloschmeilo | 87 | ✨ Silvester-GTAHHHHHHH - Tag 32 ✨ / !elbenwald !dc |
+| cocomih | 73 | weiter mit der GTA6 STORY :) bin jetzt bei 53% |
+| MaddlDaddl | 71 | GTA6 & GEMEINSAM INS JAHR 2027🎆🥂🎇/ *NEUE KARTE*🎅 / !plan !links !kofi  |
+| Valencia3001 | 51 | Schaffen wir heute das Ende?  / !gportal !setup / !rabatt / |
+| Commander__Keule | 48 | Guten Rutsch-Tschüss 2026🔴GTA 6 Grind & Nebenmissionen🔥Die Elite Strea |
+| LostDuke | 48 | Jahr is rum, schnell gings |
+| mamaxsamedi | 45 | Bis zum nächsten Jahr... Machen wir den Bums Platin? Sicher!👑!anfassen |
+| karespielt | 39 | 🟣 [Tag 6] GTA VI Psycho Run 🟣 AB 18 UHR MARIO KART SILVESTER STREAM 🟣  |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| m00sician | 93 | 10 | – | – |
-| Karagorni | 71 | 4 | – | – |
-| guirlyyy | 64 | 45 | – | – |
-| SotiDerEchte | 62 | 2 | – | – |
-| LadyOnlyFails | 57 | 4 | – | – |
-| Kowinjo | 52 | 2 | – | – |
-| Aimbrot | 51 | 1 | – | – |
-| FloydSchov | 42 | 1 | – | – |
-| duffalgan | 41 | 9 | – | – |
-| Bumblebee_38 | 31 | 3 | – | – |
-| eytex16 | 31 | 9 | – | – |
-| UeberGaming | 27 | 1 | – | – |
-| F3nixStream | 25 | 1 | – | – |
-| Emmo | 24 | 1 | – | – |
-| jiiibiTV | 22 | 1 | – | – |
+| Emmo | 115 | 4 | – | – |
+| m00sician | 105 | 10 | – | – |
+| LadyOnlyFails | 103 | 1 | – | – |
+| BARTSCHERER | 73 | 6 | 38 | 1,92 |
+| duffalgan | 45 | 9 | – | – |
+| MaddlDaddl | 38 | 12 | 71 | 0,54 |
+| Bumblebee_38 | 35 | 1 | – | – |
+| invertmaster | 27 | 5 | – | – |
+| EdenNymph | 26 | 1 | – | – |
+| jiiibiTV | 24 | 1 | – | – |
+| Tiefkuehlschrank | 23 | 1 | – | – |
+| Kuunah | 23 | 5 | 25 | 0,92 |
+| Joninho97 | 22 | 1 | – | – |
+| RegiBang | 21 | 1 | – | – |
+| adicross22 | 20 | 1 | – | – |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
