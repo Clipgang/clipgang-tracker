@@ -1,63 +1,69 @@
-# Clipgang Report – 01.01.2027 18:20 Uhr
+# Clipgang Report – 02.01.2027 00:32 Uhr
 
 ## Top-Clips der letzten 24 Stunden
 
 | # | Streamer | Clip | Views | Länge |
 |---|---|---|---|---|
-| 1 | Zombey | [Verde](https://www.twitch.tv/zombey/clip/FamousBadParrotAMPEnergy-CE7JwU1BX1IlCN2l) | 194 | 11s |
-| 2 | Neskanell | [es ist wichtig dehydriert zu bleiben](https://www.twitch.tv/neskanell/clip/FaintRoughClintHotPokket-xIS3ySKEG7R6GBwk) | 94 | 25s |
-| 3 | Zombey | [Minengenie (GTA6)](https://www.twitch.tv/zombey/clip/SparklyColdCiderRiPepperonis-nodxxkUOrC9CoqvA) | 51 | 14s |
-| 4 | Neskanell | [Kurz Michel Jackson geworden](https://www.twitch.tv/neskanell/clip/HedonisticBlazingYakinikuTTours-meqa2_3U_WStVuqq) | 47 | 6s |
-| 5 | Neskanell | [geld holen](https://www.twitch.tv/neskanell/clip/HorribleFrozenGoshawkFeelsBadMan-naXheuJlos7ujc89) | 35 | 30s |
-| 6 | fabiovamoz | [Entführung fehlgeschlagen](https://www.twitch.tv/fabiovamoz/clip/NimbleInnocentHornetDeIlluminati-l08ntbgQbhtOhFLh) | 24 | 30s |
-| 7 | Dizzl | [Du kannst nicht so neben mir rumlaufen](https://www.twitch.tv/dizzl/clip/FragileEasySpaghettiBibleThump-RnPes3yWPjTnckVY) | 19 | 30s |
-| 8 | Prinzix | [ganze dock geht auf uns los xD](https://www.twitch.tv/prinzix/clip/GenerousCleanNightingaleBloodTrail-GYGpXcZFLCpMzdAw) | 18 | 59s |
-| 9 | CEDRIlC | [[Platin fertig✅] Rein ins neue Jahr🎆🎇!ig / !merch / !senchii / !GTA6 / !doppeld ](https://www.twitch.tv/cedrilc/clip/CloudyPunchyEggTakeNRG-6xSrOSyqY3dtT1JD) | 17 | 30s |
-| 10 | lilith_147 | [Paarspringen](https://www.twitch.tv/lilith_147/clip/EvilSmoothGrasshopperBigBrother-8-2l20yDHtPj1Yb_) | 16 | 15s |
-| 11 | malinskaa | [Porsche brennt!](https://www.twitch.tv/malinskaa/clip/SolidFancyLeopardItsBoshyTime-FxzHHTaDTz9LRGCv) | 14 | 30s |
-| 12 | Prinzix | [oi, Ihrse !! 👉❤️👈 frohed neues 🎉💖](https://www.twitch.tv/prinzix/clip/SassySwissMageNononoCat-wDegpIogVzF2ctJ0) | 14 | 30s |
-| 13 | guirlyyy | [HAPPY NEW YEAR🌴ROAD TO PLATIN / 620+ Spielstunden / 52/55 Trophys / NO TWITCHWER](https://www.twitch.tv/guirlyyy/clip/RockySneakyMarrowKippa-NEbQoAe-Bbnk1t6z) | 14 | 30s |
-| 14 | TailsGamingTV | [Schwarzfahrer!](https://www.twitch.tv/tailsgamingtv/clip/LazyDarlingDurianBrokeBack-Uk_Ww4iM3YM_A_gV) | 13 | 29s |
-| 15 | Dizzl | [Zwei gut gekleidete sie fliegen](https://www.twitch.tv/dizzl/clip/FaithfulProudEmuPlanking-b8O5_ohuev1QBKDG) | 11 | 16s |
+| 1 | lilith_147 | [Paarspringen](https://www.twitch.tv/lilith_147/clip/EvilSmoothGrasshopperBigBrother-8-2l20yDHtPj1Yb_) | 28 | 15s |
+| 2 | Neskanell | [Ramontik](https://www.twitch.tv/neskanell/clip/ExpensiveToughLorisYouDontSay-6fz-OrKHdbxVbBUM) | 27 | 27s |
+| 3 | HerrReff | [Löwe trägt Löwe 🦁](https://www.twitch.tv/herrreff/clip/CrypticSuccessfulWasabiSpicyBoy-E5in6CexbvS9nVMF) | 24 | 11s |
+| 4 | Prinzix | [ganze dock geht auf uns los xD](https://www.twitch.tv/prinzix/clip/GenerousCleanNightingaleBloodTrail-GYGpXcZFLCpMzdAw) | 23 | 59s |
+| 5 | Berke_Daghan | [(Abschied Clip) Frohes Neues Jahr & Me To Happy Birthday Berke](https://www.twitch.tv/berke_daghan/clip/SavorySeductiveMinkTheThing-T0MSCqxJlbvrEkC_) | 22 | 30s |
+| 6 | DilexitYT | [absolut cinema](https://www.twitch.tv/dilexityt/clip/HedonisticClumsyStapleOSsloth-uNBU0BAOeVjHM5P2) | 21 | 50s |
+| 7 | TailsGamingTV | [Schwarzfahrer!](https://www.twitch.tv/tailsgamingtv/clip/LazyDarlingDurianBrokeBack-Uk_Ww4iM3YM_A_gV) | 20 | 29s |
+| 8 | Prinzix | [oi, Ihrse !! 👉❤️👈 frohed neues 🎉💖](https://www.twitch.tv/prinzix/clip/SassySwissMageNononoCat-wDegpIogVzF2ctJ0) | 20 | 30s |
+| 9 | Repaz | [Für die Stylecombo](https://www.twitch.tv/repaz/clip/EagerPricklyYogurtDatSheffy-PQVVyi_8ZZoSigJu) | 19 | 34s |
+| 10 | malinskaa | [Porsche brennt!](https://www.twitch.tv/malinskaa/clip/SolidFancyLeopardItsBoshyTime-FxzHHTaDTz9LRGCv) | 19 | 30s |
+| 11 | Dizzl | [Jason bewegst du deinen verschissenen Arsch hier rein bitte?](https://www.twitch.tv/dizzl/clip/LovelyLazyKoalaAliens-ytY8vn8ayPPM4LeV) | 17 | 31s |
+| 12 | Repaz | [Und jetzt raus](https://www.twitch.tv/repaz/clip/NimbleSneakyTermiteSoonerLater-v0ErU3BFYnomhZ52) | 17 | 60s |
+| 13 | YALUMIE | [gta6 chapter 3 (43%) ♡ / !dc !socials づ˶•̀ᴗ•́˶)づ♡](https://www.twitch.tv/yalumie/clip/TubularCleanRedpandaOpieOP-qLxvwuhqzT5IHPV6) | 15 | 30s |
+| 14 | cococan17 | [oh guck mal was ich gefunden hab!](https://www.twitch.tv/cococan17/clip/GeniusNimbleShrimpBIRB-b2WbHJjBGDqXqW4y) | 15 | 22s |
+| 15 | Gert_Og | [Nachtschicht! 😶‍🌫️ Dab n Vape Night 🔥 / !dc !insta !tiktok !Youtube / !honeyhive](https://www.twitch.tv/gert_og/clip/InquisitiveObeseBillPartyTime-Vb8HXGDaF3ffRSyl) | 15 | 30s |
 
 ## Gerade live (GTA 6, deutsch)
 
 | Streamer | Zuschauer | Titel |
 |---|---|---|
-| Repaz | 3.657 | ❄️ 30 Games Variety Challenge  ❄️ Frohes Neues ❄️ !esn !prep !rocket # |
-| LillyTheChilly | 761 | Frohes Neues Jahr Friends! Talk, Nicht-Lachen-Challenge & GTA6 |
+| Neskanell | 844 | DAS FINALE?! 🔴 97% Kapitel 5 🔴 !dc !ig !tt !yt !socials |
 | zhulijeta | 315 | 🤍GTA6 IS THE BEST GAME!🤍 / Don't cry Bro!. / NO COMMENTARY! |
-| malinskaa | 241 | 🔥🌴GTA 6 VICE CITY - (74%) 🌴🔥 danach 💕 Mädelsabend by @xcaaaro 💕 /❗️dc  |
-| Wandella | 144 | FROHES NEUES 🥂✨ 12H Stream mit GTA6 FINALE 🥳 / female❗kissme ❗nyfter ❗ |
-| TailsGamingTV | 129 | "Unterfliege 10 Brücken & lande auf einem fahrenden Zug", hat er gesag |
-| Myrina | 99 | 🎆 HAPPY NEW YEAR 2️⃣0️⃣2️⃣7️⃣ 🎆 GTA into Tarkov Grind 🎆 !challenge ✿ ! |
-| Pueppili454 | 92 | Frohes Neues Jahr 🤗💯 |
-| Paddyeve | 85 | Jetzt heißt es VOLLGAS! / 4 NEUE Holy Geschmackssorten / 10% Rabattcod |
-| NoobskillerTV | 73 | GESUNDES NEUES JAHR AN ALLE - Platin Trophy 🏆 / !instantgaming / Socia |
-| Longmaron | 69 | 🌴 [24] FROHES NEUES AUS VC! Weiter mit dem 100% Lauf bis Sommer 27 💗 P |
-| Commander__Keule | 67 | Happy NEW YEAR🔴GTA 6 Grind & Nebenmissionen🔥Die Elite Streamt🎶[18+]❗me |
-| Moyanka | 66 | 🩵FROHES NEUES🥂/🌴GTA VI Story🌴/ !blog |
-| willmannlive | 64 | Scheiße bauen in GTA6 |
-| DilexitYT | 63 | Happy New Year!🌴🦩Chapter 4🦩🌴 / !scuf |
+| fabiovamoz | 202 | 120 FPS + PC GRAFIK! / VON 0$ auf 1.000.000$ WELTREKORD / MILITÄR VERN |
+| Wandella | 152 | FROHES NEUES 🥂✨ 12H Stream mit GTA6 FINALE 🥳 / female❗kissme ❗nyfter ❗ |
+| ayloschmeilo | 123 | ✨ HAPPY NEW GTAHHHHHHH - Tag 33 ✨ / !elbenwald !dc |
+| sarahley | 108 | [90%]🎆Happy New Year🍀/ GTA 6 Shoppingstream / !wishlist !donation ᵂᴱᴿᴮ |
+| Der_Mattze | 97 | 💰🔥 EINFACH LIEBE DAS GAME 💰🔥 / !liebe / !Merch / !Watchtime / !Energy  |
+| PalienDarko | 95 | 🐭👠🤍 (´｡• ᵕ •｡`) g a n g s t e r  ist am Telefon! Mein erstes Mal GTA6! |
+| schurik_59 | 76 | Yuri Boyka GTA6 Russen Edition !dc !clip !myschaschlik !mc |
+| sagomu_ | 75 | Ich Bin Zurück!!! / Alerts! !commands |
+| kingmorteezy | 64 | GTA 6 Finale / 1. Stream 2027 |
+| Quarkgefluester | 61 | Was ging an Silvester!? 🎆💫 / Neue Emotes :3 / Drops Aktiv !discord !so |
+| Yankeeunit91 | 56 | GTA 6 LIVE |
+| Zantalos | 40 | Frohes neues !clip |
+| Sakul97 | 40 | GTA 6 Story - Chapter 4 (ca. 92) |
+
+## Story-Fortschritt laut Stream-Titel
+
+| Streamer | Fortschritt | Zuschauer |
+|---|---|---|
+| Neskanell | 97 % | 844 |
 
 ## Streamer-Ranking nach Clip-Views
 
 | Streamer | Clip-Views 24h | Clips | Live-Zuschauer | Views pro Zuschauer |
 |---|---|---|---|---|
-| Zombey | 245 | 2 | – | – |
-| Neskanell | 176 | 3 | – | – |
-| Dizzl | 62 | 7 | 36 | 1,72 |
-| Prinzix | 32 | 2 | – | – |
-| fabiovamoz | 24 | 1 | – | – |
-| CEDRIlC | 18 | 2 | – | – |
-| dieJoky | 18 | 7 | 29 | 0,62 |
-| TailsGamingTV | 17 | 2 | 129 | 0,13 |
-| lilith_147 | 16 | 1 | – | – |
-| NadiiXvx | 16 | 10 | 34 | 0,47 |
-| guirlyyy | 15 | 2 | – | – |
-| budibros | 15 | 9 | 42 | 0,36 |
-| malinskaa | 14 | 1 | 241 | 0,06 |
-| cococan17 | 12 | 2 | 54 | 0,22 |
-| olyabay | 12 | 2 | – | – |
+| duffalgan | 57 | 42 | 17 | 3,35 |
+| Repaz | 50 | 3 | – | – |
+| Der_Mattze | 49 | 7 | 97 | 0,51 |
+| Neskanell | 47 | 7 | 844 | 0,06 |
+| Prinzix | 43 | 2 | – | – |
+| lilith_147 | 28 | 1 | – | – |
+| HerrReff | 24 | 1 | – | – |
+| TailsGamingTV | 24 | 2 | – | – |
+| Berke_Daghan | 22 | 1 | – | – |
+| DilexitYT | 21 | 1 | – | – |
+| N00BASTI | 21 | 7 | 6 | 3,5 |
+| malinskaa | 19 | 1 | – | – |
+| Dizzl | 17 | 1 | – | – |
+| cococan17 | 17 | 2 | – | – |
+| Zantalos | 17 | 3 | 40 | 0,42 |
 
 Hohe *Views pro Zuschauer* = die Community klippt diesen Streamer gerade überdurchschnittlich viel. Dort clippen.
