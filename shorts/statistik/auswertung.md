@@ -1,4 +1,4 @@
-# Auswertung für die Agenten (Stand 01.01.2027 19:58 UTC)
+# Auswertung für die Agenten (Stand 02.01.2027 06:40 UTC)
 
 Nur öffentliche Videos älter als 48 h. Median-Aufrufe, Likes und Kommentare pro 1.000 Aufrufe, n = Anzahl.
 Gruppen mit n < 3 sind nur Hinweise, keine Belege.
@@ -37,7 +37,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Aussage | 6 | 377 | 10.3 | 0.4 |
 | wahr_falsch | 1 | 195 | 0.0 | 0.0 |
 | aussage_stufe5 | 13 | 181 | 5.5 | 0.3 |
-| Frage im Titel | 20 | 110 | 7.4 | 0.0 |
+| Frage im Titel | 20 | 111 | 7.4 | 0.0 |
 | nur_echte_fans | 4 | 73 | 18.5 | 0.9 |
 | was_ist_aelter | 1 | 2 | 0.0 | 0.0 |
 
@@ -90,7 +90,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Silvester | 4 | 842 | 6.8 | 1.2 |
+| Silvester | 4 | 843 | 6.7 | 1.2 |
 | Arbeit | 2 | 807 | 5.0 | 0.0 |
 | Neu ab 2027 | 3 | 486 | 6.2 | 0.0 |
 | Miete | 3 | 474 | 2.7 | 0.9 |
@@ -102,7 +102,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| drei_dinge | 2 | 1009 | 5.0 | 0.0 |
+| drei_dinge | 2 | 1010 | 5.0 | 0.0 |
 | ist_das_legal | 17 | 613 | 7.6 | 0.7 |
 | neu_ab_2027 | 6 | 574 | 2.8 | 0.0 |
 | was_wuerdest_du_tun | 7 | 535 | 7.8 | 0.5 |
@@ -112,12 +112,12 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| drei_dinge_nicht_darf | 2 | 1009 | 5.0 | 0.0 |
+| drei_dinge_nicht_darf | 2 | 1010 | 5.0 | 0.0 |
 | Frage im Titel | 18 | 807 | 7.8 | 0.3 |
 | Aussage | 3 | 592 | 1.0 | 0.0 |
 | situation_legal | 6 | 544 | 6.1 | 1.9 |
 | frage_wer_zahlt | 1 | 535 | 3.7 | 0.0 |
-| frage_muss_ich | 2 | 513 | 4.9 | 0.0 |
+| frage_muss_ich | 2 | 514 | 4.9 | 0.0 |
 | neu_ab_datum | 3 | 486 | 6.2 | 0.0 |
 | mythos_aussage | 3 | 358 | 6.5 | 0.0 |
 | mythos_frage | 1 | 184 | 5.4 | 0.0 |
@@ -127,7 +127,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| aussage | 2 | 1009 | 5.0 | 0.0 |
+| aussage | 2 | 1010 | 5.0 | 0.0 |
 | frage | 21 | 556 | 6.8 | 0.7 |
 | schock_zahl | 1 | 535 | 3.7 | 0.0 |
 | situation | 3 | 184 | 4.7 | 0.0 |
@@ -138,11 +138,11 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 |---|---|---|---|---|
 | strafe_hoeher | 3 | 1054 | 9.4 | 1.0 |
 | punkt3_ueberrascht | 3 | 911 | 6.0 | 0.0 |
-| eine_sache_verboten | 2 | 830 | 7.8 | 0.6 |
+| eine_sache_verboten | 2 | 831 | 7.8 | 0.6 |
 | gehoerst_du_dazu | 1 | 592 | 0.0 | 0.0 |
 | zweite_regel | 1 | 556 | 0.0 | 0.0 |
 | frist_raten | 1 | 531 | 7.5 | 0.0 |
-| antwort_ueberrascht | 4 | 513 | 8.4 | 0.9 |
+| antwort_ueberrascht | 4 | 514 | 8.4 | 0.9 |
 | legaler_weg | 1 | 502 | 6.0 | 0.0 |
 | ein_detail | 3 | 474 | 3.7 | 0.7 |
 | ein_schritt | 1 | 467 | 6.4 | 0.0 |
@@ -156,8 +156,8 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| 12:00 | 6 | 822 | 8.2 | 0.2 |
-| 18:00 | 7 | 633 | 5.2 | 0.7 |
+| 12:00 | 6 | 823 | 8.2 | 0.2 |
+| 18:00 | 7 | 634 | 5.2 | 0.7 |
 | 13:00 | 14 | 572 | 8.0 | 0.7 |
 | 19:00 | 13 | 495 | 3.5 | 0.0 |
 
@@ -173,11 +173,11 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | laenge_kurz_vs_normal:B | 3 | 1054 | 5.2 | 0.4 |
-| laenge_kurz_vs_normal:A | 3 | 630 | 7.6 | 0.7 |
+| laenge_kurz_vs_normal:A | 3 | 632 | 7.6 | 0.7 |
 | loop_teaser_vs_nahtlos:B | 7 | 535 | 5.7 | 0.6 |
 | loop_teaser_vs_nahtlos:A | 6 | 315 | 4.2 | 1.0 |
 
-**Top 3:** 1305 – Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester | 1107 – 3 Dinge, die an Silvester verboten sind 🧨 #recht #silvester | 1054 – Feuerwerk aus Polen mitbringen: Ist das legal? 🧨 #recht #silvester
+**Top 3:** 1309 – Böller vor Silvester zünden: Was droht dir? 🧨 #recht #silvester | 1109 – 3 Dinge, die an Silvester verboten sind 🧨 #recht #silvester | 1054 – Feuerwerk aus Polen mitbringen: Ist das legal? 🧨 #recht #silvester
 **Flop 3:** 15 – Nur kurz zum Bäcker auf dem Gehweg parken: Ist das legal? 🚗 #recht | 11 – Riester-Stopp und mehr Rente: Das ändert sich 2027 💶 #rente #recht | 1 – Nicht geräumt und jemand stürzt: Wer zahlt? ❄️ #recht #winter
 
 ## Lohn LOGIK (gehaltscheck), 36 Shorts
@@ -186,17 +186,17 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| Job-Hack | 3 | 585 | 2.6 | 0.0 |
+| Job-Hack | 3 | 586 | 2.6 | 0.0 |
 | Schätz mal! | 6 | 490 | 0.9 | 0.3 |
 | Top 5 | 4 | 444 | 2.7 | 0.0 |
-| Was verdient eigentlich …? | 7 | 397 | 3.0 | 0.9 |
+| Was verdient eigentlich …? | 7 | 398 | 3.0 | 0.9 |
 | Lohn-News | 2 | 364 | 5.5 | 0.0 |
 
 **Format**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| rechnung | 7 | 519 | 2.6 | 0.3 |
+| rechnung | 7 | 518 | 2.6 | 0.3 |
 | schaetz_mal | 10 | 446 | 1.3 | 0.2 |
 | ranking | 6 | 444 | 1.9 | 0.0 |
 | news | 2 | 364 | 5.5 | 0.0 |
@@ -208,7 +208,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| job_hack_geld | 3 | 585 | 2.6 | 0.0 |
+| job_hack_geld | 3 | 586 | 2.6 | 0.0 |
 | neu_ab_2027 | 1 | 561 | 7.1 | 0.0 |
 | schaetz_mal | 5 | 556 | 1.0 | 0.3 |
 | top5_platz1 | 4 | 444 | 2.7 | 0.0 |
@@ -232,14 +232,14 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | wert_eines_tages | 2 | 676 | 3.7 | 0.0 |
-| einziger_fall | 1 | 585 | 0.0 | 0.0 |
+| einziger_fall | 1 | 586 | 0.0 | 0.0 |
 | ausnahme | 1 | 561 | 7.1 | 0.0 |
 | unterschied_pro_monat | 1 | 496 | 0.0 | 0.0 |
 | platz1 | 4 | 444 | 2.7 | 0.0 |
 | unterschied_pro_jahr | 1 | 408 | 7.4 | 0.0 |
-| vergleich_pflege | 1 | 397 | 2.5 | 2.5 |
+| vergleich_pflege | 1 | 398 | 2.5 | 2.5 |
 | zahl_raten | 10 | 392 | 1.3 | 0.4 |
-| gewinner_raten | 1 | 77 | 0.0 | 0.0 |
+| gewinner_raten | 1 | 78 | 0.0 | 0.0 |
 
 **Uhrzeit (UTC+1)**
 
@@ -261,21 +261,21 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | loop_teaser_vs_nahtlos:B | 7 | 546 | 2.2 | 0.3 |
-| loop_teaser_vs_nahtlos:A | 6 | 540 | 2.2 | 0.0 |
+| loop_teaser_vs_nahtlos:A | 6 | 541 | 2.2 | 0.0 |
 | laenge_kurz_vs_normal:B | 4 | 440 | 2.5 | 0.6 |
 | laenge_kurz_vs_normal:A | 5 | 311 | 2.9 | 0.7 |
 
 **Top 3:** 1018 – Mindestlohn im ganzen Arbeitsleben: Schätz mal! 💶 #mindestlohn #gehalt | 973 – Schätz mal: Was bringt Mindestlohn im Jahr? 💶 #mindestlohn #gehalt | 869 – Ab diesem Gehalt steigt dein Rentenbeitrag nicht mehr 🤔 #rente #gehalt
 **Flop 3:** 9 – Bis zu diesem Gehalt zahlst du 0 € Steuern 🤯 #steuern #gehalt | 7 – Brutto, Netto, Chef-Kosten: Wo bleibt dein Geld? 🧾 #gehalt #netto | 2 – Mindestlohn 2015 vs. 2027: So stark gestiegen 📈 #gehalt #mindestlohn
 
-## FITWISE (gymfakten), 34 Shorts
+## FITWISE (gymfakten), 35 Shorts
 
 **Reihe**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | Gym-Basics richtig | 3 | 351 | 6.9 | 0.0 |
-| 30-Tage-Challenge | 10 | 248 | 8.0 | 0.0 |
+| 30-Tage-Challenge | 11 | 233 | 7.4 | 0.0 |
 | Alltags-Hack | 9 | 196 | 6.3 | 0.0 |
 | Mach mit | 5 | 152 | 4.8 | 0.0 |
 
@@ -284,7 +284,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | mythos_fakt | 2 | 250 | 2.0 | 2.0 |
-| erklaert | 29 | 225 | 6.4 | 0.0 |
+| erklaert | 30 | 229 | 6.3 | 0.0 |
 | zahl | 3 | 106 | 7.0 | 0.0 |
 
 **Titelmuster**
@@ -295,7 +295,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | nach_dem_essen | 1 | 499 | 2.0 | 0.0 |
 | Frage im Titel | 3 | 489 | 5.1 | 0.7 |
 | so_nicht | 3 | 351 | 6.9 | 0.0 |
-| tag_x_von_30 | 10 | 248 | 8.0 | 0.0 |
+| tag_x_von_30 | 11 | 233 | 7.4 | 0.0 |
 | in_x_minuten | 5 | 196 | 6.3 | 0.0 |
 | Aussage | 4 | 166 | 4.0 | 0.0 |
 | studie_trick | 2 | 164 | 0.0 | 0.0 |
@@ -308,7 +308,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | schock_zahl | 3 | 307 | 6.5 | 0.0 |
-| challenge | 10 | 248 | 8.0 | 0.0 |
+| challenge | 11 | 233 | 7.4 | 0.0 |
 | situation | 13 | 196 | 5.5 | 0.0 |
 | frage | 1 | 152 | 19.7 | 0.0 |
 
@@ -319,7 +319,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | wie_lange | 1 | 499 | 2.0 | 0.0 |
 | fehler_nr1 | 3 | 351 | 6.9 | 0.0 |
 | wie_oft | 1 | 307 | 0.0 | 0.0 |
-| fehler_nr3 | 11 | 213 | 8.1 | 0.0 |
+| fehler_nr3 | 12 | 223 | 7.5 | 0.0 |
 | zutat_reveal | 3 | 196 | 5.0 | 0.0 |
 | uebung3_wirkt | 1 | 77 | 0.0 | 0.0 |
 | aufloesung_morgens | 1 | 11 | 0.0 | 0.0 |
@@ -329,7 +329,7 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 12:00 | 3 | 351 | 4.6 | 0.0 |
-| 7:00 | 17 | 292 | 4.9 | 0.2 |
+| 7:00 | 18 | 287 | 4.7 | 0.1 |
 | 19:00 | 14 | 142 | 10.2 | 0.0 |
 
 **Länge**
@@ -337,14 +337,14 @@ Gruppen mit n < 3 sind nur Hinweise, keine Belege.
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
 | 40–55 s | 8 | 268 | 9.3 | 0.0 |
-| unter 40 s | 26 | 200 | 5.4 | 0.1 |
+| unter 40 s | 27 | 213 | 5.3 | 0.1 |
 
 **A/B-Tests (name:variante)**
 
 | Wert | n | Median-Aufrufe | Likes/1k | Kommentare/1k |
 |---|---|---|---|---|
-| laenge_kurz_vs_normal:B | 3 | 351 | 3.9 | 0.0 |
-| loop_teaser_vs_nahtlos:B | 6 | 339 | 9.7 | 0.0 |
+| loop_teaser_vs_nahtlos:B | 6 | 340 | 9.7 | 0.0 |
+| laenge_kurz_vs_normal:B | 4 | 316 | 3.3 | 0.0 |
 | laenge_kurz_vs_normal:A | 3 | 196 | 3.4 | 0.0 |
 | loop_teaser_vs_nahtlos:A | 7 | 161 | 5.5 | 0.0 |
 
