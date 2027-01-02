@@ -101,3 +101,4 @@
 | 01.01. 07:58 | 01.01. 12:30 | Zombey crasht – und schuld ist das Straßenschild 😂 #gta6 #shorts | https://youtube.com/shorts/ESzefRowh8k | private, uploaded |
 | 01.01. 08:00 | 01.01. 16:30 | Er verschenkt einfach getunte Autos 🎁🚗 #gta6 #shorts | https://youtube.com/shorts/9wDO3iW0jn0 | private, uploaded |
 | 02.01. 07:57 | 02.01. 12:30 | Porsche auf der Leitplanke – und dann brennt er 🔥 #gta6 #shorts | https://youtube.com/shorts/XEWdl1MYHDo | private, uploaded |
+| 02.01. 07:58 | 02.01. 16:30 | Karagorni denkt, der NPC verfolgt ihn 😂 #gta6 #shorts | https://youtube.com/shorts/vCumeKLTIco | private, uploaded |
